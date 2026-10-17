@@ -7,6 +7,13 @@
     # build into a LOCAL scratch sqlite DB (never prod; non-sqlite URLs are refused)
     PYTHONPATH=. python -m scripts.vision_import_past_test ... --build
 
+    # PRODUCTION: create the exam UNPUBLISHED in the DATABASE_URL database. Dry-run by default
+    # (prints the plan, touches no database). Writing needs --apply AND SOPLAT_PROD_WRITE=1.
+    PYTHONPATH=. python -m scripts.vision_import_past_test ... --target prod-unpublished \
+        --tournament "Rickards Invitational" --year 2026 --division B --key-source "official key PDF"
+    SOPLAT_PROD_WRITE=1 PYTHONPATH=. python -m scripts.vision_import_past_test ... \
+        --target prod-unpublished --apply [--replace]
+
 The paper is refused if extracted points are under 90% of its stated total points.
 The shell's OPENAI_API_KEY shadows .env, so the three LLM variables are loaded from the
 repo .env before any app code is imported. Keys are never printed.
@@ -51,6 +58,14 @@ def parse_args(argv=None):
                     help="the paper's stated total points, if the model could not read it")
     ap.add_argument("--key-votes", type=int, default=2)
     ap.add_argument("--cache-dir", type=Path, default=ROOT / "data" / "import-reports" / "vision-cache")
+    ap.add_argument("--target", choices=["local", "prod-unpublished"], default="local")
+    ap.add_argument("--apply", action="store_true",
+                    help="prod-unpublished only: really write (also needs SOPLAT_PROD_WRITE=1)")
+    ap.add_argument("--replace", action="store_true",
+                    help="retire (unpublish + audit, never delete) an existing vision exam of this PDF")
+    ap.add_argument("--tournament", default="")
+    ap.add_argument("--year", type=int, default=None)
+    ap.add_argument("--key-source", default="", help="where the key came from, for provenance")
     ap.add_argument("--json-out", type=Path, default=None)
     return ap.parse_args(argv)
 
@@ -58,6 +73,14 @@ def parse_args(argv=None):
 def main(argv=None) -> int:
     args = parse_args(argv)
     load_llm_env()
+    prod = args.target == "prod-unpublished"
+    if prod and args.build:
+        print("refusing: --build is the local-sqlite path; use --target prod-unpublished --apply",
+              file=sys.stderr)
+        return 2
+    if prod and args.apply and os.environ.get("SOPLAT_PROD_WRITE") != "1":
+        print("refusing: --apply needs SOPLAT_PROD_WRITE=1 in the environment", file=sys.stderr)
+        return 2
     if args.build:
         if not args.db_url.startswith("sqlite"):
             print("refusing: --build only writes to a local sqlite DB", file=sys.stderr)
@@ -75,12 +98,19 @@ def main(argv=None) -> int:
     key_bytes = args.key.read_bytes() if args.key else None
     paper = args.pdf.stem
     ext = vi.extract_paper(test_bytes, key_bytes, provider, model=args.model,
-                           cache_dir=args.cache_dir, key_votes=args.key_votes)
+                           cache_dir=args.cache_dir, key_votes=args.key_votes, workers=1)
     vi.check_verbatim(ext.items, ext.test_pages)
     out_dir = ROOT / "app" / "static" / "media" / f"{args.event_slug}-real"
     vi.resolve_figures(ext, test_bytes, out_dir, args.event_slug, paper, args.pdf.name)
     stated = args.total_points or ext.stated_total
     comp = vi.completeness(ext.items, stated)
+    comp["stated_total"] = stated
+    cover_div = vi.detect_division(ext.test_pages)
+    print(f"division: declared={args.division}  cover_text={cover_div}")
+    if cover_div and cover_div != args.division and not (
+            cover_div == "B/C" and args.division in ("B", "C")):
+        print(f"REFUSED: cover text says Division {cover_div}, declared {args.division}")
+        return 3
     rows = vi.to_import_items(ext, args.event_slug, paper, has_key=key_bytes is not None)
 
     from app.services.past_test_import import answer_confidence, parse_confidence
@@ -130,6 +160,31 @@ def main(argv=None) -> int:
                                                 args.event_slug, paper, comp)
             db.commit()
         print("BUILD (local DB):", json.dumps(summary["build"]))
+    if prod:
+        meta = dict(tournament=args.tournament, year=args.year, division=args.division,
+                    key_source=args.key_source or (args.key.name if args.key else "none"),
+                    event_slug=args.event_slug)
+        summary["prod_plan"] = {**meta, "paper": paper, "apply": bool(args.apply and comp["ok"]),
+                                "published": False}
+        if not comp["ok"]:
+            print("PROD: not importing (completeness refusal)")
+        elif not args.apply:
+            print("PROD DRY-RUN (nothing written):", json.dumps(summary["prod_plan"]))
+        else:
+            from app.core.database import SessionLocal
+            from app.models.entities import Event
+            from sqlalchemy import select
+            with SessionLocal() as db:
+                event = db.scalar(select(Event).where(Event.slug == args.event_slug,
+                                                      Event.season == args.season))
+                if event is None:
+                    print(f"refusing: no event {args.event_slug!r} season {args.season}")
+                    return 2
+                summary["prod_result"] = vi.import_unpublished(
+                    db, event, ext, slug=args.event_slug, paper=paper, pdf_bytes=test_bytes,
+                    key_bytes=key_bytes, comp=comp, meta=meta, replace=args.replace)
+                db.commit()
+            print("PROD APPLIED (unpublished):", json.dumps(summary["prod_result"]))
     if args.json_out:
         args.json_out.write_text(json.dumps(
             {**summary, "items": [{k: v for k, v in r.items() if k != "figures"} | {

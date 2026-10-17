@@ -1,0 +1,2220 @@
+{
+ "papers": {
+  "exam-dynamicplanet-purdue2025-b": {
+   "paper": "Exam_DynamicPlanet_Purdue2025_B",
+   "source_pdf": "Exam_DynamicPlanet_Purdue2025_B.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p10.F1",
+     "file": "exam-dynamicplanet-purdue2025-b-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-dynamicplanet-purdue2025-b-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      109.5,
+      278.1,
+      577.5,
+      677.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "A-E",
+     "sha256": "670658136a49ce9760e69bd59356c7ae21b40d96951675263bf0fbb27f8b03c1",
+     "width": 1180,
+     "height": 1007,
+     "source_paper": "Exam_DynamicPlanet_Purdue2025_B",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "exam-dynamicplanet-purdue2025-b-p11-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-dynamicplanet-purdue2025-b-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      57.8,
+      246.2,
+      525.8,
+      476.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "1-6",
+     "sha256": "a7d9e0b1b29b09c84f914805c5697f093dcce6ce8a355fa86639d397e3cc74ad",
+     "width": 1180,
+     "height": 586,
+     "source_paper": "Exam_DynamicPlanet_Purdue2025_B",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "bullso26-dynamic-planet-b-test": {
+   "paper": "BullSO26 Dynamic Planet B Test",
+   "source_pdf": "BullSO26 Dynamic Planet B Test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p8.F1",
+     "file": "bullso26-dynamic-planet-b-test-p8-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/bullso26-dynamic-planet-b-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      73.5,
+      249.6,
+      493.5,
+      549.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "NORMAL CONDITIONS",
+     "sha256": "cda1a24f5b130de04bb37205446cc1513033fabbb3a3bc24c10505ad12a55572",
+     "width": 1060,
+     "height": 760,
+     "source_paper": "BullSO26 Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "2025-b-bullso-dp-exam": {
+   "paper": "2025_B_BULLSO_DP_EXAM",
+   "source_pdf": "2025_B_BULLSO_DP_EXAM.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "division-b-exam": {
+   "paper": "Division B Exam",
+   "source_pdf": "Division B Exam.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p13.F1",
+     "file": "division-b-exam-p13-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/division-b-exam-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      25.7,
+      552.2,
+      327.9,
+      715.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "435b8d3d1e7a7ca05b2d80765d683eb3b9051fa3a97430dbf2e361a4ae03c7d6",
+     "width": 765,
+     "height": 419,
+     "source_paper": "Division B Exam",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "test": {
+   "paper": "Test",
+   "source_pdf": "Test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "tx-regional-test": {
+   "paper": "TX_Regional_Test",
+   "source_pdf": "TX_Regional_Test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "ut-regional-sp25-dynamic-planet-exam": {
+   "paper": "UT_Regional_Sp25___Dynamic_Planet_Exam",
+   "source_pdf": "UT_Regional_Sp25___Dynamic_Planet_Exam.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "atx-regionals-science-olympiad-dp-test": {
+   "paper": "ATX Regionals Science Olympiad DP TEST",
+   "source_pdf": "ATX Regionals Science Olympiad DP TEST.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p5.F1",
+     "file": "atx-regionals-science-olympiad-dp-test-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/atx-regionals-science-olympiad-dp-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      109.5,
+      349.4,
+      277.5,
+      460.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "13",
+     "sha256": "69486d4d92bbfc4ed5f06dfe984902309ba00a90be067254a616e36bacef8b9c",
+     "width": 430,
+     "height": 287,
+     "source_paper": "ATX Regionals Science Olympiad DP TEST",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "atx-regionals-science-olympiad-dp-test-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/atx-regionals-science-olympiad-dp-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      109.5,
+      506.2,
+      372.0,
+      602.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "5da4e825e17cc876462438bc447a6f8488ac1ecd84b975aa117f741c3fa2837b",
+     "width": 667,
+     "height": 252,
+     "source_paper": "ATX Regionals Science Olympiad DP TEST",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "atx-regionals-science-olympiad-dp-test-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/atx-regionals-science-olympiad-dp-test-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      109.5,
+      509.2,
+      443.2,
+      702.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "aabda56288954ff40d5a6ce0ac6423dfdd4f0dbac86444c39e2b26c279e76099",
+     "width": 845,
+     "height": 491,
+     "source_paper": "ATX Regionals Science Olympiad DP TEST",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "ut-dp-exam": {
+   "paper": "UT DP Exam",
+   "source_pdf": "UT DP Exam.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p5.F1",
+     "file": "ut-dp-exam-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/ut-dp-exam-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      223.1,
+      495.0,
+      388.9,
+      691.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "0102bcedd80c69f95d5e877e30b3a7f65f81a5f684e00e9efeb1e42421b24a05",
+     "width": 425,
+     "height": 501,
+     "source_paper": "UT DP Exam",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "ut-dp-exam-p6-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/ut-dp-exam-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      178.5,
+      572.2,
+      433.5,
+      718.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "52fb580a4a77f38431c40c1b595e700ed9ff3a0295d6bfd06f50128c29f04441",
+     "width": 647,
+     "height": 376,
+     "source_paper": "UT DP Exam",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "ut-dp-exam-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/ut-dp-exam-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      138.8,
+      329.1,
+      473.2,
+      484.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "a138cb7115de8e398486bc76ad339701a083055c5bf6095eaf70dbb11477248d",
+     "width": 847,
+     "height": 398,
+     "source_paper": "UT DP Exam",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamic-planet-bc-exam": {
+   "paper": "Dynamic_Planet_BC_Exam",
+   "source_pdf": "Dynamic_Planet_BC_Exam.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "exam-2025-ut-invitational-dynamic-planet": {
+   "paper": "_EXAM_ 2025 UT Invitational Dynamic Planet",
+   "source_pdf": "_EXAM_ 2025 UT Invitational Dynamic Planet.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p10.F1",
+     "file": "exam-2025-ut-invitational-dynamic-planet-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-2025-ut-invitational-dynamic-planet-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      130.5,
+      367.4,
+      481.5,
+      612.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "Temperature-Salinity Diagram (Lines of Density in g/cm\u00b3)",
+     "sha256": "d39eb63003fee39effc4c4f2ac1b95799549bff659983869b93cc568bebe73b9",
+     "width": 887,
+     "height": 623,
+     "source_paper": "_EXAM_ 2025 UT Invitational Dynamic Planet",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F1",
+     "file": "exam-2025-ut-invitational-dynamic-planet-p12-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-2025-ut-invitational-dynamic-planet-p12-F1.jpg",
+     "page": 12,
+     "bbox_pt": [
+      105.0,
+      464.0,
+      507.0,
+      689.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "Ocean floor features",
+     "sha256": "65cc9b413283ef6fa8431612ac1f111f1ed784c74f64cb40f6069c5b8f8594c4",
+     "width": 1015,
+     "height": 572,
+     "source_paper": "_EXAM_ 2025 UT Invitational Dynamic Planet",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F1",
+     "file": "exam-2025-ut-invitational-dynamic-planet-p13-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-2025-ut-invitational-dynamic-planet-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      105.0,
+      443.0,
+      507.0,
+      689.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "January 1, 2015; November 1, 2015",
+     "sha256": "a094b843302ba533f9c6df057ec905b4fd43486b356def28eae2b89224051c2f",
+     "width": 1015,
+     "height": 625,
+     "source_paper": "_EXAM_ 2025 UT Invitational Dynamic Planet",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-b-test": {
+   "paper": "DynamicPlanet_B_test",
+   "source_pdf": "DynamicPlanet_B_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p1.F1",
+     "file": "dynamicplanet-b-test-p1-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p1-F1.jpg",
+     "page": 1,
+     "bbox_pt": [
+      38.5,
+      292.0,
+      338.5,
+      506.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "76c2bd0a05e991a662df0e7086fbb4590be6344e23f87ced870ef8583460d0ca",
+     "width": 760,
+     "height": 545,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "dynamicplanet-b-test-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      38.5,
+      411.0,
+      156.0,
+      548.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "28c43d73e1afbee83c3085e98fc8e3e6451942701c57fad76fe948fccbc28bcc",
+     "width": 303,
+     "height": 352,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "dynamicplanet-b-test-p8-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      38.5,
+      587.0,
+      293.5,
+      729.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "1, 2, 3, 4",
+     "sha256": "d9822e2d06f2d800158849032c78c4add0667d0ed654743bf7e3d2559c0aefac",
+     "width": 647,
+     "height": 367,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "dynamicplanet-b-test-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      38.5,
+      152.0,
+      329.0,
+      378.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "A, B, C",
+     "sha256": "70fc0972a7254a2a6c68f3921fdea38612474269bd985d1b3f47b0500a00d11a",
+     "width": 736,
+     "height": 575,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "dynamicplanet-b-test-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      91.0,
+      402.5,
+      341.0,
+      681.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "Pebble soil; Pebble-and-sand soil; Conglomerate bedrock; Granite bedrock",
+     "sha256": "620cc313d7a1771f68574cd4b4d1089cb7129307b430442bae5280c42842ec6f",
+     "width": 635,
+     "height": 708,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F2",
+     "file": "dynamicplanet-b-test-p10-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p10-F2.jpg",
+     "page": 10,
+     "bbox_pt": [
+      38.5,
+      75.0,
+      303.0,
+      275.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "f13025931a2273b6346a61a87c5020835f30f5418cfedb8a3117eb33d0201117",
+     "width": 671,
+     "height": 510,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "dynamicplanet-b-test-p11-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      91.0,
+      217.0,
+      186.0,
+      313.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "4382c2f07171919d617b39bf2965f7e3dcf3bfadcd15df24ff118a0a93195867",
+     "width": 247,
+     "height": 252,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F1",
+     "file": "dynamicplanet-b-test-p12-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p12-F1.jpg",
+     "page": 12,
+     "bbox_pt": [
+      91.0,
+      586.0,
+      243.0,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "3b70e1201209538b210a770aa77f15883621bf42af798797b156bef0a1332965",
+     "width": 390,
+     "height": 345,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F2",
+     "file": "dynamicplanet-b-test-p12-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p12-F2.jpg",
+     "page": 12,
+     "bbox_pt": [
+      91.0,
+      420.0,
+      182.5,
+      514.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "83dbc5e3dc546f8693a6e21f32941252e44bdeb2796ea81a0dae6d1bdf3031a9",
+     "width": 239,
+     "height": 246,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F3",
+     "file": "dynamicplanet-b-test-p12-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p12-F3.jpg",
+     "page": 12,
+     "bbox_pt": [
+      91.0,
+      134.5,
+      213.0,
+      250.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "7ce01cc8cce6ab71c9e92edd67860893fffb6243c8c66aa169bbdfe57000adac",
+     "width": 315,
+     "height": 299,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F1",
+     "file": "dynamicplanet-b-test-p13-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      91.0,
+      527.5,
+      253.5,
+      643.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "71",
+     "sha256": "35e98574757274dd489b5b227e6de3c0635664781540afa9d566c377d95bae79",
+     "width": 416,
+     "height": 300,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F2",
+     "file": "dynamicplanet-b-test-p13-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p13-F2.jpg",
+     "page": 13,
+     "bbox_pt": [
+      91.0,
+      247.5,
+      223.0,
+      357.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "73",
+     "sha256": "be27e1a651a4566531d2aa91a8968d8dc20437351b52d26d9a0410fefb3c07a7",
+     "width": 340,
+     "height": 285,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F3",
+     "file": "dynamicplanet-b-test-p13-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p13-F3.jpg",
+     "page": 13,
+     "bbox_pt": [
+      91.0,
+      73.5,
+      225.0,
+      176.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "74",
+     "sha256": "c059891e47aac8f0507259fb2616d54d3121f08346f22f7960f0cae363a2a768",
+     "width": 345,
+     "height": 266,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F1",
+     "file": "dynamicplanet-b-test-p14-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F1.jpg",
+     "page": 14,
+     "bbox_pt": [
+      91.0,
+      608.5,
+      295.5,
+      681.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "eee40fc36f4aea842393b7163aabaef98d956f796c519f61a479c895d3b04568",
+     "width": 521,
+     "height": 192,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F2",
+     "file": "dynamicplanet-b-test-p14-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F2.jpg",
+     "page": 14,
+     "bbox_pt": [
+      99.0,
+      540.5,
+      162.5,
+      603.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "a.",
+     "sha256": "b7a246afd101ae8c0231d9b021c84a3559917031d1cde05d0cb6fb728a5285e6",
+     "width": 169,
+     "height": 168,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F3",
+     "file": "dynamicplanet-b-test-p14-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F3.jpg",
+     "page": 14,
+     "bbox_pt": [
+      100.5,
+      474.0,
+      165.5,
+      535.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "b.",
+     "sha256": "81ccc848b023685f6247fd040c0d87913e6409c70194ad0d8346fa500a6416f4",
+     "width": 172,
+     "height": 164,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F4",
+     "file": "dynamicplanet-b-test-p14-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F4.jpg",
+     "page": 14,
+     "bbox_pt": [
+      98.5,
+      407.0,
+      163.5,
+      469.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "c.",
+     "sha256": "d4f272e1128e1b2ff77d23cceae30380e8166603b77200c3a061338e5b44f50a",
+     "width": 172,
+     "height": 165,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F5",
+     "file": "dynamicplanet-b-test-p14-F5.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F5.jpg",
+     "page": 14,
+     "bbox_pt": [
+      99.0,
+      341.5,
+      176.0,
+      402.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "d.",
+     "sha256": "50956d787574e7c2855ef5a1cbfe1d6cea2489506e418eda8fad815c6eae6996",
+     "width": 202,
+     "height": 161,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F6",
+     "file": "dynamicplanet-b-test-p14-F6.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p14-F6.jpg",
+     "page": 14,
+     "bbox_pt": [
+      38.5,
+      111.5,
+      159.0,
+      229.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "0aca107244c940c866c19f65547d3bb4bda3b08d36b01037d378554d02381ee4",
+     "width": 311,
+     "height": 303,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F1",
+     "file": "dynamicplanet-b-test-p15-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F1.jpg",
+     "page": 15,
+     "bbox_pt": [
+      99.0,
+      561.0,
+      188.0,
+      612.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "d.",
+     "sha256": "269d11fe688ae46a966fbcf6c805536758ff350d0fef0c5a1a75df4e73672ca7",
+     "width": 232,
+     "height": 137,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F2",
+     "file": "dynamicplanet-b-test-p15-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F2.jpg",
+     "page": 15,
+     "bbox_pt": [
+      38.5,
+      374.0,
+      145.0,
+      440.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "5fa81baea263ef6396753098f975889a81faafec54d4a8071a84b07edf90dfd0",
+     "width": 276,
+     "height": 176,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F3",
+     "file": "dynamicplanet-b-test-p15-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F3.jpg",
+     "page": 15,
+     "bbox_pt": [
+      46.5,
+      295.0,
+      141.5,
+      369.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "a.",
+     "sha256": "e65463bcef0f999eef0d78f895b270755a7e0ce3ee827a77fb81e55b2e73eee1",
+     "width": 247,
+     "height": 195,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F4",
+     "file": "dynamicplanet-b-test-p15-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F4.jpg",
+     "page": 15,
+     "bbox_pt": [
+      46.5,
+      219.0,
+      144.5,
+      290.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "b.",
+     "sha256": "e117cb9e5eb5134480c46218bcda7a01f1c1594b21565be9d1fdb70b294598e1",
+     "width": 255,
+     "height": 187,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F5",
+     "file": "dynamicplanet-b-test-p15-F5.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F5.jpg",
+     "page": 15,
+     "bbox_pt": [
+      46.0,
+      143.0,
+      139.5,
+      214.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "c.",
+     "sha256": "a4aaab2c13c7916736ec6cf57004b7f2a0e28c3feef5af5282c7fffc9d66f0db",
+     "width": 244,
+     "height": 187,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F6",
+     "file": "dynamicplanet-b-test-p15-F6.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p15-F6.jpg",
+     "page": 15,
+     "bbox_pt": [
+      46.5,
+      64.0,
+      141.5,
+      138.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "d.",
+     "sha256": "a9309ea17b7edec463afdef59d6192f2d89baddbe393b9bce7b790d466c27f20",
+     "width": 247,
+     "height": 195,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F1",
+     "file": "dynamicplanet-b-test-p16-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p16-F1.jpg",
+     "page": 16,
+     "bbox_pt": [
+      91.0,
+      548.5,
+      326.0,
+      626.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "a9aff5eaaf5beb33f397c49a24fed3d7f54bbbf1fa54d13aecc64200c677f6c0",
+     "width": 597,
+     "height": 205,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F2",
+     "file": "dynamicplanet-b-test-p16-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p16-F2.jpg",
+     "page": 16,
+     "bbox_pt": [
+      99.0,
+      451.5,
+      220.5,
+      543.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "a.",
+     "sha256": "c186dba441d0a932f66b8d50928f883aa1c1c2895e87a21d161cf1e1e2cf9efc",
+     "width": 314,
+     "height": 240,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F3",
+     "file": "dynamicplanet-b-test-p16-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p16-F3.jpg",
+     "page": 16,
+     "bbox_pt": [
+      99.0,
+      357.5,
+      218.0,
+      446.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "b.",
+     "sha256": "b4119c6cc54bd03d9c241de77e3017f9ddcb32b317fc3af5df322b179b62f8a6",
+     "width": 307,
+     "height": 232,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F4",
+     "file": "dynamicplanet-b-test-p16-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p16-F4.jpg",
+     "page": 16,
+     "bbox_pt": [
+      98.5,
+      261.0,
+      224.5,
+      352.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "c.",
+     "sha256": "508e16aeed6a4d20a67db3ac38acb6356168a1469125bad782d2a32f43ac5993",
+     "width": 325,
+     "height": 238,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F5",
+     "file": "dynamicplanet-b-test-p16-F5.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p16-F5.jpg",
+     "page": 16,
+     "bbox_pt": [
+      99.0,
+      164.5,
+      216.5,
+      256.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "d.",
+     "sha256": "1a5cade1ac6a4c6f96608842d86ffb5a4e89191ba6fae83efa54925b2c914e9f",
+     "width": 304,
+     "height": 239,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F1",
+     "file": "dynamicplanet-b-test-p17-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p17-F1.jpg",
+     "page": 17,
+     "bbox_pt": [
+      91.0,
+      274.5,
+      308.5,
+      404.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "f27a4da7090dede24a0bdf95400fa36e6aad5c5e93f6b4c811f42ff9f4b4fcca",
+     "width": 554,
+     "height": 334,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F1",
+     "file": "dynamicplanet-b-test-p18-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p18-F1.jpg",
+     "page": 18,
+     "bbox_pt": [
+      99.0,
+      619.0,
+      241.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "a.",
+     "sha256": "1dd9e1a681a8c9fd858ba37386c3b2e7d2268954a2fd28cc7fa3da93f1eba313",
+     "width": 366,
+     "height": 300,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F2",
+     "file": "dynamicplanet-b-test-p18-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p18-F2.jpg",
+     "page": 18,
+     "bbox_pt": [
+      99.0,
+      495.0,
+      225.0,
+      614.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "b.",
+     "sha256": "f48ab177aa9712298c964098773aeaa42fd363dae569ba640962435d17600c07",
+     "width": 325,
+     "height": 307,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F3",
+     "file": "dynamicplanet-b-test-p18-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p18-F3.jpg",
+     "page": 18,
+     "bbox_pt": [
+      98.5,
+      369.5,
+      235.0,
+      490.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "c.",
+     "sha256": "c4c1a39f638c65596ab10346df9d705c48082c8a5109b1f2cf2c5a16872e0e97",
+     "width": 351,
+     "height": 311,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F4",
+     "file": "dynamicplanet-b-test-p18-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p18-F4.jpg",
+     "page": 18,
+     "bbox_pt": [
+      99.0,
+      250.0,
+      237.5,
+      364.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "d.",
+     "sha256": "297d93dfa2d9ba78764733e94f3a90c8628850bcde8a4956a2dc6c23c9ddab3c",
+     "width": 356,
+     "height": 296,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p19.F1",
+     "file": "dynamicplanet-b-test-p19-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p19-F1.jpg",
+     "page": 19,
+     "bbox_pt": [
+      99.0,
+      497.0,
+      240.5,
+      614.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "a",
+     "sha256": "d276ff7312e2e225a6f0105b792b809ef0e4e27a9b8a1efc3777385eab4a221c",
+     "width": 364,
+     "height": 303,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p19.F2",
+     "file": "dynamicplanet-b-test-p19-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p19-F2.jpg",
+     "page": 19,
+     "bbox_pt": [
+      99.0,
+      367.5,
+      252.5,
+      492.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "b",
+     "sha256": "0fe326185d68fe3ab1b0ca00ece8b460674fcf41e5dfd6071f771a276db4a46e",
+     "width": 394,
+     "height": 321,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p19.F3",
+     "file": "dynamicplanet-b-test-p19-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p19-F3.jpg",
+     "page": 19,
+     "bbox_pt": [
+      98.5,
+      233.5,
+      268.5,
+      362.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "c",
+     "sha256": "c5be5342b05bc4ce074288685a42ee220b93f9e24659d085b3614e9aa48350e3",
+     "width": 435,
+     "height": 332,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p19.F4",
+     "file": "dynamicplanet-b-test-p19-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p19-F4.jpg",
+     "page": 19,
+     "bbox_pt": [
+      99.0,
+      109.5,
+      261.5,
+      228.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "d",
+     "sha256": "8cfbb327caa6745a4770db334094b4fbb919c3c8c2dccc4ee520dbb5615c93b3",
+     "width": 416,
+     "height": 307,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F1",
+     "file": "dynamicplanet-b-test-p20-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p20-F1.jpg",
+     "page": 20,
+     "bbox_pt": [
+      38.5,
+      512.0,
+      270.5,
+      666.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "f35dc78af6325340dc49dcdc368d1dac051844b6428e2c5b5b02edac59018ccf",
+     "width": 590,
+     "height": 396,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F2",
+     "file": "dynamicplanet-b-test-p20-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p20-F2.jpg",
+     "page": 20,
+     "bbox_pt": [
+      99.0,
+      83.5,
+      172.0,
+      149.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "a",
+     "sha256": "92927439b626173486f30759145c4c07b2db29cc1e9698c3618d7a8152c8545d",
+     "width": 192,
+     "height": 173,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p21.F1",
+     "file": "dynamicplanet-b-test-p21-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p21-F1.jpg",
+     "page": 21,
+     "bbox_pt": [
+      99.0,
+      677.5,
+      172.0,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "b",
+     "sha256": "e1c1dcbd514a2504621c0865c7faa7a490800ddc21e019709ffe0949048f15a2",
+     "width": 192,
+     "height": 154,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p21.F2",
+     "file": "dynamicplanet-b-test-p21-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p21-F2.jpg",
+     "page": 21,
+     "bbox_pt": [
+      98.5,
+      613.5,
+      182.5,
+      672.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "c",
+     "sha256": "2528067fba38eb6654a7202162b828dee497daee258b5a45079ffe0a6f06f75b",
+     "width": 220,
+     "height": 157,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p21.F3",
+     "file": "dynamicplanet-b-test-p21-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-b-test-p21-F3.jpg",
+     "page": 21,
+     "bbox_pt": [
+      99.0,
+      535.0,
+      170.0,
+      608.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "d",
+     "sha256": "51748eb28e7909161d84afc173f791a3f6879049d00c1bab1f1815a40b971188",
+     "width": 187,
+     "height": 193,
+     "source_paper": "DynamicPlanet_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "rsoi-dynamic-planet-b-2026-test": {
+   "paper": "RSOI Dynamic Planet B 2026 Test",
+   "source_pdf": "RSOI Dynamic Planet B 2026 Test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p9.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      92.3,
+      158.0,
+      313.2,
+      308.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "a109ff2a4418afa95f6e242427e2782cb0d377647972f09a3de81e586b34d8af",
+     "width": 563,
+     "height": 385,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      39.8,
+      454.5,
+      339.8,
+      656.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "23ceb43f5d06fd7ba17770850dd1da1acd99b6ece70cee31ad024daef367f094",
+     "width": 760,
+     "height": 515,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p11-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      92.3,
+      469.5,
+      266.3,
+      636.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "cad5160f915b54e3ae6ba2efb5d5def269469bcfebdf91b38408ca0b56fe753c",
+     "width": 445,
+     "height": 428,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F2",
+     "file": "rsoi-dynamic-planet-b-2026-test-p11-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p11-F2.jpg",
+     "page": 11,
+     "bbox_pt": [
+      39.8,
+      97.0,
+      339.8,
+      214.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "3b2977b117eac0d5fbe437cac34ad0b4e383c4b20e4c9ff2687b4238d4a2a0ef",
+     "width": 760,
+     "height": 304,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p15-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p15-F1.jpg",
+     "page": 15,
+     "bbox_pt": [
+      39.8,
+      560.5,
+      339.8,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "Topography",
+     "sha256": "a1739c69c47b0df84c18f8342398af4aa5fd57e0eded1a17112c8aa25f773177",
+     "width": 760,
+     "height": 446,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F2",
+     "file": "rsoi-dynamic-planet-b-2026-test-p15-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p15-F2.jpg",
+     "page": 15,
+     "bbox_pt": [
+      39.8,
+      357.5,
+      339.8,
+      555.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "(a), (b)",
+     "sha256": "a4578dd44691a00952dd1096882471d26c85445c7e6b899971df63209ef52b56",
+     "width": 760,
+     "height": 505,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p17-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p17-F1.jpg",
+     "page": 17,
+     "bbox_pt": [
+      92.3,
+      612.0,
+      392.3,
+      714.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "9d89d6539cead46811363e89e2eee2d99e75ced03dba88a1b039334e418557b4",
+     "width": 760,
+     "height": 267,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F2",
+     "file": "rsoi-dynamic-planet-b-2026-test-p17-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p17-F2.jpg",
+     "page": 17,
+     "bbox_pt": [
+      92.3,
+      406.0,
+      392.3,
+      508.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "9d89d6539cead46811363e89e2eee2d99e75ced03dba88a1b039334e418557b4",
+     "width": 760,
+     "height": 267,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F3",
+     "file": "rsoi-dynamic-planet-b-2026-test-p17-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p17-F3.jpg",
+     "page": 17,
+     "bbox_pt": [
+      92.3,
+      200.0,
+      392.3,
+      302.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "9d89d6539cead46811363e89e2eee2d99e75ced03dba88a1b039334e418557b4",
+     "width": 760,
+     "height": 267,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p18-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p18-F1.jpg",
+     "page": 18,
+     "bbox_pt": [
+      92.3,
+      332.5,
+      365.3,
+      551.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "ff9d6fe1137228370bbcdeeec0ddd923e0cf7bfd03a77799b446c2f4014e10bf",
+     "width": 693,
+     "height": 556,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F2",
+     "file": "rsoi-dynamic-planet-b-2026-test-p18-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p18-F2.jpg",
+     "page": 18,
+     "bbox_pt": [
+      92.3,
+      130.0,
+      392.3,
+      327.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "b8b1e40341e89046d96096ab83e3b3d1095427761c9cc648a27e78b6d0aaa36b",
+     "width": 760,
+     "height": 504,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p20-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p20-F1.jpg",
+     "page": 20,
+     "bbox_pt": [
+      39.8,
+      512.0,
+      339.8,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "November 2007 Tidal Range - Minas Basin, Nova Scotia",
+     "sha256": "296757cca7b38a3aff111077344ae308c1a757bc03fa6cdb68a155699f61f040",
+     "width": 760,
+     "height": 568,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F2",
+     "file": "rsoi-dynamic-planet-b-2026-test-p20-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p20-F2.jpg",
+     "page": 20,
+     "bbox_pt": [
+      92.3,
+      172.5,
+      392.3,
+      395.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "November 2007 Tidal Range - Minas Basin, Nova Scotia",
+     "sha256": "ddf34fa49b47dcb6c9fba78b1d4bd7bf9d41e338836c14cc850669a071fdaaa4",
+     "width": 760,
+     "height": 567,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p21.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p21-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p21-F1.jpg",
+     "page": 21,
+     "bbox_pt": [
+      39.8,
+      512.0,
+      339.8,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "November 2007 Tidal Range - Minas Basin, Nova Scotia",
+     "sha256": "2ac0c9087d835aa176c3f6a436728298eb8b8879344276ae2cb53e32496a6153",
+     "width": 760,
+     "height": 568,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p30.F1",
+     "file": "rsoi-dynamic-planet-b-2026-test-p30-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/rsoi-dynamic-planet-b-2026-test-p30-F1.jpg",
+     "page": 30,
+     "bbox_pt": [
+      92.3,
+      456.5,
+      392.3,
+      681.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "146",
+     "sha256": "89601b516d0a44d1619f610411af293a3003ab1c41f41373aa22dc3e0f22ae6f",
+     "width": 760,
+     "height": 572,
+     "source_paper": "RSOI Dynamic Planet B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-2019-b-uflorida-test": {
+   "paper": "dynamicplanet_2019_b_uflorida_test",
+   "source_pdf": "dynamicplanet_2019_b_uflorida_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p6.F1",
+     "file": "dynamicplanet-2019-b-uflorida-test-p6-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2019-b-uflorida-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      110.7,
+      437.6,
+      502.4,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "Average Glacier Thickness Change",
+     "sha256": "4ddd75c09bdc86eb61da09bd49baf7918f5bd580b79401eaf3cb0960d2b92789",
+     "width": 990,
+     "height": 715,
+     "source_paper": "dynamicplanet_2019_b_uflorida_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F2",
+     "file": "dynamicplanet-2019-b-uflorida-test-p6-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2019-b-uflorida-test-p6-F2.jpg",
+     "page": 6,
+     "bbox_pt": [
+      108.0,
+      138.1,
+      517.5,
+      368.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "22254c06f6ee5f67bc99780aad3a143907a4e79d22e6a2d427e4e0168d5aee6a",
+     "width": 1033,
+     "height": 585,
+     "source_paper": "dynamicplanet_2019_b_uflorida_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "dynamicplanet-2019-b-uflorida-test-p8-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2019-b-uflorida-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      108.0,
+      226.5,
+      531.8,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "43",
+     "sha256": "390190e8174982bbd4a523eb3ca05f9fb59743e00c3a229f62b086d0cad360f9",
+     "width": 1069,
+     "height": 1243,
+     "source_paper": "dynamicplanet_2019_b_uflorida_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "dynamicplanet-2019-b-uflorida-test-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2019-b-uflorida-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      88.5,
+      344.2,
+      523.0,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "53",
+     "sha256": "b7510d6f69e5d18e70804c0c4c1338e36201b389e2e4b30f81a96c18ad380dda",
+     "width": 1096,
+     "height": 949,
+     "source_paper": "dynamicplanet_2019_b_uflorida_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-2021-bc-ssss-celerity-test": {
+   "paper": "dynamicplanet_2021_bc_ssss-celerity_test",
+   "source_pdf": "dynamicplanet_2021_bc_ssss-celerity_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p3.F1",
+     "file": "dynamicplanet-2021-bc-ssss-celerity-test-p3-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-celerity-test-p3-F1.jpg",
+     "page": 3,
+     "bbox_pt": [
+      324.0,
+      378.0,
+      592.3,
+      612.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "699da6d602a2b0f5e25aef26daac89f0fd44e9459d64b6dc70ea553d22cfaad1",
+     "width": 680,
+     "height": 596,
+     "source_paper": "dynamicplanet_2021_bc_ssss-celerity_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F1",
+     "file": "dynamicplanet-2021-bc-ssss-celerity-test-p4-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-celerity-test-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      342.0,
+      117.3,
+      556.4,
+      220.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "38",
+     "sha256": "538312554ed7ac8548ebfb977632d3e1e2ebca9bd2e3ae07f70e29d0b95993af",
+     "width": 546,
+     "height": 267,
+     "source_paper": "dynamicplanet_2021_bc_ssss-celerity_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "dynamicplanet-2021-bc-ssss-celerity-test-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-celerity-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      36.0,
+      473.3,
+      575.9,
+      714.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "T\u014dhoku Earthquake and Tsunami \u2013 March 11, 2011",
+     "sha256": "0da6fef93c7b08c00f75a1b27d0a5e9cf2c94bee19b810760a0e29c57b46d9f7",
+     "width": 1359,
+     "height": 611,
+     "source_paper": "dynamicplanet_2021_bc_ssss-celerity_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "dynamicplanet-2021-bc-ssss-celerity-test-p6-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-celerity-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      36.0,
+      249.9,
+      270.0,
+      381.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "49",
+     "sha256": "1f374c8fc8b725ca1adad452eaa2f90feaa865e695b1b7c77c0208e5d56369fb",
+     "width": 594,
+     "height": 340,
+     "source_paper": "dynamicplanet_2021_bc_ssss-celerity_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "done-7-so-print-16-dynamic-planets-exam-booklet": {
+   "paper": "DONE 7 SO Print 16 Dynamic Planets - Exam booklet",
+   "source_pdf": "DONE 7 SO Print 16 Dynamic Planets - Exam booklet.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "dynamicplanet-2021-bc-ssss-trevorbosh-test": {
+   "paper": "dynamicplanet_2021_bc_ssss-trevorbosh_test",
+   "source_pdf": "dynamicplanet_2021_bc_ssss-trevorbosh_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p4.F1",
+     "file": "dynamicplanet-2021-bc-ssss-trevorbosh-test-p4-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-trevorbosh-test-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      123.8,
+      487.5,
+      487.5,
+      706.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "Age of Oceanic Lithosphere (m.y.)",
+     "sha256": "f3cb16f36ceb50a31658b1949c99375f3c48a3c43a33edc2d1a3d9dc2bdd6c85",
+     "width": 919,
+     "height": 558,
+     "source_paper": "dynamicplanet_2021_bc_ssss-trevorbosh_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F2",
+     "file": "dynamicplanet-2021-bc-ssss-trevorbosh-test-p4-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-trevorbosh-test-p4-F2.jpg",
+     "page": 4,
+     "bbox_pt": [
+      153.0,
+      189.8,
+      495.0,
+      332.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "List the topographic features in this photo",
+     "sha256": "366185eebc15d9fab59f3207664ba5bcafcaa204cf4d39627235b943579d9b46",
+     "width": 865,
+     "height": 366,
+     "source_paper": "dynamicplanet_2021_bc_ssss-trevorbosh_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-2022-bc-ssss-thenerdicat-test": {
+   "paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+   "source_pdf": "dynamicplanet_2022_bc_ssss-thenerdicat_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p2.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p2-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      99.0,
+      269.9,
+      516.8,
+      519.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "Riverbed",
+     "sha256": "b2a9fa3a4b20d908ad98b48c06734109d11c7c47807b8d44efa583870203c52c",
+     "width": 1054,
+     "height": 635,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p3-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p3-F1.jpg",
+     "page": 3,
+     "bbox_pt": [
+      73.5,
+      439.8,
+      541.5,
+      703.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "509e8c30f16a8ae675124f5024a2594ed9063dd48884ec1ccd4c821d2ca27457",
+     "width": 1180,
+     "height": 668,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p4-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      80.2,
+      380.7,
+      474.0,
+      634.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "13",
+     "sha256": "110363f64bda788e52f2347fbac497cfc3f6e26e0d2351ec3fa2fb2c2f64a862",
+     "width": 995,
+     "height": 644,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      98.2,
+      377.2,
+      566.2,
+      702.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "16",
+     "sha256": "3aeca7ad95da6d1702c53751d0f8632e840d7c08a40c58a6482c563d2b352865",
+     "width": 1180,
+     "height": 821,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F2",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p5-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p5-F2.jpg",
+     "page": 5,
+     "bbox_pt": [
+      81.0,
+      14.9,
+      498.8,
+      265.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "19",
+     "sha256": "e43469579c48c8e4c3400692fb59324c7d858159986c6f5dbc2886ce4f56b13c",
+     "width": 1054,
+     "height": 636,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p6-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      107.2,
+      453.4,
+      303.8,
+      648.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "23",
+     "sha256": "55ff26a6c7e670f81065621dcbbcdd9eec23bda92e12acc2b5cd2b75306a9cb6",
+     "width": 501,
+     "height": 498,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F2",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p6-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p6-F2.jpg",
+     "page": 6,
+     "bbox_pt": [
+      109.5,
+      105.7,
+      355.5,
+      239.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "31",
+     "sha256": "e39cdec19e85e54db292d8a1b1ac19c7cd0d6fb85471a442a8c0deec9d3632eb",
+     "width": 625,
+     "height": 344,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p7-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      108.0,
+      240.5,
+      534.0,
+      524.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "8c42c24ae120bd862b48be08b4ee1746496e9cff35ecfca6f9d4da15878230d0",
+     "width": 1075,
+     "height": 718,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "dynamicplanet-2022-bc-ssss-thenerdicat-test-p8-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2022-bc-ssss-thenerdicat-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      78.0,
+      190.1,
+      546.0,
+      355.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "4139a1fb530d6ac7be6ed5eec33515dcdc799a76295fefcb9c5c92756ca9c6d2",
+     "width": 1180,
+     "height": 424,
+     "source_paper": "dynamicplanet_2022_bc_ssss-thenerdicat_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-2021-bc-ssss-kg123456789-test": {
+   "paper": "dynamicplanet_2021_bc_ssss-kg123456789_test",
+   "source_pdf": "dynamicplanet_2021_bc_ssss-kg123456789_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p12.F1",
+     "file": "dynamicplanet-2021-bc-ssss-kg123456789-test-p12-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-kg123456789-test-p12-F1.jpg",
+     "page": 12,
+     "bbox_pt": [
+      72.0,
+      231.8,
+      540.0,
+      601.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "9a7c43a50b0be94ce03e66f8fc1deca55bc51fdfcecf19f6a31ec97fe35b638e",
+     "width": 1180,
+     "height": 934,
+     "source_paper": "dynamicplanet_2021_bc_ssss-kg123456789_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F2",
+     "file": "dynamicplanet-2021-bc-ssss-kg123456789-test-p12-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-kg123456789-test-p12-F2.jpg",
+     "page": 12,
+     "bbox_pt": [
+      66.8,
+      514.5,
+      124.5,
+      570.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "b3308e45afbf36a7b221c83e78a179acc6dc6911b66daf718e416539610c98b8",
+     "width": 155,
+     "height": 148,
+     "source_paper": "dynamicplanet_2021_bc_ssss-kg123456789_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F1",
+     "file": "dynamicplanet-2021-bc-ssss-kg123456789-test-p13-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-kg123456789-test-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      72.0,
+      99.3,
+      562.5,
+      564.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "bbe38aed0cdb9cd4d5e33706394bd965823da71f00eded35ca8370b07d1f33eb",
+     "width": 1236,
+     "height": 1171,
+     "source_paper": "dynamicplanet_2021_bc_ssss-kg123456789_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F1",
+     "file": "dynamicplanet-2021-bc-ssss-kg123456789-test-p15-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2021-bc-ssss-kg123456789-test-p15-F1.jpg",
+     "page": 15,
+     "bbox_pt": [
+      130.5,
+      377.2,
+      481.5,
+      622.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "Temperature-Salinity Diagram (Lines of Density in g/cm3)",
+     "sha256": "3e8560fd734765be16604fc1782896a9bc03ff289333c03452e68e4dd973b0de",
+     "width": 887,
+     "height": 623,
+     "source_paper": "dynamicplanet_2021_bc_ssss-kg123456789_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "2025-usc-dynamic-planet-b-test": {
+   "paper": "2025 USC Dynamic Planet B Test",
+   "source_pdf": "2025 USC Dynamic Planet B Test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p5.F1",
+     "file": "2025-usc-dynamic-planet-b-test-p5-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      72.0,
+      542.3,
+      334.5,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "c33eebf15ef35d7e32f62dcb8f1cfeccc2ac6e1131dc2454103ebfd8128efa8f",
+     "width": 666,
+     "height": 455,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "2025-usc-dynamic-planet-b-test-p6-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      72.0,
+      410.0,
+      540.0,
+      720.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "662cb1bd1d2eba20c1ce6ed913471dde91abedf609bf036dba28eef09c1b3d69",
+     "width": 1180,
+     "height": 785,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "2025-usc-dynamic-planet-b-test-p9-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      72.0,
+      442.4,
+      540.0,
+      688.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "1800d6c8b606925916683a2f21aaf78e0388461cac96633216fa7237272d46c3",
+     "width": 1180,
+     "height": 625,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "2025-usc-dynamic-planet-b-test-p10-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      72.0,
+      431.5,
+      540.0,
+      806.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "cc70be705adeed92050c9bbb645e8a6b3a305b5a3e000d757fcf2829013784bc",
+     "width": 1180,
+     "height": 906,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "2025-usc-dynamic-planet-b-test-p11-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      -31.1,
+      393.8,
+      343.6,
+      634.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "21",
+     "sha256": "8678f70ecd9c3b9b9dbbfde48aaa0f36355aa4483d9b84e697a6257dbc584696",
+     "width": 864,
+     "height": 612,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F2",
+     "file": "2025-usc-dynamic-planet-b-test-p11-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p11-F2.jpg",
+     "page": 11,
+     "bbox_pt": [
+      157.4,
+      393.8,
+      523.2,
+      595.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "22",
+     "sha256": "91812ad7d4442f3c8aaea4c839373ec4a62cfd80cf595ac26378e7ff4688017e",
+     "width": 924,
+     "height": 514,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F3",
+     "file": "2025-usc-dynamic-planet-b-test-p11-F3.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p11-F3.jpg",
+     "page": 11,
+     "bbox_pt": [
+      23.0,
+      188.9,
+      336.6,
+      384.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "23",
+     "sha256": "1326e53f7ad927e14300079c5f433d1424281c5395177d2b99daf7c59382b628",
+     "width": 794,
+     "height": 498,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F4",
+     "file": "2025-usc-dynamic-planet-b-test-p11-F4.jpg",
+     "url": "/static/media/dynamic-planet-b-real/2025-usc-dynamic-planet-b-test-p11-F4.jpg",
+     "page": 11,
+     "bbox_pt": [
+      297.1,
+      146.5,
+      535.1,
+      384.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "24, 25",
+     "sha256": "875ec9d7d994e222dd2611d7227954fa09cbcdf4a0a5b3b077a28ee082875204",
+     "width": 605,
+     "height": 604,
+     "source_paper": "2025 USC Dynamic Planet B Test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "dynamicplanet-2018-b-kraemer-test": {
+   "paper": "dynamicplanet_2018_b_kraemer_test",
+   "source_pdf": "dynamicplanet_2018_b_kraemer_test.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p7.F1",
+     "file": "dynamicplanet-2018-b-kraemer-test-p7-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2018-b-kraemer-test-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      37.5,
+      417.8,
+      546.0,
+      699.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "37",
+     "sha256": "79cbfd70ffb5a7cd28cc2ecdfb90e03892cd155f7dd73526b487946a36067c18",
+     "width": 1282,
+     "height": 713,
+     "source_paper": "dynamicplanet_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F2",
+     "file": "dynamicplanet-2018-b-kraemer-test-p7-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2018-b-kraemer-test-p7-F2.jpg",
+     "page": 7,
+     "bbox_pt": [
+      -12.8,
+      69.8,
+      561.9,
+      399.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "38-43",
+     "sha256": "4fea0e8592958cf364c6cdb525a21029a28d56ab12715a1c37fb42e9bb9c8dee",
+     "width": 1409,
+     "height": 833,
+     "source_paper": "dynamicplanet_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "dynamicplanet-2018-b-kraemer-test-p8-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2018-b-kraemer-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      5.2,
+      367.1,
+      620.3,
+      789.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "44-48",
+     "sha256": "95dc7dcb7dc6066ba870bd2e52c70c2447921da5ff6ecfd457bf1080eaf46071",
+     "width": 1522,
+     "height": 1067,
+     "source_paper": "dynamicplanet_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F2",
+     "file": "dynamicplanet-2018-b-kraemer-test-p8-F2.jpg",
+     "url": "/static/media/dynamic-planet-b-real/dynamicplanet-2018-b-kraemer-test-p8-F2.jpg",
+     "page": 8,
+     "bbox_pt": [
+      87.0,
+      69.8,
+      525.0,
+      347.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "49-53",
+     "sha256": "6e29af19adc7ee8c5865cdfb183bb1ff06b67b946334eaee03b039a5e7c3d581",
+     "width": 1105,
+     "height": 704,
+     "source_paper": "dynamicplanet_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  }
+ }
+}

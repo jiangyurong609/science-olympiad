@@ -35,6 +35,7 @@ from typing import Protocol
 
 LICENSE_NOTE = "from published past test — internal practice use"
 PROMPT_VERSION = "vision-import-v1"
+VISION_IMPORT_VERSION = 1   # bump when extraction/build semantics change; part of idempotence
 COVERAGE_FLOOR = 0.90
 TYPES = {"identify", "classify", "single_choice", "short_answer", "numeric", "ranking"}
 
@@ -680,19 +681,32 @@ def resolve_figures(ext: Extraction, test_pdf: bytes, out_dir: Path, slug: str, 
             item["figure_problem"] = "referenced_figure_not_found"
 
     figures = sorted(used.values(), key=lambda f: (f.page, f.tag))
+    import fcntl
     manifest_path = out_dir / "manifest.json"
-    manifest = {"papers": {}}
-    if manifest_path.exists():
-        try:
-            manifest = json.loads(manifest_path.read_text())
-        except ValueError:
-            pass
-    manifest.setdefault("papers", {})[_slug(paper)] = figure_manifest(figures, paper, pdf_name, slug)
-    manifest_path.write_text(json.dumps(manifest, indent=1))
+    with open(out_dir / ".manifest.lock", "w") as lock:       # parallel batch runs share a folder
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        manifest = {"papers": {}}
+        if manifest_path.exists():
+            try:
+                manifest = json.loads(manifest_path.read_text())
+            except ValueError:
+                pass
+        manifest.setdefault("papers", {})[_slug(paper)] = figure_manifest(
+            figures, paper, pdf_name, slug)
+        manifest_path.write_text(json.dumps(manifest, indent=1))
     return figures
 
 
 # --------------------------------------------------------------------------- build bridge
+
+# A stem that points at something to look at. If no figure was attached, the question cannot
+# be answered from the paper we hold (the photos live in a separate slideshow / image sheet),
+# so it is held as a draft instead of being served as an unanswerable "identify specimen A".
+VISUAL_STEM_RE = re.compile(
+    r"\b(specimens?|shown|pictured|photos?|photographs?|images?|pictures?|diagrams?|illustrated|"
+    r"depicted|figure\s*\d+|the figure|this figure|(?:map|graph|chart|diagram|figure)s?\s+(?:above|below))\b",
+    re.I)
+
 
 def to_import_items(ext: Extraction, slug: str, paper: str, has_key: bool) -> list[dict]:
     """Convert vision items to the dicts `past_test_import.build_questions` consumes.
@@ -712,12 +726,14 @@ def to_import_items(ext: Extraction, slug: str, paper: str, has_key: bool) -> li
             holds.append("stem_not_verbatim")
         if item.get("figure_problem"):
             holds.append(item["figure_problem"])
+        if not figs and not item.get("figure_problem") and VISUAL_STEM_RE.search(item["stem"]):
+            holds.append("visual_stem_without_figure")
         ref = str(item.get("reference_answer") or "")
         if item["type"] != "single_choice" and answer_leaks_into_stem(item["stem"], ref):
             holds.append("answer_in_stem")
         qtype = "single_choice" if item["type"] == "single_choice" else (
             "numeric" if item["type"] == "numeric" else "short_answer")
-        needs_image = bool(figs) or bool(item.get("figure_tags") or item.get("specimen_refs")
+        needs_image = bool(figs) or "visual_stem_without_figure" in holds or bool(item.get("figure_tags") or item.get("specimen_refs")
                                          or item.get("crop_boxes"))
         assets = [{
             "kind": "figure", "url": f"/static/media/{slug}-real/{Path(f.path).name}",
@@ -747,7 +763,8 @@ def to_import_items(ext: Extraction, slug: str, paper: str, has_key: bool) -> li
 
 
 def build_into_db(db, event, exam_source, key_source, ext: Extraction, slug: str, paper: str,
-                  comp: dict, feedback_mode: str = "after_submit") -> dict:
+                  comp: dict, feedback_mode: str = "after_submit", *, published: bool = True,
+                  provenance: dict | None = None) -> dict:
     """Build Questions + a mock Exam via the existing path; refuse an incomplete paper."""
     from app.services.past_test_import import build_exam, build_questions
     from app.services.scoring import is_gradeable
@@ -762,12 +779,116 @@ def build_into_db(db, event, exam_source, key_source, ext: Extraction, slug: str
     servable = [q for q in questions if is_gradeable(q.question_type, q.answer_spec)
                 and (q.assets or not q.generation_provenance.get("image_dependent"))]
     exam = build_exam(db, event, exam_source, servable, feedback_mode) if servable else None
+    if exam is not None and provenance:
+        exam.blueprint = {**(exam.blueprint or {}), "vision_import": provenance}
+        for q in questions:
+            q.generation_provenance = {**(q.generation_provenance or {}), "vision_import": provenance}
+    if exam is not None and not published:
+        exam.published = False
     db.flush()
     disposition = classify_exam(db, exam) if exam else None
+    if exam is not None and not published:
+        # an unpublished exam never carries a hand-set disposition: the classifier decides
+        exam.disposition = disposition
     return {"questions": len(questions), "served": len(servable),
             "drafts": len(questions) - len(servable),
             "with_images": sum(1 for q in servable if q.assets),
-            "exam_id": exam.id if exam else None,
+            "exam_id": exam.id if exam else None, "published": exam.published if exam else None,
             "stored_disposition": exam.disposition if exam else None,
             "classify_exam_says": disposition,
             "served_points": sum(float((q.answer_spec or {}).get("points", 0)) for q in servable)}
+
+
+# --------------------------------------------------------------------------- production path
+
+def paper_provenance(*, paper: str, pdf_sha256: str, key_sha256: str | None, tournament: str,
+                     year: int | None, division: str, key_source: str, event_slug: str,
+                     completeness_info: dict, model: str | None) -> dict:
+    return {
+        "import_kind": "past_test", "vision_import_version": VISION_IMPORT_VERSION,
+        "prompt_version": PROMPT_VERSION, "source_paper": paper, "pdf_sha256": pdf_sha256,
+        "key_sha256": key_sha256, "tournament": tournament, "year": year,
+        "division": division, "key_source": key_source, "event_slug": event_slug,
+        "extracted_points": completeness_info.get("extracted_points"),
+        "stated_points": completeness_info.get("stated_total"), "model": model,
+    }
+
+
+def find_vision_exams(db, event, pdf_sha256: str) -> list:
+    """Vision-imported exams of this event built from exactly this PDF (any state)."""
+    from sqlalchemy import select
+    from app.models.entities import Exam
+    out = []
+    for exam in db.scalars(select(Exam).where(Exam.event_id == event.id)).all():
+        vi_meta = (exam.blueprint or {}).get("vision_import") or {}
+        if vi_meta.get("pdf_sha256") == pdf_sha256:
+            out.append(exam)
+    return out
+
+
+def import_unpublished(db, event, ext: Extraction, *, slug: str, paper: str, pdf_bytes: bytes,
+                       key_bytes: bytes | None, comp: dict, meta: dict, replace: bool = False) -> dict:
+    """Idempotent production import. The new exam is ALWAYS unpublished.
+
+    Same PDF + same vision_import_version already present -> skipped. With `replace`, the old
+    vision exam is retired (unpublished + audit row), never deleted, then rebuilt.
+    """
+    from app.models.entities import AuditLog, Source
+
+    if not comp["ok"]:
+        raise ValueError(f"refusing to build: {comp['reason']}")
+    sha = hashlib.sha256(pdf_bytes).hexdigest()
+    key_sha = hashlib.sha256(key_bytes).hexdigest() if key_bytes else None
+    existing = [e for e in find_vision_exams(db, event, sha)
+                if not (e.blueprint or {}).get("retired")]
+    current = [e for e in existing
+               if ((e.blueprint or {}).get("vision_import") or {}).get("vision_import_version")
+               == VISION_IMPORT_VERSION]
+    if current and not replace:
+        return {"action": "skipped_exists", "exam_ids": [e.id for e in current]}
+    for old in existing:
+        old.published = False
+        old.blueprint = {**(old.blueprint or {}), "retired": True,
+                         "retired_reason": "superseded by vision re-import"}
+        db.add(AuditLog(actor_user_id=None, action="vision_import_exam_retired",
+                        entity_type="exam", entity_id=str(old.id),
+                        details={"paper": paper, "reversible": "clear blueprint.retired, republish"}))
+    from sqlalchemy import select
+    def source(url, title):
+        found = db.scalar(select(Source).where(Source.url == url))
+        if found:
+            return found
+        found = Source(url=url, title=title, publisher="vision-import")
+        db.add(found)
+        db.flush()
+        return found
+    exam_src = source(f"vision-import://{sha}", paper)
+    key_src = source(f"vision-import://{key_sha}", f"{paper} KEY") if key_sha else None
+    provenance = paper_provenance(paper=paper, pdf_sha256=sha, key_sha256=key_sha,
+                                  completeness_info=comp, model=ext.model, **meta)
+    result = build_into_db(db, event, exam_src, key_src, ext, slug, paper, comp,
+                           published=False, provenance=provenance)
+    db.add(AuditLog(actor_user_id=None, action="vision_import_exam_created_unpublished",
+                    entity_type="exam", entity_id=str(result["exam_id"]),
+                    details={"paper": paper, "retired": [e.id for e in existing], **provenance}))
+    return {"action": "created_unpublished" if result["exam_id"] else "no_servable_items",
+            "retired": [e.id for e in existing], **result}
+
+
+_DIV_RE = re.compile(r"division\s*[:\-]?\s*(b\s*/\s*c|b\s*&\s*c|bc|b|c)\b|\bdiv(?:ision)?\.?\s*(b\s*/\s*c|bc|b|c)\b",
+                     re.I)
+
+
+def detect_division(pages: list[PageRender]) -> str | None:
+    """Division printed on the paper's own cover text (first two pages), else None.
+
+    Returns "B", "C", "B/C", or "B+C?" when the cover mentions both letters inconsistently.
+    """
+    text = "\n".join(p.text for p in pages[:2])
+    found = set()
+    for m in _DIV_RE.finditer(text):
+        tok = re.sub(r"[^a-z]", "", (m.group(1) or m.group(2)).lower())
+        found.add("B/C" if tok == "bc" else tok.upper())
+    if not found:
+        return None
+    return found.pop() if len(found) == 1 else "B+C?"

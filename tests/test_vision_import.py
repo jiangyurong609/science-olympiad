@@ -233,3 +233,114 @@ def test_item_needing_a_missing_figure_is_not_served(tmp_path, client):
         db.flush()
         out = vi.build_into_db(db, event, exam_src, None, ext, "ev", "Paper", comp)
         assert out["served"] == 0 and out["drafts"] == 1
+
+
+# ---------------------------------------------------------------- production path
+
+def _prod_fixture(tmp_path):
+    blob = _pdf_with_photo(tmp_path / "t.pdf")
+    ext = vi.extract_paper(blob, blob, StubProvider(), key_votes=1, workers=1)
+    vi.check_verbatim(ext.items, ext.test_pages)
+    vi.resolve_figures(ext, blob, tmp_path / "m", "ev", "Paper", "t.pdf")
+    comp = vi.completeness(ext.items, ext.stated_total)
+    meta = dict(tournament="Test Inv", year=2026, division="B", key_source="key.pdf",
+                event_slug="ev")
+    return blob, ext, comp, meta
+
+
+def test_prod_import_is_unpublished_idempotent_and_retires_not_deletes(tmp_path, client):
+    from sqlalchemy import select
+    from app.models.entities import AuditLog, Exam
+    blob, ext, comp, meta = _prod_fixture(tmp_path)
+    with SessionLocal() as db:
+        event = Event(slug="ev", name="Ev", division="B", season=2026)
+        db.add(event)
+        db.flush()
+        kw = dict(slug="ev", paper="Paper", pdf_bytes=blob, key_bytes=blob, comp=comp, meta=meta)
+        first = vi.import_unpublished(db, event, ext, **kw)
+        exam = db.get(Exam, first["exam_id"])
+        assert first["action"] == "created_unpublished" and exam.published is False
+        prov = exam.blueprint["vision_import"]
+        assert prov["tournament"] == "Test Inv" and prov["year"] == 2026 and prov["division"] == "B"
+        assert prov["vision_import_version"] == vi.VISION_IMPORT_VERSION
+        assert exam.blueprint["import_kind"] == "past_test" and prov["key_source"] == "key.pdf"
+        # the disposition is whatever classify_exam earned, never a hand-set value
+        from app.services.student_visibility import classify_exam
+        assert exam.disposition == classify_exam(db, exam)
+        again = vi.import_unpublished(db, event, ext, **kw)
+        assert again["action"] == "skipped_exists" and again["exam_ids"] == [exam.id]
+        third = vi.import_unpublished(db, event, ext, replace=True, **kw)
+        assert third["retired"] == [exam.id] and third["exam_id"] != exam.id
+        assert db.get(Exam, exam.id).blueprint["retired"] is True      # kept, not deleted
+        assert third["published"] is False
+        assert db.scalar(select(AuditLog).where(AuditLog.action == "vision_import_exam_retired"))
+
+
+def test_prod_import_refuses_an_incomplete_paper_without_retiring(tmp_path, client):
+    blob, ext, comp, meta = _prod_fixture(tmp_path)
+    bad = vi.completeness(ext.items, 100)
+    with SessionLocal() as db:
+        event = Event(slug="ev", name="Ev", division="B", season=2026)
+        db.add(event)
+        db.flush()
+        with pytest.raises(ValueError, match="refusing to build"):
+            vi.import_unpublished(db, event, ext, slug="ev", paper="Paper", pdf_bytes=blob,
+                                  key_bytes=None, comp=bad, meta=meta)
+
+
+def test_script_refuses_apply_without_confirmation_env(monkeypatch, tmp_path):
+    from scripts import vision_import_past_test as script
+    monkeypatch.delenv("SOPLAT_PROD_WRITE", raising=False)
+    pdf = tmp_path / "x.pdf"
+    pdf.write_bytes(b"%PDF")
+    rc = script.main(["--pdf", str(pdf), "--event-slug", "ev", "--target", "prod-unpublished",
+                      "--apply"])
+    assert rc == 2
+
+
+def test_cover_division_is_read_from_the_paper_text():
+    page = lambda t: SimpleNamespace(text=t)
+    assert vi.detect_division([page("Rickards Invitational\nDivision B\nRocks")]) == "B"
+    assert vi.detect_division([page("Science Olympiad Division C 2026")]) == "C"
+    assert vi.detect_division([page("Dynamic Planet B/C Exam")]) in (None, "B/C")
+    assert vi.detect_division([page("no division printed")]) is None
+
+
+# ---------------------------------------------------------------- shipped media
+
+def test_every_real_paper_figure_url_resolves_to_a_file_in_git():
+    """A clean checkout must serve every figure a vision-imported exam references.
+
+    The `*-real` media folders are gitignored by the general specimen rule except for an
+    explicit exception; an untracked crop ships an exam with a broken figure.
+    """
+    import subprocess
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent
+    manifests = sorted((root / "app/static/media").glob("*-real/manifest.json"))
+    tracked = set(subprocess.run(["git", "ls-files", "app/static/media"], cwd=root, check=True,
+                                 capture_output=True, text=True).stdout.split("\n"))
+    problems = []
+    for manifest in manifests:
+        rel = manifest.relative_to(root).as_posix()
+        if rel not in tracked:
+            problems.append(f"manifest not tracked: {rel}")
+        for paper in json.loads(manifest.read_text())["papers"].values():
+            for fig in paper["figures"]:
+                path = "app" + fig["url"]          # /static/media/<slug>-real/<file>
+                if path not in tracked:
+                    problems.append(f"figure not in git: {path}")
+    assert not problems, problems[:10]
+
+
+def test_stem_that_points_at_a_picture_is_held_when_no_figure_was_found():
+    ext = SimpleNamespace(items=[
+        {"id": "i1", "label": "1", "section": "S", "stem": "Identify the specimen A.", "type": "identify",
+         "choices": [], "points": 1, "reference_answer": "granite", "figures_resolved": []},
+        {"id": "i2", "label": "2", "section": "S", "stem": "What is the hardness of quartz?",
+         "type": "short_answer", "choices": [], "points": 1, "reference_answer": "7",
+         "figures_resolved": []}])
+    rows = vi.to_import_items(ext, "ev", "p", has_key=True)
+    assert rows[0]["hold_reasons"] == ["visual_stem_without_figure"]
+    assert rows[0]["reference_answer"] == "" and rows[0]["image_dependent"] is True
+    assert rows[1]["hold_reasons"] == [] and rows[1]["reference_answer"] == "7"
