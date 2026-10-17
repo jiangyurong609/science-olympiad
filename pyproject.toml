@@ -22,6 +22,9 @@ dependencies = [
   # `page_image_read_failed` — so every figure in every past test was silently dropped and the
   # extractor reported success with zero figures. Undeclared, it was missing in production too.
   "pillow>=10,<12",
+  # vision-based past-test import (app/services/vision_import.py) renders PDF pages and
+  # measures embedded image boxes; permissively licensed, unlike PyMuPDF (AGPL).
+  "pypdfium2>=4.30,<6",
   "firebase-admin>=6.5,<8",
   "google-cloud-storage>=2.18,<4",
   "google-cloud-vision>=3.7,<4",
