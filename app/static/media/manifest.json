@@ -10,15 +10,6 @@
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Quartz_Br%C3%A9sil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "slug": "calcite",
-      "label": "Calcite",
-      "url": "/static/media/rocks-and-minerals/calcite.jpg",
-      "alt": "Photograph of Calcite for identification",
-      "attribution": "PaleoNeolitic (montage creator)",
-      "license": "CC BY 4.0",
-      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Calcite_Variation.png/3840px-Calcite_Variation.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "slug": "halite",
       "label": "Halite",
       "url": "/static/media/rocks-and-minerals/halite.jpg",
@@ -442,15 +433,6 @@
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Celestine_-_Sakoany_deposit%2C_Katsepy%2C_Mitsinjo%2C_Boeny%2C_Madagascar.jpg/3840px-Celestine_-_Sakoany_deposit%2C_Katsepy%2C_Mitsinjo%2C_Boeny%2C_Madagascar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "slug": "alabaster-massive-gypsum",
-      "label": "Alabaster (massive gypsum)",
-      "url": "/static/media/rocks-and-minerals/alabaster-massive-gypsum.jpg",
-      "alt": "Photograph of Alabaster (massive gypsum) for identification",
-      "attribution": "83d40m",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lioness_Bast_cosmetic_jar_83d40m_tut_burial_artifact.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "slug": "selenite-crystalline-gypsum",
       "label": "Selenite (crystalline gypsum)",
       "url": "/static/media/rocks-and-minerals/selenite-crystalline-gypsum.jpg",
@@ -557,15 +539,6 @@
       "attribution": "Parent G\u00e9ry",
       "license": "Public domain",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Labradorite_polie_3%28Madagascar%29.jpg/3840px-Labradorite_polie_3%28Madagascar%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "slug": "potassium-feldspars",
-      "label": "Potassium feldspars",
-      "url": "/static/media/rocks-and-minerals/potassium-feldspars.jpg",
-      "alt": "Photograph of Potassium feldspars for identification",
-      "attribution": "PaleoNeolitic",
-      "license": "CC BY 4.0",
-      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Feldspar_diversity.png/3840px-Feldspar_diversity.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "slug": "amazonite",
@@ -811,15 +784,6 @@
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Beryl-178682.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "slug": "kunzite-spodumene",
-      "label": "Kunzite (spodumene)",
-      "url": "/static/media/rocks-and-minerals/kunzite-spodumene.jpg",
-      "alt": "Photograph of Kunzite (spodumene) for identification",
-      "attribution": "Robert M. Lavinsky",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Spodumene-usa59abg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "slug": "hiddenite-spodumene",
       "label": "Hiddenite (spodumene)",
       "url": "/static/media/rocks-and-minerals/hiddenite-spodumene.jpg",
@@ -1016,15 +980,6 @@
       "attribution": "James St. John",
       "license": "CC BY 2.0",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Arkose_with_K-feldspar_%28pinkish-orangish%29_and_quartz_%28gray%29_grains.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "slug": "greywacke",
-      "label": "Greywacke",
-      "url": "/static/media/rocks-and-minerals/greywacke.jpg",
-      "alt": "Photograph of Greywacke for identification",
-      "attribution": "Sj",
-      "license": "CC BY-SA 4.0",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Greywacke-f-and-l.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "slug": "amphibolite",
@@ -1268,6 +1223,210 @@
       "attribution": "James St. John",
       "license": "CC BY 2.0",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rock_gypsum_%28gyprock%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "rock-crystal",
+      "label": "Rock Crystal",
+      "url": "/static/media/rocks-and-minerals/rock-crystal.jpg",
+      "alt": "Photograph of Rock Crystal for identification",
+      "attribution": "Darla Sondrol",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "File:Rock Crystal (GeoDIL number - 2523).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Crystal_(GeoDIL_number_-_2523).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Rock_Crystal_%28GeoDIL_number_-_2523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "milky-quartz",
+      "label": "Milky Quartz",
+      "url": "/static/media/rocks-and-minerals/milky-quartz.jpg",
+      "alt": "Photograph of Milky Quartz for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Milky quartz 5.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Milky_quartz_5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Milky_quartz_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "satin-spar-fibrous-gypsum",
+      "label": "Satin Spar (fibrous gypsum)",
+      "url": "/static/media/rocks-and-minerals/satin-spar-fibrous-gypsum.jpg",
+      "alt": "Photograph of Satin Spar (fibrous gypsum) for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Satin spar gypsum (Cropwell Bishop Formation, Lower Triassic; near Derby, England) 3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Satin_spar_gypsum_%28Cropwell_Bishop_Formation%2C_Lower_Triassic%3B_near_Derby%2C_England%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "lignite",
+      "label": "Lignite",
+      "url": "/static/media/rocks-and-minerals/lignite.jpg",
+      "alt": "Photograph of Lignite for identification",
+      "attribution": "USGS",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "File:Pliocene Lignite Coal Serbia.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pliocene_Lignite_Coal_Serbia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pliocene_Lignite_Coal_Serbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "fossil-limestone",
+      "label": "Fossil Limestone",
+      "url": "/static/media/rocks-and-minerals/fossil-limestone.jpg",
+      "alt": "Photograph of Fossil Limestone for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Fossiliferous limestone (Upper Ordovician; Cincinnati area, USA).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone_(Upper_Ordovician;_Cincinnati_area,_USA).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fossiliferous_limestone_%28Upper_Ordovician%3B_Cincinnati_area%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "quartz-sandstone",
+      "label": "Quartz Sandstone",
+      "url": "/static/media/rocks-and-minerals/quartz-sandstone.jpg",
+      "alt": "Photograph of Quartz Sandstone for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Quartzose sandstone (Blakely Sandstone, Middle Ordovician; Coleman Quartz Mine, Arkansas, USA) 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quartzose_sandstone_(Blakely_Sandstone,_Middle_Ordovician;_Coleman_Quartz_Mine,_Arkansas,_USA)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Quartzose_sandstone_%28Blakely_Sandstone%2C_Middle_Ordovician%3B_Coleman_Quartz_Mine%2C_Arkansas%2C_USA%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "garnet-schist",
+      "label": "Garnet Schist",
+      "url": "/static/media/rocks-and-minerals/garnet-schist.jpg",
+      "alt": "Photograph of Garnet Schist for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Garnet schist 1 (16735443408).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garnet_schist_1_(16735443408).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Garnet_schist_1_%2816735443408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "mica-schist",
+      "label": "Mica Schist",
+      "url": "/static/media/rocks-and-minerals/mica-schist.jpg",
+      "alt": "Photograph of Mica Schist for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Mica schist (Manhattan Schist, late Neoproterozoic; Manhattan Island, New York City, New York State, USA) (14882194417).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mica_schist_(Manhattan_Schist,_late_Neoproterozoic;_Manhattan_Island,_New_York_City,_New_York_State,_USA)_(14882194417).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mica_schist_%28Manhattan_Schist%2C_late_Neoproterozoic%3B_Manhattan_Island%2C_New_York_City%2C_New_York_State%2C_USA%29_%2814882194417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "tuff-breccia",
+      "label": "Tuff Breccia",
+      "url": "/static/media/rocks-and-minerals/tuff-breccia.jpg",
+      "alt": "Photograph of Tuff Breccia for identification",
+      "attribution": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "File:Tuffbrekzie in Khndzoresk.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tuffbrekzie_in_Khndzoresk.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tuffbrekzie_in_Khndzoresk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "feldspar-group",
+      "label": "Feldspar Group",
+      "url": "/static/media/rocks-and-minerals/feldspar-group.jpg",
+      "alt": "Photograph of Feldspar Group for identification",
+      "attribution": "Shannon Heinle",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "File:Feldspar (GeoDIL number - 2926).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feldspar_(GeoDIL_number_-_2926).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Feldspar_%28GeoDIL_number_-_2926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "plagioclase-feldspars",
+      "label": "Plagioclase feldspars",
+      "url": "/static/media/rocks-and-minerals/plagioclase-feldspars.jpg",
+      "alt": "Photograph of Plagioclase feldspars for identification",
+      "attribution": "Robert M. Lavinsky",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:Plagioclase-mz126a.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plagioclase-mz126a.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Plagioclase-mz126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "kunzite-spodumene",
+      "label": "Kunzite (spodumene)",
+      "url": "/static/media/rocks-and-minerals/kunzite-spodumene.jpg",
+      "alt": "Photograph of Kunzite (spodumene) for identification",
+      "attribution": "Parent G\u00e9ry",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:Kunzite 3.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kunzite_3.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Kunzite_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "rock-salt-halite",
+      "label": "Rock Salt (Halite)",
+      "url": "/static/media/rocks-and-minerals/rock-salt-halite.jpg",
+      "alt": "Photograph of Rock Salt (Halite) for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran to Lower Cambrian; Khewra Salt Mine, Salt Range, Pakistan) 11 (33275221442).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_11_(33275221442).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_11_%2833275221442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "alabaster-massive-gypsum",
+      "label": "Alabaster (massive gypsum)",
+      "url": "/static/media/rocks-and-minerals/alabaster-massive-gypsum.jpg",
+      "alt": "Photograph of Alabaster (massive gypsum) for identification",
+      "attribution": "uploaded with permission from User Lanzi by Ra'ike on de.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "File:Alabaster.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alabaster.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Alabaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "calcite",
+      "label": "Calcite",
+      "url": "/static/media/rocks-and-minerals/calcite.jpg",
+      "alt": "Photograph of Calcite for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Calcite (Medford, Maryland, USA).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Calcite_(Medford,_Maryland,_USA).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Calcite_%28Medford%2C_Maryland%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "potassium-feldspars",
+      "label": "Potassium feldspars",
+      "url": "/static/media/rocks-and-minerals/potassium-feldspars.jpg",
+      "alt": "Photograph of Potassium feldspars for identification",
+      "attribution": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "File:Potassium feldspar (32499528651).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Potassium_feldspar_(32499528651).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Potassium_feldspar_%2832499528651%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "slug": "greywacke",
+      "label": "Greywacke",
+      "url": "/static/media/rocks-and-minerals/greywacke.jpg",
+      "alt": "Photograph of Greywacke for identification",
+      "attribution": "Nessa Eull",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "File:Graywacke (GeoDIL number - 477).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Graywacke_(GeoDIL_number_-_477).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Graywacke_%28GeoDIL_number_-_477%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "astronomy": [
