@@ -1,0 +1,816 @@
+{
+ "meta": {
+  "schema_version": 1,
+  "note": "Facts for the no-photo recall item of each station. Each stem is checked against the names of the specimens in the same test; a fact that names one of them is skipped for that test.",
+  "review_status": "authored 2026-10-17; not geologist-reviewed"
+ },
+ "facts": [
+  {
+   "id": "mohs-scale",
+   "themes": [
+    "general",
+    "metallic",
+    "carbonates",
+    "silicates"
+   ],
+   "question": "What is the name of the scale used to rank minerals by scratch hardness?",
+   "answer": "Mohs scale",
+   "accepted": [
+    "mohs",
+    "mohs hardness scale",
+    "mohs scale",
+    "mohs' scale"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mohs-5",
+   "themes": [
+    "general"
+   ],
+   "question": "Which Mohs index mineral has a hardness of 5?",
+   "answer": "Apatite",
+   "accepted": [
+    "apatite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mohs-8",
+   "themes": [
+    "general",
+    "silicates"
+   ],
+   "question": "Which Mohs index mineral has a hardness of 8?",
+   "answer": "Topaz",
+   "accepted": [
+    "topaz"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mohs-4",
+   "themes": [
+    "general",
+    "carbonates"
+   ],
+   "question": "Which Mohs index mineral has a hardness of 4?",
+   "answer": "Fluorite",
+   "accepted": [
+    "fluorite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mohs-10",
+   "themes": [
+    "general"
+   ],
+   "question": "Which mineral is the hardness-10 index mineral on the Mohs scale?",
+   "answer": "Diamond",
+   "accepted": [
+    "diamond"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "fingernail",
+   "themes": [
+    "general",
+    "carbonates"
+   ],
+   "question": "About what Mohs hardness does a fingernail have?",
+   "answer": "2.5",
+   "accepted": [
+    "2 to 2.5",
+    "2-2.5",
+    "2.5",
+    "2.5 (about)",
+    "about 2.5"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "streak-def",
+   "themes": [
+    "general",
+    "metallic"
+   ],
+   "question": "What term describes the color of a mineral's powder when it is rubbed on an unglazed porcelain plate?",
+   "answer": "Streak",
+   "accepted": [
+    "streak"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "luster-def",
+   "themes": [
+    "general",
+    "metallic",
+    "silicates"
+   ],
+   "question": "What term describes how the surface of a mineral reflects light (for example metallic, vitreous or pearly)?",
+   "answer": "Luster",
+   "accepted": [
+    "luster",
+    "lustre"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "cleavage-def",
+   "themes": [
+    "general",
+    "carbonates",
+    "silicates"
+   ],
+   "question": "What term describes a mineral's tendency to break along flat planes of weak bonding?",
+   "answer": "Cleavage",
+   "accepted": [
+    "cleavage"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "fracture-def",
+   "themes": [
+    "general",
+    "silicates"
+   ],
+   "question": "What term describes mineral breakage that does not follow flat planes, such as conchoidal breakage?",
+   "answer": "Fracture",
+   "accepted": [
+    "fracture"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mineral-def",
+   "themes": [
+    "general"
+   ],
+   "question": "What term describes a naturally occurring, inorganic, crystalline solid with a definite chemical composition?",
+   "answer": "Mineral",
+   "accepted": [
+    "mineral"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "polymorph",
+   "themes": [
+    "general",
+    "carbonates"
+   ],
+   "question": "What term is used for minerals that share one chemical formula but have different crystal structures?",
+   "answer": "Polymorphs",
+   "accepted": [
+    "polymorph",
+    "polymorphism",
+    "polymorphs"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "tenacity",
+   "themes": [
+    "general",
+    "metallic"
+   ],
+   "question": "What term describes a mineral's resistance to breaking, bending or crushing, such as brittle or malleable?",
+   "answer": "Tenacity",
+   "accepted": [
+    "tenacity"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "diaphaneity",
+   "themes": [
+    "general",
+    "silicates"
+   ],
+   "question": "What term describes how much light passes through a mineral (transparent, translucent or opaque)?",
+   "answer": "Diaphaneity",
+   "accepted": [
+    "diaphaneity",
+    "transparency"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "double-refraction",
+   "themes": [
+    "general",
+    "carbonates"
+   ],
+   "question": "What optical property makes a line viewed through a clear calcite rhomb appear doubled?",
+   "answer": "Double refraction",
+   "accepted": [
+    "birefringence",
+    "double refraction"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "co2-fizz",
+   "themes": [
+    "carbonates",
+    "chem_sed",
+    "metamorphic"
+   ],
+   "question": "Which gas is released when a carbonate mineral reacts with dilute hydrochloric acid?",
+   "answer": "Carbon dioxide",
+   "accepted": [
+    "carbon dioxide",
+    "co2",
+    "co₂"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "native-elements",
+   "themes": [
+    "metallic"
+   ],
+   "question": "Minerals made of a single element, such as copper or sulfur, belong to which mineral family?",
+   "answer": "Native elements",
+   "accepted": [
+    "native",
+    "native element",
+    "native elements"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "metallic-luster",
+   "themes": [
+    "metallic"
+   ],
+   "question": "What type of luster do metals and many sulfides show?",
+   "answer": "Metallic",
+   "accepted": [
+    "metallic",
+    "metallic luster"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "piezo",
+   "themes": [
+    "silicates",
+    "general"
+   ],
+   "question": "What term describes a mineral that produces an electric charge when it is squeezed?",
+   "answer": "Piezoelectricity",
+   "accepted": [
+    "piezoelectric",
+    "piezoelectric effect",
+    "piezoelectricity"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "bowen",
+   "themes": [
+    "igneous",
+    "silicates"
+   ],
+   "question": "What name is given to the series that gives the order in which minerals crystallize from a cooling magma?",
+   "answer": "Bowen's reaction series",
+   "accepted": [
+    "bowen reaction series",
+    "bowen's reaction series",
+    "bowen's series",
+    "bowens reaction series"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "phaneritic",
+   "themes": [
+    "igneous"
+   ],
+   "question": "What texture describes an igneous rock whose crystals are large enough to see without a hand lens?",
+   "answer": "Phaneritic",
+   "accepted": [
+    "phaneritic",
+    "phaneritic texture"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "aphanitic",
+   "themes": [
+    "igneous"
+   ],
+   "question": "What texture describes an igneous rock whose crystals are too small to see without magnification?",
+   "answer": "Aphanitic",
+   "accepted": [
+    "aphanitic",
+    "aphanitic texture"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "porphyritic",
+   "themes": [
+    "igneous"
+   ],
+   "question": "What texture describes an igneous rock with large crystals set in a much finer groundmass?",
+   "answer": "Porphyritic",
+   "accepted": [
+    "porphyritic",
+    "porphyritic texture"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "batholith",
+   "themes": [
+    "igneous"
+   ],
+   "question": "What is the name for a huge intrusive body of igneous rock that covers more than 100 square kilometers?",
+   "answer": "Batholith",
+   "accepted": [
+    "batholith"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "felsic-silica",
+   "themes": [
+    "igneous"
+   ],
+   "question": "Which magma type is richer in silica, felsic or mafic?",
+   "answer": "Felsic",
+   "accepted": [
+    "felsic",
+    "felsic magma"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "divergent-basalt",
+   "themes": [
+    "igneous"
+   ],
+   "question": "At what type of plate boundary is basalt mainly erupted to build new oceanic crust?",
+   "answer": "Divergent boundary",
+   "accepted": [
+    "divergent",
+    "divergent boundary",
+    "divergent plate boundary",
+    "mid-ocean ridge",
+    "spreading ridge"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "vesicles",
+   "themes": [
+    "igneous"
+   ],
+   "question": "What are the holes left in volcanic rock by escaping gas bubbles called?",
+   "answer": "Vesicles",
+   "accepted": [
+    "vesicle",
+    "vesicles"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "silica-explosive",
+   "themes": [
+    "igneous"
+   ],
+   "question": "Is a high-silica magma usually more or less explosive than a low-silica magma?",
+   "answer": "More explosive",
+   "accepted": [
+    "explosive",
+    "more",
+    "more explosive"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "wentworth",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What is the name of the scale used to classify the grain size of sediment?",
+   "answer": "Udden-Wentworth scale",
+   "accepted": [
+    "udden wentworth scale",
+    "udden-wentworth",
+    "udden-wentworth scale",
+    "wentworth",
+    "wentworth scale"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "lithification",
+   "themes": [
+    "clastic",
+    "chem_sed"
+   ],
+   "question": "What term describes the processes of compaction and cementation that turn loose sediment into sedimentary rock?",
+   "answer": "Lithification",
+   "accepted": [
+    "lithification"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "compaction",
+   "themes": [
+    "clastic"
+   ],
+   "question": "Which sedimentary process squeezes grains closer together under the weight of overlying sediment?",
+   "answer": "Compaction",
+   "accepted": [
+    "compaction"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "cementation",
+   "themes": [
+    "clastic",
+    "chem_sed"
+   ],
+   "question": "Which sedimentary process glues grains together with minerals such as calcite or silica precipitated from groundwater?",
+   "answer": "Cementation",
+   "accepted": [
+    "cementation"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "ripples",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What sedimentary structure forms small wavy ridges that record the direction of a past current?",
+   "answer": "Ripple marks",
+   "accepted": [
+    "current ripples",
+    "ripple mark",
+    "ripple marks",
+    "ripples"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "mud-cracks",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What sedimentary structure forms when wet mud dries out and shrinks?",
+   "answer": "Mud cracks",
+   "accepted": [
+    "desiccation cracks",
+    "mud crack",
+    "mud cracks",
+    "mudcracks"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "delta",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What fan-shaped landform builds where a river enters a standing body of water?",
+   "answer": "Delta",
+   "accepted": [
+    "delta"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "evaporites",
+   "themes": [
+    "chem_sed"
+   ],
+   "question": "What name is given to sedimentary rocks that form when water evaporates and leaves dissolved minerals behind?",
+   "answer": "Evaporites",
+   "accepted": [
+    "evaporite",
+    "evaporite deposits",
+    "evaporites"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "clast-grain",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What is the name for a fragment of rock or mineral that makes up a clastic sedimentary rock?",
+   "answer": "Clast",
+   "accepted": [
+    "clast",
+    "clasts",
+    "grain",
+    "sediment grain"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "sorting",
+   "themes": [
+    "clastic"
+   ],
+   "question": "What term describes how uniform the grain sizes in a sediment are?",
+   "answer": "Sorting",
+   "accepted": [
+    "degree of sorting",
+    "sorted",
+    "sorting"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "contact-meta",
+   "themes": [
+    "metamorphic"
+   ],
+   "question": "What type of metamorphism occurs when country rock is baked next to a magma intrusion?",
+   "answer": "Contact metamorphism",
+   "accepted": [
+    "contact",
+    "contact metamorphism"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "regional-meta",
+   "themes": [
+    "metamorphic"
+   ],
+   "question": "What type of metamorphism affects large regions, typically during mountain building?",
+   "answer": "Regional metamorphism",
+   "accepted": [
+    "regional",
+    "regional metamorphism"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "protolith",
+   "themes": [
+    "metamorphic"
+   ],
+   "question": "What term is used for the original rock that undergoes metamorphism?",
+   "answer": "Protolith",
+   "accepted": [
+    "parent",
+    "parent rock",
+    "protolith"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "foliation-def",
+   "themes": [
+    "metamorphic"
+   ],
+   "question": "What term describes the parallel alignment of platy minerals in a metamorphic rock?",
+   "answer": "Foliation",
+   "accepted": [
+    "foliated",
+    "foliation"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "index-minerals",
+   "themes": [
+    "metamorphic",
+    "silicates"
+   ],
+   "question": "What term is used for minerals such as chlorite, biotite, garnet, staurolite and kyanite that mark metamorphic grade?",
+   "answer": "Index minerals",
+   "accepted": [
+    "index mineral",
+    "index minerals"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "grade-def",
+   "themes": [
+    "metamorphic"
+   ],
+   "question": "What term describes the intensity of metamorphism, from low to high temperature and pressure?",
+   "answer": "Metamorphic grade",
+   "accepted": [
+    "grade",
+    "metamorphic grade"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "melting",
+   "themes": [
+    "igneous",
+    "general"
+   ],
+   "question": "Which rock-cycle process turns solid rock into magma?",
+   "answer": "Melting",
+   "accepted": [
+    "melting",
+    "partial melting"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "weathering-sediment",
+   "themes": [
+    "clastic",
+    "general"
+   ],
+   "question": "Weathering and erosion break rock into what loose material?",
+   "answer": "Sediment",
+   "accepted": [
+    "clasts",
+    "sediment",
+    "sediments"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "ore-def",
+   "themes": [
+    "metallic"
+   ],
+   "question": "What term describes a rock or mineral deposit that can be mined at a profit for a metal?",
+   "answer": "Ore",
+   "accepted": [
+    "an ore",
+    "ore"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "quartz-formula",
+   "themes": [
+    "silicates",
+    "general"
+   ],
+   "question": "What is the chemical formula of quartz?",
+   "answer": "SiO2",
+   "accepted": [
+    "sio2",
+    "sio₂"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "halite-formula",
+   "themes": [
+    "general"
+   ],
+   "question": "What is the chemical formula of halite?",
+   "answer": "NaCl",
+   "accepted": [
+    "nacl"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "calcite-formula",
+   "themes": [
+    "carbonates",
+    "general"
+   ],
+   "question": "What is the chemical formula of calcite?",
+   "answer": "CaCO3",
+   "accepted": [
+    "caco3",
+    "caco₃"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "galena-ore",
+   "themes": [
+    "metallic"
+   ],
+   "question": "Which mineral on the list is the principal ore of lead?",
+   "answer": "Galena",
+   "accepted": [
+    "galena"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "sphalerite-ore",
+   "themes": [
+    "metallic"
+   ],
+   "question": "Which mineral on the list is the principal ore of zinc?",
+   "answer": "Sphalerite",
+   "accepted": [
+    "sphalerite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "hematite-ore",
+   "themes": [
+    "metallic",
+    "general"
+   ],
+   "question": "Which red-streaked iron oxide is the most important ore of iron?",
+   "answer": "Hematite",
+   "accepted": [
+    "hematite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "bauxite-ore",
+   "themes": [
+    "chem_sed",
+    "general"
+   ],
+   "question": "Which rock on the list is the principal ore of aluminum?",
+   "answer": "Bauxite",
+   "accepted": [
+    "bauxite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "coal-rank-top",
+   "themes": [
+    "chem_sed"
+   ],
+   "question": "Which coal on the list has the highest carbon content and energy per mass?",
+   "answer": "Anthracite",
+   "accepted": [
+    "anthracite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "coal-rank-bottom",
+   "themes": [
+    "chem_sed"
+   ],
+   "question": "Which coal on the list has the lowest carbon content and is the lowest rank?",
+   "answer": "Lignite",
+   "accepted": [
+    "lignite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "asbestos",
+   "themes": [
+    "silicates",
+    "metamorphic"
+   ],
+   "question": "What term describes a mineral that grows as long, thin, flexible fibers, such as the form that makes asbestos?",
+   "answer": "Asbestiform",
+   "accepted": [
+    "asbestiform",
+    "asbestos",
+    "fibrous"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "pegmatite-def",
+   "themes": [
+    "igneous",
+    "silicates"
+   ],
+   "question": "What kind of rock, with crystals more than a centimeter long, is the common source of lithium minerals, tourmaline and beryl?",
+   "answer": "Pegmatite",
+   "accepted": [
+    "pegmatite"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  },
+  {
+   "id": "garnet-grade",
+   "themes": [
+    "metamorphic",
+    "silicates"
+   ],
+   "question": "Which red silicate mineral is a common index mineral in medium-grade schist?",
+   "answer": "Garnet",
+   "accepted": [
+    "almandine",
+    "almandine garnet",
+    "garnet"
+   ],
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+  }
+ ]
+}

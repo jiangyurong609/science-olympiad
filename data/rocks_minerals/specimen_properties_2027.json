@@ -1,0 +1,6437 @@
+{
+ "meta": {
+  "schema_version": 1,
+  "scope": "2027 National Rocks and Minerals List, Division B: the 150 specimens in docs/season_2027/division_b_scope.json",
+  "authored": "2026-10-17",
+  "review_status": "machine-authored from standard references, independently cross-checked by a blind second pass; NOT yet read by a geologist",
+  "how_to_read": {
+   "uncertain": "fields listed here must never be used as the key of a graded item",
+   "usable": "false = the photo is a group row, a landscape/outcrop, a cut stone or otherwise not a fair station specimen; see exclude_reason",
+   "mohs/sg": "[low, high] published range; ranking by hardness or specific gravity is only allowed when the ranges of all ranked specimens are disjoint",
+   "axes (rocks)": "setting intrusive|extrusive; silica felsic|intermediate|mafic|ultramafic; grain very_coarse>coarse>fine>glassy (igneous); origin clastic|chemical|biochemical and grain gravel>sand>mud (sedimentary); foliation, grade (slate 1 < phyllite 2 < schist 3 < gneiss 4) and protolith (metamorphic)",
+   "root": "specimens sharing a root are one species and its varieties (or synonyms) and never share a station",
+   "lookalikes": "curated pairs that are easy to confuse by photo; used to build hard stations",
+   "props": "optional observable properties used to separate look-alikes: roundness, main_grains, color_luster (rocks); cleavage_angle (amphiboles vs pyroxenes); mohs on monomineralic rocks (rock salt, rock gypsum)",
+   "also_ore_of": "secondary ores: an 'ore of X' application item is only asked when no other specimen in the station lists X in ore_of or also_ore_of"
+  },
+  "cross_check": {
+   "method": "a separate agent was given only the 150 names and asked, from its own knowledge, for hardness, specific gravity, family, luster class, streak colour, cleavage count, acid reaction, ore and rock-axis values; the two passes were diffed field by field",
+   "fields_compared": "mohs, sg, family, metallic, streak_color, cleavage_planes, acid, ore_of, rock class, setting, silica, origin, foliation",
+   "disagreements_found": 32,
+   "resolution": "every disagreement was either corrected (see cross_check_notes) or the field was added to the row's uncertain list so it cannot key a graded item"
+  },
+  "limits": "Values are typical textbook values. Specimen photos are single examples; an item that asks about a property the photo cannot show is built only from certain fields.",
+  "rubric_check": {
+   "method": "scripts/check_rm_rubrics_with_llm.py gives an LLM only the two material names and the rubric statements of each 'what property differentiates' item and asks it to dispute any that do not hold",
+   "result": "first run: 24 pairs, 40 statements, 2 disputed (goethite/limonite cleavage count, marked uncertain; wording of 'does not fizz' for anthracite, rewritten); final run on the committed spec: 0 disputed (data/review/rm-generated-stations/llm_rubric_check.json)",
+   "never_a_gate": true
+  }
+ },
+ "rows": [
+  {
+   "slug": "ulexite",
+   "name": "Ulexite",
+   "kind": "mineral",
+   "family": "borate",
+   "accept": [
+    "ulexite"
+   ],
+   "mohs": [
+    2.5,
+    2.5
+   ],
+   "sg": [
+    1.95,
+    1.96
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "silky to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect one direction (rarely seen in fibers)",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "NaCaB5O6(OH)6·5H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "boron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "parallel fibers carry light like fiber optics ('TV rock')",
+    "very soft, low density"
+   ],
+   "lookalikes": [
+    "satin-spar-fibrous-gypsum"
+   ],
+   "group_row": false,
+   "root": "ulexite",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references; hardness quoted 1-2.5 in some sources, so mohs is not used for ranking",
+   "list_name": "Ulexite",
+   "usable": true
+  },
+  {
+   "slug": "aragonite",
+   "name": "Aragonite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "aragonite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    2.93,
+    2.95
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "distinct one direction; poor",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "CaCO3",
+   "formula_simple": true,
+   "acid": "strong",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "polymorph of calcite (orthorhombic)",
+    "heavier and harder than calcite",
+    "pseudo-hexagonal twins; pearl and coral are aragonite"
+   ],
+   "lookalikes": [
+    "calcite",
+    "dolomite"
+   ],
+   "group_row": false,
+   "root": "aragonite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Aragonite",
+   "usable": true
+  },
+  {
+   "slug": "azurite",
+   "name": "Azurite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "azurite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    3.77,
+    3.78
+   ],
+   "streak": "light blue",
+   "streak_color": "blue",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect in two directions but rarely seen",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Cu3(CO3)2(OH)2",
+   "formula_simple": false,
+   "acid": "strong",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "deep azure blue",
+    "weathers to green malachite"
+   ],
+   "lookalikes": [
+    "sodalite",
+    "malachite"
+   ],
+   "group_row": false,
+   "root": "azurite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Azurite",
+   "usable": true
+  },
+  {
+   "slug": "calcite",
+   "name": "Calcite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "calcite"
+   ],
+   "mohs": [
+    3,
+    3
+   ],
+   "sg": [
+    2.71,
+    2.71
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions not at 90 degrees",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "CaCO3",
+   "formula_simple": true,
+   "acid": "strong",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "fizzes vigorously in cold dilute HCl",
+    "double refraction through clear rhombs"
+   ],
+   "lookalikes": [
+    "dolomite",
+    "aragonite"
+   ],
+   "group_row": false,
+   "root": "calcite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Calcite",
+   "usable": true
+  },
+  {
+   "slug": "dolomite",
+   "name": "Dolomite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "dolomite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    2.84,
+    2.86
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions not at 90 degrees",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "CaMg(CO3)2",
+   "formula_simple": false,
+   "acid": "weak",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "fizzes weakly in cold dilute HCl unless powdered",
+    "often curved saddle-shaped crystal faces"
+   ],
+   "lookalikes": [
+    "calcite",
+    "magnesite"
+   ],
+   "group_row": false,
+   "root": "dolomite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Dolomite",
+   "usable": true,
+   "also_ore_of": [
+    "magnesium"
+   ]
+  },
+  {
+   "slug": "malachite",
+   "name": "Malachite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "malachite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    3.6,
+    4.05
+   ],
+   "streak": "light green",
+   "streak_color": "green",
+   "luster": "silky to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect but rarely seen; usually botryoidal masses",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Cu2CO3(OH)2",
+   "formula_simple": false,
+   "acid": "strong",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "banded botryoidal green masses",
+    "fizzes in dilute HCl"
+   ],
+   "lookalikes": [
+    "chrysocolla",
+    "azurite"
+   ],
+   "group_row": false,
+   "root": "malachite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Malachite",
+   "usable": true
+  },
+  {
+   "slug": "magnesite",
+   "name": "Magnesite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "magnesite"
+   ],
+   "mohs": [
+    3.5,
+    4.5
+   ],
+   "sg": [
+    3.0,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "MgCO3",
+   "formula_simple": true,
+   "acid": "weak",
+   "magnetic": false,
+   "ore_of": "magnesium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "white massive, porcelain-like",
+    "fizzes only when powdered or in warm acid"
+   ],
+   "lookalikes": [
+    "dolomite",
+    "calcite"
+   ],
+   "group_row": false,
+   "root": "magnesite",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Magnesite",
+   "cross_check_notes": [
+    "ore_of added after second pass"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "rhodochrosite",
+   "name": "Rhodochrosite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "rhodochrosite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    3.4,
+    3.7
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "MnCO3",
+   "formula_simple": true,
+   "acid": "weak",
+   "magnetic": false,
+   "ore_of": "manganese",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "rose-pink to red banded or rhombs",
+    "fizzes in warm HCl"
+   ],
+   "lookalikes": [
+    "rhodonite"
+   ],
+   "group_row": false,
+   "root": "rhodochrosite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rhodochrosite",
+   "usable": true
+  },
+  {
+   "slug": "siderite",
+   "name": "Siderite",
+   "kind": "mineral",
+   "family": "carbonate",
+   "accept": [
+    "siderite"
+   ],
+   "mohs": [
+    3.5,
+    4.5
+   ],
+   "sg": [
+    3.96,
+    3.96
+   ],
+   "streak": "white to pale yellow-brown",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "FeCO3",
+   "formula_simple": true,
+   "acid": "weak",
+   "magnetic": false,
+   "ore_of": "iron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "tan to brown rhombs",
+    "fizzes in hot HCl"
+   ],
+   "lookalikes": [
+    "dolomite"
+   ],
+   "group_row": false,
+   "root": "siderite",
+   "uncertain": [
+    "mohs",
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Siderite",
+   "usable": true
+  },
+  {
+   "slug": "copper",
+   "name": "Copper",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "copper"
+   ],
+   "mohs": [
+    2.5,
+    3
+   ],
+   "sg": [
+    8.9,
+    8.95
+   ],
+   "streak": "copper-red",
+   "streak_color": "red",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; hackly fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Cu",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "malleable and ductile",
+    "green patina (verdigris) where tarnished",
+    "excellent conductor"
+   ],
+   "lookalikes": [
+    "gold"
+   ],
+   "group_row": false,
+   "root": "copper",
+   "uncertain": [
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Copper",
+   "usable": true
+  },
+  {
+   "slug": "diamond",
+   "name": "Diamond",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "diamond"
+   ],
+   "mohs": [
+    10,
+    10
+   ],
+   "sg": [
+    3.5,
+    3.53
+   ],
+   "streak": "none (harder than the streak plate)",
+   "streak_color": "white",
+   "luster": "adamantine",
+   "metallic": "non_metallic",
+   "cleavage": "perfect octahedral, four directions",
+   "cleavage_planes": 4,
+   "fracture": "",
+   "formula": "C",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "drill bits and cutting tools",
+   "env_tags": [],
+   "diag": [
+    "hardest natural substance",
+    "polymorph of graphite"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "diamond",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Diamond",
+   "usable": true
+  },
+  {
+   "slug": "gold",
+   "name": "Gold",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "gold"
+   ],
+   "mohs": [
+    2.5,
+    3
+   ],
+   "sg": [
+    15.5,
+    19.3
+   ],
+   "streak": "golden yellow",
+   "streak_color": "yellow",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; hackly fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Au",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "gold",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "malleable and sectile, does not shatter",
+    "does not tarnish",
+    "very dense"
+   ],
+   "lookalikes": [
+    "pyrite",
+    "chalcopyrite"
+   ],
+   "group_row": false,
+   "root": "gold",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Gold",
+   "usable": true
+  },
+  {
+   "slug": "graphite",
+   "name": "Graphite",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "graphite"
+   ],
+   "mohs": [
+    1,
+    2
+   ],
+   "sg": [
+    2.09,
+    2.23
+   ],
+   "streak": "black to gray-black",
+   "streak_color": "black",
+   "luster": "metallic to earthy",
+   "metallic": "metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "C",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "pencil cores and dry lubricant",
+   "env_tags": [],
+   "diag": [
+    "marks paper",
+    "greasy feel",
+    "conducts electricity"
+   ],
+   "lookalikes": [
+    "galena",
+    "stibnite"
+   ],
+   "group_row": false,
+   "root": "graphite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Graphite",
+   "usable": true
+  },
+  {
+   "slug": "silver",
+   "name": "Silver",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "silver"
+   ],
+   "mohs": [
+    2.5,
+    3
+   ],
+   "sg": [
+    10.1,
+    11.1
+   ],
+   "streak": "silver-white",
+   "streak_color": "white",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; hackly fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Ag",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "silver",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "tarnishes gray-black",
+    "malleable and ductile",
+    "best electrical conductor"
+   ],
+   "lookalikes": [
+    "galena"
+   ],
+   "group_row": false,
+   "root": "silver",
+   "uncertain": [
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Silver",
+   "cross_check_notes": [
+    "second pass read the streak as silver; streak colour not used"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "sulfur",
+   "name": "Sulfur",
+   "kind": "mineral",
+   "family": "native element",
+   "accept": [
+    "sulfur"
+   ],
+   "mohs": [
+    1.5,
+    2.5
+   ],
+   "sg": [
+    2.05,
+    2.09
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "resinous to greasy",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect; conchoidal fracture",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "S",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "sulfur",
+   "primary_use": "making sulfuric acid",
+   "env_tags": [
+    "sulfur_dioxide"
+   ],
+   "diag": [
+    "bright yellow",
+    "burns with a blue flame and sulfur dioxide smell",
+    "brittle"
+   ],
+   "lookalikes": [],
+   "group_row": false,
+   "root": "sulfur",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Sulfur",
+   "cross_check_notes": [
+    "streak corrected to white after second pass"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "fluorite",
+   "name": "Fluorite",
+   "kind": "mineral",
+   "family": "halide",
+   "accept": [
+    "fluorite"
+   ],
+   "mohs": [
+    4,
+    4
+   ],
+   "sg": [
+    3.18,
+    3.18
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect octahedral, four directions",
+   "cleavage_planes": 4,
+   "fracture": "",
+   "formula": "CaF2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "fluorine",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "cubes or octahedra in many colors",
+    "fluoresces under UV light"
+   ],
+   "lookalikes": [
+    "amethyst",
+    "calcite"
+   ],
+   "group_row": false,
+   "root": "fluorite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Fluorite",
+   "cross_check_notes": [
+    "ore_of added after second pass"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "halite",
+   "name": "Halite",
+   "kind": "mineral",
+   "family": "halide",
+   "accept": [
+    "halite",
+    "rock salt"
+   ],
+   "mohs": [
+    2.5,
+    2.5
+   ],
+   "sg": [
+    2.17,
+    2.17
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect cubic, three directions at 90 degrees",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "NaCl",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "table salt and road de-icing",
+   "env_tags": [
+    "salt_runoff"
+   ],
+   "diag": [
+    "cubic cleavage",
+    "dissolves in water",
+    "salty (do not taste specimens at a station)"
+   ],
+   "lookalikes": [
+    "rock-salt-halite"
+   ],
+   "group_row": false,
+   "root": "halite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Halite",
+   "usable": true
+  },
+  {
+   "slug": "corundum",
+   "name": "Corundum",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "corundum"
+   ],
+   "mohs": [
+    9,
+    9
+   ],
+   "sg": [
+    3.9,
+    4.1
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "adamantine to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; parting on planes",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Al2O3",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "emery abrasives for sandpaper",
+   "env_tags": [],
+   "diag": [
+    "Mohs 9, scratches topaz",
+    "barrel-shaped hexagonal crystals",
+    "ruby and sapphire are gem varieties"
+   ],
+   "lookalikes": [
+    "tourmaline"
+   ],
+   "group_row": false,
+   "root": "corundum",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Corundum",
+   "usable": true
+  },
+  {
+   "slug": "goethite-limonite",
+   "name": "Goethite/Limonite",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "goethite",
+    "goethite/limonite",
+    "limonite"
+   ],
+   "mohs": [
+    4,
+    5.5
+   ],
+   "sg": [
+    2.7,
+    4.3
+   ],
+   "streak": "yellow-brown",
+   "streak_color": "brown",
+   "luster": "dull, earthy to submetallic",
+   "metallic": "submetallic",
+   "cleavage": "none; uneven fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "FeO(OH)",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "iron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "yellowish-brown streak is diagnostic",
+    "rust and yellow ochre"
+   ],
+   "lookalikes": [
+    "hematite"
+   ],
+   "group_row": false,
+   "root": "goethite-limonite",
+   "uncertain": [
+    "mohs",
+    "sg",
+    "metallic",
+    "cleavage_planes"
+   ],
+   "source": "goethite is 5-5.5, limonite (a field term for mixed hydrous iron oxides) is softer; range widened, not used for ranking",
+   "list_name": "Goethite/Limonite",
+   "cross_check_notes": [
+    "luster class disputed",
+    "rubric check: goethite has one perfect cleavage, limonite none; cleavage count not used"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "hematite",
+   "name": "Hematite",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "hematite"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    5.25,
+    5.3
+   ],
+   "streak": "red-brown",
+   "streak_color": "red",
+   "luster": "metallic to earthy",
+   "metallic": "metallic",
+   "cleavage": "none; parting",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Fe2O3",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "iron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "red-brown streak whatever the specimen's color",
+    "reniform 'kidney ore' or specular"
+   ],
+   "lookalikes": [
+    "magnetite",
+    "goethite-limonite"
+   ],
+   "group_row": false,
+   "root": "hematite",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "quoted 5-6 and 5.5-6.5 in different sources, so mohs is not used for ranking",
+   "list_name": "Hematite",
+   "usable": true
+  },
+  {
+   "slug": "magnetite",
+   "name": "Magnetite",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "magnetite"
+   ],
+   "mohs": [
+    5.5,
+    6.5
+   ],
+   "sg": [
+    5.17,
+    5.18
+   ],
+   "streak": "black",
+   "streak_color": "black",
+   "luster": "metallic to submetallic",
+   "metallic": "metallic",
+   "cleavage": "none; octahedral parting",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Fe3O4",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": true,
+   "ore_of": "iron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "strongly attracted to a magnet",
+    "black streak"
+   ],
+   "lookalikes": [
+    "hematite"
+   ],
+   "group_row": false,
+   "root": "magnetite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Magnetite",
+   "usable": true
+  },
+  {
+   "slug": "pyrolusite",
+   "name": "Pyrolusite",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "pyrolusite"
+   ],
+   "mohs": [
+    2,
+    6.5
+   ],
+   "sg": [
+    4.4,
+    5.1
+   ],
+   "streak": "black to bluish-black",
+   "streak_color": "black",
+   "luster": "metallic to dull",
+   "metallic": "submetallic",
+   "cleavage": "perfect but rarely seen; fibrous or powdery",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "MnO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "manganese",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "black dendrites on rock surfaces",
+    "sooty black streak"
+   ],
+   "lookalikes": [
+    "magnetite"
+   ],
+   "group_row": false,
+   "root": "pyrolusite",
+   "uncertain": [
+    "mohs",
+    "sg",
+    "metallic"
+   ],
+   "source": "crystals are 6-6.5 but common massive/earthy specimens are 2-2.5; not used for ranking",
+   "list_name": "Pyrolusite",
+   "cross_check_notes": [
+    "luster class disputed"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "rutile",
+   "name": "Rutile",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "rutile"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    4.2,
+    4.3
+   ],
+   "streak": "pale brown to yellowish",
+   "streak_color": "brown",
+   "luster": "adamantine to metallic",
+   "metallic": "submetallic",
+   "cleavage": "good prismatic, two directions",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "TiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "titanium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "golden needles in quartz ('rutilated quartz')",
+    "striated prisms, often twinned"
+   ],
+   "lookalikes": [
+    "zincite"
+   ],
+   "group_row": false,
+   "root": "rutile",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rutile",
+   "usable": true
+  },
+  {
+   "slug": "zincite",
+   "name": "Zincite",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "zincite"
+   ],
+   "mohs": [
+    4,
+    4.5
+   ],
+   "sg": [
+    5.4,
+    5.7
+   ],
+   "streak": "orange-yellow",
+   "streak_color": "yellow",
+   "luster": "subadamantine",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "ZnO",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "zinc",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "orange-red masses, rare crystals",
+    "orange-yellow streak"
+   ],
+   "lookalikes": [
+    "rutile"
+   ],
+   "group_row": false,
+   "root": "zincite",
+   "uncertain": [
+    "metallic",
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Zincite",
+   "cross_check_notes": [
+    "luster class and streak colour disputed"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "turquoise",
+   "name": "Turquoise",
+   "kind": "mineral",
+   "family": "phosphate",
+   "accept": [
+    "turquoise"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    2.6,
+    2.9
+   ],
+   "streak": "white to pale blue-green",
+   "streak_color": "blue",
+   "luster": "waxy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "CuAl6(PO4)4(OH)8·4H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "robin's-egg blue to blue-green",
+    "waxy, often with veins of host rock"
+   ],
+   "lookalikes": [
+    "chrysocolla",
+    "azurite"
+   ],
+   "group_row": false,
+   "root": "turquoise",
+   "uncertain": [
+    "sg",
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Turquoise",
+   "usable": true
+  },
+  {
+   "slug": "apatite",
+   "name": "Apatite Group",
+   "kind": "mineral",
+   "family": "phosphate",
+   "accept": [
+    "apatite",
+    "apatite group",
+    "fluorapatite"
+   ],
+   "mohs": [
+    5,
+    5
+   ],
+   "sg": [
+    3.1,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "poor; indistinct",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Ca5(PO4)3(F,Cl,OH)",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "phosphorus",
+   "primary_use": "phosphate fertilizer",
+   "env_tags": [
+    "fertilizer_runoff"
+   ],
+   "diag": [
+    "Mohs 5 reference mineral",
+    "six-sided prisms, scratched by a knife with effort"
+   ],
+   "lookalikes": [
+    "beryl"
+   ],
+   "group_row": false,
+   "root": "apatite",
+   "uncertain": [],
+   "source": "photo is of a fluorapatite-type specimen; ID accepts apatite or fluorapatite",
+   "list_name": "Apatite Group",
+   "usable": true
+  },
+  {
+   "slug": "fluorapatite",
+   "name": "Fluorapatite",
+   "kind": "mineral",
+   "family": "phosphate",
+   "accept": [
+    "apatite",
+    "fluorapatite"
+   ],
+   "mohs": [
+    5,
+    5
+   ],
+   "sg": [
+    3.1,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "poor; indistinct",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Ca5(PO4)3F",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "phosphorus",
+   "primary_use": "phosphate fertilizer",
+   "env_tags": [
+    "fertilizer_runoff"
+   ],
+   "diag": [
+    "fluorine end member of apatite"
+   ],
+   "lookalikes": [],
+   "group_row": false,
+   "root": "apatite",
+   "uncertain": [],
+   "source": "cannot be told from apatite by eye; excluded from identification items",
+   "list_name": "Fluorapatite",
+   "exclude_reason": "cannot be told from apatite by eye; excluded from identification items",
+   "usable": false
+  },
+  {
+   "slug": "pyromorphite",
+   "name": "Pyromorphite",
+   "kind": "mineral",
+   "family": "phosphate",
+   "accept": [
+    "pyromorphite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    6.7,
+    7.0
+   ],
+   "streak": "white to pale yellow",
+   "streak_color": "white",
+   "luster": "resinous to subadamantine",
+   "metallic": "non_metallic",
+   "cleavage": "none to poor",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Pb5(PO4)3Cl",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "lead",
+   "primary_use": null,
+   "env_tags": [
+    "lead_toxicity"
+   ],
+   "diag": [
+    "green barrel-shaped hexagonal crystals",
+    "unusually dense for a non-metallic mineral"
+   ],
+   "lookalikes": [
+    "vanadinite"
+   ],
+   "group_row": false,
+   "root": "pyromorphite",
+   "uncertain": [
+    "family_note"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Pyromorphite",
+   "usable": true
+  },
+  {
+   "slug": "vanadinite",
+   "name": "Vanadinite",
+   "kind": "mineral",
+   "family": "phosphate",
+   "accept": [
+    "vanadinite"
+   ],
+   "mohs": [
+    3,
+    3
+   ],
+   "sg": [
+    6.7,
+    7.1
+   ],
+   "streak": "white to pale yellow",
+   "streak_color": "white",
+   "luster": "resinous to subadamantine",
+   "metallic": "non_metallic",
+   "cleavage": "none",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Pb5(VO4)3Cl",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "vanadium",
+   "primary_use": null,
+   "env_tags": [
+    "lead_toxicity"
+   ],
+   "diag": [
+    "bright red-orange hexagonal prisms",
+    "very dense"
+   ],
+   "lookalikes": [
+    "pyromorphite"
+   ],
+   "group_row": false,
+   "root": "vanadinite",
+   "uncertain": [
+    "family",
+    "mohs"
+   ],
+   "source": "chemically a vanadate (Strunz class with phosphates and arsenates); family not used in graded classification",
+   "list_name": "Vanadinite",
+   "usable": true,
+   "also_ore_of": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "barite",
+   "name": "Barite",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "barite"
+   ],
+   "mohs": [
+    3,
+    3.5
+   ],
+   "sg": [
+    4.3,
+    4.6
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal and prismatic, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "BaSO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "barium",
+   "primary_use": "drilling mud",
+   "env_tags": [],
+   "diag": [
+    "unusually heavy for a pale non-metallic mineral",
+    "tabular blades, desert-rose clusters"
+   ],
+   "lookalikes": [
+    "celestite-celestine",
+    "calcite"
+   ],
+   "group_row": false,
+   "root": "barite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Barite",
+   "usable": true
+  },
+  {
+   "slug": "celestite-celestine",
+   "name": "Celestite/Celestine",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "celestine",
+    "celestite",
+    "celestite/celestine"
+   ],
+   "mohs": [
+    3,
+    3.5
+   ],
+   "sg": [
+    3.95,
+    3.97
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "SrSO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "strontium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pale sky-blue tabular crystals",
+    "gives a crimson flame test"
+   ],
+   "lookalikes": [
+    "barite"
+   ],
+   "group_row": false,
+   "root": "celestite-celestine",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Celestite/Celestine",
+   "usable": true
+  },
+  {
+   "slug": "gypsum",
+   "name": "Gypsum",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "gypsum"
+   ],
+   "mohs": [
+    2,
+    2
+   ],
+   "sg": [
+    2.3,
+    2.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect in one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "CaSO4·2H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "drywall and plaster",
+   "env_tags": [],
+   "diag": [
+    "scratched by a fingernail",
+    "does not fizz in acid",
+    "Mohs 2 reference mineral"
+   ],
+   "lookalikes": [
+    "selenite-crystalline-gypsum",
+    "calcite"
+   ],
+   "group_row": false,
+   "root": "gypsum",
+   "uncertain": [
+    "cleavage_planes"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Gypsum",
+   "cross_check_notes": [
+    "one perfect plus two lesser directions; cleavage count not used"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "alabaster-massive-gypsum",
+   "name": "Alabaster (massive gypsum)",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "alabaster",
+    "massive gypsum"
+   ],
+   "mohs": [
+    2,
+    2
+   ],
+   "sg": [
+    2.3,
+    2.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "dull to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "not visible in fine-grained masses",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "CaSO4·2H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "drywall and plaster",
+   "env_tags": [],
+   "diag": [
+    "fine-grained massive white gypsum",
+    "carved for ornaments",
+    "fingernail scratches it"
+   ],
+   "lookalikes": [
+    "marble-metamorphic",
+    "rock-gypsum-sedimentary"
+   ],
+   "group_row": false,
+   "root": "gypsum",
+   "uncertain": [
+    "use"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Alabaster (massive gypsum)",
+   "usable": true
+  },
+  {
+   "slug": "satin-spar-fibrous-gypsum",
+   "name": "Satin Spar (fibrous gypsum)",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "fibrous gypsum",
+    "satin spar"
+   ],
+   "mohs": [
+    2,
+    2
+   ],
+   "sg": [
+    2.3,
+    2.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "silky",
+   "metallic": "non_metallic",
+   "cleavage": "fibrous",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "CaSO4·2H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "parallel silky fibers",
+    "fingernail scratches it"
+   ],
+   "lookalikes": [
+    "ulexite"
+   ],
+   "group_row": false,
+   "root": "gypsum",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Satin Spar (fibrous gypsum)",
+   "usable": true
+  },
+  {
+   "slug": "selenite-crystalline-gypsum",
+   "name": "Selenite (crystalline gypsum)",
+   "kind": "mineral",
+   "family": "sulfate",
+   "accept": [
+    "crystalline gypsum",
+    "selenite"
+   ],
+   "mohs": [
+    2,
+    2
+   ],
+   "sg": [
+    2.3,
+    2.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect in one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "CaSO4·2H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "clear to transparent plates or blades",
+    "fingernail scratches it"
+   ],
+   "lookalikes": [
+    "gypsum"
+   ],
+   "group_row": false,
+   "root": "gypsum",
+   "uncertain": [
+    "cleavage_planes"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Selenite (crystalline gypsum)",
+   "usable": true
+  },
+  {
+   "slug": "bornite",
+   "name": "Bornite",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "bornite"
+   ],
+   "mohs": [
+    3,
+    3
+   ],
+   "sg": [
+    5.06,
+    5.08
+   ],
+   "streak": "grayish-black",
+   "streak_color": "black",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; uneven fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Cu5FeS4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "iridescent purple-blue tarnish ('peacock ore')",
+    "fresh surface is bronze-brown"
+   ],
+   "lookalikes": [
+    "chalcopyrite"
+   ],
+   "group_row": false,
+   "root": "bornite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Bornite",
+   "usable": true
+  },
+  {
+   "slug": "chalcopyrite",
+   "name": "Chalcopyrite",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "chalcopyrite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    4.1,
+    4.3
+   ],
+   "streak": "greenish-black",
+   "streak_color": "black",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; uneven fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "CuFeS2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [
+    "acid_mine_drainage_minor"
+   ],
+   "diag": [
+    "brassy yellow, often tarnished iridescent",
+    "softer than pyrite (can be scratched with a knife)",
+    "greenish-black streak"
+   ],
+   "lookalikes": [
+    "pyrite",
+    "gold",
+    "bornite"
+   ],
+   "group_row": false,
+   "root": "chalcopyrite",
+   "uncertain": [
+    "streak_color"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Chalcopyrite",
+   "cross_check_notes": [
+    "streak is greenish-black; second pass said green; streak colour not used"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "galena",
+   "name": "Galena",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "galena"
+   ],
+   "mohs": [
+    2.5,
+    2.75
+   ],
+   "sg": [
+    7.4,
+    7.6
+   ],
+   "streak": "lead-gray",
+   "streak_color": "gray",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "perfect cubic, three directions at 90 degrees",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "PbS",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "lead",
+   "primary_use": null,
+   "env_tags": [
+    "lead_toxicity"
+   ],
+   "diag": [
+    "very dense",
+    "cubic cleavage fragments",
+    "silvery gray, tarnishes dull"
+   ],
+   "lookalikes": [
+    "stibnite",
+    "graphite"
+   ],
+   "group_row": false,
+   "root": "galena",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Galena",
+   "usable": true,
+   "also_ore_of": [
+    "silver"
+   ]
+  },
+  {
+   "slug": "pyrite",
+   "name": "Pyrite",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "pyrite"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    4.95,
+    5.1
+   ],
+   "streak": "greenish-black to brownish-black",
+   "streak_color": "black",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "none; conchoidal to uneven fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "FeS2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "making sulfuric acid",
+   "env_tags": [
+    "acid_mine_drainage"
+   ],
+   "diag": [
+    "brassy yellow cubes with striations ('fool's gold')",
+    "too hard to be scratched by a knife",
+    "brittle; gold is malleable"
+   ],
+   "lookalikes": [
+    "chalcopyrite",
+    "gold"
+   ],
+   "group_row": false,
+   "root": "pyrite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Pyrite",
+   "usable": true
+  },
+  {
+   "slug": "sphalerite",
+   "name": "Sphalerite",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "sphalerite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    3.9,
+    4.1
+   ],
+   "streak": "light brown to yellowish-white",
+   "streak_color": "brown",
+   "luster": "resinous to submetallic",
+   "metallic": "submetallic",
+   "cleavage": "perfect dodecahedral, six directions",
+   "cleavage_planes": 6,
+   "fracture": "",
+   "formula": "ZnS",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "zinc",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "resinous luster with perfect cleavage in six directions",
+    "smells of rotten eggs when scratched with acid"
+   ],
+   "lookalikes": [
+    "siderite"
+   ],
+   "group_row": false,
+   "root": "sphalerite",
+   "uncertain": [
+    "metallic",
+    "streak_color"
+   ],
+   "source": "no fizz; weak H2S smell in HCl is not used for grading",
+   "list_name": "Sphalerite",
+   "cross_check_notes": [
+    "resinous to submetallic; luster class disputed"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "stibnite",
+   "name": "Stibnite",
+   "kind": "mineral",
+   "family": "sulfide",
+   "accept": [
+    "stibnite"
+   ],
+   "mohs": [
+    2,
+    2
+   ],
+   "sg": [
+    4.6,
+    4.63
+   ],
+   "streak": "lead-gray",
+   "streak_color": "gray",
+   "luster": "metallic",
+   "metallic": "metallic",
+   "cleavage": "perfect in one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Sb2S3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "antimony",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "long bladed or needle-like crystals",
+    "cleavage plates bend easily",
+    "fingernail scratches it"
+   ],
+   "lookalikes": [
+    "galena"
+   ],
+   "group_row": false,
+   "root": "stibnite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Stibnite",
+   "usable": true
+  },
+  {
+   "slug": "amphibole-group",
+   "name": "Amphibole Group",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "amphibole group"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    2.9,
+    3.6
+   ],
+   "streak": "white to pale gray-green",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 56 and 124 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "complex Ca-Mg-Fe silicate",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "elongated prisms with 56/124 degree cleavage"
+   ],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "amphibole",
+   "uncertain": [],
+   "source": "group row; photo is one member",
+   "list_name": "Amphibole Group",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "actinolite",
+   "name": "Actinolite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "actinolite"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    3.0,
+    3.44
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to silky",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 56 and 124 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "Ca2(Mg,Fe)5Si8O22(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [
+    "asbestos"
+   ],
+   "diag": [
+    "green bladed to fibrous prisms",
+    "fibrous (asbestiform) varieties are an inhalation hazard"
+   ],
+   "lookalikes": [
+    "tremolite",
+    "hornblende"
+   ],
+   "group_row": false,
+   "root": "actinolite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Actinolite",
+   "cleavage_angle": "56/124",
+   "usable": true
+  },
+  {
+   "slug": "hornblende",
+   "name": "Hornblende",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "hornblende"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    3.0,
+    3.5
+   ],
+   "streak": "white to pale gray-green",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 56 and 124 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "complex Ca-Na-Mg-Fe-Al silicate",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "black to dark green elongated prisms",
+    "cleavage angles 56/124 (augite's are near 90)",
+    "common in diorite and amphibolite"
+   ],
+   "lookalikes": [
+    "augite",
+    "tourmaline"
+   ],
+   "group_row": false,
+   "root": "hornblende",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Hornblende",
+   "cleavage_angle": "56/124",
+   "usable": true
+  },
+  {
+   "slug": "tremolite",
+   "name": "Tremolite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "tremolite"
+   ],
+   "mohs": [
+    5,
+    6
+   ],
+   "sg": [
+    2.9,
+    3.1
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to silky",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 56 and 124 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "Ca2Mg5Si8O22(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [
+    "asbestos"
+   ],
+   "diag": [
+    "white to pale gray bladed or fibrous",
+    "Mg end member of the tremolite-actinolite series"
+   ],
+   "lookalikes": [
+    "actinolite",
+    "wollastonite"
+   ],
+   "group_row": false,
+   "root": "tremolite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Tremolite",
+   "cleavage_angle": "56/124",
+   "usable": true
+  },
+  {
+   "slug": "pyroxene-group",
+   "name": "Pyroxene Group",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "pyroxene group"
+   ],
+   "mohs": [
+    5,
+    6.5
+   ],
+   "sg": [
+    3.1,
+    3.6
+   ],
+   "streak": "white to gray-green",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "complex Ca-Mg-Fe silicate",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "pyroxene",
+   "uncertain": [],
+   "source": "group row; photo is one member",
+   "list_name": "Pyroxene Group",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "augite",
+   "name": "Augite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "augite"
+   ],
+   "mohs": [
+    5.5,
+    6
+   ],
+   "sg": [
+    3.19,
+    3.56
+   ],
+   "streak": "white to gray-green",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees (87/93)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "(Ca,Na)(Mg,Fe,Al)(Si,Al)2O6",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "stubby black eight-sided prisms",
+    "cleavage near 90 degrees separates it from hornblende",
+    "common in basalt and gabbro"
+   ],
+   "lookalikes": [
+    "hornblende"
+   ],
+   "group_row": false,
+   "root": "augite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Augite",
+   "cleavage_angle": "near 90",
+   "usable": true
+  },
+  {
+   "slug": "olivine",
+   "name": "Olivine",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "olivine"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.2,
+    4.4
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "poor; conchoidal fracture",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "(Mg,Fe)2SiO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "olive-green granular masses",
+    "main mineral of the upper mantle (peridotite)",
+    "first mineral to crystallize in Bowen's series"
+   ],
+   "lookalikes": [
+    "epidote"
+   ],
+   "group_row": false,
+   "root": "olivine",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Olivine",
+   "usable": true
+  },
+  {
+   "slug": "peridot-olivine",
+   "name": "Peridot (olivine)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "peridot"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.2,
+    4.4
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "poor; conchoidal fracture",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "(Mg,Fe)2SiO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "gem-quality olive-green olivine"
+   ],
+   "lookalikes": [
+    "epidote"
+   ],
+   "group_row": false,
+   "root": "olivine",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Peridot (olivine)",
+   "usable": true
+  },
+  {
+   "slug": "epidote",
+   "name": "Epidote",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "epidote"
+   ],
+   "mohs": [
+    6,
+    7
+   ],
+   "sg": [
+    3.3,
+    3.5
+   ],
+   "streak": "white to grayish",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Ca2(Al,Fe)3(SiO4)3(OH)",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pistachio-green prisms",
+    "common in metamorphosed mafic rocks"
+   ],
+   "lookalikes": [
+    "olivine"
+   ],
+   "group_row": false,
+   "root": "epidote",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Epidote",
+   "usable": true
+  },
+  {
+   "slug": "feldspar-group",
+   "name": "Feldspar Group",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "feldspar group"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.55,
+    2.76
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "(K,Na,Ca)(Al,Si)4O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "feldspar-group",
+   "uncertain": [],
+   "source": "group row",
+   "list_name": "Feldspar Group",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "plagioclase-feldspars",
+   "name": "Plagioclase feldspars",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "plagioclase feldspars"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.62,
+    2.76
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees (86/94)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "(Na,Ca)Al(Si,Al)Si2O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "plagioclase",
+   "uncertain": [],
+   "source": "group row; solid-solution series albite to anorthite",
+   "list_name": "Plagioclase feldspars",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "albite",
+   "name": "Albite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "albite"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.6,
+    2.64
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees (86/94)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "NaAlSi3O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "white to gray tabular crystals",
+    "fine parallel striations on cleavage faces (twinning)"
+   ],
+   "lookalikes": [
+    "orthoclase-feldspar",
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "plagioclase",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Albite",
+   "usable": true
+  },
+  {
+   "slug": "labradorite",
+   "name": "Labradorite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "labradorite"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.68,
+    2.71
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "two directions near 90 degrees (86/94)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "(Ca,Na)(Al,Si)4O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "flashes of blue-green color (labradorescence)",
+    "gray body; calcium-rich plagioclase"
+   ],
+   "lookalikes": [
+    "albite"
+   ],
+   "group_row": false,
+   "root": "labradorite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Labradorite",
+   "usable": true
+  },
+  {
+   "slug": "amazonite",
+   "name": "Amazonite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "amazonite"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.56,
+    2.58
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "KAlSi3O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "blue-green potassium feldspar",
+    "may show a cross-hatched (tartan) twinning"
+   ],
+   "lookalikes": [
+    "turquoise",
+    "orthoclase-feldspar"
+   ],
+   "group_row": false,
+   "root": "k-feldspar",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Amazonite",
+   "usable": true
+  },
+  {
+   "slug": "potassium-feldspars",
+   "name": "Potassium feldspars",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "potassium feldspars"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.55,
+    2.63
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "KAlSi3O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "k-feldspar",
+   "uncertain": [],
+   "source": "group row",
+   "list_name": "Potassium feldspars",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "orthoclase-feldspar",
+   "name": "Orthoclase/Microcline",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "k-feldspar",
+    "microcline",
+    "orthoclase",
+    "orthoclase feldspar",
+    "orthoclase/microcline",
+    "potassium feldspar"
+   ],
+   "mohs": [
+    6,
+    6
+   ],
+   "sg": [
+    2.55,
+    2.63
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "two directions at 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "KAlSi3O8",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "Mohs 6 reference mineral",
+    "pink, salmon or white blocky crystals",
+    "scratches glass; quartz scratches it"
+   ],
+   "lookalikes": [
+    "quartz",
+    "albite"
+   ],
+   "group_row": false,
+   "root": "k-feldspar",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Orthoclase/Microcline",
+   "usable": true
+  },
+  {
+   "slug": "garnet",
+   "name": "Garnet Group",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "garnet group"
+   ],
+   "mohs": [
+    6.5,
+    7.5
+   ],
+   "sg": [
+    3.5,
+    4.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to resinous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "X3Y2(SiO4)3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "garnet",
+   "uncertain": [],
+   "source": "group row",
+   "list_name": "Garnet Group",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "almandine-garnet",
+   "name": "Almandine (Garnet)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "almandine",
+    "almandine garnet",
+    "garnet"
+   ],
+   "mohs": [
+    7,
+    7.5
+   ],
+   "sg": [
+    4.05,
+    4.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to resinous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Fe3Al2(SiO4)3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "garnet abrasive for sandpaper and waterjet cutting",
+   "env_tags": [],
+   "diag": [
+    "deep red dodecahedral crystals",
+    "common in schist"
+   ],
+   "lookalikes": [
+    "grossular"
+   ],
+   "group_row": false,
+   "root": "garnet",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Almandine",
+   "usable": true
+  },
+  {
+   "slug": "grossular",
+   "name": "Grossular",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "grossular"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.57,
+    3.73
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to resinous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Ca3Al2(SiO4)3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "green to orange-brown calcium garnet",
+    "forms in metamorphosed limestone (skarn)"
+   ],
+   "lookalikes": [
+    "almandine-garnet",
+    "epidote"
+   ],
+   "group_row": false,
+   "root": "garnet",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Grossular",
+   "usable": true
+  },
+  {
+   "slug": "kyanite",
+   "name": "Kyanite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "kyanite"
+   ],
+   "mohs": [
+    4,
+    7
+   ],
+   "sg": [
+    3.55,
+    3.66
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect in one direction, good in another",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Al2SiO5",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "blue bladed crystals",
+    "hardness varies with direction (about 4.5 along, 6.5-7 across)",
+    "index mineral of high-pressure metamorphism"
+   ],
+   "lookalikes": [
+    "sodalite"
+   ],
+   "group_row": false,
+   "root": "kyanite",
+   "uncertain": [
+    "mohs",
+    "cleavage_planes"
+   ],
+   "source": "hardness is anisotropic, so it is not used for ranking",
+   "list_name": "Kyanite",
+   "usable": true
+  },
+  {
+   "slug": "staurolite",
+   "name": "Staurolite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "staurolite"
+   ],
+   "mohs": [
+    7,
+    7.5
+   ],
+   "sg": [
+    3.74,
+    3.83
+   ],
+   "streak": "white to gray",
+   "streak_color": "white",
+   "luster": "vitreous to resinous",
+   "metallic": "non_metallic",
+   "cleavage": "distinct one direction",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Fe2Al9Si4O23(OH)",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "brown prisms often twinned in a cross ('fairy cross')",
+    "metamorphic index mineral in schist"
+   ],
+   "lookalikes": [
+    "tourmaline"
+   ],
+   "group_row": false,
+   "root": "staurolite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Staurolite",
+   "usable": true
+  },
+  {
+   "slug": "topaz",
+   "name": "Topaz",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "topaz"
+   ],
+   "mohs": [
+    8,
+    8
+   ],
+   "sg": [
+    3.4,
+    3.6
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Al2SiO4(F,OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "Mohs 8 reference mineral",
+    "striated prisms with perfect basal cleavage"
+   ],
+   "lookalikes": [
+    "quartz",
+    "beryl"
+   ],
+   "group_row": false,
+   "root": "topaz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Topaz",
+   "usable": true
+  },
+  {
+   "slug": "tourmaline",
+   "name": "Tourmaline",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "tourmaline"
+   ],
+   "mohs": [
+    7,
+    7.5
+   ],
+   "sg": [
+    3.0,
+    3.25
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "complex Na-Fe-Mg-Al borosilicate",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "striated triangular-looking prisms",
+    "piezoelectric and pyroelectric",
+    "common in pegmatite"
+   ],
+   "lookalikes": [
+    "hornblende",
+    "staurolite"
+   ],
+   "group_row": false,
+   "root": "tourmaline",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Tourmaline",
+   "usable": true
+  },
+  {
+   "slug": "zircon",
+   "name": "Zircon",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "zircon"
+   ],
+   "mohs": [
+    6.5,
+    7.5
+   ],
+   "sg": [
+    4.6,
+    4.7
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "adamantine to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect prismatic",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "ZrSiO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "zirconium",
+   "primary_use": "radiometric dating of rocks",
+   "env_tags": [],
+   "diag": [
+    "square prisms with pyramid ends",
+    "uranium-bearing; U-Pb dating of rocks",
+    "extremely resistant to weathering"
+   ],
+   "lookalikes": [
+    "rutile"
+   ],
+   "group_row": false,
+   "root": "zircon",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Zircon",
+   "cross_check_notes": [
+    "hardness quoted 6.5-7.5; widened and not used for ranking"
+   ],
+   "usable": true
+  },
+  {
+   "slug": "beryl",
+   "name": "Beryl",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "beryl"
+   ],
+   "mohs": [
+    7.5,
+    8
+   ],
+   "sg": [
+    2.6,
+    2.9
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect basal",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Be3Al2Si6O18",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "beryllium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "hexagonal prisms with flat ends",
+    "harder than quartz"
+   ],
+   "lookalikes": [
+    "apatite",
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "beryl",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Beryl",
+   "usable": true
+  },
+  {
+   "slug": "emerald-beryl",
+   "name": "Emerald (beryl)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "emerald"
+   ],
+   "mohs": [
+    7.5,
+    8
+   ],
+   "sg": [
+    2.7,
+    2.78
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect basal",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Be3Al2Si6O18",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "green beryl colored by chromium and vanadium"
+   ],
+   "lookalikes": [
+    "beryl"
+   ],
+   "group_row": false,
+   "root": "beryl",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Emerald (beryl)",
+   "usable": true
+  },
+  {
+   "slug": "aquamarine-beryl",
+   "name": "Aquamarine (beryl)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "aquamarine"
+   ],
+   "mohs": [
+    7.5,
+    8
+   ],
+   "sg": [
+    2.68,
+    2.74
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect basal",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Be3Al2Si6O18",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "blue-green beryl colored by iron"
+   ],
+   "lookalikes": [
+    "beryl"
+   ],
+   "group_row": false,
+   "root": "beryl",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Aquamarine (beryl)",
+   "usable": true
+  },
+  {
+   "slug": "morganite-beryl",
+   "name": "Morganite (beryl)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "morganite"
+   ],
+   "mohs": [
+    7.5,
+    8
+   ],
+   "sg": [
+    2.71,
+    2.9
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect basal",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Be3Al2Si6O18",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pink beryl colored by manganese"
+   ],
+   "lookalikes": [
+    "rose-quartz"
+   ],
+   "group_row": false,
+   "root": "beryl",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Morganite (beryl)",
+   "usable": true
+  },
+  {
+   "slug": "mica-group",
+   "name": "Mica Group",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "mica group"
+   ],
+   "mohs": [
+    2,
+    3
+   ],
+   "sg": [
+    2.7,
+    3.4
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "pearly to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "complex K sheet silicate",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [],
+   "lookalikes": [],
+   "group_row": true,
+   "root": "mica",
+   "uncertain": [],
+   "source": "group row",
+   "list_name": "Mica Group",
+   "exclude_reason": "group row: the photo shows one member, not the group",
+   "usable": false
+  },
+  {
+   "slug": "biotite",
+   "name": "Biotite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "biotite"
+   ],
+   "mohs": [
+    2.5,
+    3
+   ],
+   "sg": [
+    2.7,
+    3.4
+   ],
+   "streak": "white to gray",
+   "streak_color": "white",
+   "luster": "pearly to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "K(Mg,Fe)3AlSi3O10(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "black to dark brown flexible sheets",
+    "iron-magnesium mica"
+   ],
+   "lookalikes": [
+    "muscovite-mica"
+   ],
+   "group_row": false,
+   "root": "biotite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Biotite",
+   "usable": true
+  },
+  {
+   "slug": "muscovite-mica",
+   "name": "Muscovite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "muscovite",
+    "white mica"
+   ],
+   "mohs": [
+    2,
+    2.5
+   ],
+   "sg": [
+    2.76,
+    3.0
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "pearly to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "KAl2(AlSi3O10)(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "clear to silvery flexible sheets",
+    "electrical insulator"
+   ],
+   "lookalikes": [
+    "biotite"
+   ],
+   "group_row": false,
+   "root": "muscovite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Muscovite",
+   "usable": true
+  },
+  {
+   "slug": "lepidolite",
+   "name": "Lepidolite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "lepidolite"
+   ],
+   "mohs": [
+    2.5,
+    3
+   ],
+   "sg": [
+    2.8,
+    3.3
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "pearly to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "K(Li,Al)3(Al,Si)4O10(F,OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "lithium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "lilac to pink scaly mica",
+    "lithium-bearing; found in pegmatite"
+   ],
+   "lookalikes": [
+    "muscovite-mica"
+   ],
+   "group_row": false,
+   "root": "lepidolite",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Lepidolite",
+   "usable": true
+  },
+  {
+   "slug": "talc",
+   "name": "Talc",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "talc"
+   ],
+   "mohs": [
+    1,
+    1
+   ],
+   "sg": [
+    2.58,
+    2.83
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "pearly to greasy",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Mg3Si4O10(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "talcum powder",
+   "env_tags": [],
+   "diag": [
+    "Mohs 1 reference mineral",
+    "soapy or greasy feel",
+    "easily scratched by a fingernail"
+   ],
+   "lookalikes": [
+    "gypsum",
+    "kaolinite"
+   ],
+   "group_row": false,
+   "root": "talc",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Talc",
+   "usable": true
+  },
+  {
+   "slug": "kaolinite",
+   "name": "Kaolinite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "kaolinite"
+   ],
+   "mohs": [
+    2,
+    2.5
+   ],
+   "sg": [
+    2.16,
+    2.68
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "dull, earthy",
+   "metallic": "non_metallic",
+   "cleavage": "perfect but only microscopic",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Al2Si2O5(OH)4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": "ceramics and paper coating",
+   "env_tags": [],
+   "diag": [
+    "white earthy clay",
+    "forms by weathering of feldspar",
+    "sticks to a damp finger; smells earthy when wet"
+   ],
+   "lookalikes": [
+    "talc"
+   ],
+   "group_row": false,
+   "root": "kaolinite",
+   "uncertain": [
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Kaolinite",
+   "usable": true
+  },
+  {
+   "slug": "apophyllite",
+   "name": "Apophyllite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "apophyllite"
+   ],
+   "mohs": [
+    4.5,
+    5
+   ],
+   "sg": [
+    2.3,
+    2.4
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "KCa4Si8O20(F,OH)·8H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "glassy cubic-looking crystals with pearly basal faces",
+    "forms in cavities in basalt with zeolites"
+   ],
+   "lookalikes": [
+    "stilbite",
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "apophyllite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Apophyllite",
+   "usable": true
+  },
+  {
+   "slug": "prehnite",
+   "name": "Prehnite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "prehnite"
+   ],
+   "mohs": [
+    6,
+    6.5
+   ],
+   "sg": [
+    2.8,
+    2.95
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "good basal, one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "Ca2Al(AlSi3O10)(OH)2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pale green botryoidal masses",
+    "forms in cavities in basalt"
+   ],
+   "lookalikes": [
+    "chrysocolla"
+   ],
+   "group_row": false,
+   "root": "prehnite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Prehnite",
+   "usable": true
+  },
+  {
+   "slug": "stilbite",
+   "name": "Stilbite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "stilbite"
+   ],
+   "mohs": [
+    3.5,
+    4
+   ],
+   "sg": [
+    2.1,
+    2.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect in one direction",
+   "cleavage_planes": 1,
+   "fracture": "",
+   "formula": "NaCa4(Si27Al9)O72·28H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "sheaf-like or bow-tie clusters of zeolite crystals",
+    "forms in cavities in basalt"
+   ],
+   "lookalikes": [
+    "apophyllite"
+   ],
+   "group_row": false,
+   "root": "stilbite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Stilbite",
+   "usable": true
+  },
+  {
+   "slug": "sodalite",
+   "name": "Sodalite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "sodalite"
+   ],
+   "mohs": [
+    5.5,
+    6
+   ],
+   "sg": [
+    2.27,
+    2.33
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to greasy",
+   "metallic": "non_metallic",
+   "cleavage": "poor, six directions",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Na8(Al6Si6O24)Cl2",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "deep blue with white veins of calcite",
+    "feldspathoid; low density"
+   ],
+   "lookalikes": [
+    "azurite"
+   ],
+   "group_row": false,
+   "root": "sodalite",
+   "uncertain": [
+    "cleavage_planes"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Sodalite",
+   "usable": true
+  },
+  {
+   "slug": "rhodonite",
+   "name": "Rhodonite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "rhodonite"
+   ],
+   "mohs": [
+    5.5,
+    6.5
+   ],
+   "sg": [
+    3.4,
+    3.76
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect two directions near 90 degrees",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "(Mn,Fe,Mg,Ca)SiO3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pink with black manganese-oxide veins",
+    "harder than rhodochrosite and does not fizz"
+   ],
+   "lookalikes": [
+    "rhodochrosite"
+   ],
+   "group_row": false,
+   "root": "rhodonite",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rhodonite",
+   "cleavage_angle": "near 90",
+   "usable": true
+  },
+  {
+   "slug": "spodumene",
+   "name": "Spodumene",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "spodumene"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.1,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect two directions near 90 degrees (87/93)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "LiAlSi2O6",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "lithium",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "large lath-like crystals in pegmatite",
+    "lithium ore"
+   ],
+   "lookalikes": [
+    "tremolite"
+   ],
+   "group_row": false,
+   "root": "spodumene",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Spodumene",
+   "cleavage_angle": "near 90",
+   "usable": true
+  },
+  {
+   "slug": "kunzite-spodumene",
+   "name": "Kunzite (spodumene)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "kunzite"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.1,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect two directions near 90 degrees (87/93)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "LiAlSi2O6",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pink to lilac spodumene"
+   ],
+   "lookalikes": [
+    "morganite-beryl"
+   ],
+   "group_row": false,
+   "root": "spodumene",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Kunzite (spodumene)",
+   "usable": true
+  },
+  {
+   "slug": "hiddenite-spodumene",
+   "name": "Hiddenite (spodumene)",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "hiddenite"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    3.1,
+    3.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to pearly",
+   "metallic": "non_metallic",
+   "cleavage": "perfect two directions near 90 degrees (87/93)",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "LiAlSi2O6",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "green spodumene"
+   ],
+   "lookalikes": [
+    "emerald-beryl"
+   ],
+   "group_row": false,
+   "root": "spodumene",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Hiddenite (spodumene)",
+   "usable": true
+  },
+  {
+   "slug": "wollastonite",
+   "name": "Wollastonite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "wollastonite"
+   ],
+   "mohs": [
+    4.5,
+    5
+   ],
+   "sg": [
+    2.86,
+    3.09
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to silky",
+   "metallic": "non_metallic",
+   "cleavage": "perfect two directions",
+   "cleavage_planes": 2,
+   "fracture": "",
+   "formula": "CaSiO3",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "white fibrous or bladed masses",
+    "forms in metamorphosed limestone"
+   ],
+   "lookalikes": [
+    "tremolite"
+   ],
+   "group_row": false,
+   "root": "wollastonite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Wollastonite",
+   "usable": true
+  },
+  {
+   "slug": "willemite",
+   "name": "Willemite",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "willemite"
+   ],
+   "mohs": [
+    5.5,
+    5.5
+   ],
+   "sg": [
+    3.9,
+    4.2
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to resinous",
+   "metallic": "non_metallic",
+   "cleavage": "imperfect basal",
+   "cleavage_planes": null,
+   "fracture": "",
+   "formula": "Zn2SiO4",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "zinc",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "fluoresces bright green under shortwave UV",
+    "granular masses, hexagonal prisms"
+   ],
+   "lookalikes": [
+    "apatite"
+   ],
+   "group_row": false,
+   "root": "willemite",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Willemite",
+   "usable": true
+  },
+  {
+   "slug": "dioptase",
+   "name": "Dioptase",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "dioptase"
+   ],
+   "mohs": [
+    5,
+    5
+   ],
+   "sg": [
+    3.28,
+    3.35
+   ],
+   "streak": "green",
+   "streak_color": "green",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "perfect rhombohedral, three directions",
+   "cleavage_planes": 3,
+   "fracture": "",
+   "formula": "CuSiO3·H2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "emerald-green crystals on matrix",
+    "copper silicate"
+   ],
+   "lookalikes": [
+    "emerald-beryl",
+    "malachite"
+   ],
+   "group_row": false,
+   "root": "dioptase",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Dioptase",
+   "usable": true
+  },
+  {
+   "slug": "chrysocolla",
+   "name": "Chrysocolla",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "chrysocolla"
+   ],
+   "mohs": [
+    2,
+    4
+   ],
+   "sg": [
+    2.0,
+    2.4
+   ],
+   "streak": "pale blue-green to white",
+   "streak_color": "blue",
+   "luster": "vitreous to earthy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Cu2-xAlx(H2-xSi2O5)(OH)4·nH2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": "copper",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "blue-green, often botryoidal and sometimes banded",
+    "softer than turquoise"
+   ],
+   "lookalikes": [
+    "turquoise",
+    "malachite"
+   ],
+   "group_row": false,
+   "root": "chrysocolla",
+   "uncertain": [
+    "mohs",
+    "sg",
+    "streak_color"
+   ],
+   "source": "hardness 2-4 depending on silica content",
+   "list_name": "Chrysocolla",
+   "usable": true
+  },
+  {
+   "slug": "quartz",
+   "name": "Quartz",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "quartz"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "Mohs 7 reference mineral",
+    "six-sided prisms; conchoidal fracture",
+    "no cleavage"
+   ],
+   "lookalikes": [
+    "orthoclase-feldspar",
+    "rock-crystal",
+    "topaz",
+    "diamond"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Quartz",
+   "usable": true
+  },
+  {
+   "slug": "rock-crystal",
+   "name": "Rock Crystal",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "clear quartz",
+    "rock crystal"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "colorless transparent quartz"
+   ],
+   "lookalikes": [
+    "quartz",
+    "selenite-crystalline-gypsum"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rock Crystal",
+   "usable": true
+  },
+  {
+   "slug": "milky-quartz",
+   "name": "Milky Quartz",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "milky quartz"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to greasy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "white translucent quartz with fluid inclusions"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Milky Quartz",
+   "usable": true
+  },
+  {
+   "slug": "rose-quartz",
+   "name": "Rose Quartz",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "rose quartz"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to greasy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pink massive quartz, rarely crystals"
+   ],
+   "lookalikes": [
+    "morganite-beryl"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rose Quartz",
+   "usable": true
+  },
+  {
+   "slug": "smoky-quartz",
+   "name": "Smoky Quartz",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "smoky quartz"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "brown to gray quartz colored by natural irradiation"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Smoky Quartz",
+   "usable": true
+  },
+  {
+   "slug": "amethyst",
+   "name": "Amethyst",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "amethyst"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "purple quartz colored by iron and irradiation",
+    "hardness 7 separates it from fluorite"
+   ],
+   "lookalikes": [
+    "fluorite"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Amethyst",
+   "usable": true
+  },
+  {
+   "slug": "citrine",
+   "name": "Citrine",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "citrine"
+   ],
+   "mohs": [
+    7,
+    7
+   ],
+   "sg": [
+    2.65,
+    2.65
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "yellow to orange quartz; much citrine is heated amethyst"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Citrine",
+   "usable": true
+  },
+  {
+   "slug": "aventurine",
+   "name": "Aventurine",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "aventurine"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    2.64,
+    2.69
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "quartz with flaky mica (fuchsite) inclusions giving a spangled glitter"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Aventurine",
+   "usable": true
+  },
+  {
+   "slug": "agate-chalcedony",
+   "name": "Agate/Chalcedony",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "agate",
+    "agate/chalcedony",
+    "chalcedony"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    2.58,
+    2.64
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "waxy to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "microcrystalline quartz",
+    "agate shows concentric color bands"
+   ],
+   "lookalikes": [
+    "jasper"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Agate/Chalcedony",
+   "usable": true
+  },
+  {
+   "slug": "jasper",
+   "name": "Jasper",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "jasper"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    2.5,
+    2.9
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "dull to waxy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "opaque microcrystalline quartz",
+    "red from hematite inclusions"
+   ],
+   "lookalikes": [
+    "agate-chalcedony"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [
+    "mohs",
+    "sg"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Jasper",
+   "usable": true
+  },
+  {
+   "slug": "tiger-s-eye",
+   "name": "Tiger's Eye",
+   "kind": "mineral",
+   "family": "silicate",
+   "accept": [
+    "tiger eye",
+    "tiger's eye",
+    "tigers eye"
+   ],
+   "mohs": [
+    6.5,
+    7
+   ],
+   "sg": [
+    2.64,
+    2.71
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "silky (chatoyant)",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "golden-brown chatoyant quartz replacing crocidolite fibers"
+   ],
+   "lookalikes": [
+    "quartz"
+   ],
+   "group_row": false,
+   "root": "quartz",
+   "uncertain": [
+    "mohs"
+   ],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Tiger's Eye",
+   "usable": true
+  },
+  {
+   "slug": "opal",
+   "name": "Opal",
+   "kind": "mineral",
+   "family": "silicate (mineraloid)",
+   "accept": [
+    "opal"
+   ],
+   "mohs": [
+    5.5,
+    6.5
+   ],
+   "sg": [
+    1.98,
+    2.25
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "vitreous to waxy",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "SiO2·nH2O",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "amorphous hydrous silica, not crystalline",
+    "may show play of color"
+   ],
+   "lookalikes": [
+    "agate-chalcedony"
+   ],
+   "group_row": false,
+   "root": "opal",
+   "uncertain": [
+    "mohs",
+    "sg",
+    "family"
+   ],
+   "source": "mineraloid; family not used in graded classification",
+   "list_name": "Opal",
+   "usable": true
+  },
+  {
+   "slug": "ruby-corundum",
+   "name": "Ruby (corundum)",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "ruby"
+   ],
+   "mohs": [
+    9,
+    9
+   ],
+   "sg": [
+    3.9,
+    4.1
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "adamantine to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; parting",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Al2O3",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "red corundum colored by chromium"
+   ],
+   "lookalikes": [
+    "almandine-garnet"
+   ],
+   "group_row": false,
+   "root": "corundum",
+   "uncertain": [],
+   "source": "standard references (Mindat / Klein & Dutrow Manual of Mineral Science), authored 2026-10; not geologist-reviewed",
+   "list_name": "Ruby (corundum)",
+   "usable": true
+  },
+  {
+   "slug": "sapphire-corundum",
+   "name": "Sapphire (corundum)",
+   "kind": "mineral",
+   "family": "oxide",
+   "accept": [
+    "sapphire"
+   ],
+   "mohs": [
+    9,
+    9
+   ],
+   "sg": [
+    3.9,
+    4.1
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "adamantine to vitreous",
+   "metallic": "non_metallic",
+   "cleavage": "none; parting",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "Al2O3",
+   "formula_simple": true,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "corundum of any color except red (blue is typical)"
+   ],
+   "lookalikes": [
+    "ruby-corundum"
+   ],
+   "group_row": false,
+   "root": "corundum",
+   "uncertain": [],
+   "source": "photo is a cut stone in jewelry (weak ID photo)",
+   "list_name": "Sapphire (corundum)",
+   "exclude_reason": "photo is a cut stone in jewelry (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "pearl",
+   "name": "Pearl",
+   "kind": "organic",
+   "family": "organic",
+   "accept": [
+    "pearl"
+   ],
+   "mohs": [
+    2.5,
+    4.5
+   ],
+   "sg": [
+    2.6,
+    2.85
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "pearly",
+   "metallic": "non_metallic",
+   "cleavage": "none",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "CaCO3 (aragonite) with conchiolin",
+   "formula_simple": false,
+   "acid": "strong",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "formed by mollusks in concentric layers",
+    "not a mineral: biogenic"
+   ],
+   "lookalikes": [],
+   "group_row": false,
+   "root": "pearl",
+   "uncertain": [
+    "mohs",
+    "family"
+   ],
+   "source": "organic gem, not a mineral; hardness not used",
+   "list_name": "Pearl",
+   "usable": true
+  },
+  {
+   "slug": "amber",
+   "name": "Amber",
+   "kind": "organic",
+   "family": "organic",
+   "accept": [
+    "amber"
+   ],
+   "mohs": [
+    2,
+    2.5
+   ],
+   "sg": [
+    1.05,
+    1.1
+   ],
+   "streak": "white",
+   "streak_color": "white",
+   "luster": "resinous",
+   "metallic": "non_metallic",
+   "cleavage": "none; conchoidal fracture",
+   "cleavage_planes": 0,
+   "fracture": "",
+   "formula": "C10H16O (approx.)",
+   "formula_simple": false,
+   "acid": "none",
+   "magnetic": false,
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "fossil tree resin, not a mineral",
+    "floats in saturated salt water",
+    "may enclose insects"
+   ],
+   "lookalikes": [],
+   "group_row": false,
+   "root": "amber",
+   "uncertain": [
+    "family"
+   ],
+   "source": "organic gem, not a mineral",
+   "list_name": "Amber",
+   "usable": true
+  },
+  {
+   "slug": "granite-igneous",
+   "name": "Granite (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "granite"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "felsic",
+    "grain": "coarse"
+   },
+   "texture": "phaneritic",
+   "composition": "quartz, potassium feldspar, plagioclase, minor biotite/hornblende",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "visible interlocking quartz, pink or white feldspar and dark specks",
+    "forms in batholiths"
+   ],
+   "lookalikes": [
+    "rhyolite-igneous",
+    "syenite",
+    "diorite-igneous",
+    "pegmatite"
+   ],
+   "group_row": false,
+   "root": "granite-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Granite",
+   "props": {
+    "color": "light",
+    "texture_key": "crystalline"
+   },
+   "usable": true
+  },
+  {
+   "slug": "rhyolite-igneous",
+   "name": "Rhyolite (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "rhyolite"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "felsic",
+    "grain": "fine"
+   },
+   "texture": "aphanitic, often porphyritic",
+   "composition": "quartz and potassium feldspar in a fine groundmass",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "light pink, tan or gray fine-grained lava",
+    "extrusive equivalent of granite"
+   ],
+   "lookalikes": [
+    "granite-igneous",
+    "andesite-igneous"
+   ],
+   "group_row": false,
+   "root": "rhyolite-igneous",
+   "uncertain": [],
+   "source": "photo is a polished porphyry slab (weak ID photo); excluded from identification items",
+   "list_name": "Rhyolite",
+   "exclude_reason": "photo is a polished porphyry slab (weak ID photo); excluded from identification items",
+   "usable": false
+  },
+  {
+   "slug": "obsidian-igneous",
+   "name": "Obsidian (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "obsidian"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "felsic",
+    "grain": "glassy"
+   },
+   "texture": "glassy",
+   "composition": "volcanic glass, usually rhyolitic composition",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "black volcanic glass",
+    "conchoidal fracture",
+    "cooled too fast to crystallize"
+   ],
+   "lookalikes": [
+    "scoria"
+   ],
+   "group_row": false,
+   "root": "obsidian-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Obsidian",
+   "usable": true
+  },
+  {
+   "slug": "pumice-igneous",
+   "name": "Pumice (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "pumice"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "felsic",
+    "grain": "glassy"
+   },
+   "texture": "glassy and vesicular",
+   "composition": "frothy rhyolitic glass",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "light, froth-like, floats on water",
+    "vesicles from escaping gas"
+   ],
+   "lookalikes": [
+    "scoria"
+   ],
+   "group_row": false,
+   "root": "pumice-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Pumice",
+   "usable": true
+  },
+  {
+   "slug": "pegmatite",
+   "name": "Pegmatite",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "pegmatite"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "felsic",
+    "grain": "very_coarse"
+   },
+   "texture": "pegmatitic (crystals over 1 cm, often much larger)",
+   "composition": "quartz, feldspar, mica; can host lithium, tourmaline, beryl",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "extremely coarse crystals",
+    "forms from water-rich late-stage magma"
+   ],
+   "lookalikes": [
+    "granite-igneous"
+   ],
+   "group_row": false,
+   "root": "pegmatite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Pegmatite",
+   "usable": true
+  },
+  {
+   "slug": "syenite",
+   "name": "Syenite",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "syenite"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "intermediate",
+    "grain": "coarse"
+   },
+   "texture": "phaneritic",
+   "composition": "mostly alkali feldspar with little or no quartz; hornblende, biotite",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "like granite but quartz-poor or quartz-free"
+   ],
+   "lookalikes": [
+    "granite-igneous",
+    "diorite-igneous"
+   ],
+   "group_row": false,
+   "root": "syenite",
+   "uncertain": [
+    "silica"
+   ],
+   "source": "silica class varies by author (intermediate to felsic-alkaline); not used for silica ranking",
+   "list_name": "Syenite",
+   "usable": true
+  },
+  {
+   "slug": "diorite-igneous",
+   "name": "Diorite (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "diorite"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "intermediate",
+    "grain": "coarse"
+   },
+   "texture": "phaneritic",
+   "composition": "plagioclase and hornblende; little or no quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "salt-and-pepper look",
+    "intrusive equivalent of andesite"
+   ],
+   "lookalikes": [
+    "granite-igneous",
+    "gabbro-igneous"
+   ],
+   "group_row": false,
+   "root": "diorite-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Diorite",
+   "usable": true
+  },
+  {
+   "slug": "andesite-igneous",
+   "name": "Andesite (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "andesite"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "intermediate",
+    "grain": "fine"
+   },
+   "texture": "aphanitic, often porphyritic",
+   "composition": "plagioclase and hornblende in a fine groundmass",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "gray fine-grained lava, lighter than basalt",
+    "typical of subduction-zone volcanoes"
+   ],
+   "lookalikes": [
+    "basalt-igneous",
+    "rhyolite-igneous"
+   ],
+   "group_row": false,
+   "root": "andesite-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Andesite",
+   "usable": true
+  },
+  {
+   "slug": "gabbro-igneous",
+   "name": "Gabbro (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "gabbro"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "mafic",
+    "grain": "coarse"
+   },
+   "texture": "phaneritic",
+   "composition": "calcium plagioclase and pyroxene",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "dark coarse-grained rock",
+    "makes up the lower oceanic crust"
+   ],
+   "lookalikes": [
+    "diorite-igneous",
+    "basalt-igneous"
+   ],
+   "group_row": false,
+   "root": "gabbro-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Gabbro",
+   "usable": true
+  },
+  {
+   "slug": "basalt-igneous",
+   "name": "Basalt (igneous)",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "basalt"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "mafic",
+    "grain": "fine"
+   },
+   "texture": "aphanitic",
+   "composition": "calcium plagioclase and pyroxene, fine-grained",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "dark, fine-grained, may have vesicles",
+    "upper oceanic crust and flood basalts"
+   ],
+   "lookalikes": [
+    "andesite-igneous",
+    "gabbro-igneous"
+   ],
+   "group_row": false,
+   "root": "basalt-igneous",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Basalt",
+   "usable": true
+  },
+  {
+   "slug": "scoria",
+   "name": "Scoria",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "scoria"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "mafic",
+    "grain": "glassy"
+   },
+   "texture": "vesicular (glassy)",
+   "composition": "dark vesicular basaltic lava",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "dark red-brown to black, vesicular",
+    "denser than pumice and sinks in water"
+   ],
+   "lookalikes": [
+    "pumice-igneous",
+    "basalt-igneous"
+   ],
+   "group_row": false,
+   "root": "scoria",
+   "uncertain": [
+    "silica",
+    "grain"
+   ],
+   "source": "basaltic to andesitic; silica class not used for ranking; crystal size not used (vesicular, often glassy)",
+   "list_name": "Scoria",
+   "usable": true
+  },
+  {
+   "slug": "peridotite",
+   "name": "Peridotite",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "peridotite"
+   ],
+   "axes": {
+    "setting": "intrusive",
+    "silica": "ultramafic",
+    "grain": "coarse"
+   },
+   "texture": "phaneritic",
+   "composition": "olivine with some pyroxene",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "olive-green granular rock",
+    "main rock of the upper mantle"
+   ],
+   "lookalikes": [
+    "gabbro-igneous"
+   ],
+   "group_row": false,
+   "root": "peridotite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Peridotite",
+   "usable": true
+  },
+  {
+   "slug": "tuff",
+   "name": "Tuff",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "tuff"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "felsic",
+    "grain": "glassy",
+    "pyroclastic": true
+   },
+   "texture": "pyroclastic (consolidated volcanic ash)",
+   "composition": "compacted ash and glass shards; composition varies",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "light, porous, made of volcanic ash",
+    "welded tuff forms from hot ash flows"
+   ],
+   "lookalikes": [
+    "tuff-breccia",
+    "sandstone-sedimentary"
+   ],
+   "group_row": false,
+   "root": "tuff",
+   "uncertain": [
+    "silica",
+    "grain"
+   ],
+   "source": "composition varies with the source magma; silica class not used; crystal size not used (pyroclastic fragments)",
+   "list_name": "Tuff",
+   "usable": true
+  },
+  {
+   "slug": "tuff-breccia",
+   "name": "Tuff Breccia",
+   "kind": "rock",
+   "family": "igneous",
+   "accept": [
+    "tuff breccia"
+   ],
+   "axes": {
+    "setting": "extrusive",
+    "silica": "felsic",
+    "grain": "glassy",
+    "pyroclastic": true
+   },
+   "texture": "pyroclastic (ash with angular volcanic fragments)",
+   "composition": "ash matrix with larger angular fragments; composition varies",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "angular lava fragments set in volcanic ash"
+   ],
+   "lookalikes": [
+    "tuff",
+    "breccia-sedimentary"
+   ],
+   "group_row": false,
+   "root": "tuff-breccia",
+   "uncertain": [
+    "silica"
+   ],
+   "source": "photo is an outcrop close-up, not a hand sample; excluded from identification items",
+   "list_name": "Tuff Breccia",
+   "exclude_reason": "photo is an outcrop close-up, not a hand sample; excluded from identification items",
+   "usable": false
+  },
+  {
+   "slug": "conglomerate-sedimentary",
+   "name": "Conglomerate (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "conglomerate"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "gravel"
+   },
+   "texture": "clastic; rounded pebbles in a finer matrix",
+   "composition": "rounded clasts larger than 2 mm",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "rounded pebbles"
+   ],
+   "lookalikes": [
+    "breccia-sedimentary"
+   ],
+   "group_row": false,
+   "root": "conglomerate-sedimentary",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Conglomerate",
+   "props": {
+    "roundness": "rounded",
+    "main_grains": "mixed rock fragments"
+   },
+   "usable": true
+  },
+  {
+   "slug": "breccia-sedimentary",
+   "name": "Breccia (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "breccia"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "gravel"
+   },
+   "texture": "clastic; angular fragments in a finer matrix",
+   "composition": "angular clasts larger than 2 mm",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "angular fragments: little transport"
+   ],
+   "lookalikes": [
+    "conglomerate-sedimentary",
+    "tuff-breccia"
+   ],
+   "group_row": false,
+   "root": "breccia-sedimentary",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Breccia",
+   "props": {
+    "roundness": "angular",
+    "main_grains": "mixed rock fragments"
+   },
+   "usable": true
+  },
+  {
+   "slug": "sandstone-sedimentary",
+   "name": "Sandstone (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "sandstone"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "sand"
+   },
+   "texture": "clastic; sand-sized grains",
+   "composition": "sand grains 1/16 to 2 mm, mostly quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "gritty, cemented sand grains"
+   ],
+   "lookalikes": [
+    "quartz-sandstone",
+    "arkose",
+    "greywacke",
+    "quartzite-metamorphic"
+   ],
+   "group_row": false,
+   "root": "sandstone-sedimentary",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Sandstone",
+   "props": {
+    "main_grains": "quartz"
+   },
+   "usable": true
+  },
+  {
+   "slug": "quartz-sandstone",
+   "name": "Quartz Sandstone",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "quartz sandstone"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "sand",
+    "metamorphic_to": "quartzite-metamorphic"
+   },
+   "texture": "clastic; well-sorted, well-rounded sand",
+   "composition": "more than 90 percent quartz grains",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "glass-making and hydraulic-fracturing sand",
+   "env_tags": [],
+   "diag": [
+    "mature, nearly pure quartz sand",
+    "metamorphoses to quartzite"
+   ],
+   "lookalikes": [
+    "sandstone-sedimentary",
+    "quartzite-metamorphic"
+   ],
+   "group_row": false,
+   "root": "quartz-sandstone",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Quartz Sandstone",
+   "props": {
+    "roundness": "rounded",
+    "main_grains": "quartz"
+   },
+   "usable": true
+  },
+  {
+   "slug": "arkose",
+   "name": "Arkose",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "arkose"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "sand"
+   },
+   "texture": "clastic; feldspar-rich sand",
+   "composition": "at least 25 percent feldspar with quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "pink or reddish feldspar-rich sandstone",
+    "short transport from granitic source"
+   ],
+   "lookalikes": [
+    "sandstone-sedimentary",
+    "granite-igneous"
+   ],
+   "group_row": false,
+   "root": "arkose",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Arkose",
+   "props": {
+    "roundness": "angular",
+    "main_grains": "feldspar and quartz"
+   },
+   "usable": true
+  },
+  {
+   "slug": "greywacke",
+   "name": "Greywacke",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "graywacke",
+    "greywacke"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "sand"
+   },
+   "texture": "clastic; poorly sorted sand in a muddy matrix",
+   "composition": "quartz, feldspar and rock fragments in a clay matrix",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "dark 'dirty' sandstone deposited by turbidity currents"
+   ],
+   "lookalikes": [
+    "sandstone-sedimentary",
+    "shale-sedimentary"
+   ],
+   "group_row": false,
+   "root": "greywacke",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Greywacke",
+   "props": {
+    "roundness": "angular",
+    "main_grains": "rock fragments in clay matrix"
+   },
+   "usable": true
+  },
+  {
+   "slug": "shale-sedimentary",
+   "name": "Shale (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "shale"
+   ],
+   "axes": {
+    "origin": "clastic",
+    "grain": "mud",
+    "metamorphic_to": "slate-metamorphic"
+   },
+   "texture": "clastic; clay- and silt-sized grains, fissile",
+   "composition": "clay minerals and fine quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "splits into thin layers",
+    "very fine grains",
+    "metamorphoses to slate"
+   ],
+   "lookalikes": [
+    "slate-metamorphic"
+   ],
+   "group_row": false,
+   "root": "shale-sedimentary",
+   "uncertain": [],
+   "source": "photo is an outcrop (weak ID photo)",
+   "list_name": "Shale",
+   "exclude_reason": "photo is an outcrop (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "limestone-sedimentary",
+   "name": "Limestone (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "limestone"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na",
+    "metamorphic_to": "marble-metamorphic"
+   },
+   "texture": "chemical or biochemical calcite",
+   "composition": "calcite (CaCO3)",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": "cement and lime",
+   "env_tags": [],
+   "diag": [
+    "fizzes in cold dilute HCl",
+    "can form chemically or from shells"
+   ],
+   "lookalikes": [
+    "dolostone",
+    "marble-metamorphic",
+    "chalk"
+   ],
+   "group_row": false,
+   "root": "limestone-sedimentary",
+   "uncertain": [
+    "origin"
+   ],
+   "source": "origin can be chemical or biochemical, so origin is not used; photo is a karst landscape (weak ID photo)",
+   "list_name": "Limestone",
+   "exclude_reason": "origin can be chemical or biochemical, so origin is not used; photo is a karst landscape (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "fossil-limestone",
+   "name": "Fossil Limestone",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "fossil limestone",
+    "fossiliferous limestone"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na",
+    "metamorphic_to": "marble-metamorphic"
+   },
+   "texture": "biochemical; shell and skeletal fragments",
+   "composition": "calcite from fossil shells",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "visible fossils in a calcite matrix"
+   ],
+   "lookalikes": [
+    "coquina",
+    "limestone-sedimentary"
+   ],
+   "group_row": false,
+   "root": "fossil-limestone",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Fossil Limestone",
+   "props": {
+    "main_grains": "whole fossils set in a fine-grained lime matrix"
+   },
+   "usable": true
+  },
+  {
+   "slug": "coquina",
+   "name": "Coquina",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "coquina"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na"
+   },
+   "texture": "biochemical; loosely cemented shell fragments",
+   "composition": "broken shell debris cemented by calcite",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "almost entirely visible shell fragments"
+   ],
+   "lookalikes": [
+    "fossil-limestone"
+   ],
+   "group_row": false,
+   "root": "coquina",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Coquina",
+   "props": {
+    "main_grains": "loose broken shell fragments"
+   },
+   "usable": true
+  },
+  {
+   "slug": "chalk",
+   "name": "Chalk",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "chalk"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na"
+   },
+   "texture": "biochemical; microscopic coccolithophore plates",
+   "composition": "fine-grained calcite",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "soft white, marks a blackboard",
+    "made of tiny marine algae plates"
+   ],
+   "lookalikes": [
+    "limestone-sedimentary",
+    "diatomite"
+   ],
+   "group_row": false,
+   "root": "chalk",
+   "uncertain": [],
+   "source": "photo is a sea cliff (weak ID photo)",
+   "list_name": "Chalk",
+   "exclude_reason": "photo is a sea cliff (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "oolitic-limestone",
+   "name": "Oolitic Limestone",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "oolite",
+    "oolitic limestone"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "chemical; calcite ooids precipitated around a nucleus",
+   "composition": "calcite ooids",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "tiny spheres (ooids) like fish eggs"
+   ],
+   "lookalikes": [
+    "limestone-sedimentary"
+   ],
+   "group_row": false,
+   "root": "oolitic-limestone",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Oolitic Limestone",
+   "usable": true
+  },
+  {
+   "slug": "travertine",
+   "name": "Travertine",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "travertine"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "chemical; banded calcite from springs",
+   "composition": "calcite precipitated from hot or cool springs",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "banded, porous, forms around springs and in caves"
+   ],
+   "lookalikes": [
+    "limestone-sedimentary",
+    "marble-metamorphic"
+   ],
+   "group_row": false,
+   "root": "travertine",
+   "uncertain": [],
+   "source": "photo is spring terraces (weak ID photo)",
+   "list_name": "Travertine",
+   "exclude_reason": "photo is spring terraces (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "dolostone",
+   "name": "Dolostone",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "dolomite rock",
+    "dolostone"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na",
+    "metamorphic_to": "marble-metamorphic"
+   },
+   "texture": "chemical; dolomite",
+   "composition": "dolomite (CaMg(CO3)2)",
+   "acid": "weak",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "fizzes only weakly unless powdered"
+   ],
+   "lookalikes": [
+    "limestone-sedimentary"
+   ],
+   "group_row": false,
+   "root": "dolostone",
+   "uncertain": [],
+   "source": "photo is an outcrop (weak ID photo)",
+   "list_name": "Dolostone",
+   "exclude_reason": "photo is an outcrop (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "rock-salt-halite",
+   "name": "Rock Salt (Halite)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "halite",
+    "rock salt"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "chemical evaporite",
+   "composition": "halite (NaCl)",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "table salt and road de-icing",
+   "env_tags": [
+    "salt_runoff"
+   ],
+   "diag": [
+    "granular salt rock formed by evaporation"
+   ],
+   "lookalikes": [
+    "rock-gypsum-sedimentary"
+   ],
+   "group_row": false,
+   "root": "halite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rock Salt (Halite)",
+   "mohs": [
+    2.5,
+    2.5
+   ],
+   "usable": true
+  },
+  {
+   "slug": "rock-gypsum-sedimentary",
+   "name": "Rock Gypsum (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "gypsum",
+    "rock gypsum"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "chemical evaporite",
+   "composition": "gypsum (CaSO4·2H2O)",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "drywall and plaster",
+   "env_tags": [],
+   "diag": [
+    "soft, scratched by a fingernail",
+    "formed by evaporation of seawater"
+   ],
+   "lookalikes": [
+    "alabaster-massive-gypsum",
+    "rock-salt-halite"
+   ],
+   "group_row": false,
+   "root": "gypsum",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Rock Gypsum",
+   "mohs": [
+    2,
+    2
+   ],
+   "usable": true
+  },
+  {
+   "slug": "chert-sedimentary",
+   "name": "Chert (sedimentary)",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "chert",
+    "chert/flint",
+    "flint"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "microcrystalline silica",
+   "composition": "microcrystalline quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "hard, conchoidal fracture",
+    "flint is dark chert"
+   ],
+   "lookalikes": [
+    "agate-chalcedony",
+    "obsidian-igneous"
+   ],
+   "group_row": false,
+   "root": "chert-sedimentary",
+   "uncertain": [
+    "origin"
+   ],
+   "source": "chemical or biochemical depending on origin; origin not used",
+   "list_name": "Chert/Flint",
+   "usable": true
+  },
+  {
+   "slug": "diatomite",
+   "name": "Diatomite",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "diatomaceous earth",
+    "diatomite"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na"
+   },
+   "texture": "biochemical; diatom frustules",
+   "composition": "opaline silica of diatoms",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "filter aid and mild abrasive",
+   "env_tags": [],
+   "diag": [
+    "very light, chalky, abrasive",
+    "made of microscopic algae shells"
+   ],
+   "lookalikes": [
+    "chalk"
+   ],
+   "group_row": false,
+   "root": "diatomite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Diatomite",
+   "usable": true
+  },
+  {
+   "slug": "banded-iron-formation",
+   "name": "Banded Iron Formation",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "banded iron formation",
+    "bif"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "chemical; alternating iron-rich and silica-rich layers",
+   "composition": "hematite or magnetite with chert",
+   "acid": "none",
+   "ore_of": "iron",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "red, black and gray bands",
+    "Precambrian oceans"
+   ],
+   "lookalikes": [
+    "jasper"
+   ],
+   "group_row": false,
+   "root": "banded-iron-formation",
+   "uncertain": [],
+   "source": "photo is an outcrop-style image (weak ID photo)",
+   "list_name": "Banded Iron Formation",
+   "exclude_reason": "photo is an outcrop-style image (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "bauxite",
+   "name": "Bauxite",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "bauxite"
+   ],
+   "axes": {
+    "origin": "chemical",
+    "grain": "na"
+   },
+   "texture": "residual deposit of aluminum hydroxides",
+   "composition": "gibbsite, boehmite, diaspore",
+   "acid": "none",
+   "ore_of": "aluminum",
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "reddish earthy pisolitic rock",
+    "forms by intense tropical weathering"
+   ],
+   "lookalikes": [
+    "goethite-limonite"
+   ],
+   "group_row": false,
+   "root": "bauxite",
+   "uncertain": [
+    "origin"
+   ],
+   "source": "residual weathering product; origin not used",
+   "list_name": "Bauxite",
+   "usable": true
+  },
+  {
+   "slug": "lignite",
+   "name": "Lignite",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "brown coal",
+    "lignite"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na",
+    "coal_rank": 1
+   },
+   "texture": "organic; low-rank coal",
+   "composition": "brown, plant remains still visible",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "fuel for power generation",
+   "env_tags": [
+    "fossil_fuel"
+   ],
+   "diag": [
+    "brown, crumbly, lowest rank of the coals on the list"
+   ],
+   "lookalikes": [
+    "bituminous-coal"
+   ],
+   "group_row": false,
+   "root": "lignite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Lignite",
+   "props": {
+    "color_luster": "brown, dull and crumbly"
+   },
+   "usable": true
+  },
+  {
+   "slug": "bituminous-coal",
+   "name": "Bituminous coal",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "bituminous",
+    "bituminous coal"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na",
+    "coal_rank": 2
+   },
+   "texture": "organic; banded black coal",
+   "composition": "black, banded, medium rank",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "fuel for power generation",
+   "env_tags": [
+    "fossil_fuel"
+   ],
+   "diag": [
+    "dull and bright bands",
+    "most common coal"
+   ],
+   "lookalikes": [
+    "anthracite",
+    "lignite"
+   ],
+   "group_row": false,
+   "root": "bituminous-coal",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Bituminous coal",
+   "props": {
+    "color_luster": "black with alternating dull and bright bands"
+   },
+   "usable": true
+  },
+  {
+   "slug": "anthracite",
+   "name": "Anthracite",
+   "kind": "rock",
+   "family": "sedimentary",
+   "accept": [
+    "anthracite"
+   ],
+   "axes": {
+    "origin": "biochemical",
+    "grain": "na",
+    "coal_rank": 3
+   },
+   "texture": "organic; high-rank coal",
+   "composition": "hard, shiny black, highest carbon",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": "fuel for power generation",
+   "env_tags": [
+    "fossil_fuel"
+   ],
+   "diag": [
+    "conchoidal fracture, glassy black luster",
+    "highest rank of the coals on the list"
+   ],
+   "lookalikes": [
+    "bituminous-coal"
+   ],
+   "group_row": false,
+   "root": "anthracite",
+   "uncertain": [
+    "family",
+    "origin"
+   ],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Anthracite",
+   "cross_check_notes": [
+    "sedimentary coal that has undergone low-grade metamorphism; rock family and origin not used"
+   ],
+   "props": {
+    "color_luster": "jet-black with a glassy, shiny luster"
+   },
+   "usable": true
+  },
+  {
+   "slug": "slate-metamorphic",
+   "name": "Slate (metamorphic)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "slate"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": 1,
+    "protolith": "shale",
+    "metamorphic_to": "phyllite-metamorphic"
+   },
+   "texture": "slaty cleavage; microscopic grains",
+   "composition": "clay minerals recrystallized to fine mica",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "splits into flat dull sheets",
+    "low-grade"
+   ],
+   "lookalikes": [
+    "shale-sedimentary",
+    "phyllite-metamorphic"
+   ],
+   "group_row": false,
+   "root": "slate-metamorphic",
+   "uncertain": [],
+   "source": "photo is a roof/outcrop image (weak ID photo)",
+   "list_name": "Slate",
+   "exclude_reason": "photo is a roof/outcrop image (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "phyllite-metamorphic",
+   "name": "Phyllite (metamorphic)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "phyllite"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": 2,
+    "protolith": "slate/shale",
+    "metamorphic_to": "mica-schist"
+   },
+   "texture": "fine foliation with a satin sheen",
+   "composition": "fine mica with a glossy sheen",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "silky sheen, wavy surface"
+   ],
+   "lookalikes": [
+    "slate-metamorphic",
+    "mica-schist"
+   ],
+   "group_row": false,
+   "root": "phyllite-metamorphic",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Phyllite",
+   "usable": true
+  },
+  {
+   "slug": "mica-schist",
+   "name": "Mica Schist",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "mica schist",
+    "schist"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": 3,
+    "protolith": "phyllite/shale",
+    "metamorphic_to": "gneiss-metamorphic"
+   },
+   "texture": "schistosity; visible mica flakes",
+   "composition": "muscovite and biotite",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "sparkly, flaky, platy minerals aligned"
+   ],
+   "lookalikes": [
+    "phyllite-metamorphic",
+    "gneiss-metamorphic"
+   ],
+   "group_row": false,
+   "root": "mica-schist",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Mica Schist",
+   "usable": true
+  },
+  {
+   "slug": "garnet-schist",
+   "name": "Garnet Schist",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "garnet schist",
+    "schist"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": 3,
+    "protolith": "shale"
+   },
+   "texture": "schistosity with garnet porphyroblasts",
+   "composition": "mica with almandine garnet",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "red garnets in a flaky mica matrix"
+   ],
+   "lookalikes": [
+    "mica-schist"
+   ],
+   "group_row": false,
+   "root": "garnet-schist",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Garnet Schist",
+   "usable": true
+  },
+  {
+   "slug": "gneiss-metamorphic",
+   "name": "Gneiss (metamorphic)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "gneiss"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": 4,
+    "protolith": "schist/granite"
+   },
+   "texture": "gneissic banding",
+   "composition": "alternating light feldspar-quartz and dark mica-hornblende bands",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "coarse light and dark bands",
+    "high grade"
+   ],
+   "lookalikes": [
+    "granite-igneous",
+    "mica-schist"
+   ],
+   "group_row": false,
+   "root": "gneiss-metamorphic",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Gneiss",
+   "usable": true
+  },
+  {
+   "slug": "marble-metamorphic",
+   "name": "Marble (metamorphic)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "marble"
+   ],
+   "axes": {
+    "foliation": "non_foliated",
+    "grade": null,
+    "protolith": "limestone or dolostone"
+   },
+   "texture": "granoblastic; interlocking calcite crystals",
+   "composition": "calcite or dolomite",
+   "acid": "strong",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "sparkly interlocking crystals",
+    "fizzes in dilute HCl"
+   ],
+   "lookalikes": [
+    "limestone-sedimentary",
+    "quartzite-metamorphic",
+    "alabaster-massive-gypsum"
+   ],
+   "group_row": false,
+   "root": "marble-metamorphic",
+   "uncertain": [],
+   "source": "photo is a stone block/outcrop (weak ID photo)",
+   "list_name": "Marble",
+   "exclude_reason": "photo is a stone block/outcrop (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "quartzite-metamorphic",
+   "name": "Quartzite (metamorphic)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "quartzite"
+   ],
+   "axes": {
+    "foliation": "non_foliated",
+    "grade": null,
+    "protolith": "quartz sandstone"
+   },
+   "texture": "granoblastic; fused quartz grains",
+   "composition": "quartz",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "breaks through grains, not around them",
+    "very hard"
+   ],
+   "lookalikes": [
+    "sandstone-sedimentary",
+    "quartz-sandstone",
+    "marble-metamorphic"
+   ],
+   "group_row": false,
+   "root": "quartzite-metamorphic",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Quartzite",
+   "usable": true
+  },
+  {
+   "slug": "amphibolite",
+   "name": "Amphibolite",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "amphibolite"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": null,
+    "protolith": "basalt/gabbro"
+   },
+   "texture": "nematoblastic; aligned amphibole",
+   "composition": "hornblende and plagioclase",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "dark green-black, often weakly foliated"
+   ],
+   "lookalikes": [
+    "gabbro-igneous",
+    "gneiss-metamorphic"
+   ],
+   "group_row": false,
+   "root": "amphibolite",
+   "uncertain": [
+    "foliation"
+   ],
+   "source": "may be foliated or massive; photo is an outcrop (weak ID photo)",
+   "list_name": "Amphibolite",
+   "exclude_reason": "may be foliated or massive; photo is an outcrop (weak ID photo)",
+   "usable": false
+  },
+  {
+   "slug": "serpentinite",
+   "name": "Serpentinite",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "serpentine",
+    "serpentinite"
+   ],
+   "axes": {
+    "foliation": "non_foliated",
+    "grade": null,
+    "protolith": "peridotite (ultramafic)",
+    "metamorphic_to": null
+   },
+   "texture": "massive to slightly schistose",
+   "composition": "serpentine minerals",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [
+    "asbestos"
+   ],
+   "diag": [
+    "waxy green with slickensides",
+    "chrysotile asbestos can occur"
+   ],
+   "lookalikes": [
+    "peridotite",
+    "talc-schist-soapstone"
+   ],
+   "group_row": false,
+   "root": "serpentinite",
+   "uncertain": [],
+   "source": "standard references (Klein & Hamblin Earth Materials; USGS rock classification), authored 2026-10; not geologist-reviewed",
+   "list_name": "Serpentinite",
+   "usable": true
+  },
+  {
+   "slug": "talc-schist-soapstone",
+   "name": "Talc Schist (Soapstone)",
+   "kind": "rock",
+   "family": "metamorphic",
+   "accept": [
+    "soapstone",
+    "talc schist"
+   ],
+   "axes": {
+    "foliation": "foliated",
+    "grade": null,
+    "protolith": "ultramafic rock"
+   },
+   "texture": "schistose to massive",
+   "composition": "talc with chlorite and amphibole",
+   "acid": "none",
+   "ore_of": null,
+   "primary_use": null,
+   "env_tags": [],
+   "diag": [
+    "soapy feel, scratched by a fingernail"
+   ],
+   "lookalikes": [
+    "serpentinite"
+   ],
+   "group_row": false,
+   "root": "talc-schist-soapstone",
+   "uncertain": [
+    "foliation"
+   ],
+   "source": "soapstone is often massive while talc schist is foliated; foliation not used",
+   "list_name": "Talc Schist (Soapstone)",
+   "usable": true
+  }
+ ]
+}
