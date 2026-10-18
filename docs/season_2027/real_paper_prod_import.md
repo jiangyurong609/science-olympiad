@@ -71,3 +71,8 @@ Command shape (per paper, from `python -m scripts.vision_import_batch --print-pr
 
     SOPLAT_PROD_WRITE=1 PYTHONPATH=. python -m scripts.vision_import_past_test <paper args> \
       --event-slug rocks-and-minerals-b --event-id 61 --season 2027 --target prod-unpublished --apply
+
+## Published 2026-10-17 (owner approved)
+- Published: 424 (Kraemer 2018 R&M B, 69 q) then 425 (Rickards 2026 R&M B, 153 q, 283 pts). Each passed: startable, 0 ungradeable, all figure URLs 200 on the live site, points total checked.
+- Retired (unpublished, not deleted): 349 and 350, the old short text imports. Their only unsubmitted attempts (48, 28) were expired with 0 responses.
+- Rollback: `UPDATE exams SET published=false WHERE id IN (424,425); UPDATE exams SET published=true WHERE id IN (349,350);`
