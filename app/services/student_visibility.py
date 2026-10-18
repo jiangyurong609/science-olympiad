@@ -122,6 +122,26 @@ def is_unreviewed_practice(exam: Exam) -> bool:
     return exam_disposition(exam) != DISPOSITION_REVIEWED
 
 
+# Generated exams whose answer keys are COMPUTED from data by deterministic code and re-derived by an
+# independent oracle in the test suite (not guessed by a model). They carry no solver/verifier/claim
+# evidence, so `item_clears_every_gate` refuses them; this narrower gate serves them, labelled as
+# unreviewed machine practice, and nothing else. A question qualifies only with ALL of: a computed-key
+# import kind, `original`, a recorded data source and spec hash, and a key the scorer can grade.
+COMPUTED_KEY_IMPORT_KINDS = {"generated_original_station", "generated_original_hydrology"}
+
+
+def item_has_computed_key(question: Question) -> bool:
+    from app.services.scoring import is_gradeable
+    provenance = question.generation_provenance or {}
+    return bool(
+        provenance.get("import_kind") in COMPUTED_KEY_IMPORT_KINDS
+        and provenance.get("original") is True
+        and provenance.get("answer_computed_from")
+        and provenance.get("spec_sha256")
+        and is_gradeable(question.question_type, question.answer_spec or {})
+    )
+
+
 def classify_exam(db: Session, exam: Exam) -> str:
     """The disposition an exam earns from what it will actually serve.
 
@@ -160,7 +180,7 @@ def classify_exam(db: Session, exam: Exam) -> str:
             # never by setting a field. One item short of the gates and the whole exam falls
             # back to `unreviewed_practice`, which refuses new attempts.
             from scripts.build_launch_exams import item_clears_every_gate
-            if not item_clears_every_gate(question):
+            if not (item_clears_every_gate(question) or item_has_computed_key(question)):
                 return DISPOSITION_UNREVIEWED_PRACTICE
             machine_only = True
             continue
