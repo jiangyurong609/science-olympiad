@@ -236,9 +236,9 @@ def oracle(kind, ask, d, stem, item):
         if ask == "worst":
             return argmin(ds) + 1
         if ask == "volume":
-            return ds[argmin(ds)] * area
+            return -ds[argmin(ds)] * area
         y = int(p_from_stem(r"water year (\d)", stem)) - 1
-        return ds[y] if ask == "ds" else 100 * q[y] / p[y]
+        return abs(ds[y]) if ask == "ds" else 100 * q[y] / p[y]
     if kind == "lakestrat":
         z, t = d["depth_m"], d["temp_july_c"]
         drops = [round(t[i] - t[i + 1], 6) for i in range(len(z) - 1)]
@@ -292,6 +292,42 @@ def oracle(kind, ask, d, stem, item):
     raise AssertionError((kind, ask))
 
 
+def f1(x):
+    return f"{x:.1f}"
+
+
+def oracle_explain(kind, ask, d, stem):
+    """Strings the reference answer AND the rubric must both quote, derived from the raw data."""
+    if kind == "longprofile":
+        x, z, st = d["distance_km"], d["elevation_m"], d["stations"]
+        drop = [z[i] - z[i + 1] for i in range(4)]
+        ln = [x[i + 1] - x[i] for i in range(4)]
+        g = [drop[i] / ln[i] for i in range(4)]
+        big, steep = argmax(drop), argmax(g)
+        assert big != steep
+        return [f"Reach {st[big]}-{st[big + 1]}", str(drop[big]), str(ln[big]), f1(g[big]), f"{st[steep]}-{st[steep + 1]}", str(drop[steep]), str(ln[steep]), f1(g[steep])]
+    if kind == "hydro_compare":
+        qa, qb, rain = d["q_a"], d["q_b"], d["rain_mm"]
+        la, lb = argmax(qa) - argmax(rain), argmax(qb) - argmax(rain)
+        assert la < lb and max(qa) > max(qb)
+        return ["Watershed A", str(la), str(lb), str(max(qa)), str(max(qb))]
+    if kind == "budget":
+        y = int(p_from_stem(r"during water year (\d)", stem)) - 1
+        ds = d["p_mm"][y] - d["et_mm"][y] - d["q_mm"][y]
+        assert ds > 0
+        return [str(d["p_mm"][y]), str(d["et_mm"][y]), str(d["q_mm"][y]), str(ds)]
+    if kind == "lakestrat":
+        return [f1(d["temp_january_c"][0]), f1(d["temp_january_c"][-1]), f1(d["temp_july_c"][0]), f1(d["temp_july_c"][-1]), "January"]
+    if kind == "wetland":
+        n = sum(1 for v in d["site_x_cm"] if v > 0)
+        cls = "Permanently flooded" if n == 12 else "Seasonally flooded" if n >= 3 else "Saturated"
+        return [str(n)] + [m for m, v in zip(d["months"], d["site_x_cm"]) if v > 0] + [cls.lower().split(",")[0]]
+    if kind == "aquifer":
+        w = [w for w in d["wells"] if w["level"] > w["ground"]][0]
+        return [w["name"], f1(w["level"]), f1(w["ground"])]
+    raise AssertionError((kind, ask))
+
+
 def oracle_calc(t, p):
     if t == "porosity":
         return 100 * p["v_void_cm3"] / p["v_total_cm3"]
@@ -311,7 +347,7 @@ def oracle_calc(t, p):
     if t == "drainage_density":
         return p["stream_length_km"] / p["area_km2"]
     if t == "lake_budget":
-        return 1000 * (p["inflow_Mm3"] - p["outflow_Mm3"]) / p["area_km2"] + p["precip_mm"] - p["evap_mm"]
+        return abs(1000 * (p["inflow_Mm3"] - p["outflow_Mm3"]) / p["area_km2"] + p["precip_mm"] - p["evap_mm"])
     if t == "head_gradient":
         return 1000 * (p["h_up_m"] - p["h_down_m"]) / p["distance_m"]
     if t == "risk_years":
@@ -346,15 +382,25 @@ def test_every_computed_key_is_rederived_from_the_raw_data_by_an_independent_pat
             if it["kind"] == "calc":
                 expected = oracle_calc(it["spec"]["template"], it["spec"]["params"])
                 checked["calc"] += 1
+            elif it.get("explain"):
+                expected = oracle_explain(it["kind"], it["ask"], scen[it["scenario"]]["data"], it["stem"])
+                checked["figure"] += 1
             else:
                 d = scen[it["scenario"]]["data"]
                 expected = oracle(it["kind"], it["ask"], d, it["stem"], it)
                 checked["figure"] += 1
             where = (t["test_id"], it["kind"], it["ask"])
+            if it.get("explain"):
+                for needle in expected:
+                    assert needle.lower() in it["answer"].lower(), (where, needle, "reference")
+                    assert needle.lower() in it["rubric"].lower(), (where, needle, "rubric")
+                continue
             if it["question_type"] == "numeric":
                 dec = it["decimals"]
                 assert round(float(expected), dec) == pytest.approx(it["answer"], abs=1e-9), where
-                assert it["tolerance"] == pytest.approx(0.5 * 10 ** (-dec), abs=1e-6), where
+                assert it["answer"] > 0, (where, "numeric keys are positive: iPhone decimal keypads have no minus sign")
+                want_tol = max(0.5 * 10 ** (-dec), 0.01 * it["answer"] if it["points"] >= 3 else 0.0)
+                assert it["tolerance"] == pytest.approx(want_tol, abs=1e-6), where
                 assert close(expected, it["answer"], it["tolerance"]), where
             elif it["question_type"] == "single_choice":
                 right = it["choices"][it["correct_index"]]
@@ -515,6 +561,46 @@ def test_figure_items_need_their_figure_and_stems_do_not_print_the_key_or_the_da
                 assert not references_figure(it["stem"]), where
 
 
+def test_explain_items_quote_data_in_reference_and_rubric_but_not_in_the_stem(spec):
+    n = 0
+    for t in all_tests(spec):
+        for it in t["items"]:
+            if not it.get("explain"):
+                continue
+            n += 1
+            assert it["question_type"] == "short_answer" and it["points"] == 3 and it["rubric"].count("Partial") == 1 and "Zero" in it["rubric"]
+            assert it["assets"] and it["accepted"] == [it["answer"]]
+            nums = {round(float(x), 4) for x in NUM.findall(it["stem"])}
+            for x in it["key_numbers"]:
+                if isinstance(x, float) and x != int(x):
+                    assert round(x, 4) not in nums, (it["ask"], x)
+        assert sum(1 for it in t["items"] if it.get("explain")) == 2, t["test_id"]
+    assert n == 6
+
+
+def test_no_item_hands_over_the_key_of_another_item_in_the_same_figure_set(spec):
+    """A stem may name a well, reach or year, but not the one that is the answer of a sibling item."""
+    generic = {"january", "july", "a confined aquifer"}
+    for t in all_tests(spec):
+        by_scen = {}
+        for it in t["items"]:
+            if it["scenario"]:
+                by_scen.setdefault(it["scenario"], []).append(it)
+        for sid, group in by_scen.items():
+            for a in group:
+                if a["question_type"] != "single_choice" or a["kind"] == "karst_section":
+                    continue
+                key = str(a["key_text"]).lower()
+                if key in generic or len(key) < 2 or key.startswith(("toward", "a confined")) or "may appear there" in a["rubric"]:
+                    continue
+                for b in group:
+                    if b is a:
+                        continue
+                    named = [c for c in a["choices"] if re.search(r"(?<![\w-])" + re.escape(c.lower()) + r"(?![\w-])", b["stem"].lower())]
+                    # naming several options (two wells in a gradient question) says nothing; naming only the key does
+                    assert named != [a["choices"][a["correct_index"]]], (t["test_id"], a["ask"], "answer alone printed in", b["ask"], b["stem"])
+
+
 def test_karst_section_figure_and_stems_never_name_a_feature_next_to_its_letter(spec):
     for t in all_tests(spec):
         for it in t["items"]:
@@ -577,12 +663,11 @@ def test_every_item_is_topic_tagged_and_every_hydrology_topic_is_covered_in_ever
         for it in t["items"]:
             assert it["topic"] in prof.TOPIC_LABEL and it["section"] == prof.TOPIC_LABEL[it["topic"]]
         counts = {k: sum(1 for i in t["items"] if i["topic"] == k) for k in prof.TOPIC_LABEL}
-        assert all(v >= 3 for k, v in counts.items() if k != "measurement_maps"), counts
-        assert counts["measurement_maps"] >= 1, counts
+        assert all(v >= 3 for v in counts.values()), counts      # every topic, maps and monitoring included
     # the audit's under-covered topics are present in all three tests, with figures
     for t in all_tests(spec):
         fig_topics = {i["topic"] for i in t["items"] if i["needs_figure"]}
-        for topic in ("wetlands", "climatic_controls", "paleohydrology", "lakes", "karst"):
+        for topic in ("wetlands", "climatic_controls", "paleohydrology", "lakes", "karst", "measurement_maps"):
             assert topic in fig_topics, (t["test_id"], topic)
 
 
@@ -691,6 +776,27 @@ def test_scoring_accepts_the_key_and_rejects_every_computed_wrong_method(spec):
                 assert score_response(q, {"text": it["answer"]})[0], where
                 assert score_response(q, {"text": it["accepted"][-1]})[0], where
                 assert not score_response(q, {"text": "no wells"})[0], where
+
+
+def test_a_numeric_answer_typed_in_the_browser_is_scored(spec):
+    """The answer box sends {"text": "..."} for numeric items (app.js saveAnswer); the scorer used to read only {"value": ...},
+    which scored every typed numeric answer as a format error."""
+    from types import SimpleNamespace
+    from app.services.scoring import score_response
+    q = SimpleNamespace(question_type="numeric", answer_spec={"answer": 15600.0, "tolerance": 156.0, "points": 4})
+    for typed in ("15600", " 15,600 ", "15600.0", "15 600".replace(" ", "")):
+        assert score_response(q, {"text": typed})[0], typed
+    assert score_response(q, {"value": 15600})[0]
+    for typed in ("15600 m3", "fifteen thousand", "", "15,6", "10000"):
+        assert not score_response(q, {"text": typed})[0], typed
+    n = 0
+    for t in all_tests(spec):
+        for it in t["items"]:
+            if it["question_type"] == "numeric":
+                nq = SimpleNamespace(question_type="numeric", answer_spec={"answer": it["answer"], "tolerance": it["tolerance"], "points": it["points"]})
+                assert score_response(nq, {"text": str(it["answer"])})[0], it["ask"]
+                n += 1
+    assert n > 60
 
 
 def test_cli_refuses_a_prod_write_without_the_double_opt_in(monkeypatch, capsys):

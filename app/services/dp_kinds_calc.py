@@ -26,6 +26,8 @@ def _num_or_mc(rng, mode, *, template, params, ask, stem, key, d, errors, unit, 
                           errors=errors, needs_figure=False, why=why)
     else:
         answer = safe_round(key, d)
+        if answer <= 0:
+            raise Refuse(f"{ask}: key {answer} is not positive")
         wrong = [(f"{fnum(v, d)} {unit}".strip(), lbl) for v, lbl in errors]
         for f in (0.5, 2.0, 1.25, 0.8):
             wrong.append((f"{fnum(answer * f, d)} {unit}".strip(), "scaled"))
@@ -141,8 +143,8 @@ def calc_lake_budget(rng, mode):
     # depth change in mm: (inflow - outflow) in 10^6 m3 / area in km^2 -> mm ; plus P - E
     key = (inflow - outflow) / area * 1000 + precip - evap
     return _num_or_mc(rng, mode, template="lake_budget", params=p, ask="lake_budget", tier="hard", points_num=3, unit="mm", d=0,
-                      stem=f"In one year a lake of {area} km^2 receives {inflow} million m^3 from streams and loses {outflow} million m^3 through its outlet. Rain falling directly on the lake is {precip} mm and evaporation from it is {evap} mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year? Use a minus sign for a fall." + (" Give the number only, rounded to the nearest whole mm." if mode == "numeric" else ""),
-                      key=key, errors=[((inflow - outflow) / area * 1000, "streams only"), (precip - evap, "direct rain and evaporation only"), (-key, "sign reversed")],
+                      stem=f"In one year a lake of {area} km^2 receives {inflow} million m^3 from streams and loses {outflow} million m^3 through its outlet. Rain falling directly on the lake is {precip} mm and evaporation from it is {evap} mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year (give the size of the change, whether the lake rose or fell)?" + (" Give the number only, a positive number, rounded to the nearest whole mm." if mode == "numeric" else ""),
+                      key=abs(key), errors=[(abs((inflow - outflow) / area * 1000), "streams only"), (abs(precip - evap), "direct rain and evaporation only")],
                       why=f"({inflow} - {outflow})/{area} x 1000 + {precip} - {evap}.")
 
 
@@ -355,7 +357,7 @@ CONCEPTS = [
      "reduces infiltration and increases surface runoff", ["increases groundwater recharge", "reduces the speed of runoff", "lowers peak discharge"], "Pavement is impermeable."),
     ("tracer", "measurement_maps", "easy", "Tracer tests with dye in sinking streams are used mainly to",
      "find where water flows underground and how long it takes", ["measure the age of the rock", "find the depth of the zone of aeration", "map the thickness of ice"], "The dye reappears at a spring."),
-    ("tf_losing", "measurement_maps", "hard",
+    ("tf_losing", "groundwater", "hard",
      "Statement I: In a losing stream, water moves from the stream into the aquifer. Statement II: A stream loses water when the water table beneath it lies below the streambed. Which choice is correct?",
      BOTH_I[0], BOTH_I[1:], "A water table lower than the stream surface drives seepage out of the channel."),
     ("tf_cone", "groundwater", "hard",

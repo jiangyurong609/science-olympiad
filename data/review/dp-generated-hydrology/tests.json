@@ -423,62 +423,6 @@
      }
     },
     {
-     "scenario": "dp-orig-hydro-1-potentio",
-     "kind": "potentio",
-     "topic": "groundwater",
-     "attempt": 0,
-     "data": {
-      "wells": [
-       {
-        "name": "W1",
-        "x": 1700,
-        "y": 1000,
-        "head": 117.7
-       },
-       {
-        "name": "W2",
-        "x": 500,
-        "y": 600,
-        "head": 131.7
-       },
-       {
-        "name": "W3",
-        "x": 800,
-        "y": 1600,
-        "head": 121.1
-       }
-      ],
-      "domain_m": 2000,
-      "K_m_per_day": 30,
-      "shown": [
-       117.7,
-       131.7,
-       121.1,
-       1700,
-       500,
-       800,
-       1000,
-       600,
-       1600
-      ]
-     },
-     "figure_file": "5977e5b5782d4c044dd1.png",
-     "items": [
-      26,
-      27,
-      28
-     ],
-     "figure_no": 5,
-     "figure": {
-      "file": "5977e5b5782d4c044dd1.png",
-      "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
-      "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
-      "width": 674,
-      "height": 690,
-      "kind": "potentio"
-     }
-    },
-    {
      "scenario": "dp-orig-hydro-1-karst_section",
      "kind": "karst_section",
      "topic": "karst",
@@ -496,14 +440,14 @@
      },
      "figure_file": "2cbb427df36c2ac58915.png",
      "items": [
-      34,
-      35
+      32,
+      33
      ],
-     "figure_no": 6,
+     "figure_no": 5,
      "figure": {
       "file": "2cbb427df36c2ac58915.png",
       "url": "/static/media/dynamic-planet-2027-original/2cbb427df36c2ac58915.png",
-      "sha256": "ff15e9303f1b6e25116e67e10ee213b30d396c7b4ecf06cac29ed9aeb45a2793",
+      "sha256": "d3b6cf7df86af5d7e87bd2e9bcf90232c6ea7605c5354f530244d7638495e9c7",
       "width": 742,
       "height": 461,
       "kind": "karst_section"
@@ -581,11 +525,12 @@
      },
      "figure_file": "fcf969690ea602ed99f9.png",
      "items": [
+      35,
+      36,
       37,
-      38,
-      39
+      38
      ],
-     "figure_no": 7,
+     "figure_no": 6,
      "figure": {
       "file": "fcf969690ea602ed99f9.png",
       "url": "/static/media/dynamic-planet-2027-original/fcf969690ea602ed99f9.png",
@@ -672,11 +617,11 @@
      },
      "figure_file": "eabbc5655679dd52e824.png",
      "items": [
+      41,
       42,
-      43,
-      44
+      43
      ],
-     "figure_no": 8,
+     "figure_no": 7,
      "figure": {
       "file": "eabbc5655679dd52e824.png",
       "url": "/static/media/dynamic-planet-2027-original/eabbc5655679dd52e824.png",
@@ -702,10 +647,10 @@
      },
      "figure_file": "48ff223c86aeb39984c3.png",
      "items": [
-      46,
-      47
+      45,
+      46
      ],
-     "figure_no": 9,
+     "figure_no": 8,
      "figure": {
       "file": "48ff223c86aeb39984c3.png",
       "url": "/static/media/dynamic-planet-2027-original/48ff223c86aeb39984c3.png",
@@ -763,10 +708,10 @@
      },
      "figure_file": "6bf547184cd4666baff0.png",
      "items": [
-      49,
-      50
+      48,
+      49
      ],
-     "figure_no": 10,
+     "figure_no": 9,
      "figure": {
       "file": "6bf547184cd4666baff0.png",
       "url": "/static/media/dynamic-planet-2027-original/6bf547184cd4666baff0.png",
@@ -821,10 +766,10 @@
      },
      "figure_file": "f27a167565f2cf28aabd.png",
      "items": [
-      52,
-      53
+      51,
+      52
      ],
-     "figure_no": 11,
+     "figure_no": 10,
      "figure": {
       "file": "f27a167565f2cf28aabd.png",
       "url": "/static/media/dynamic-planet-2027-original/f27a167565f2cf28aabd.png",
@@ -832,6 +777,62 @@
       "width": 770,
       "height": 503,
       "kind": "gauging"
+     }
+    },
+    {
+     "scenario": "dp-orig-hydro-1-potentio",
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "attempt": 0,
+     "data": {
+      "wells": [
+       {
+        "name": "W1",
+        "x": 1700,
+        "y": 1000,
+        "head": 117.7
+       },
+       {
+        "name": "W2",
+        "x": 500,
+        "y": 600,
+        "head": 131.7
+       },
+       {
+        "name": "W3",
+        "x": 800,
+        "y": 1600,
+        "head": 121.1
+       }
+      ],
+      "domain_m": 2000,
+      "K_m_per_day": 30,
+      "shown": [
+       117.7,
+       131.7,
+       121.1,
+       1700,
+       500,
+       800,
+       1000,
+       600,
+       1600
+      ]
+     },
+     "figure_file": "5977e5b5782d4c044dd1.png",
+     "items": [
+      53,
+      54,
+      55
+     ],
+     "figure_no": 11,
+     "figure": {
+      "file": "5977e5b5782d4c044dd1.png",
+      "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
+      "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
+      "width": 674,
+      "height": 690,
+      "kind": "potentio"
      }
     }
    ],
@@ -1049,7 +1050,7 @@
      "correct_index": null,
      "answer": 9.9,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.099,
      "points": 3.0,
      "tier": "medium",
      "key_value": 9.857142857142858,
@@ -1503,63 +1504,6 @@
     {
      "kind": "longprofile",
      "topic": "rivers_streams",
-     "ask": "steepest",
-     "stem": "Use the figure below. A river's longitudinal profile was surveyed at five stations (A at the source, E at the mouth). Gradient = drop in elevation / length of reach, in m/km. Which reach has the steepest gradient?",
-     "question_type": "single_choice",
-     "choices": [
-      "Reach A-B",
-      "Reach B-C",
-      "Reach C-D",
-      "Reach D-E"
-     ],
-     "correct_index": 2,
-     "answer": "Reach C-D",
-     "accepted": [],
-     "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "medium",
-     "key_value": "C-D",
-     "key_text": "Reach C-D",
-     "error_values": [
-      [
-       "Reach A-B",
-       "largest elevation drop"
-      ],
-      [
-       "Reach D-E",
-       "longest reach"
-      ],
-      [
-       "Reach B-C",
-       "other"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Gradients (m/km): A-B 5.6, B-C 4.8, C-D 15.9, D-E 3.1.",
-     "scenario": "dp-orig-hydro-1-longprofile",
-     "position": 14,
-     "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
-     "tiebreaker": false,
-     "figure_no": 3,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/5bd8c0f63aa7f3a7fcc2.png",
-       "alt": "Figure 3",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "b982adcd7e45e46decc4889aa71009f2296e73a989097d62233308722765dde5",
-       "width": 788,
-       "height": 429
-      }
-     ]
-    },
-    {
-     "kind": "longprofile",
-     "topic": "rivers_streams",
      "ask": "reach_grad",
      "stem": "Use the figure below. A river's longitudinal profile was surveyed at five stations (A at the source, E at the mouth). Gradient = drop in elevation / length of reach, in m/km. What is the gradient of reach B-C? Give the number only, in m/km, rounded to 1 decimal place.",
      "question_type": "numeric",
@@ -1587,7 +1531,7 @@
      "explanation": "81 m over 17 km = 4.8 m/km.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-1-longprofile",
-     "position": 15,
+     "position": 14,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "figure_no": 3,
@@ -1616,7 +1560,7 @@
      "correct_index": null,
      "answer": 5.3,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.053,
      "points": 3.0,
      "tier": "hard",
      "key_value": 5.346666666666667,
@@ -1635,6 +1579,63 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "401 m over 75 km.",
      "decimals": 1,
+     "scenario": "dp-orig-hydro-1-longprofile",
+     "position": 15,
+     "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+     "tiebreaker": false,
+     "figure_no": 3,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/5bd8c0f63aa7f3a7fcc2.png",
+       "alt": "Figure 3",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "b982adcd7e45e46decc4889aa71009f2296e73a989097d62233308722765dde5",
+       "width": 788,
+       "height": 429
+      }
+     ]
+    },
+    {
+     "kind": "longprofile",
+     "topic": "rivers_streams",
+     "ask": "explain_drop",
+     "stem": "Use the figure below. A river's longitudinal profile was surveyed at five stations (A at the source, E at the mouth). Gradient = drop in elevation / length of reach, in m/km. Reach A-B has the largest drop in elevation of the four reaches, yet it is not the steepest. In one or two sentences explain why, quoting the drop, length and gradient of that reach and of the reach that is steepest.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Reach A-B has the largest drop (117 m) but it is 21 km long, so its gradient is only 5.6 m/km; reach C-D drops 111 m over 7 km, a gradient of 15.9 m/km, which is steeper. Gradient is the drop divided by the length of the reach, not the drop alone.",
+     "accepted": [
+      "Reach A-B has the largest drop (117 m) but it is 21 km long, so its gradient is only 5.6 m/km; reach C-D drops 111 m over 7 km, a gradient of 15.9 m/km, which is steeper. Gradient is the drop divided by the length of the reach, not the drop alone."
+     ],
+     "tolerance": 0.0,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      117,
+      21,
+      5.6,
+      111,
+      7,
+      15.9
+     ],
+     "key_text": "Reach A-B has the largest drop (117 m) but it is 21 km long, so its gradient is only 5.6 m/km; reach C-D drops 111 m over 7 km, a gradient of 15.9 m/km, which is steeper. Gradient is the drop divided by the length of the reach, not the drop alone.",
+     "error_values": [],
+     "needs_figure": true,
+     "rubric": "Full credit (3): says gradient = drop / length and quotes reach A-B (117 m over 21 km = 5.6 m/km) against the steepest reach C-D (111 m over 7 km = 15.9 m/km). Partial (1-2): compares drop and length qualitatively, or quotes only one reach's numbers. Zero: says only that the steeper reach 'drops faster' without the length argument.",
+     "explanation": "Reach A-B has the largest drop (117 m) but it is 21 km long, so its gradient is only 5.6 m/km; reach C-D drops 111 m over 7 km, a gradient of 15.9 m/km, which is steeper. Gradient is the drop divided by the length of the reach, not the drop alone.",
+     "key_numbers": [
+      117,
+      21,
+      5.6,
+      111,
+      7,
+      15.9
+     ],
+     "explain": true,
      "scenario": "dp-orig-hydro-1-longprofile",
      "position": 16,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
@@ -1906,7 +1907,7 @@
      "correct_index": null,
      "answer": 3283.2,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 32.832,
      "points": 3.0,
      "tier": "hard",
      "key_value": 3283.2000000000003,
@@ -1955,7 +1956,7 @@
      "correct_index": null,
      "answer": 29.2,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.292,
      "points": 3.0,
      "tier": "hard",
      "key_value": 29.166666666666664,
@@ -2084,165 +2085,6 @@
      "assets": []
     },
     {
-     "kind": "potentio",
-     "topic": "groundwater",
-     "ask": "flow_dir",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. In which general direction is the groundwater flowing across the mapped area?",
-     "question_type": "single_choice",
-     "choices": [
-      "Toward the southeast",
-      "Toward the northwest",
-      "Toward the southwest",
-      "Toward the northeast"
-     ],
-     "correct_index": 3,
-     "answer": "Toward the northeast",
-     "accepted": [],
-     "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "medium",
-     "key_value": "northeast",
-     "key_text": "Toward the northeast",
-     "error_values": [
-      [
-       "Toward the southwest",
-       "toward higher head"
-      ],
-      [
-       "Toward the southeast",
-       "along the contours"
-      ],
-      [
-       "Toward the northwest",
-       "along the contours"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Groundwater flows from high head to low head, at right angles to the contours.",
-     "scenario": "dp-orig-hydro-1-potentio",
-     "position": 26,
-     "section": "Groundwater and aquifers (3.g)",
-     "tiebreaker": false,
-     "figure_no": 5,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
-       "alt": "Figure 5",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
-       "width": 674,
-       "height": 690
-      }
-     ]
-    },
-    {
-     "kind": "potentio",
-     "topic": "groundwater",
-     "ask": "pair_gradient",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The hydraulic gradient between two wells is the difference in hydraulic head divided by the straight-line distance between them. What is the hydraulic gradient between W2 and W3? Give the number only, in m/km, rounded to 1 decimal place.",
-     "question_type": "numeric",
-     "choices": [],
-     "correct_index": null,
-     "answer": 10.2,
-     "accepted": [],
-     "tolerance": 0.050000001,
-     "points": 3.0,
-     "tier": "hard",
-     "key_value": 10.1529586233442,
-     "key_text": "10.2",
-     "error_values": [
-      [
-       10.6,
-       "head difference only"
-      ],
-      [
-       0.010153,
-       "m/m instead of m/km"
-      ],
-      [
-       98.493458,
-       "inverted"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "10.6 m over 1.044 km.",
-     "decimals": 1,
-     "scenario": "dp-orig-hydro-1-potentio",
-     "position": 27,
-     "section": "Groundwater and aquifers (3.g)",
-     "tiebreaker": false,
-     "figure_no": 5,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
-       "alt": "Figure 5",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
-       "width": 674,
-       "height": 690
-      }
-     ]
-    },
-    {
-     "kind": "potentio",
-     "topic": "groundwater",
-     "ask": "darcy",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / distance), calculate the specific discharge q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
-     "question_type": "numeric",
-     "choices": [],
-     "correct_index": null,
-     "answer": 0.3,
-     "accepted": [],
-     "tolerance": 0.0050000010000000004,
-     "points": 3.0,
-     "tier": "hard",
-     "key_value": 0.304588758700326,
-     "key_text": "0.30",
-     "error_values": [
-      [
-       318.0,
-       "K x head difference"
-      ],
-      [
-       304.588759,
-       "gradient in m/km"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "q = 30 x 0.0102.",
-     "decimals": 2,
-     "scenario": "dp-orig-hydro-1-potentio",
-     "position": 28,
-     "section": "Groundwater and aquifers (3.g)",
-     "tiebreaker": false,
-     "figure_no": 5,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
-       "alt": "Figure 5",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
-       "width": 674,
-       "height": 690
-      }
-     ]
-    },
-    {
      "kind": "calc",
      "topic": "groundwater",
      "ask": "porosity",
@@ -2280,7 +2122,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 29,
+     "position": 26,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
      "assets": []
@@ -2295,7 +2137,7 @@
      "correct_index": null,
      "answer": 175.0,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 1.75,
      "points": 3.0,
      "tier": "hard",
      "key_value": 175.0,
@@ -2329,7 +2171,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 30,
+     "position": 27,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
      "assets": []
@@ -2377,7 +2219,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 31,
+     "position": 28,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
      "assets": []
@@ -2392,7 +2234,7 @@
      "correct_index": null,
      "answer": 112.5,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 1.125,
      "points": 3.0,
      "tier": "hard",
      "key_value": 112.5,
@@ -2421,7 +2263,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 32,
+     "position": 29,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
      "assets": []
@@ -2468,7 +2310,54 @@
       "concept_id": "water_table"
      },
      "scenario": null,
-     "position": 33,
+     "position": 30,
+     "section": "Groundwater and aquifers (3.g)",
+     "tiebreaker": false,
+     "assets": []
+    },
+    {
+     "kind": "concept",
+     "topic": "groundwater",
+     "ask": "capillary",
+     "stem": "The capillary fringe is",
+     "question_type": "single_choice",
+     "choices": [
+      "the zone just above the water table where water is drawn upward into small pores",
+      "the surface of a perched water table",
+      "the zone below the water table filled with air",
+      "the confining layer of an aquifer"
+     ],
+     "correct_index": 0,
+     "answer": "the zone just above the water table where water is drawn upward into small pores",
+     "accepted": [],
+     "tolerance": 0.0,
+     "points": 2.0,
+     "tier": "medium",
+     "key_value": "the zone just above the water table where water is drawn upward into small pores",
+     "key_text": "the zone just above the water table where water is drawn upward into small pores",
+     "error_values": [
+      [
+       "the zone below the water table filled with air",
+       "distractor"
+      ],
+      [
+       "the confining layer of an aquifer",
+       "distractor"
+      ],
+      [
+       "the surface of a perched water table",
+       "distractor"
+      ]
+     ],
+     "needs_figure": false,
+     "rubric": "Curated textbook fact (not computed).",
+     "explanation": "Surface tension lifts water above the water table.",
+     "spec": {
+      "template": "concept",
+      "concept_id": "capillary"
+     },
+     "scenario": null,
+     "position": 31,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
      "assets": []
@@ -2511,20 +2400,20 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Letter C marks the sinking stream.",
      "scenario": "dp-orig-hydro-1-karst_section",
-     "position": 34,
+     "position": 32,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
-     "figure_no": 6,
+     "figure_no": 5,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/2cbb427df36c2ac58915.png",
-       "alt": "Figure 6",
+       "alt": "Figure 5",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "ff15e9303f1b6e25116e67e10ee213b30d396c7b4ecf06cac29ed9aeb45a2793",
+       "sha256": "d3b6cf7df86af5d7e87bd2e9bcf90232c6ea7605c5354f530244d7638495e9c7",
        "width": 742,
        "height": 461
       }
@@ -2568,20 +2457,20 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Letter D marks the shale.",
      "scenario": "dp-orig-hydro-1-karst_section",
-     "position": 35,
+     "position": 33,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
-     "figure_no": 6,
+     "figure_no": 5,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/2cbb427df36c2ac58915.png",
-       "alt": "Figure 6",
+       "alt": "Figure 5",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "ff15e9303f1b6e25116e67e10ee213b30d396c7b4ecf06cac29ed9aeb45a2793",
+       "sha256": "d3b6cf7df86af5d7e87bd2e9bcf90232c6ea7605c5354f530244d7638495e9c7",
        "width": 742,
        "height": 461
       }
@@ -2629,7 +2518,7 @@
       "concept_id": "karst_origin"
      },
      "scenario": null,
-     "position": 36,
+     "position": 34,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
      "assets": []
@@ -2672,15 +2561,15 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Largest drop, 7.2 C, over 6 to 8 m.",
      "scenario": "dp-orig-hydro-1-lakestrat",
-     "position": 37,
+     "position": 35,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
-     "figure_no": 7,
+     "figure_no": 6,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/fcf969690ea602ed99f9.png",
-       "alt": "Figure 7",
+       "alt": "Figure 6",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -2721,15 +2610,15 @@
      "explanation": "7.2 C over 2 m.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-1-lakestrat",
-     "position": 38,
+     "position": 36,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
-     "figure_no": 7,
+     "figure_no": 6,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/fcf969690ea602ed99f9.png",
-       "alt": "Figure 7",
+       "alt": "Figure 6",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -2770,15 +2659,68 @@
      "explanation": "Top of the thermocline is at 6 m.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-1-lakestrat",
-     "position": 39,
+     "position": 37,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
-     "figure_no": 7,
+     "figure_no": 6,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/fcf969690ea602ed99f9.png",
-       "alt": "Figure 7",
+       "alt": "Figure 6",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "f8793392e683683f7d854bf1e1617b3264a27d8bc1bfde794fd8caf431abdaa9",
+       "width": 797,
+       "height": 613
+      }
+     ]
+    },
+    {
+     "kind": "lakestrat",
+     "topic": "lakes",
+     "ask": "explain_inverse",
+     "stem": "Use the figure below. Temperature was measured every 2 m of depth in a deep temperate lake in July and again in January (the lake was ice-covered in January). The thermocline is the layer in which temperature changes fastest with depth. One of the two profiles shows inverse stratification. Which month is it, and why is it called inverse? Quote the surface and bottom temperatures of both months.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "In January the surface water is colder (0.8 C) than the water at 20 m (3.8 C), so colder, less dense water lies over warmer, denser water (water is densest near 4 C); in July it is the other way (25.7 C at the surface, 13.2 C at the bottom).",
+     "accepted": [
+      "In January the surface water is colder (0.8 C) than the water at 20 m (3.8 C), so colder, less dense water lies over warmer, denser water (water is densest near 4 C); in July it is the other way (25.7 C at the surface, 13.2 C at the bottom)."
+     ],
+     "tolerance": 0.0,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      0.8,
+      3.8,
+      25.7,
+      13.2
+     ],
+     "key_text": "In January the surface water is colder (0.8 C) than the water at 20 m (3.8 C), so colder, less dense water lies over warmer, denser water (water is densest near 4 C); in July it is the other way (25.7 C at the surface, 13.2 C at the bottom).",
+     "error_values": [],
+     "needs_figure": true,
+     "rubric": "Full credit (3): names January and quotes the January surface (0.8 C) and bottom (3.8 C) temperatures, with the July surface (25.7 C) and bottom (13.2 C), explaining that colder water is on top. Partial (1-2): names January with the idea but without the numbers. Zero: names July.",
+     "explanation": "In January the surface water is colder (0.8 C) than the water at 20 m (3.8 C), so colder, less dense water lies over warmer, denser water (water is densest near 4 C); in July it is the other way (25.7 C at the surface, 13.2 C at the bottom).",
+     "key_numbers": [
+      0.8,
+      3.8,
+      25.7,
+      13.2
+     ],
+     "explain": true,
+     "scenario": "dp-orig-hydro-1-lakestrat",
+     "position": 38,
+     "section": "Lakes (3.h)",
+     "tiebreaker": false,
+     "figure_no": 6,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/fcf969690ea602ed99f9.png",
+       "alt": "Figure 6",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -2793,13 +2735,13 @@
      "kind": "calc",
      "topic": "lakes",
      "ask": "lake_budget",
-     "stem": "In one year a lake of 8.0 km^2 receives 18.0 million m^3 from streams and loses 5.0 million m^3 through its outlet. Rain falling directly on the lake is 700 mm and evaporation from it is 1000 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year? Use a minus sign for a fall. Give the number only, rounded to the nearest whole mm.",
+     "stem": "In one year a lake of 8.0 km^2 receives 18.0 million m^3 from streams and loses 5.0 million m^3 through its outlet. Rain falling directly on the lake is 700 mm and evaporation from it is 1000 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year (give the size of the change, whether the lake rose or fell)? Give the number only, a positive number, rounded to the nearest whole mm.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
      "answer": 1325.0,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 13.25,
      "points": 3.0,
      "tier": "hard",
      "key_value": 1325.0,
@@ -2810,12 +2752,8 @@
        "streams only"
       ],
       [
-       -300,
+       300,
        "direct rain and evaporation only"
-      ],
-      [
-       -1325.0,
-       "sign reversed"
       ]
      ],
      "needs_figure": false,
@@ -2834,7 +2772,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 40,
+     "position": 39,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "assets": []
@@ -2881,7 +2819,7 @@
       "concept_id": "kettle"
      },
      "scenario": null,
-     "position": 41,
+     "position": 40,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "assets": []
@@ -2916,15 +2854,15 @@
      "explanation": "5 months with a positive level.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-1-wetland",
-     "position": 42,
+     "position": 41,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
-     "figure_no": 8,
+     "figure_no": 7,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/eabbc5655679dd52e824.png",
-       "alt": "Figure 8",
+       "alt": "Figure 7",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -2973,15 +2911,15 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Highest at Jun (29 cm).",
      "scenario": "dp-orig-hydro-1-wetland",
-     "position": 43,
+     "position": 42,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
-     "figure_no": 8,
+     "figure_no": 7,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/eabbc5655679dd52e824.png",
-       "alt": "Figure 8",
+       "alt": "Figure 7",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3030,15 +2968,15 @@
      "rubric": "Computed from the scenario data. The class names are defined in the stem, so they may appear there.",
      "explanation": "Count the months with a positive level.",
      "scenario": "dp-orig-hydro-1-wetland",
-     "position": 44,
+     "position": 43,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
-     "figure_no": 8,
+     "figure_no": 7,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/eabbc5655679dd52e824.png",
-       "alt": "Figure 8",
+       "alt": "Figure 7",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3091,7 +3029,7 @@
       "concept_id": "bog"
      },
      "scenario": null,
-     "position": 45,
+     "position": 44,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "assets": []
@@ -3134,15 +3072,15 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Polygonal cracks form as wet mud shrinks while drying.",
      "scenario": "dp-orig-hydro-1-sedstruct",
-     "position": 46,
+     "position": 45,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
-     "figure_no": 9,
+     "figure_no": 8,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/48ff223c86aeb39984c3.png",
-       "alt": "Figure 9",
+       "alt": "Figure 8",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3191,15 +3129,15 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Graded bedding: coarse at the base, fine at the top.",
      "scenario": "dp-orig-hydro-1-sedstruct",
-     "position": 47,
+     "position": 46,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
-     "figure_no": 9,
+     "figure_no": 8,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/48ff223c86aeb39984c3.png",
-       "alt": "Figure 9",
+       "alt": "Figure 8",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3252,7 +3190,7 @@
       "concept_id": "raindrop"
      },
      "scenario": null,
-     "position": 48,
+     "position": 47,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
      "assets": []
@@ -3295,15 +3233,15 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Minimum 3.1 mg/L at 20 km.",
      "scenario": "dp-orig-hydro-1-wq_do",
-     "position": 49,
+     "position": 48,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
-     "figure_no": 10,
+     "figure_no": 9,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/6bf547184cd4666baff0.png",
-       "alt": "Figure 10",
+       "alt": "Figure 9",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3472,15 +3410,15 @@
       "S10"
      ],
      "scenario": "dp-orig-hydro-1-wq_do",
-     "position": 50,
+     "position": 49,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
-     "figure_no": 10,
+     "figure_no": 9,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/6bf547184cd4666baff0.png",
-       "alt": "Figure 10",
+       "alt": "Figure 9",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3533,7 +3471,7 @@
       "concept_id": "dam_downstream"
      },
      "scenario": null,
-     "position": 51,
+     "position": 50,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "assets": []
@@ -3548,7 +3486,7 @@
      "correct_index": null,
      "answer": 9.5,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.095,
      "points": 3.0,
      "tier": "hard",
      "key_value": 9.535,
@@ -3568,15 +3506,15 @@
      "explanation": "Sum of strip discharges = 9.54 m^3/s.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-1-gauging",
-     "position": 52,
+     "position": 51,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
-     "figure_no": 11,
+     "figure_no": 10,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/f27a167565f2cf28aabd.png",
-       "alt": "Figure 11",
+       "alt": "Figure 10",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3617,15 +3555,15 @@
      "explanation": "2.5 x 5.8.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-1-gauging",
-     "position": 53,
+     "position": 52,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
-     "figure_no": 11,
+     "figure_no": 10,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/f27a167565f2cf28aabd.png",
-       "alt": "Figure 11",
+       "alt": "Figure 10",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -3633,6 +3571,165 @@
        "sha256": "47397ec9b0b7117eabe592e3599b5b5c5f28742813593238b99a324d4fa55fae",
        "width": 770,
        "height": 503
+      }
+     ]
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "flow_dir",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. In which general direction is the groundwater flowing across the mapped area?",
+     "question_type": "single_choice",
+     "choices": [
+      "Toward the southeast",
+      "Toward the northwest",
+      "Toward the southwest",
+      "Toward the northeast"
+     ],
+     "correct_index": 3,
+     "answer": "Toward the northeast",
+     "accepted": [],
+     "tolerance": 0.0,
+     "points": 2.0,
+     "tier": "medium",
+     "key_value": "northeast",
+     "key_text": "Toward the northeast",
+     "error_values": [
+      [
+       "Toward the southwest",
+       "toward higher head"
+      ],
+      [
+       "Toward the southeast",
+       "along the contours"
+      ],
+      [
+       "Toward the northwest",
+       "along the contours"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "Groundwater flows from high head to low head, at right angles to the contours.",
+     "scenario": "dp-orig-hydro-1-potentio",
+     "position": 53,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
+       "width": 674,
+       "height": 690
+      }
+     ]
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "pair_gradient",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The hydraulic gradient between two wells is the difference in hydraulic head divided by the straight-line distance between them. What is the hydraulic gradient between W2 and W3? Give the number only, in m/km, rounded to 1 decimal place.",
+     "question_type": "numeric",
+     "choices": [],
+     "correct_index": null,
+     "answer": 10.2,
+     "accepted": [],
+     "tolerance": 0.102,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": 10.1529586233442,
+     "key_text": "10.2",
+     "error_values": [
+      [
+       10.6,
+       "head difference only"
+      ],
+      [
+       0.010153,
+       "m/m instead of m/km"
+      ],
+      [
+       98.493458,
+       "inverted"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "10.6 m over 1.044 km.",
+     "decimals": 1,
+     "scenario": "dp-orig-hydro-1-potentio",
+     "position": 54,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
+       "width": 674,
+       "height": 690
+      }
+     ]
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "darcy",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / distance), calculate the specific discharge q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
+     "question_type": "numeric",
+     "choices": [],
+     "correct_index": null,
+     "answer": 0.3,
+     "accepted": [],
+     "tolerance": 0.0050000010000000004,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": 0.304588758700326,
+     "key_text": "0.30",
+     "error_values": [
+      [
+       318.0,
+       "K x head difference"
+      ],
+      [
+       304.588759,
+       "gradient in m/km"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "q = 30 x 0.0102.",
+     "decimals": 2,
+     "scenario": "dp-orig-hydro-1-potentio",
+     "position": 55,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/5977e5b5782d4c044dd1.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "d57004140b87874a23c814aefbdc53f89f52ee4f2f836eb68ea7fa915e232db8",
+       "width": 674,
+       "height": 690
       }
      ]
     },
@@ -3646,7 +3743,7 @@
      "correct_index": null,
      "answer": 14.8,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.148,
      "points": 3.0,
      "tier": "hard",
      "key_value": 14.806451612903226,
@@ -3681,36 +3778,36 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 54,
+     "position": 56,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
      "assets": []
     }
    ],
    "profile": {
-    "items": 54,
-    "total_points": 123.0,
-    "avg_points_per_item": 2.278,
-    "figure_items": 29,
-    "figure_share": 0.537,
+    "items": 56,
+    "total_points": 129.0,
+    "avg_points_per_item": 2.304,
+    "figure_items": 30,
+    "figure_share": 0.536,
     "figures": 11,
-    "single_choice_share": 0.556,
-    "numeric_share": 0.426,
-    "set_items": 1,
+    "single_choice_share": 0.536,
+    "numeric_share": 0.411,
+    "short_answer_items": 3,
     "type_count": {
      "numeric": 23,
-     "short_answer": 1,
+     "short_answer": 3,
      "single_choice": 30
     },
     "topic_count": {
      "climatic_controls": 4,
      "drainage_networks": 6,
      "floods_hydrographs": 6,
-     "groundwater": 8,
+     "groundwater": 6,
      "hydrologic_cycle": 3,
      "karst": 3,
-     "lakes": 5,
-     "measurement_maps": 3,
+     "lakes": 6,
+     "measurement_maps": 6,
      "paleohydrology": 3,
      "rivers_streams": 6,
      "water_quality": 3,
@@ -3718,7 +3815,7 @@
     },
     "points_by_value": {
      "2.0": 39,
-     "3.0": 15
+     "3.0": 17
     }
    },
    "profile_violations": [],
@@ -3734,18 +3831,6 @@
      "attempt": 0,
      "ask": "thermo_grad",
      "reason": "value 3.549999999999999 sits on a rounding midpoint at 1 decimals"
-    },
-    {
-     "scenario": "lakestrat",
-     "attempt": 0,
-     "ask": "inverse",
-     "reason": "leak: the stem prints the key text"
-    },
-    {
-     "scenario": "lakestrat",
-     "attempt": 1,
-     "ask": "inverse",
-     "reason": "leak: the stem prints the key text"
     },
     {
      "scenario": "calc",
@@ -3765,7 +3850,7 @@
      "scenario": "dp-orig-hydro-2-budget",
      "kind": "budget",
      "topic": "hydrologic_cycle",
-     "attempt": 1,
+     "attempt": 0,
      "data": {
       "years": [
        1,
@@ -3775,57 +3860,58 @@
        5
       ],
       "p_mm": [
-       1110,
-       800,
-       910,
-       1170,
-       940
+       1180,
+       1390,
+       940,
+       1210,
+       1130
       ],
       "et_mm": [
-       570,
-       610,
-       500,
-       420,
-       650
+       740,
+       620,
+       540,
+       460,
+       590
       ],
       "q_mm": [
-       460,
-       300,
-       540,
-       780,
-       290
+       360,
+       840,
+       440,
+       840,
+       670
       ],
-      "area_km2": 120,
+      "area_km2": 180,
       "shown": [
-       1110,
-       800,
-       910,
-       1170,
+       1180,
+       1390,
        940,
-       570,
-       610,
-       500,
-       420,
-       650,
-       460,
-       300,
+       1210,
+       1130,
+       740,
+       620,
        540,
-       780,
-       290,
-       120
+       460,
+       590,
+       360,
+       840,
+       440,
+       840,
+       670,
+       180
       ]
      },
-     "figure_file": "ec767d6dddb57c9932b8.png",
+     "figure_file": "cd8e318998d0c9a11126.png",
      "items": [
       1,
       2,
-      3
+      3,
+      4
      ],
      "figure_no": 1,
      "figure": {
-      "file": "ec767d6dddb57c9932b8.png",
-      "url": "/static/media/dynamic-planet-2027-original/ec767d6dddb57c9932b8.png",
-      "sha256": "5dc6e3824c1a7730056f74dc544705dc67a493c394ca3484051095c55d0ad149",
+      "file": "cd8e318998d0c9a11126.png",
+      "url": "/static/media/dynamic-planet-2027-original/cd8e318998d0c9a11126.png",
+      "sha256": "ab78a9efefda8c0a976c482a550b913f5fe4d2ad3d5647ddcfc9effc137db5b9",
       "width": 788,
       "height": 507,
       "kind": "budget"
@@ -3901,9 +3987,9 @@
      },
      "figure_file": "8541c26cea98ba1fd7cb.png",
      "items": [
-      7,
       8,
-      9
+      9,
+      10
      ],
      "figure_no": 2,
      "figure": {
@@ -3957,9 +4043,9 @@
      },
      "figure_file": "41e2f41703d018179511.png",
      "items": [
-      14,
       15,
-      16
+      16,
+      17
      ],
      "figure_no": 3,
      "figure": {
@@ -4202,7 +4288,6 @@
      },
      "figure_file": "d2e552fc4261d5d219be.png",
      "items": [
-      20,
       21,
       22
      ],
@@ -4338,9 +4423,9 @@
      },
      "figure_file": "b47631ea1234fc1647cb.png",
      "items": [
-      32,
       33,
-      34
+      34,
+      35
      ],
      "figure_no": 6,
      "figure": {
@@ -4424,9 +4509,9 @@
      },
      "figure_file": "c42330befd22305dce41.png",
      "items": [
-      36,
       37,
-      38
+      38,
+      39
      ],
      "figure_no": 7,
      "figure": {
@@ -4515,9 +4600,9 @@
      },
      "figure_file": "edcb48b916185ebabb2e.png",
      "items": [
-      41,
       42,
-      43
+      43,
+      44
      ],
      "figure_no": 8,
      "figure": {
@@ -4566,8 +4651,8 @@
      },
      "figure_file": "a61d37017af5dbb1da1a.png",
      "items": [
-      45,
-      46
+      46,
+      47
      ],
      "figure_no": 9,
      "figure": {
@@ -4611,9 +4696,9 @@
      },
      "figure_file": "b00c49f39f9de29a0549.png",
      "items": [
-      51,
       52,
-      53
+      53,
+      54
      ],
      "figure_no": 10,
      "figure": {
@@ -4631,34 +4716,30 @@
      "kind": "budget",
      "topic": "hydrologic_cycle",
      "ask": "ds",
-     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 120 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). What was the change in storage in water year 2? Give the number only, in mm (use a minus sign for a loss).",
+     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 180 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). What was the size of the change in storage in water year 2, whether a gain or a loss? Give the number only, a positive number, in mm.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
-     "answer": -110,
+     "answer": 70,
      "accepted": [],
      "tolerance": 0.500000001,
      "points": 2.0,
      "tier": "easy",
-     "key_value": -110,
-     "key_text": "-110",
+     "key_value": 70,
+     "key_text": "70",
      "error_values": [
       [
-       190,
+       770,
        "P - ET"
       ],
       [
-       490,
+       1610,
        "Q added"
-      ],
-      [
-       110,
-       "sign reversed"
       ]
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "800 - 610 - 300.",
+     "explanation": "|1390 - 620 - 840| = 70 mm.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-budget",
      "position": 1,
@@ -4668,13 +4749,13 @@
      "assets": [
       {
        "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/ec767d6dddb57c9932b8.png",
+       "url": "/static/media/dynamic-planet-2027-original/cd8e318998d0c9a11126.png",
        "alt": "Figure 1",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "5dc6e3824c1a7730056f74dc544705dc67a493c394ca3484051095c55d0ad149",
+       "sha256": "ab78a9efefda8c0a976c482a550b913f5fe4d2ad3d5647ddcfc9effc137db5b9",
        "width": 788,
        "height": 507
       }
@@ -4684,7 +4765,7 @@
      "kind": "budget",
      "topic": "hydrologic_cycle",
      "ask": "worst",
-     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 120 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). In which water year did the watershed lose the most water from storage?",
+     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 180 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). In which water year did the watershed lose the most water from storage?",
      "question_type": "single_choice",
      "choices": [
       "Water year 1",
@@ -4692,31 +4773,31 @@
       "Water year 3",
       "Water year 5"
      ],
-     "correct_index": 2,
-     "answer": "Water year 3",
+     "correct_index": 3,
+     "answer": "Water year 5",
      "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
-     "key_value": 3,
-     "key_text": "Water year 3",
+     "key_value": 5,
+     "key_text": "Water year 5",
      "error_values": [
       [
-       "Water year 2",
+       "Water year 3",
        "driest year"
       ],
       [
-       "Water year 5",
+       "Water year 1",
        "highest ET"
       ],
       [
-       "Water year 1",
-       "greatest gain"
+       "Water year 2",
+       "other"
       ]
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "dS by year: [80, -110, -130, -30, 0].",
+     "explanation": "dS by year: [80, -70, -40, -90, -130].",
      "scenario": "dp-orig-hydro-2-budget",
      "position": 2,
      "section": "Hydrologic cycle, water budgets (3.a)",
@@ -4725,13 +4806,13 @@
      "assets": [
       {
        "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/ec767d6dddb57c9932b8.png",
+       "url": "/static/media/dynamic-planet-2027-original/cd8e318998d0c9a11126.png",
        "alt": "Figure 1",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "5dc6e3824c1a7730056f74dc544705dc67a493c394ca3484051095c55d0ad149",
+       "sha256": "ab78a9efefda8c0a976c482a550b913f5fe4d2ad3d5647ddcfc9effc137db5b9",
        "width": 788,
        "height": 507
       }
@@ -4741,30 +4822,30 @@
      "kind": "budget",
      "topic": "hydrologic_cycle",
      "ask": "volume",
-     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 120 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). Convert the change in storage of water year 3 to a volume over the whole watershed (1 mm over 1 km^2 = 1000 m^3). Give the number only, in thousands of m^3 (use a minus sign for a loss), rounded to the nearest whole number.",
+     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 180 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). In one water year the watershed lost more water from storage than in any other. Convert that largest loss to a volume over the whole watershed (1 mm over 1 km^2 = 1000 m^3). Give the number only, as a positive number of thousands of m^3, rounded to the nearest whole number.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
-     "answer": -15600,
+     "answer": 23400,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 234.0,
      "points": 4.0,
      "tier": "hard",
-     "key_value": -15600,
-     "key_text": "-15600",
+     "key_value": 23400,
+     "key_text": "23400",
      "error_values": [
       [
-       -15.6,
+       23.4,
        "million m^3"
       ],
       [
-       -15600000,
+       23400000,
        "m^3 not thousands"
       ]
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "-130 mm x 120 km^2 x 1000 m^3 = -15600000 m^3.",
+     "explanation": "130 mm x 180 km^2 x 1000 m^3 = 23400000 m^3.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-budget",
      "position": 3,
@@ -4774,13 +4855,66 @@
      "assets": [
       {
        "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/ec767d6dddb57c9932b8.png",
+       "url": "/static/media/dynamic-planet-2027-original/cd8e318998d0c9a11126.png",
        "alt": "Figure 1",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "5dc6e3824c1a7730056f74dc544705dc67a493c394ca3484051095c55d0ad149",
+       "sha256": "ab78a9efefda8c0a976c482a550b913f5fe4d2ad3d5647ddcfc9effc137db5b9",
+       "width": 788,
+       "height": 507
+      }
+     ]
+    },
+    {
+     "kind": "budget",
+     "topic": "hydrologic_cycle",
+     "ask": "explain_gain",
+     "stem": "Use the figure below. The table gives the annual water budget of a closed watershed of 180 km^2 for five water years. All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, ET evapotranspiration, Q stream outflow). Water in storage (soil, groundwater, snow) increased during water year 1. Explain why, using the values for that year.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Storage rose in water year 1 because precipitation (1180 mm) exceeded evapotranspiration plus outflow (740 + 360 = 1100 mm); dS = P - ET - Q = 80 mm, a gain.",
+     "accepted": [
+      "Storage rose in water year 1 because precipitation (1180 mm) exceeded evapotranspiration plus outflow (740 + 360 = 1100 mm); dS = P - ET - Q = 80 mm, a gain."
+     ],
+     "tolerance": 0.0,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      1180,
+      740,
+      360,
+      80
+     ],
+     "key_text": "Storage rose in water year 1 because precipitation (1180 mm) exceeded evapotranspiration plus outflow (740 + 360 = 1100 mm); dS = P - ET - Q = 80 mm, a gain.",
+     "error_values": [],
+     "needs_figure": true,
+     "rubric": "Full credit (3): states dS = P - ET - Q and quotes P = 1180, ET = 740 and Q = 360 mm to show P is larger than ET + Q (dS = +80 mm). Partial (1-2): says inputs exceeded outputs without the numbers, or quotes numbers without the balance. Zero: says storage fell.",
+     "explanation": "Storage rose in water year 1 because precipitation (1180 mm) exceeded evapotranspiration plus outflow (740 + 360 = 1100 mm); dS = P - ET - Q = 80 mm, a gain.",
+     "key_numbers": [
+      1180,
+      740,
+      360,
+      80
+     ],
+     "explain": true,
+     "scenario": "dp-orig-hydro-2-budget",
+     "position": 4,
+     "section": "Hydrologic cycle, water budgets (3.a)",
+     "tiebreaker": false,
+     "figure_no": 1,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/cd8e318998d0c9a11126.png",
+       "alt": "Figure 1",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "ab78a9efefda8c0a976c482a550b913f5fe4d2ad3d5647ddcfc9effc137db5b9",
        "width": 788,
        "height": 507
       }
@@ -4828,7 +4962,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 4,
+     "position": 5,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
      "assets": []
@@ -4872,7 +5006,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 5,
+     "position": 6,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
      "assets": []
@@ -4919,7 +5053,7 @@
       "concept_id": "ice_residence"
      },
      "scenario": null,
-     "position": 6,
+     "position": 7,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
      "assets": []
@@ -4962,7 +5096,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Leeward stations: P = [790, 380, 210].",
      "scenario": "dp-orig-hydro-2-climate",
-     "position": 7,
+     "position": 8,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
      "figure_no": 2,
@@ -4991,7 +5125,7 @@
      "correct_index": null,
      "answer": 11.2,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.112,
      "points": 3.0,
      "tier": "medium",
      "key_value": 11.238095238095237,
@@ -5011,7 +5145,7 @@
      "explanation": "2360 / 210.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-2-climate",
-     "position": 8,
+     "position": 9,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
      "figure_no": 2,
@@ -5068,7 +5202,7 @@
      "rubric": "Computed from the scenario data. The class names are defined in the stem, so they may appear there.",
      "explanation": "AI = 790 / 820 = 0.96.",
      "scenario": "dp-orig-hydro-2-climate",
-     "position": 9,
+     "position": 10,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
      "figure_no": 2,
@@ -5129,7 +5263,7 @@
       "concept_id": "lake_effect"
      },
      "scenario": null,
-     "position": 10,
+     "position": 11,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
      "assets": []
@@ -5172,7 +5306,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 11,
+     "position": 12,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
      "assets": []
@@ -5219,7 +5353,7 @@
       "concept_id": "dendritic"
      },
      "scenario": null,
-     "position": 12,
+     "position": 13,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
      "assets": []
@@ -5266,7 +5400,7 @@
       "concept_id": "second_order"
      },
      "scenario": null,
-     "position": 13,
+     "position": 14,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
      "assets": []
@@ -5309,7 +5443,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "A 2.14, B 2.06, C 1.46, D 1.01, E 1.94.",
      "scenario": "dp-orig-hydro-2-sinuosity",
-     "position": 14,
+     "position": 15,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "figure_no": 3,
@@ -5358,7 +5492,7 @@
      "explanation": "19.0 / 9.8.",
      "decimals": 2,
      "scenario": "dp-orig-hydro-2-sinuosity",
-     "position": 15,
+     "position": 16,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "figure_no": 3,
@@ -5415,7 +5549,7 @@
      "rubric": "Computed from the scenario data. The class names are defined in the stem, so they may appear there.",
      "explanation": "Sinuosity 1.01.",
      "scenario": "dp-orig-hydro-2-sinuosity",
-     "position": 16,
+     "position": 17,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "figure_no": 3,
@@ -5444,7 +5578,7 @@
      "correct_index": null,
      "answer": 1.03,
      "accepted": [],
-     "tolerance": 0.0050000010000000004,
+     "tolerance": 0.0103,
      "points": 3.0,
      "tier": "hard",
      "key_value": 1.0250496990610043,
@@ -5478,7 +5612,7 @@
       "mode": "numeric"
      },
      "scenario": null,
-     "position": 17,
+     "position": 18,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "assets": []
@@ -5525,7 +5659,7 @@
       "concept_id": "pointbar"
      },
      "scenario": null,
-     "position": 18,
+     "position": 19,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "assets": []
@@ -5572,67 +5706,10 @@
       "concept_id": "braided"
      },
      "scenario": null,
-     "position": 19,
+     "position": 20,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
      "assets": []
-    },
-    {
-     "kind": "hydro_compare",
-     "topic": "floods_hydrographs",
-     "ask": "shorter_lag",
-     "stem": "Use the figure below. Two neighbouring watersheds, A and B, received the same storm. The bars show rainfall (mm per hour); the two curves show stream discharge (m^3/s) at each watershed outlet. Which watershed has the shorter lag time (greatest rainfall to peak discharge)?",
-     "question_type": "single_choice",
-     "choices": [
-      "Watershed B",
-      "Watershed A",
-      "Both have the same lag time",
-      "It cannot be told without the drainage areas"
-     ],
-     "correct_index": 1,
-     "answer": "Watershed A",
-     "accepted": [],
-     "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "easy",
-     "key_value": "Watershed A",
-     "key_text": "Watershed A",
-     "error_values": [
-      [
-       "Watershed B",
-       ""
-      ],
-      [
-       "Both have the same lag time",
-       "tie"
-      ],
-      [
-       "It cannot be told without the drainage areas",
-       "unknown"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Lag A = 1 h, lag B = 4 h.",
-     "scenario": "dp-orig-hydro-2-hydro_compare",
-     "position": 20,
-     "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
-     "tiebreaker": false,
-     "figure_no": 4,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/d2e552fc4261d5d219be.png",
-       "alt": "Figure 4",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "cb5a4d7ac9103a20e6811ed9c3d7d1aa2820526e712bb0c80194eb03846fa7b0",
-       "width": 774,
-       "height": 639
-      }
-     ]
     },
     {
      "kind": "hydro_compare",
@@ -5686,40 +5763,36 @@
     {
      "kind": "hydro_compare",
      "topic": "floods_hydrographs",
-     "ask": "impervious",
-     "stem": "Use the figure below. Two neighbouring watersheds, A and B, received the same storm. The bars show rainfall (mm per hour); the two curves show stream discharge (m^3/s) at each watershed outlet. One watershed is mostly forest and the other is mostly paved suburb. Which watershed is more likely the paved suburb?",
-     "question_type": "single_choice",
-     "choices": [
-      "Watershed B",
-      "Both are equally likely, because the storm was the same",
-      "Neither; baseflow decides land use",
-      "Watershed A"
+     "ask": "explain_urban",
+     "stem": "Use the figure below. Two neighbouring watersheds, A and B, received the same storm. The bars show rainfall (mm per hour); the two curves show stream discharge (m^3/s) at each watershed outlet. One watershed is mostly forest and the other is mostly paved suburb. Which watershed is more likely the paved suburb? Answer in one or two sentences that quote the lag time and the peak discharge of both watersheds.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Watershed A is more likely the paved suburb: its lag time is 1 h against 4 h and its peak discharge is 160 m^3/s against 91 m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream faster.",
+     "accepted": [
+      "Watershed A is more likely the paved suburb: its lag time is 1 h against 4 h and its peak discharge is 160 m^3/s against 91 m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream faster."
      ],
-     "correct_index": 3,
-     "answer": "Watershed A",
-     "accepted": [],
      "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "medium",
-     "key_value": "A",
-     "key_text": "Watershed A",
-     "error_values": [
-      [
-       "Watershed B",
-       "reversed"
-      ],
-      [
-       "Both are equally likely, because the storm was the same",
-       "same rain"
-      ],
-      [
-       "Neither; baseflow decides land use",
-       "baseflow"
-      ]
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      1,
+      4,
+      160,
+      91
      ],
+     "key_text": "Watershed A is more likely the paved suburb: its lag time is 1 h against 4 h and its peak discharge is 160 m^3/s against 91 m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream faster.",
+     "error_values": [],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Paved ground sends water to the stream faster: a higher peak and a shorter lag.",
+     "rubric": "Full credit (3): names Watershed A and quotes both lag times (1 h and 4 h) and both peaks (160 and 91 m^3/s), linking the shorter lag and higher peak to impervious cover. Partial (1-2): names A with a qualitative reason or only one of the two measures. Zero: names B.",
+     "explanation": "Watershed A is more likely the paved suburb: its lag time is 1 h against 4 h and its peak discharge is 160 m^3/s against 91 m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream faster.",
+     "key_numbers": [
+      1,
+      4,
+      160,
+      91
+     ],
+     "explain": true,
      "scenario": "dp-orig-hydro-2-hydro_compare",
      "position": 22,
      "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
@@ -5944,7 +6017,7 @@
      "correct_index": null,
      "answer": 6.0,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.06,
      "points": 3.0,
      "tier": "hard",
      "key_value": 6.0,
@@ -6036,7 +6109,7 @@
      "correct_index": null,
      "answer": 1.33,
      "accepted": [],
-     "tolerance": 0.0050000010000000004,
+     "tolerance": 0.0133,
      "points": 3.0,
      "tier": "hard",
      "key_value": 1.3333333333333335,
@@ -6132,7 +6205,7 @@
      "correct_index": null,
      "answer": 9.4,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.094,
      "points": 3.0,
      "tier": "hard",
      "key_value": 9.375,
@@ -6172,6 +6245,53 @@
      "assets": []
     },
     {
+     "kind": "concept",
+     "topic": "groundwater",
+     "ask": "tf_losing",
+     "stem": "Statement I: In a losing stream, water moves from the stream into the aquifer. Statement II: A stream loses water when the water table beneath it lies below the streambed. Which choice is correct?",
+     "question_type": "single_choice",
+     "choices": [
+      "Both statements are true, and II explains I",
+      "Both statements are true, but II does not explain I",
+      "Statement I is true and statement II is false",
+      "Statement I is false and statement II is true"
+     ],
+     "correct_index": 0,
+     "answer": "Both statements are true, and II explains I",
+     "accepted": [],
+     "tolerance": 0.0,
+     "points": 2.0,
+     "tier": "hard",
+     "key_value": "Both statements are true, and II explains I",
+     "key_text": "Both statements are true, and II explains I",
+     "error_values": [
+      [
+       "Both statements are true, but II does not explain I",
+       "distractor"
+      ],
+      [
+       "Statement I is true and statement II is false",
+       "distractor"
+      ],
+      [
+       "Statement I is false and statement II is true",
+       "distractor"
+      ]
+     ],
+     "needs_figure": false,
+     "rubric": "Curated textbook fact (not computed).",
+     "explanation": "A water table lower than the stream surface drives seepage out of the channel.",
+     "spec": {
+      "template": "concept",
+      "concept_id": "tf_losing"
+     },
+     "scenario": null,
+     "position": 32,
+     "section": "Groundwater and aquifers (3.g)",
+     "tiebreaker": false,
+     "assets": []
+    },
+    {
      "kind": "karst_dye",
      "topic": "karst",
      "ask": "velocity",
@@ -6181,7 +6301,7 @@
      "correct_index": null,
      "answer": 69.0,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 0.69,
      "points": 3.0,
      "tier": "hard",
      "key_value": 69.33752452815364,
@@ -6205,7 +6325,7 @@
      "explanation": "3.606 km / 52 h.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-karst_dye",
-     "position": 32,
+     "position": 33,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
      "figure_no": 6,
@@ -6262,7 +6382,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "S1 69 m/h, S2 111 m/h, S3 206 m/h.",
      "scenario": "dp-orig-hydro-2-karst_dye",
-     "position": 33,
+     "position": 34,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
      "figure_no": 6,
@@ -6315,7 +6435,7 @@
      "explanation": "69.3 m/h x 24 / 1000.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-2-karst_dye",
-     "position": 34,
+     "position": 35,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
      "figure_no": 6,
@@ -6376,7 +6496,7 @@
       "concept_id": "karst_vulnerable"
      },
      "scenario": null,
-     "position": 35,
+     "position": 36,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
      "assets": []
@@ -6419,7 +6539,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Largest drop, 5.2 C, over 6 to 8 m.",
      "scenario": "dp-orig-hydro-2-lakestrat",
-     "position": 36,
+     "position": 37,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "figure_no": 7,
@@ -6468,7 +6588,7 @@
      "explanation": "5.2 C over 2 m.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-2-lakestrat",
-     "position": 37,
+     "position": 38,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "figure_no": 7,
@@ -6517,7 +6637,7 @@
      "explanation": "Top of the thermocline is at 6 m.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-lakestrat",
-     "position": 38,
+     "position": 39,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "figure_no": 7,
@@ -6540,13 +6660,13 @@
      "kind": "calc",
      "topic": "lakes",
      "ask": "lake_budget",
-     "stem": "In one year a lake of 25.0 km^2 receives 14.0 million m^3 from streams and loses 5.0 million m^3 through its outlet. Rain falling directly on the lake is 700 mm and evaporation from it is 1000 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year? Use a minus sign for a fall.",
+     "stem": "In one year a lake of 25.0 km^2 receives 14.0 million m^3 from streams and loses 5.0 million m^3 through its outlet. Rain falling directly on the lake is 700 mm and evaporation from it is 1000 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year (give the size of the change, whether the lake rose or fell)?",
      "question_type": "single_choice",
      "choices": [
       "60 mm",
-      "-60 mm",
+      "30 mm",
       "360 mm",
-      "-300 mm"
+      "300 mm"
      ],
      "correct_index": 0,
      "answer": "60 mm",
@@ -6562,12 +6682,12 @@
        "streams only"
       ],
       [
-       "-300 mm",
+       "300 mm",
        "direct rain and evaporation only"
       ],
       [
-       "-60 mm",
-       "sign reversed"
+       "30 mm",
+       "scaled"
       ]
      ],
      "needs_figure": false,
@@ -6585,7 +6705,7 @@
       "mode": "mc"
      },
      "scenario": null,
-     "position": 39,
+     "position": 40,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "assets": []
@@ -6632,7 +6752,7 @@
       "concept_id": "turnover"
      },
      "scenario": null,
-     "position": 40,
+     "position": 41,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
      "assets": []
@@ -6667,7 +6787,7 @@
      "explanation": "5 months with a positive level.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-wetland",
-     "position": 41,
+     "position": 42,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "figure_no": 8,
@@ -6724,7 +6844,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Highest at Jun (44 cm).",
      "scenario": "dp-orig-hydro-2-wetland",
-     "position": 42,
+     "position": 43,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "figure_no": 8,
@@ -6781,7 +6901,7 @@
      "rubric": "Computed from the scenario data. The class names are defined in the stem, so they may appear there.",
      "explanation": "Count the months with a positive level.",
      "scenario": "dp-orig-hydro-2-wetland",
-     "position": 43,
+     "position": 44,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "figure_no": 8,
@@ -6842,7 +6962,7 @@
       "concept_id": "fen"
      },
      "scenario": null,
-     "position": 44,
+     "position": 45,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "assets": []
@@ -6885,7 +7005,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Vector-mean azimuth 30 degrees.",
      "scenario": "dp-orig-hydro-2-crossrose",
-     "position": 45,
+     "position": 46,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
      "figure_no": 9,
@@ -6930,7 +7050,7 @@
      "explanation": "10 readings.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-crossrose",
-     "position": 46,
+     "position": 47,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
      "figure_no": 9,
@@ -6991,7 +7111,7 @@
       "concept_id": "crossbed"
      },
      "scenario": null,
-     "position": 47,
+     "position": 48,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
      "assets": []
@@ -7038,7 +7158,7 @@
       "concept_id": "do_decay"
      },
      "scenario": null,
-     "position": 48,
+     "position": 49,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "assets": []
@@ -7085,7 +7205,7 @@
       "concept_id": "impervious"
      },
      "scenario": null,
-     "position": 49,
+     "position": 50,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "assets": []
@@ -7132,7 +7252,7 @@
       "concept_id": "nonpoint"
      },
      "scenario": null,
-     "position": 50,
+     "position": 51,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "assets": []
@@ -7175,7 +7295,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Contours bend upstream in V shapes; the stream runs toward the northeast.",
      "scenario": "dp-orig-hydro-2-topo",
-     "position": 51,
+     "position": 52,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
      "figure_no": 10,
@@ -7204,7 +7324,7 @@
      "correct_index": null,
      "answer": 20.0,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.2,
      "points": 3.0,
      "tier": "hard",
      "key_value": 20.0,
@@ -7228,7 +7348,7 @@
      "explanation": "60 m over 3.00 km.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-2-topo",
-     "position": 52,
+     "position": 53,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
      "figure_no": 10,
@@ -7273,7 +7393,7 @@
      "explanation": "300 - 240.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-2-topo",
-     "position": 53,
+     "position": 54,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
      "figure_no": 10,
@@ -7341,53 +7461,6 @@
       "mode": "mc"
      },
      "scenario": null,
-     "position": 54,
-     "section": "Measuring and monitoring: maps, gauging (3.k)",
-     "tiebreaker": false,
-     "assets": []
-    },
-    {
-     "kind": "concept",
-     "topic": "measurement_maps",
-     "ask": "tf_losing",
-     "stem": "Statement I: In a losing stream, water moves from the stream into the aquifer. Statement II: A stream loses water when the water table beneath it lies below the streambed. Which choice is correct?",
-     "question_type": "single_choice",
-     "choices": [
-      "Both statements are true, and II explains I",
-      "Both statements are true, but II does not explain I",
-      "Statement I is true and statement II is false",
-      "Statement I is false and statement II is true"
-     ],
-     "correct_index": 0,
-     "answer": "Both statements are true, and II explains I",
-     "accepted": [],
-     "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "hard",
-     "key_value": "Both statements are true, and II explains I",
-     "key_text": "Both statements are true, and II explains I",
-     "error_values": [
-      [
-       "Both statements are true, but II does not explain I",
-       "distractor"
-      ],
-      [
-       "Statement I is true and statement II is false",
-       "distractor"
-      ],
-      [
-       "Statement I is false and statement II is true",
-       "distractor"
-      ]
-     ],
-     "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
-     "explanation": "A water table lower than the stream surface drives seepage out of the channel.",
-     "spec": {
-      "template": "concept",
-      "concept_id": "tf_losing"
-     },
-     "scenario": null,
      "position": 55,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
@@ -7396,36 +7469,36 @@
    ],
    "profile": {
     "items": 55,
-    "total_points": 124.0,
-    "avg_points_per_item": 2.255,
+    "total_points": 126.0,
+    "avg_points_per_item": 2.291,
     "figure_items": 29,
     "figure_share": 0.527,
     "figures": 10,
-    "single_choice_share": 0.564,
+    "single_choice_share": 0.527,
     "numeric_share": 0.418,
-    "set_items": 1,
+    "short_answer_items": 3,
     "type_count": {
      "numeric": 23,
-     "short_answer": 1,
-     "single_choice": 31
+     "short_answer": 3,
+     "single_choice": 29
     },
     "topic_count": {
      "climatic_controls": 4,
      "drainage_networks": 3,
-     "floods_hydrographs": 5,
-     "groundwater": 7,
-     "hydrologic_cycle": 6,
+     "floods_hydrographs": 4,
+     "groundwater": 8,
+     "hydrologic_cycle": 7,
      "karst": 4,
      "lakes": 5,
-     "measurement_maps": 5,
+     "measurement_maps": 4,
      "paleohydrology": 3,
      "rivers_streams": 6,
      "water_quality": 3,
      "wetlands": 4
     },
     "points_by_value": {
-     "2.0": 42,
-     "3.0": 12,
+     "2.0": 40,
+     "3.0": 14,
      "4.0": 1
     }
    },
@@ -7436,18 +7509,6 @@
      "attempt": 0,
      "ask": "gradient",
      "reason": "gradient: the wrong method 'elevation difference only' gives 40.0000, inside the tolerance of 40.0"
-    },
-    {
-     "scenario": "budget",
-     "attempt": 0,
-     "ask": "worst",
-     "reason": "worst: fewer than 3 distinct wrong choices"
-    },
-    {
-     "scenario": "budget",
-     "attempt": 1,
-     "ask": "runoff_ratio",
-     "reason": "value 37.5 sits on a rounding midpoint at 0 decimals"
     },
     {
      "scenario": "lakestrat",
@@ -7688,7 +7749,7 @@
      "figure": {
       "file": "ee282befe9713ee2172a.png",
       "url": "/static/media/dynamic-planet-2027-original/ee282befe9713ee2172a.png",
-      "sha256": "fbb43bc0f1c9ac827900fe1687d65ce8aedff0c4f8520a6457325af77522d330",
+      "sha256": "c93826b28be62c362bfdb36a5c8f24d4c25910c58f4facd3715a65c49f495de1",
       "width": 780,
       "height": 429,
       "kind": "longprofile"
@@ -7880,7 +7941,7 @@
      "figure": {
       "file": "0168478741d59719b59e.png",
       "url": "/static/media/dynamic-planet-2027-original/0168478741d59719b59e.png",
-      "sha256": "6847fb190f67c040d5c5737ab5656471767572ff69ee5e003d8e0bdf9b106fa9",
+      "sha256": "65a550be1a3b34fc3dfcc6d4a98f28f196a264280970064ad22c5ea412b69e89",
       "width": 742,
       "height": 461,
       "kind": "karst_section"
@@ -8157,8 +8218,8 @@
      },
      "figure_file": "6c61fd15532d62523ffe.png",
      "items": [
-      51,
-      52
+      50,
+      51
      ],
      "figure_no": 10,
      "figure": {
@@ -8168,6 +8229,62 @@
       "width": 772,
       "height": 537,
       "kind": "wq_do"
+     }
+    },
+    {
+     "scenario": "dp-orig-hydro-3-potentio",
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "attempt": 0,
+     "data": {
+      "wells": [
+       {
+        "name": "W1",
+        "x": 1600,
+        "y": 1400,
+        "head": 157.3
+       },
+       {
+        "name": "W2",
+        "x": 1200,
+        "y": 600,
+        "head": 152.8
+       },
+       {
+        "name": "W3",
+        "x": 300,
+        "y": 1000,
+        "head": 155.8
+       }
+      ],
+      "domain_m": 2000,
+      "K_m_per_day": 30,
+      "shown": [
+       157.3,
+       152.8,
+       155.8,
+       1600,
+       1200,
+       300,
+       1400,
+       600,
+       1000
+      ]
+     },
+     "figure_file": "9736c07da4dfc29e757f.png",
+     "items": [
+      53,
+      54,
+      55
+     ],
+     "figure_no": 11,
+     "figure": {
+      "file": "9736c07da4dfc29e757f.png",
+      "url": "/static/media/dynamic-planet-2027-original/9736c07da4dfc29e757f.png",
+      "sha256": "ac0357b45c9559a13d8f3e10d182dd1b6d0cef6d9a64b9ab01ee31b0cb48f11d",
+      "width": 674,
+      "height": 690,
+      "kind": "potentio"
      }
     },
     {
@@ -8213,10 +8330,10 @@
      },
      "figure_file": "1cdb8dde4601edd662d3.png",
      "items": [
-      54,
-      55
+      56,
+      57
      ],
-     "figure_no": 11,
+     "figure_no": 12,
      "figure": {
       "file": "1cdb8dde4601edd662d3.png",
       "url": "/static/media/dynamic-planet-2027-original/1cdb8dde4601edd662d3.png",
@@ -8433,7 +8550,7 @@
      "correct_index": null,
      "answer": 10.3,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.103,
      "points": 3.0,
      "tier": "medium",
      "key_value": 10.333333333333334,
@@ -8823,7 +8940,7 @@
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "fbb43bc0f1c9ac827900fe1687d65ce8aedff0c4f8520a6457325af77522d330",
+       "sha256": "c93826b28be62c362bfdb36a5c8f24d4c25910c58f4facd3715a65c49f495de1",
        "width": 780,
        "height": 429
       }
@@ -8872,7 +8989,7 @@
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "fbb43bc0f1c9ac827900fe1687d65ce8aedff0c4f8520a6457325af77522d330",
+       "sha256": "c93826b28be62c362bfdb36a5c8f24d4c25910c58f4facd3715a65c49f495de1",
        "width": 780,
        "height": 429
       }
@@ -8888,7 +9005,7 @@
      "correct_index": null,
      "answer": 1.13,
      "accepted": [],
-     "tolerance": 0.0050000010000000004,
+     "tolerance": 0.0113,
      "points": 3.0,
      "tier": "hard",
      "key_value": 1.129243234657234,
@@ -9141,7 +9258,7 @@
      "correct_index": null,
      "answer": 20.0,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 0.2,
      "points": 3.0,
      "tier": "hard",
      "key_value": 20.0,
@@ -9194,7 +9311,7 @@
      "correct_index": null,
      "answer": 135.0,
      "accepted": [],
-     "tolerance": 0.050000001,
+     "tolerance": 1.35,
      "points": 3.0,
      "tier": "hard",
      "key_value": 135.0,
@@ -9325,40 +9442,32 @@
     {
      "kind": "aquifer",
      "topic": "groundwater",
-     "ask": "flowing",
-     "stem": "Use the figure below. The cross-section shows three wells, W1 to W3; the table gives each well's ground-surface elevation and the elevation of the water level in the well (m above sea level). Which well would flow at the ground surface without pumping (a flowing artesian well)?",
-     "question_type": "single_choice",
-     "choices": [
-      "None of the wells",
-      "W1",
-      "W2",
-      "W3"
+     "ask": "explain_flow",
+     "stem": "Use the figure below. The cross-section shows three wells, W1 to W3; the table gives each well's ground-surface elevation and the elevation of the water level in the well (m above sea level). One of the three wells would flow at the ground surface without pumping. Name it and explain why, comparing two numbers from the table.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "W2 flows because the water level in the well (112.0 m) is higher than the ground surface (108.0 m): the confined water's pressure (hydraulic head) lifts it above the land surface.",
+     "accepted": [
+      "W2 flows because the water level in the well (112.0 m) is higher than the ground surface (108.0 m): the confined water's pressure (hydraulic head) lifts it above the land surface."
      ],
-     "correct_index": 2,
-     "answer": "W2",
-     "accepted": [],
      "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "medium",
-     "key_value": "W2",
-     "key_text": "W2",
-     "error_values": [
-      [
-       "W1",
-       "other well"
-      ],
-      [
-       "W3",
-       "other well"
-      ],
-      [
-       "None of the wells",
-       "none"
-      ]
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      112.0,
+      108.0
      ],
+     "key_text": "W2 flows because the water level in the well (112.0 m) is higher than the ground surface (108.0 m): the confined water's pressure (hydraulic head) lifts it above the land surface.",
+     "error_values": [],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Water flows out only where the water level in the well is above the ground.",
+     "rubric": "Full credit (3): names W2 and compares its water level (112.0 m) with its ground elevation (108.0 m), saying the head of the confined aquifer is above the land surface. Partial (1-2): names the well with 'pressure' but no numbers, or numbers without naming the well. Zero: names another well.",
+     "explanation": "W2 flows because the water level in the well (112.0 m) is higher than the ground surface (108.0 m): the confined water's pressure (hydraulic head) lifts it above the land surface.",
+     "key_numbers": [
+      112.0,
+      108.0
+     ],
+     "explain": true,
      "scenario": "dp-orig-hydro-3-aquifer",
      "position": 23,
      "section": "Groundwater and aquifers (3.g)",
@@ -9878,7 +9987,7 @@
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "6847fb190f67c040d5c5737ab5656471767572ff69ee5e003d8e0bdf9b106fa9",
+       "sha256": "65a550be1a3b34fc3dfcc6d4a98f28f196a264280970064ad22c5ea412b69e89",
        "width": 742,
        "height": 461
       }
@@ -9935,7 +10044,7 @@
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "6847fb190f67c040d5c5737ab5656471767572ff69ee5e003d8e0bdf9b106fa9",
+       "sha256": "65a550be1a3b34fc3dfcc6d4a98f28f196a264280970064ad22c5ea412b69e89",
        "width": 742,
        "height": 461
       }
@@ -9992,7 +10101,7 @@
        "license": "original work, project-owned",
        "content_type": "image/png",
        "specimen_label": "",
-       "sha256": "6847fb190f67c040d5c5737ab5656471767572ff69ee5e003d8e0bdf9b106fa9",
+       "sha256": "65a550be1a3b34fc3dfcc6d4a98f28f196a264280970064ad22c5ea412b69e89",
        "width": 742,
        "height": 461
       }
@@ -10204,29 +10313,25 @@
      "kind": "calc",
      "topic": "lakes",
      "ask": "lake_budget",
-     "stem": "In one year a lake of 8.0 km^2 receives 6.0 million m^3 from streams and loses 12.0 million m^3 through its outlet. Rain falling directly on the lake is 1100 mm and evaporation from it is 1400 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year? Use a minus sign for a fall. Give the number only, rounded to the nearest whole mm.",
+     "stem": "In one year a lake of 8.0 km^2 receives 6.0 million m^3 from streams and loses 12.0 million m^3 through its outlet. Rain falling directly on the lake is 1100 mm and evaporation from it is 1400 mm. (1 million m^3 spread over 1 km^2 is 1000 mm.) Assuming no seepage, by how many mm did the lake level change this year (give the size of the change, whether the lake rose or fell)? Give the number only, a positive number, rounded to the nearest whole mm.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
-     "answer": -1050.0,
+     "answer": 1050.0,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 10.5,
      "points": 3.0,
      "tier": "hard",
-     "key_value": -1050.0,
-     "key_text": "-1050",
+     "key_value": 1050.0,
+     "key_text": "1050",
      "error_values": [
       [
-       -750.0,
+       750.0,
        "streams only"
       ],
       [
-       -300,
+       300,
        "direct rain and evaporation only"
-      ],
-      [
-       1050.0,
-       "sign reversed"
       ]
      ],
      "needs_figure": false,
@@ -10300,55 +10405,6 @@
     {
      "kind": "wetland",
      "topic": "wetlands",
-     "ask": "months_flooded",
-     "stem": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. In how many months did Site X have standing water? Give the number only.",
-     "question_type": "numeric",
-     "choices": [],
-     "correct_index": null,
-     "answer": 5,
-     "accepted": [],
-     "tolerance": 0.500000001,
-     "points": 2.0,
-     "tier": "easy",
-     "key_value": 5,
-     "key_text": "5",
-     "error_values": [
-      [
-       0,
-       "Site Y"
-      ],
-      [
-       7,
-       "months without"
-      ]
-     ],
-     "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "5 months with a positive level.",
-     "decimals": 0,
-     "scenario": "dp-orig-hydro-3-wetland",
-     "position": 42,
-     "section": "Wetlands (3.h.v)",
-     "tiebreaker": false,
-     "figure_no": 8,
-     "assets": [
-      {
-       "kind": "figure",
-       "url": "/static/media/dynamic-planet-2027-original/368d16d7ffa5423316db.png",
-       "alt": "Figure 8",
-       "attribution": "Original figure drawn from the data shown in it for this practice test",
-       "license": "original work, project-owned",
-       "content_type": "image/png",
-       "specimen_label": "",
-       "sha256": "6afb5ffc5d72d83e4448a50c1860c982ab26bda0f98af34cf77cd0700e71c8e1",
-       "width": 807,
-       "height": 674
-      }
-     ]
-    },
-    {
-     "kind": "wetland",
-     "topic": "wetlands",
      "ask": "peak_month",
      "stem": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. In which month was the water level highest at Site X?",
      "question_type": "single_choice",
@@ -10384,7 +10440,7 @@
      "rubric": "Computed from the scenario data.",
      "explanation": "Highest at Sep (30 cm).",
      "scenario": "dp-orig-hydro-3-wetland",
-     "position": 43,
+     "position": 42,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
      "figure_no": 8,
@@ -10440,6 +10496,53 @@
      "needs_figure": true,
      "rubric": "Computed from the scenario data. The class names are defined in the stem, so they may appear there.",
      "explanation": "Count the months with a positive level.",
+     "scenario": "dp-orig-hydro-3-wetland",
+     "position": 43,
+     "section": "Wetlands (3.h.v)",
+     "tiebreaker": false,
+     "figure_no": 8,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/368d16d7ffa5423316db.png",
+       "alt": "Figure 8",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "6afb5ffc5d72d83e4448a50c1860c982ab26bda0f98af34cf77cd0700e71c8e1",
+       "width": 807,
+       "height": 674
+      }
+     ]
+    },
+    {
+     "kind": "wetland",
+     "topic": "wetlands",
+     "ask": "explain_hydroperiod",
+     "stem": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. Hydroperiod classes: permanently flooded = standing water in all 12 months; seasonally flooded = standing water in 3 to 11 months; otherwise saturated, with little or no standing water. How should Site X be classified? Name the class and give the number of months with standing water that justifies it.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Site X has standing water (a level above 0) in 5 months (Jul, Aug, Sep, Oct, Nov), which is between 3 and 11, so it is seasonally flooded.",
+     "accepted": [
+      "Site X has standing water (a level above 0) in 5 months (Jul, Aug, Sep, Oct, Nov), which is between 3 and 11, so it is seasonally flooded."
+     ],
+     "tolerance": 0.0,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": [
+      5
+     ],
+     "key_text": "Site X has standing water (a level above 0) in 5 months (Jul, Aug, Sep, Oct, Nov), which is between 3 and 11, so it is seasonally flooded.",
+     "error_values": [],
+     "needs_figure": true,
+     "rubric": "Full credit (3): names the class 'Seasonally flooded' and states 5 months with a positive water level (Jul, Aug, Sep, Oct, Nov). Partial (1-2): correct class without the count, or the count without the class. Zero: wrong class.",
+     "explanation": "Site X has standing water (a level above 0) in 5 months (Jul, Aug, Sep, Oct, Nov), which is between 3 and 11, so it is seasonally flooded.",
+     "key_numbers": [
+      5
+     ],
+     "explain": true,
      "scenario": "dp-orig-hydro-3-wetland",
      "position": 44,
      "section": "Wetlands (3.h.v)",
@@ -10566,7 +10669,7 @@
      "correct_index": null,
      "answer": 475.0,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 4.75,
      "points": 3.0,
      "tier": "hard",
      "key_value": 475.0,
@@ -10710,53 +10813,6 @@
      "assets": []
     },
     {
-     "kind": "concept",
-     "topic": "paleohydrology",
-     "ask": "varves",
-     "stem": "Varves in a lake deposit are",
-     "question_type": "single_choice",
-     "choices": [
-      "annual couplets, typically a lighter coarser summer layer and a darker finer winter layer",
-      "layers of volcanic ash from single eruptions",
-      "cracks formed by drying mud",
-      "ripple marks formed by waves"
-     ],
-     "correct_index": 0,
-     "answer": "annual couplets, typically a lighter coarser summer layer and a darker finer winter layer",
-     "accepted": [],
-     "tolerance": 0.0,
-     "points": 2.0,
-     "tier": "hard",
-     "key_value": "annual couplets, typically a lighter coarser summer layer and a darker finer winter layer",
-     "key_text": "annual couplets, typically a lighter coarser summer layer and a darker finer winter layer",
-     "error_values": [
-      [
-       "layers of volcanic ash from single eruptions",
-       "distractor"
-      ],
-      [
-       "cracks formed by drying mud",
-       "distractor"
-      ],
-      [
-       "ripple marks formed by waves",
-       "distractor"
-      ]
-     ],
-     "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
-     "explanation": "Counting varves counts years.",
-     "spec": {
-      "template": "concept",
-      "concept_id": "varves"
-     },
-     "scenario": null,
-     "position": 50,
-     "section": "Paleohydrology and sedimentary structures (3.i)",
-     "tiebreaker": false,
-     "assets": []
-    },
-    {
      "kind": "wq_do",
      "topic": "water_quality",
      "ask": "deficit",
@@ -10786,7 +10842,7 @@
      "explanation": "8.6 - 3.6.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-3-wq_do",
-     "position": 51,
+     "position": 50,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "figure_no": 10,
@@ -10963,7 +11019,7 @@
       "S10"
      ],
      "scenario": "dp-orig-hydro-3-wq_do",
-     "position": 52,
+     "position": 51,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "figure_no": 10,
@@ -11024,10 +11080,173 @@
       "concept_id": "road_salt"
      },
      "scenario": null,
-     "position": 53,
+     "position": 52,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
      "assets": []
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "flow_dir",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. In which general direction is the groundwater flowing across the mapped area?",
+     "question_type": "single_choice",
+     "choices": [
+      "Toward the west",
+      "Toward the north",
+      "Toward the east",
+      "Toward the south"
+     ],
+     "correct_index": 3,
+     "answer": "Toward the south",
+     "accepted": [],
+     "tolerance": 0.0,
+     "points": 2.0,
+     "tier": "medium",
+     "key_value": "south",
+     "key_text": "Toward the south",
+     "error_values": [
+      [
+       "Toward the north",
+       "toward higher head"
+      ],
+      [
+       "Toward the west",
+       "along the contours"
+      ],
+      [
+       "Toward the east",
+       "along the contours"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "Groundwater flows from high head to low head, at right angles to the contours.",
+     "scenario": "dp-orig-hydro-3-potentio",
+     "position": 53,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/9736c07da4dfc29e757f.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "ac0357b45c9559a13d8f3e10d182dd1b6d0cef6d9a64b9ab01ee31b0cb48f11d",
+       "width": 674,
+       "height": 690
+      }
+     ]
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "downgradient",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. A contaminant spill occurs at W1, the well with the highest head. Which of the other wells lies most nearly along the direction of groundwater flow from the spill?",
+     "question_type": "single_choice",
+     "choices": [
+      "Neither; groundwater flows along the contours",
+      "W1",
+      "W2",
+      "W3"
+     ],
+     "correct_index": 2,
+     "answer": "W2",
+     "accepted": [],
+     "tolerance": 0.0,
+     "points": 2.0,
+     "tier": "hard",
+     "key_value": "W2",
+     "key_text": "W2",
+     "error_values": [
+      [
+       "W3",
+       "other well"
+      ],
+      [
+       "W1",
+       "the spill well itself"
+      ],
+      [
+       "Neither; groundwater flows along the contours",
+       "flow along contours"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "Flow is toward the south; angles from the flow direction: [('W2', 33), ('W3', 79)].",
+     "scenario": "dp-orig-hydro-3-potentio",
+     "position": 54,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/9736c07da4dfc29e757f.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "ac0357b45c9559a13d8f3e10d182dd1b6d0cef6d9a64b9ab01ee31b0cb48f11d",
+       "width": 674,
+       "height": 690
+      }
+     ]
+    },
+    {
+     "kind": "potentio",
+     "topic": "measurement_maps",
+     "ask": "darcy",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / distance), calculate the specific discharge q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
+     "question_type": "numeric",
+     "choices": [],
+     "correct_index": null,
+     "answer": 0.09,
+     "accepted": [],
+     "tolerance": 0.0050000010000000004,
+     "points": 3.0,
+     "tier": "hard",
+     "key_value": 0.0913811548620257,
+     "key_text": "0.09",
+     "error_values": [
+      [
+       90.0,
+       "K x head difference"
+      ],
+      [
+       91.381155,
+       "gradient in m/km"
+      ]
+     ],
+     "needs_figure": true,
+     "rubric": "Computed from the scenario data.",
+     "explanation": "q = 30 x 0.0030.",
+     "decimals": 2,
+     "scenario": "dp-orig-hydro-3-potentio",
+     "position": 55,
+     "section": "Measuring and monitoring: maps, gauging (3.k)",
+     "tiebreaker": false,
+     "figure_no": 11,
+     "assets": [
+      {
+       "kind": "figure",
+       "url": "/static/media/dynamic-planet-2027-original/9736c07da4dfc29e757f.png",
+       "alt": "Figure 11",
+       "attribution": "Original figure drawn from the data shown in it for this practice test",
+       "license": "original work, project-owned",
+       "content_type": "image/png",
+       "specimen_label": "",
+       "sha256": "ac0357b45c9559a13d8f3e10d182dd1b6d0cef6d9a64b9ab01ee31b0cb48f11d",
+       "width": 674,
+       "height": 690
+      }
+     ]
     },
     {
      "kind": "rating",
@@ -11059,15 +11278,15 @@
      "explanation": "129.0 - 18.8.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-3-rating",
-     "position": 54,
+     "position": 56,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
-     "figure_no": 11,
+     "figure_no": 12,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/1cdb8dde4601edd662d3.png",
-       "alt": "Figure 11",
+       "alt": "Figure 12",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -11088,7 +11307,7 @@
      "correct_index": null,
      "answer": 586.0,
      "accepted": [],
-     "tolerance": 0.500000001,
+     "tolerance": 5.86,
      "points": 3.0,
      "tier": "hard",
      "key_value": 586.1702127659574,
@@ -11108,15 +11327,15 @@
      "explanation": "(129.0 - 18.8) / 18.8.",
      "decimals": 0,
      "scenario": "dp-orig-hydro-3-rating",
-     "position": 55,
+     "position": 57,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
-     "figure_no": 11,
+     "figure_no": 12,
      "assets": [
       {
        "kind": "figure",
        "url": "/static/media/dynamic-planet-2027-original/1cdb8dde4601edd662d3.png",
-       "alt": "Figure 11",
+       "alt": "Figure 12",
        "attribution": "Original figure drawn from the data shown in it for this practice test",
        "license": "original work, project-owned",
        "content_type": "image/png",
@@ -11129,18 +11348,18 @@
     }
    ],
    "profile": {
-    "items": 55,
-    "total_points": 122.0,
-    "avg_points_per_item": 2.218,
-    "figure_items": 29,
-    "figure_share": 0.527,
-    "figures": 11,
-    "single_choice_share": 0.564,
-    "numeric_share": 0.418,
-    "set_items": 1,
+    "items": 57,
+    "total_points": 129.0,
+    "avg_points_per_item": 2.263,
+    "figure_items": 32,
+    "figure_share": 0.561,
+    "figures": 12,
+    "single_choice_share": 0.544,
+    "numeric_share": 0.404,
+    "short_answer_items": 3,
     "type_count": {
      "numeric": 23,
-     "short_answer": 1,
+     "short_answer": 3,
      "single_choice": 31
     },
     "topic_count": {
@@ -11151,15 +11370,15 @@
      "hydrologic_cycle": 3,
      "karst": 4,
      "lakes": 5,
-     "measurement_maps": 2,
-     "paleohydrology": 5,
+     "measurement_maps": 5,
+     "paleohydrology": 4,
      "rivers_streams": 5,
      "water_quality": 3,
      "wetlands": 4
     },
     "points_by_value": {
-     "2.0": 43,
-     "3.0": 12
+     "2.0": 42,
+     "3.0": 15
     }
    },
    "profile_violations": [],
@@ -11169,6 +11388,12 @@
      "attempt": 0,
      "ask": "reach_grad",
      "reason": "value 3.75 sits on a rounding midpoint at 1 decimals"
+    },
+    {
+     "scenario": "potentio",
+     "attempt": 0,
+     "ask": "pair_gradient",
+     "reason": "pair_gradient: the wrong method 'head difference only' gives 3.0000, inside the tolerance of 3.0"
     },
     {
      "scenario": "lakestrat",

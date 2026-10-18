@@ -16,9 +16,11 @@ Deliberate deviations from the pooled numbers (documented, not hidden):
   lake profiles, karst, wetlands, sedimentary structures).
 - single-choice share is raised from 0.19 to about 0.5: a State-level paper is mostly multiple
   choice at 2 points, and multiple choice is the only format that is graded with no exact-match risk.
-- the rest of the answer types are numeric (graded with a tolerance) and a few 'select all' short
-  answers (graded against every accepted ordering); there is no free-text explanation item, because
-  the short-answer grader is an exact match for these items.
+- the rest are numeric (graded with a tolerance; every numeric key is positive, because an iPhone
+  decimal keypad has no minus sign) and short answers: one 'select all' item and two data-quoting
+  explanations per test. Short answers are graded by the LLM against the item's reference answer and
+  rubric (`answer_grading`), with an EXACT-MATCH fallback when no model is configured: with the
+  fallback a prose explanation scores zero, as every short answer in the imported real papers does.
 """
 from __future__ import annotations
 
@@ -38,20 +40,20 @@ MEASURED = {
 }
 
 TARGET = {
-    "items": (46, 58),
+    "items": (46, 60),
     "total_points": (100.0, 140.0),
     "duration_minutes": 55,
     "avg_points_per_item": (1.9, 2.9),            # real 1.12 / 2.75 / 3.47, pooled 2.22
     "figure_share": (0.36, 0.60),                 # real 0.40 / 0.04 / 0.0, pooled 0.19 (raised on purpose)
     "single_choice_share": (0.30, 0.58),          # real pooled 0.19 (raised on purpose)
     "numeric_share": (0.20, 0.55),
-    "set_items": (1, 5),                          # 'select all' short answers
+    "short_answer_items": (3, 6),                 # one select-all + two rubric explanations per test
     "figures": (10, 14),
     "topic_items": {                              # items per test, weighted to the 2027 manual sections 3.a-3.k
         "hydrologic_cycle": (3, 8), "climatic_controls": (3, 7), "drainage_networks": (3, 8),
-        "rivers_streams": (4, 14), "floods_hydrographs": (3, 10), "groundwater": (6, 14), "karst": (3, 7),
+        "rivers_streams": (4, 14), "floods_hydrographs": (3, 10), "groundwater": (5, 14), "karst": (3, 7),
         "lakes": (4, 8), "wetlands": (3, 7), "paleohydrology": (3, 8), "water_quality": (3, 8),
-        "measurement_maps": (1, 10),
+        "measurement_maps": (3, 12),
     },
 }
 
@@ -86,7 +88,7 @@ def summarize(items: list[dict]) -> dict:
         "figure_items": fig_items, "figure_share": round(fig_items / n, 3), "figures": len(figs),
         "single_choice_share": round(types.get("single_choice", 0) / n, 3),
         "numeric_share": round(types.get("numeric", 0) / n, 3),
-        "set_items": types.get("short_answer", 0),
+        "short_answer_items": types.get("short_answer", 0),
         "type_count": dict(sorted(types.items())),
         "topic_count": dict(sorted(topics.items())),
         "points_by_value": {str(k): sum(1 for i in items if i["points"] == k) for k in sorted({i["points"] for i in items})},
@@ -102,7 +104,7 @@ def check_profile(s: dict) -> list[str]:
             bad.append(f"{name} {value} outside [{lo}, {hi}]")
 
     for key in ("items", "total_points", "avg_points_per_item", "figure_share", "single_choice_share", "numeric_share",
-                "set_items", "figures"):
+                "short_answer_items", "figures"):
         band(key, s[key], TARGET[key])
     for topic, lo_hi in TARGET["topic_items"].items():
         band(f"topic[{topic}]", s["topic_count"].get(topic, 0), lo_hi)

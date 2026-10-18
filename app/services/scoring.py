@@ -119,6 +119,21 @@ def error_type_label(raw: str | None) -> str:
     return clipped + "…"
 
 
+_THOUSANDS_RE = re.compile(r"^-?\d{1,3}(,\d{3})+(\.\d+)?$")
+
+
+def parse_typed_number(raw) -> float:
+    """A number as a student types it. The browser sends numeric answers as {"text": "..."} (the answer box
+    is a text input), so the scorer must read that as well as a bare {"value": ...}. Accepts a Unicode minus
+    and thousands commas ("15,600"); anything else (units, words) is a ValueError, scored as a format error."""
+    if isinstance(raw, (int, float)) and not isinstance(raw, bool):
+        return float(raw)
+    text = str(raw if raw is not None else "").strip().replace("\u2212", "-")
+    if _THOUSANDS_RE.match(text):
+        text = text.replace(",", "")
+    return float(text)
+
+
 def score_response(question, answer: dict) -> tuple[bool, float, dict]:
     points = float(question.answer_spec.get("points", 1))
     if question.question_type == "single_choice":
@@ -138,7 +153,7 @@ def score_response(question, answer: dict) -> tuple[bool, float, dict]:
             return False, 0.0, {"error_type": "ungradeable", "gradeable": False}
         tolerance = float(question.answer_spec.get("tolerance", 0))
         try:
-            actual = float(answer.get("value"))
+            actual = parse_typed_number(answer.get("value") if answer.get("value") is not None else answer.get("text"))
         except (TypeError, ValueError):
             return False, 0.0, {"error_type": "numeric_format", "expected": expected}
         correct = abs(actual - expected) <= tolerance

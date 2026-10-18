@@ -424,8 +424,6 @@ def draw_karst_section(d, path):
         tx_, ty_ = targets[feat]
         ax.annotate(letter, (tx_, ty_), xytext=(sx, sy), ha="center", va="center", fontsize=11, weight="bold",
                     bbox=dict(boxstyle="circle,pad=0.25", fc="white", ec=ORANGE), arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9))
-    ax.text(10, 56, "surface stream", fontsize=7.5, color=BLUE, ha="center")
-    ax.text(88, 6, "limestone (beige)  shale (gray)", fontsize=7.5, ha="right", color="white")
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 62)
     ax.axis("off")

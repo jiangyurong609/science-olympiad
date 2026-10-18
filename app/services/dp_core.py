@@ -88,7 +88,13 @@ def numeric_item(*, kind, topic, ask, stem, key, d, points, tier="medium", error
     """A numeric item. `errors` are (value, label) results of the common wrong methods: each must
     fall OUTSIDE the tolerance or the item is refused (a wrong method would score as correct)."""
     answer = safe_round(key, d)
+    if answer <= 0:
+        # an iPhone decimal keypad has no minus sign, and zero is not a reading: ask for a size, not a signed value
+        raise Refuse(f"{ask}: numeric key {answer} is not positive")
     tolerance = tol if tol is not None else 0.5 * 10 ** (-d) + 1e-9
+    if tol is None and points >= 3:
+        # multi-step items: allow for rounding an intermediate result (1 percent of the key, never less than half a unit)
+        tolerance = max(tolerance, round(0.01 * answer, 6))
     for val, label in errors:
         if abs(val - answer) <= tolerance:
             raise Refuse(f"{ask}: the wrong method '{label}' gives {val:.4f}, inside the tolerance of {answer}")
@@ -141,6 +147,17 @@ def set_item(*, kind, topic, ask, stem, labels, universe, points=3.0, tier="hard
     it = _base(kind, topic, ask, stem, "short_answer", points, tier, labels, text, needs_figure, rubric, why)
     it["accepted"] = set_variants(labels)
     it["universe"] = list(universe)
+    return it
+
+
+def explain_item(*, kind, topic, ask, stem, reference, rubric, numbers, points=3.0, tier="hard", needs_figure=True,
+                 why="") -> dict:
+    """Short answer graded against a rubric (LLM grader; its deterministic fallback is exact match on `reference`).
+    `numbers` are the data-derived values the reference and the rubric must quote."""
+    it = _base(kind, topic, ask, stem, "short_answer", points, tier, numbers, reference, needs_figure, rubric, why)
+    it["accepted"] = [reference]
+    it["key_numbers"] = list(numbers)
+    it["explain"] = True
     return it
 
 

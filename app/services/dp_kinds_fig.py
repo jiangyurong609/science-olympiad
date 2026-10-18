@@ -9,7 +9,7 @@ from __future__ import annotations
 import math
 
 from app.services.dp_core import (
-    COMPASS8, FIGURE_PHRASE, LETTERS, Refuse, all_distinct, compass_of, dist, fnum, mc_item, numeric_item,
+    COMPASS8, FIGURE_PHRASE, LETTERS, Refuse, all_distinct, compass_of, dist, explain_item, fnum, mc_item, numeric_item,
     opposite, turned,
 )
 
@@ -150,7 +150,25 @@ def items_hydro_compare(d, rng):
                    ("Both are equally likely, because the storm was the same", "same rain"),
                    ("Neither; baseflow decides land use", "baseflow")],
             why="Paved ground sends water to the stream faster: a higher peak and a shorter lag.")),
+        ("explain_urban", lambda: _hydro_explain(d, la, lb, qa, qb, pre)),
     ])
+
+
+def _hydro_explain(d, la, lb, qa, qb, pre):
+    if not (la < lb and max(qa) > max(qb)):
+        raise Refuse("watershed A is not both faster and higher")
+    nums = [la, lb, max(qa), max(qb)]
+    ref = (f"Watershed A is more likely the paved suburb: its lag time is {la} h against {lb} h and its peak discharge is "
+           f"{max(qa)} m^3/s against {max(qb)} m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream "
+           "faster.")
+    return explain_item(
+        kind="hydro_compare", topic="floods_hydrographs", ask="explain_urban", points=3, numbers=nums, reference=ref,
+        stem=pre + "One watershed is mostly forest and the other is mostly paved suburb. Which watershed is more likely the paved suburb? "
+                   "Answer in one or two sentences that quote the lag time and the peak discharge of both watersheds.",
+        rubric=(f"Full credit (3): names Watershed A and quotes both lag times ({la} h and {lb} h) and both peaks ({max(qa)} and {max(qb)} m^3/s), "
+                "linking the shorter lag and higher peak to impervious cover. Partial (1-2): names A with a qualitative reason or only one of the "
+                "two measures. Zero: names B."),
+        why=ref)
 
 
 # =============================================================== flood frequency
@@ -263,7 +281,29 @@ def items_longprofile(d, rng):
             key=(z[0] - z[4]) / (x[4] - x[0]), d=1, errors=[(sum(g) / 4, "mean of the four reach gradients"),
                                                             (z[0] - z[4], "total relief")],
             why=f"{z[0] - z[4]} m over {x[4] - x[0]} km.")),
+        ("explain_drop", lambda: _longprofile_explain(reaches, g, pre)),
     ])
+
+
+def _longprofile_explain(reaches, g, pre):
+    steep = max(range(4), key=lambda i: g[i])
+    big = max(range(4), key=lambda i: reaches[i][2])
+    if big == steep:
+        raise Refuse("the steepest reach is also the largest drop")
+    a, b = reaches[big], reaches[steep]
+    nums = [a[2], a[1], round(g[big], 1), b[2], b[1], round(g[steep], 1)]
+    ref = (f"Reach {a[0]} has the largest drop ({a[2]} m) but it is {a[1]} km long, so its gradient is only {fnum(g[big], 1)} m/km; "
+           f"reach {b[0]} drops {b[2]} m over {b[1]} km, a gradient of {fnum(g[steep], 1)} m/km, which is steeper. "
+           "Gradient is the drop divided by the length of the reach, not the drop alone.")
+    return explain_item(
+        kind="longprofile", topic="rivers_streams", ask="explain_drop", points=3, numbers=nums, reference=ref,
+        stem=pre + f"Reach {a[0]} has the largest drop in elevation of the four reaches, yet it is not the steepest. In one or two sentences "
+                   "explain why, quoting the drop, length and gradient of that reach and of the reach that is steepest.",
+        rubric=(f"Full credit (3): says gradient = drop / length and quotes reach {a[0]} ({a[2]} m over {a[1]} km = {fnum(g[big], 1)} m/km) "
+                f"against the steepest reach {b[0]} ({b[2]} m over {b[1]} km = {fnum(g[steep], 1)} m/km). "
+                "Partial (1-2): compares drop and length qualitatively, or quotes only one reach's numbers. "
+                "Zero: says only that the steeper reach 'drops faster' without the length argument."),
+        why=ref)
 
 
 # =============================================================== Strahler network

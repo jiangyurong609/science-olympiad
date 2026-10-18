@@ -7,7 +7,7 @@ from __future__ import annotations
 import math
 
 from app.services.dp_core import (
-    FIGURE_PHRASE, Refuse, all_distinct, compass_of, dist, fnum, mc_item, numeric_item, opposite, set_item,
+    FIGURE_PHRASE, Refuse, all_distinct, compass_of, dist, explain_item, fnum, mc_item, numeric_item, opposite, set_item,
     turned,
 )
 from app.services.dp_kinds_fig import RULE_IN_STEM, run
@@ -79,7 +79,7 @@ def items_potentio(d, rng):
             raise Refuse("the two other wells are at nearly the same angle to the flow direction")
         key = a[0]["name"]
         return mc_item(
-            kind="potentio", topic="groundwater", ask="downgradient", rng=rng, points=2, tier="hard",
+            kind="potentio", topic="measurement_maps", ask="downgradient", rng=rng, points=2, tier="hard",
             stem=pre + f"A contaminant spill occurs at {hi['name']}, the well with the highest head. Which of the other "
                        "wells lies most nearly along the direction of groundwater flow from the spill?",
             key_text=key, key_value=key, sort=lambda t: t,
@@ -89,14 +89,14 @@ def items_potentio(d, rng):
 
     return run([
         ("flow_dir", lambda: mc_item(
-            kind="potentio", topic="groundwater", ask="flow_dir", rng=rng, points=2, tier="medium",
+            kind="potentio", topic="measurement_maps", ask="flow_dir", rng=rng, points=2, tier="medium",
             stem=pre + "In which general direction is the groundwater flowing across the mapped area?",
             key_text=f"Toward the {flow}", key_value=flow,
             wrong=[(f"Toward the {opposite(flow)}", "toward higher head"), (f"Toward the {turned(flow, 2)}", "along the contours"),
                    (f"Toward the {turned(flow, -2)}", "along the contours")],
             why="Groundwater flows from high head to low head, at right angles to the contours.")),
         ("pair_gradient", lambda: numeric_item(
-            kind="potentio", topic="groundwater", ask="pair_gradient", points=3, tier="hard",
+            kind="potentio", topic="measurement_maps", ask="pair_gradient", points=3, tier="hard",
             stem=pre + f"The hydraulic gradient between two wells is the difference in hydraulic head divided by the "
                        f"straight-line distance between them. What is the hydraulic gradient between {wa['name']} and "
                        f"{wb['name']}? Give the number only, in m/km, rounded to 1 decimal place.",
@@ -104,7 +104,7 @@ def items_potentio(d, rng):
             why=f"{fnum(dh, 1)} m over {fnum(dm / 1000, 3)} km.")),
         ("downgradient", downgrad),
         ("darcy", lambda: numeric_item(
-            kind="potentio", topic="groundwater", ask="darcy", points=3, tier="hard",
+            kind="potentio", topic="measurement_maps", ask="darcy", points=3, tier="hard",
             stem=pre + f"The aquifer's hydraulic conductivity K is {d['K_m_per_day']} m/day. Using the hydraulic gradient "
                        f"between {wa['name']} and {wb['name']} (head difference / distance), calculate the specific discharge "
                        "q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
@@ -137,7 +137,20 @@ def items_aquifer(d, rng):
     pre = (f"{FIG} The cross-section shows three wells, W1 to W3; the table gives each well's "
            "ground-surface elevation and the elevation of the water level in the well (m above sea level). ")
     names = sorted(w["name"] for w in wells)
+    def explain_flow():
+        nums = [flowing["level"], flowing["ground"]]
+        ref = (f"{flowing['name']} flows because the water level in the well ({fnum(flowing['level'], 1)} m) is higher than the ground surface "
+               f"({fnum(flowing['ground'], 1)} m): the confined water's pressure (hydraulic head) lifts it above the land surface.")
+        return explain_item(
+            kind="aquifer", topic="groundwater", ask="explain_flow", points=3, numbers=nums, reference=ref,
+            stem=pre + "One of the three wells would flow at the ground surface without pumping. Name it and explain why, comparing two numbers from the table.",
+            rubric=(f"Full credit (3): names {flowing['name']} and compares its water level ({fnum(flowing['level'], 1)} m) with its ground elevation "
+                    f"({fnum(flowing['ground'], 1)} m), saying the head of the confined aquifer is above the land surface. Partial (1-2): names the well "
+                    "with 'pressure' but no numbers, or numbers without naming the well. Zero: names another well."),
+            why=ref)
+
     return run([
+        ("explain_flow", explain_flow),
         ("flowing", lambda: mc_item(
             kind="aquifer", topic="groundwater", ask="flowing", rng=rng, points=2, tier="medium",
             stem=pre + "Which well would flow at the ground surface without pumping (a flowing artesian well)?",
@@ -336,16 +349,33 @@ def items_budget(d, rng):
     p, et, q, area = d["p_mm"], d["et_mm"], d["q_mm"], d["area_km2"]
     ds = [pi - ei - qi for pi, ei, qi in zip(p, et, q)]
     worst = min(range(5), key=lambda i: ds[i])
-    k = rng.choice([i for i in range(5) if i != worst])
+    gains = [i for i in range(5) if ds[i] > 0]
+    others = [i for i in range(5) if i != worst]
+    k = rng.choice(others)
     pre = (f"{FIG} The table gives the annual water budget of a closed watershed of {area} km^2 for five water years. "
            "All values are depths of water over the watershed in mm. Change in storage: dS = P - ET - Q (P precipitation, "
            "ET evapotranspiration, Q stream outflow). ")
+
+    def explain():
+        if not gains:
+            raise Refuse("no water year with a gain in storage")
+        g = rng.choice([i for i in gains if i != k] or gains)
+        nums = [p[g], et[g], q[g], ds[g]]
+        ref = (f"Storage rose in water year {g + 1} because precipitation ({p[g]} mm) exceeded evapotranspiration plus outflow "
+               f"({et[g]} + {q[g]} = {et[g] + q[g]} mm); dS = P - ET - Q = {ds[g]} mm, a gain.")
+        return explain_item(
+            kind="budget", topic="hydrologic_cycle", ask="explain_gain", points=3, numbers=nums, reference=ref,
+            stem=pre + f"Water in storage (soil, groundwater, snow) increased during water year {g + 1}. Explain why, using the values for that year.",
+            rubric=(f"Full credit (3): states dS = P - ET - Q and quotes P = {p[g]}, ET = {et[g]} and Q = {q[g]} mm to show P is larger than ET + Q "
+                    f"(dS = +{ds[g]} mm). Partial (1-2): says inputs exceeded outputs without the numbers, or quotes numbers without the balance. Zero: says storage fell."),
+            why=ref)
+
     return run([
         ("ds", lambda: numeric_item(
             kind="budget", topic="hydrologic_cycle", ask="ds", points=2, tier="easy",
-            stem=pre + f"What was the change in storage in water year {k + 1}? Give the number only, in mm (use a minus sign for a loss).",
-            key=ds[k], d=0, errors=[(p[k] - et[k], "P - ET"), (p[k] - et[k] + q[k], "Q added"), (-ds[k], "sign reversed")],
-            why=f"{p[k]} - {et[k]} - {q[k]}.")),
+            stem=pre + f"What was the size of the change in storage in water year {k + 1}, whether a gain or a loss? Give the number only, a positive number, in mm.",
+            key=abs(ds[k]), d=0, errors=[(abs(p[k] - et[k]), "P - ET"), (abs(p[k] - et[k] + q[k]), "Q added")],
+            why=f"|{p[k]} - {et[k]} - {q[k]}| = {abs(ds[k])} mm.")),
         ("worst", lambda: mc_item(
             kind="budget", topic="hydrologic_cycle", ask="worst", rng=rng, points=2, tier="medium",
             stem=pre + "In which water year did the watershed lose the most water from storage?",
@@ -353,7 +383,8 @@ def items_budget(d, rng):
             wrong=[(f"Water year {min(range(5), key=lambda i: p[i]) + 1}", "driest year"),
                    (f"Water year {max(range(5), key=lambda i: et[i]) + 1}", "highest ET"),
                    (f"Water year {min(range(5), key=lambda i: q[i]) + 1}", "lowest runoff"),
-                   (f"Water year {max(range(5), key=lambda i: ds[i]) + 1}", "greatest gain")],
+                   (f"Water year {max(range(5), key=lambda i: ds[i]) + 1}", "greatest gain")] +
+                  [(f"Water year {i + 1}", "other") for i in range(5)],
             why=f"dS by year: {ds}.")),
         ("runoff_ratio", lambda: numeric_item(
             kind="budget", topic="hydrologic_cycle", ask="runoff_ratio", points=2, tier="medium",
@@ -363,10 +394,11 @@ def items_budget(d, rng):
             why=f"{q[k]} / {p[k]}.")),
         ("volume", lambda: numeric_item(
             kind="budget", topic="hydrologic_cycle", ask="volume", points=4, tier="hard",
-            stem=pre + f"Convert the change in storage of water year {worst + 1} to a volume over the whole watershed "
-                       "(1 mm over 1 km^2 = 1000 m^3). Give the number only, in thousands of m^3 (use a minus sign for a loss), rounded to the nearest whole number.",
-            key=ds[worst] * area, d=0, errors=[(ds[worst] * area / 1000, "million m^3"), (ds[worst] * area * 1000, "m^3 not thousands")],
-            why=f"{ds[worst]} mm x {area} km^2 x 1000 m^3 = {ds[worst] * area * 1000} m^3.")),
+            stem=pre + "In one water year the watershed lost more water from storage than in any other. Convert that largest loss to a volume over the "
+                       "whole watershed (1 mm over 1 km^2 = 1000 m^3). Give the number only, as a positive number of thousands of m^3, rounded to the nearest whole number.",
+            key=-ds[worst] * area, d=0, errors=[(-ds[worst] * area / 1000, "million m^3"), (-ds[worst] * area * 1000, "m^3 not thousands")],
+            why=f"{-ds[worst]} mm x {area} km^2 x 1000 m^3 = {-ds[worst] * area * 1000} m^3.")),
+        ("explain_gain", explain),
     ])
 
 
@@ -426,6 +458,7 @@ def items_lakestrat(d, rng):
             stem=pre + "The epilimnion extends from the surface down to the top of the thermocline. How thick is the July epilimnion? Give the number only, in metres.",
             key=z[k], d=0, errors=[(z[k + 1], "bottom of thermocline"), (20, "whole lake")],
             why=f"Top of the thermocline is at {z[k]} m.")),
+        ("explain_inverse", lambda: _lake_explain(d, pre)),
         ("inverse", lambda: mc_item(
             kind="lakestrat", topic="lakes", ask="inverse", rng=rng, points=2, tier="medium",
             stem=pre + "In which month is the lake inversely stratified (colder water over warmer water)?",
@@ -435,11 +468,41 @@ def items_lakestrat(d, rng):
     ])
 
 
+def _lake_explain(d, pre):
+    tj, tw, z = d["temp_july_c"], d["temp_january_c"], d["depth_m"]
+    nums = [tw[0], tw[-1], tj[0], tj[-1]]
+    ref = (f"In January the surface water is colder ({fnum(tw[0], 1)} C) than the water at {z[-1]} m ({fnum(tw[-1], 1)} C), so colder, less dense "
+           f"water lies over warmer, denser water (water is densest near 4 C); in July it is the other way ({fnum(tj[0], 1)} C at the surface, "
+           f"{fnum(tj[-1], 1)} C at the bottom).")
+    return explain_item(
+        kind="lakestrat", topic="lakes", ask="explain_inverse", points=3, numbers=nums, reference=ref,
+        stem=pre + "One of the two profiles shows inverse stratification. Which month is it, and why is it called inverse? Quote the surface and bottom temperatures of both months.",
+        rubric=(f"Full credit (3): names January and quotes the January surface ({fnum(tw[0], 1)} C) and bottom ({fnum(tw[-1], 1)} C) temperatures, with the July surface "
+                f"({fnum(tj[0], 1)} C) and bottom ({fnum(tj[-1], 1)} C), explaining that colder water is on top. Partial (1-2): names January with the idea but "
+                "without the numbers. Zero: names July."),
+        why=ref)
+
+
 # =============================================================== wetland hydroperiod
 
 def _wet_class(vals):
     n = sum(1 for v in vals if v > 0)
     return "Permanently flooded" if n == 12 else "Seasonally flooded" if n >= 3 else "Saturated, with little or no standing water"
+
+
+def _wet_explain(d, pre, rule):
+    x = d["site_x_cm"]
+    flooded = [d["months"][i] for i in range(12) if x[i] > 0]
+    cx = _wet_class(x)
+    ref = (f"Site X has standing water (a level above 0) in {len(flooded)} months ({', '.join(flooded)}), which is between 3 and 11, so it is "
+           f"{cx.lower()}." if cx == "Seasonally flooded" else
+           f"Site X has standing water in {len(flooded)} months ({', '.join(flooded)}), so it is {cx.lower()}.")
+    return explain_item(
+        kind="wetland", topic="wetlands", ask="explain_hydroperiod", points=3, numbers=[len(flooded)], reference=ref,
+        stem=pre + rule + "How should Site X be classified? Name the class and give the number of months with standing water that justifies it.",
+        rubric=(f"Full credit (3): names the class '{cx}' and states {len(flooded)} months with a positive water level ({', '.join(flooded)}). "
+                "Partial (1-2): correct class without the count, or the count without the class. Zero: wrong class."),
+        why=ref)
 
 
 def gen_wetland(rng):
@@ -494,6 +557,7 @@ def items_wetland(d, rng):
             stem=pre + rule + "How should Site Y be classified?",
             key_text=cy, key_value=cy, wrong=[(c, "class") for c in classes if c != cy] + [("Open water (lake)", "lake")],
             why="Count the months with a positive level.", rubric=RULE_IN_STEM)),
+        ("explain_hydroperiod", lambda: _wet_explain(d, pre, rule)),
         ("larger_range", lambda: mc_item(
             kind="wetland", topic="wetlands", ask="larger_range", rng=rng, points=2, tier="medium",
             stem=pre + "Which site has the larger seasonal range in water level (highest month minus lowest month)?",
