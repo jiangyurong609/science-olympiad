@@ -178,6 +178,85 @@ GROUPS = [
               "into an interlocking mass with no layers."},
 ]
 
+# Reviewed wording. The agentic reviewer read the first drafts as a student would and rejected a hand-written line in
+# six of them ("four of the six are metallic", "color is the only thing that changes", "dark pyroxenes and amphiboles"
+# over a white tremolite, a "Pectolite" title with no pectolite on the List). Every sentence below is a statement a
+# reader can check against the cards in the same lesson.
+COPY = {
+    "native-elements-photo-lab": ("Native Elements: Metals, Carbon and Sulfur",
+        "A native element is a mineral made of a single element. This lesson covers the metals copper, gold and silver, "
+        "the two carbon minerals graphite and diamond, and sulfur."),
+    "sulfides-photo-lab": ("Sulfides: The Metallic Ore Minerals",
+        "Sulfides combine one or more metals with sulfur. Many are heavy and metallic, which makes streak, color and "
+        "heft the quickest first checks."),
+    "oxides-photo-lab": ("Oxides and Hydroxides: Hematite, Magnetite, Goethite, Rutile and More",
+        "Oxides pair a metal with oxygen, and goethite and limonite are hydrated iron oxides. Several of these are ores "
+        "of iron, manganese, titanium or zinc, and streak color separates iron minerals that look alike."),
+    "carbonates-photo-lab": ("Carbonates and Their Fizz Test",
+        "Carbonates contain the carbonate ion, and many of them react with dilute hydrochloric acid. A paper may "
+        "describe the acid reaction in writing: HCl is never used or provided at the event."),
+    "halides-sulfates-photo-lab": ("Halides and Sulfates: Evaporites and Vein Minerals",
+        "Halite and gypsum form where water evaporates. Gypsum appears under three names on the List (selenite, satin "
+        "spar and alabaster), so habit tells them apart, not chemistry."),
+    "phosphates-borates-photo-lab": ("Phosphates and the Borate Ulexite",
+        "Apatite is the Mohs 5 index mineral. The other phosphates here are known by color and by habit, and ulexite "
+        "is the borate on the List."),
+    "quartz-crystals-photo-lab": ("Quartz and Its Macrocrystalline Varieties",
+        "Every specimen here is quartz, silicon dioxide. The varieties differ in color and clarity, and trace "
+        "elements and natural radiation explain much of the color."),
+    "quartz-microcrystalline-photo-lab": ("Chalcedony, Jasper, Tiger's Eye, Aventurine and Opal",
+        "Agate and chalcedony, jasper, tiger's eye and aventurine are forms of quartz that show no obvious crystals, "
+        "and opal is related silica that is not crystalline."),
+    "feldspars-photo-lab": ("The Feldspar Group: Plagioclase and Potassium Feldspar",
+        "Feldspars are the most abundant minerals in the crust. Two cleavages near 90 degrees and a hardness near 6 are "
+        "the group's signature."),
+    "pyroxene-amphibole-photo-lab": ("Pyroxenes and Amphiboles: Read the Cleavage Angle",
+        "Pyroxenes and amphiboles both show two cleavages. The angle between the cleavage planes splits the two groups: "
+        "near 90 degrees for pyroxenes, near 56 and 124 degrees for amphiboles."),
+    "micas-clays-photo-lab": ("Micas, Talc and Kaolinite: The Sheet Silicates",
+        "Micas split into thin flexible sheets. Talc and kaolinite are sheet silicates too, and both are very soft."),
+    "garnets-index-silicates-photo-lab": ("Garnets and the Metamorphic Index Silicates",
+        "Garnet, kyanite and staurolite are minerals of metamorphic rock, while topaz, zircon, tourmaline and epidote "
+        "are known by habit and color. Habit and color carry most of the identification."),
+    "gems-beryl-spodumene-photo-lab": ("Beryl and Spodumene Gem Varieties",
+        "One mineral, several names: emerald, aquamarine and morganite are varieties of beryl, and kunzite and hiddenite "
+        "are varieties of spodumene. The trade name goes with the color, and the color comes from a trace element in an "
+        "otherwise identical crystal."),
+    "gems-corundum-olivine-organic-photo-lab": ("Corundum, Olivine, Pearl and Amber",
+        "Ruby and sapphire are corundum, peridot is olivine, and pearl and amber are not minerals because living "
+        "things made them."),
+    "other-silicates-photo-lab": ("Distinctive Silicates: Zeolites, Prehnite, Sodalite, Dioptase and More",
+        "The remaining silicates on the List are each known by one standout trait: a color, a habit or a luster. This "
+        "lesson collects those traits."),
+    "intrusive-igneous-photo-lab": ("Intrusive Igneous Rocks: Granite to Peridotite",
+        "Magma that cools slowly underground grows crystals big enough to see. Crystal size says how slowly it cooled; "
+        "the mix of light and dark minerals says how much silica it held."),
+    "extrusive-igneous-photo-lab": ("Extrusive Igneous Rocks: Rhyolite, Basalt, Glass and Ash",
+        "Lava that cools at the surface is fine-grained or glassy. Pumice and scoria are full of gas bubbles, and tuff is "
+        "consolidated volcanic ash."),
+    "clastic-sedimentary-photo-lab": ("Clastic Sedimentary Rocks: Gravel, Sand and Mud",
+        "Clastic rocks are made of broken pieces. The size of the pieces names the rock, rounded or angular pieces are a "
+        "clue to how they were carried, and arkose, greywacke and quartz sandstone are named varieties of sandstone."),
+    "carbonate-rocks-photo-lab": ("Limestone and Its Relatives",
+        "These rocks are made of carbonate minerals, so the acid test comes first. How the carbonate got there (shells, "
+        "ooids, spring water) sets the names."),
+    "evaporite-silica-iron-photo-lab": ("Rock Salt, Rock Gypsum, Chert, Diatomite and Banded Iron",
+        "Chemical and biochemical rocks that are not limestones: salts left by evaporation, silica from water or from "
+        "microscopic shells, and iron-rich bands."),
+    "coal-bauxite-photo-lab": ("Coal Ranks and Bauxite",
+        "Coal forms from buried plant matter, and its rank rises with burial and heat: lignite, then bituminous coal, "
+        "then anthracite. Bauxite is the residue of intense weathering."),
+    "foliated-metamorphic-photo-lab": ("Slate, Phyllite, Schist and Gneiss: The Metamorphic Ladder",
+        "Directed pressure aligns minerals into layers. The ladder from slate to phyllite to schist to gneiss is a ladder "
+        "of grade, and grain coarseness climbs with it."),
+    "non-foliated-metamorphic-photo-lab": ("Marble, Quartzite and Serpentinite: Metamorphic Rocks Without Strong Layering",
+        "These three metamorphic rocks show little or no layering, so foliation does not help identify them. Marble comes "
+        "from limestone or dolostone, quartzite from quartz sandstone, and serpentinite from ultramafic rock."),
+}
+for _group in GROUPS:
+    _group["title"], _group["intro"] = COPY[_group["slug"]]
+
+
 # --------------------------------------------------------------------------- facts, said safely
 
 FAMILY_LABEL = {
@@ -195,6 +274,7 @@ _DIAG_GUARDS = [
     (re.compile(r"luster|lustre|metallic", re.I), "metallic"),
     (re.compile(r"cleavage", re.I), "cleavage_planes"),
     (re.compile(r"fracture", re.I), "cleavage_planes"),
+    (re.compile(r"acid|fizz|effervesc", re.I), "acid"),
 ]
 
 
@@ -209,6 +289,25 @@ def contested() -> dict[str, dict[str, str]]:
 
 def ok(row: dict, field_name: str) -> bool:
     return certain(row, field_name) and field_name not in contested().get(row["slug"], {})
+
+
+PROP_FIELD = {
+    "acid": "acid", "hardness": "mohs", "specific_gravity": "sg", "streak": "streak_color", "cleavage": "cleavage_planes",
+    "cleavage_angle": "cleavage_planes", "luster": "metallic", "magnetism": "magnetic", "foliation": "foliation",
+    "texture": "grain", "composition": "silica", "grade": "foliation",
+}
+
+
+def distinguishing(a: dict, b: dict) -> list[dict]:
+    """The reviewed separating properties of a pair, minus any that rests on a contested field of either specimen."""
+    bad = contested()
+    out = []
+    for prop in ax.distinguishing_properties(a, b):
+        field = PROP_FIELD.get(prop["key"])
+        if field and (field in bad.get(a["slug"], {}) or field in bad.get(b["slug"], {})):
+            continue
+        out.append(prop)
+    return out
 
 
 def rng_for(*parts: str) -> random.Random:
@@ -226,22 +325,36 @@ def safe_diag(row: dict) -> list[str]:
     for line in row.get("diag") or []:
         if any(pat.search(line) and not ok(row, f) for pat, f in _DIAG_GUARDS):
             continue
+        # the card prints an Acid line for every certain acid result; repeating it from `diag` only adds noise,
+        # except for a partial reaction ("fizzes only when powdered"), which `diag` states and Acid cannot
+        if _DIAG_GUARDS[-1][0].search(line) and ok(row, "acid") and row.get("acid") in ("strong", "none"):
+            continue
         out.append(line)
     return out
 
 
 ACID_TEXT = {
-    "strong": "fizzes in cold dilute HCl",
+    "strong": "fizzes vigorously in cold dilute HCl",
     "weak": "fizzes weakly in cold dilute HCl (often only when powdered)",
-    "none": "no reaction in cold dilute HCl",
+    "none": "no visible fizzing in cold dilute HCl",
 }
 
 
+def _next_step(row: dict, rows: dict | None = None) -> str | None:
+    to = (row.get("axes") or {}).get("metamorphic_to") if is_rock(row) else None
+    if not to:
+        return None
+    rows = rows or load_rows()
+    return display_name(rows[to]) if to in rows else None
+
+
 def stated_fields(row: dict) -> dict[str, str]:
-    """field -> the exact text the cards say about it. Uncertain fields are absent by construction."""
+    """field -> the exact text the cards say about it. Uncertain and contested fields are absent by construction."""
     out: dict[str, str] = {}
     if is_rock(row):
         ax_ = row.get("axes") or {}
+        if ok(row, "family"):
+            out["rock_class"] = row["family"]
         if row["family"] == "igneous":
             if ok(row, "setting") and ax_.get("setting"):
                 out["setting"] = ax_["setting"]
@@ -250,9 +363,7 @@ def stated_fields(row: dict) -> dict[str, str]:
             if ok(row, "grain") and ax_.get("grain"):
                 out["grain"] = ax_["grain"].replace("_", " ")
         elif row["family"] == "sedimentary":
-            if ok(row, "origin") and ax_.get("origin"):
-                out["origin"] = ax_["origin"]
-            if ok(row, "grain") and ax_.get("grain") not in (None, "na"):
+            if ok(row, "grain") and (ax_.get("origin") == "clastic") and ax_.get("grain") not in (None, "na"):
                 out["grain"] = ax_["grain"]
             if "coal_rank" in ax_:
                 out["coal_rank"] = str(ax_["coal_rank"])
@@ -261,10 +372,16 @@ def stated_fields(row: dict) -> dict[str, str]:
                 out["foliation"] = ax_["foliation"].replace("_", "-")
             if ax_.get("grade"):
                 out["grade"] = str(ax_["grade"])
-        if row.get("composition"):
+        if row.get("composition") and ok(row, "composition"):
             out["composition"] = row["composition"]
         if ok(row, "acid"):
             out["acid"] = ACID_TEXT[row["acid"]]
+        if row.get("primary_use") and ok(row, "use"):
+            out["use"] = row["primary_use"]
+        if row.get("ore_of"):
+            out["ore_of"] = row["ore_of"]
+        if _next_step(row) and ok(row, "family"):
+            out["next"] = _next_step(row)
         return out
     if row.get("mohs") and ok(row, "mohs"):
         out["mohs"] = fmt_range(row["mohs"])
@@ -276,24 +393,37 @@ def stated_fields(row: dict) -> dict[str, str]:
         out["luster"] = row["luster"]
     if row.get("cleavage") and ok(row, "cleavage_planes"):
         out["cleavage"] = row["cleavage"]
+        if row.get("cleavage_planes") is not None:
+            out["cleavage_planes"] = str(row["cleavage_planes"])
     if row.get("formula") and ok(row, "formula"):
         out["formula"] = row["formula"]
     if ok(row, "acid"):
         out["acid"] = ACID_TEXT[row["acid"]]
     if row.get("ore_of"):
         out["ore_of"] = row["ore_of"]
+    if row.get("primary_use") and ok(row, "use"):
+        out["use"] = row["primary_use"]
+    if "magnetic" in row and row["magnetic"] and ok(row, "magnetic"):
+        out["magnetic"] = "yes"
     if row["kind"] == "mineral" and ok(row, "family") and row["family"] in FAMILY_LABEL:
         out["family"] = row["family"]
     return out
 
 
 def card_for(row: dict) -> dict:
-    """One specimen as one comparison row: cue = the measurable values, detail = how to recognise it."""
+    """One specimen as one comparison row: cue = the measurable values, detail = how to recognise it.
+
+    Everything a checkpoint in the same lesson can ask about a specimen is on its card (class, hardness, density,
+    streak, luster class, cleavage count, acid, ore, use, next metamorphic step), so a check never needs a fact the
+    student was not shown. A field that is uncertain or contested is not on the card and is never asked.
+    """
     s = stated_fields(row)
     cue_parts: list[str] = []
     detail_parts: list[str] = []
     if is_rock(row):
-        for key in ("setting", "silica", "grain", "origin", "foliation"):
+        if "rock_class" in s:
+            cue_parts.append(f"{s['rock_class']} rock")
+        for key in ("setting", "silica", "grain", "foliation"):
             if key in s:
                 cue_parts.append(("grain: " if key == "grain" else "") + s[key])
         if "coal_rank" in s:
@@ -304,9 +434,18 @@ def card_for(row: dict) -> dict:
             detail_parts.append(f"Texture: {row['texture']}.")
         if "composition" in s:
             detail_parts.append(f"Made of {s['composition']}.")
-        if "acid" in s and row["acid"] != "none":
+        if "acid" in s:
             detail_parts.append(f"Acid: {s['acid']}.")
+        if "use" in s:
+            detail_parts.append(f"Used for: {s['use']}.")
+        if "ore_of" in s:
+            detail_parts.append(f"Mined as an ore of {s['ore_of']}.")
+        if "next" in s:
+            lead = "At the next higher grade it becomes" if row["family"] == "metamorphic" else "When first metamorphosed it becomes"
+            detail_parts.append(f"{lead} {s['next']}.")
     else:
+        if "family" in s:
+            cue_parts.append(s["family"] if row["kind"] == "mineral" else "")
         if "mohs" in s:
             cue_parts.append(f"Mohs {s['mohs']}")
         else:
@@ -316,18 +455,31 @@ def card_for(row: dict) -> dict:
         if "streak" in s:
             cue_parts.append(f"streak {s['streak']}")
         if "luster" in s:
-            detail_parts.append(f"Luster: {s['luster']}.")
+            # the class in brackets only where the luster text is one plain word of that class; "metallic to earthy"
+            # is both, and a bracket that picks one contradicts the text beside it
+            klass = {"metallic": "metallic", "non_metallic": "non-metallic"}.get(row.get("metallic")) \
+                if _clean_metallic_split(row) else None
+            detail_parts.append(f"Luster: {s['luster']}" + (f" ({klass})" if klass else "") + ".")
         if "cleavage" in s:
-            detail_parts.append(f"Cleavage/fracture: {s['cleavage']}.")
-        if "acid" in s and row["acid"] != "none":
+            detail_parts.append(f"Breakage: {s['cleavage']}.")
+        if "cleavage_planes" in s:
+            n = s["cleavage_planes"]
+            detail_parts.append("Cleavage directions: " + ("none (breaks by fracture)" if n == "0" else n) + ".")
+        if "acid" in s:
             detail_parts.append(f"Acid: {s['acid']}.")
-        if "ore_of" in s:
+        if "magnetic" in s:
+            detail_parts.append("Attracted to a magnet.")
+        if "ore_of" in s and row["family"] != "native element":
             detail_parts.append(f"Ore of {s['ore_of']}.")
+        elif "ore_of" in s:
+            detail_parts.append(f"Mined as a source of {s['ore_of']}.")
+        if "use" in s:
+            detail_parts.append(f"Used for: {s['use']}.")
     for line in safe_diag(row)[:3]:
         detail_parts.append(line[0].upper() + line[1:] + ("" if line.endswith(".") else "."))
     return {
         "name": display_name(row),
-        "cue": " · ".join(cue_parts),
+        "cue": " \u00b7 ".join(p for p in cue_parts if p),
         "detail": " ".join(detail_parts),
     }
 
@@ -514,6 +666,10 @@ def _phrase(axis: str, value: str) -> str | None:
     return fn(value) if fn else None
 
 
+def a_an(word: str) -> str:
+    return "an" if word[:1].lower() in "aeiou" else "a"
+
+
 def _fact_note(row: dict, axis: str) -> str:
     v = values_of(row).get(axis)
     n = display_name(row)
@@ -521,7 +677,7 @@ def _fact_note(row: dict, axis: str) -> str:
         "streak_color": lambda: f"{n} leaves a {v} streak",
         "acid": lambda: f"{n}: {ACID_TEXT.get(v, '')}",
         "metallic": lambda: f"{n} has a {str(v).replace('_', '-')} luster",
-        "family": lambda: f"{n} is a {v}",
+        "family": lambda: f"{n} is {a_an(v)} {v}",
         "cleavage_planes": lambda: (f"{n} shows no cleavage (it breaks by fracture)" if v == "0" else
                                      f"{n} shows {'one' if v == '1' else v} cleavage direction{'s' if v != '1' else ''}"),
         "scratches_glass": lambda: f"{n} has Mohs {fmt_range(row['mohs'])}",
@@ -629,7 +785,14 @@ MARGIN = {"hardness": 1.0, "specific_gravity": 0.2}
 
 
 def _rank_ok(row: dict) -> bool:
-    return not row["group_row"] and row["slug"] not in VARIETY_NAMES
+    return not row["group_row"] and row["slug"] not in VARIETY_NAMES and row["kind"] != "organic"
+
+
+def _min_gap(axis_id: str, axis, order: list[str], rows: dict) -> float:
+    if axis_id not in MARGIN:
+        return 1.0
+    spans = [axis.interval(rows[s]) for s in order]
+    return min(b[0] - a[1] for a, b in zip(spans, spans[1:]))
 
 
 def _margins_ok(axis_id: str, axis, order: list[str], rows: dict) -> bool:
@@ -667,21 +830,24 @@ def gen_rank(group_slug: str, rows: dict, pool: list[str], cands: list[str], log
         for size in (4, 3):
             if len(universe) < size:
                 continue
+            # of every valid ordering, the one with the most specimens from this lesson, then the one whose neighbours are
+            # furthest apart: a rank item a careful reader could get wrong over a rounding difference is not worth asking
             for combo in itertools.combinations(universe, size):
-                if not any(c in pool for c in combo):
+                if sum(c in pool for c in combo) < min(2, len(pool)):
                     continue
                 if len({rows[c]["root"] for c in combo}) < size:
                     continue
                 res = ax.rank_ascending(axis, [rows[c] for c in combo])
                 if res.ok and _margins_ok(axis_id, axis, res.order, rows):
-                    best = (combo, res)
-                    break
+                    score = (sum(c in pool for c in combo), _min_gap(axis_id, axis, res.order, rows))
+                    if best is None or score > best[2]:
+                        best = (combo, res, score)
             if best:
                 break
         if not best:
             log.refuse(group_slug, f"rank:{axis_id}", "no 3 or 4 specimens rank without a tie or uncertain value")
             continue
-        combo, res = best
+        combo, res, _score = best
         asc = list(res.order)
         names = [display_name(rows[s]) for s in asc]
         gid = f"{group_slug}:rank:{axis_id}"
@@ -702,8 +868,10 @@ def gen_rank(group_slug: str, rows: dict, pool: list[str], cands: list[str], log
         notes = {i: "That order puts at least one pair the wrong way round." for i in range(len(choices)) if i != key}
         question = (f"Put these specimens in order from {order_words[axis_id]}: {', '.join(stem_names)}. "
                     f"Read each “<” as “is lower than”.")
+        why = ("None of the ranges overlap and each neighbouring pair is a clear step apart."
+               if axis_id in MARGIN else "These are classes on a fixed scale, so each rock has exactly one place on it.")
         blk = _checkpoint(gid, "Rank them", question, choices, key,
-                          f"Lowest to highest: {ranked}. None of the values overlap, so the order is not a judgment call.",
+                          f"Lowest to highest: {ranked}. {why}",
                           notes, "application",
                           {"gen": "rank", "axis": axis_id, "order": asc})
         out.append(Candidate("rank:" + axis_id, "application", blk, blk["spec"]))
@@ -773,7 +941,7 @@ def gen_lookalike_test(group_slug: str, rows: dict, pool: list[str], log: BuildL
             if is_rock(ra) != is_rock(rb):
                 continue
             foil_table = ROCK_FOILS if is_rock(ra) else MINERAL_FOILS
-            props = [p for p in ax.distinguishing_properties(ra, rb) if p["key"] in SEPARATING_LABEL]
+            props = [p for p in distinguishing(ra, rb) if p["key"] in SEPARATING_LABEL]
             # a rock pair separated by hardness (e.g. rock salt vs rock gypsum) uses the monomineralic Mohs value
             if not props:
                 continue
@@ -817,6 +985,7 @@ def gen_ore(group_slug: str, rows: dict, pool: list[str], cands: list[str], log:
             continue                      # "Copper is an ore of copper" is circular, not a question
         # no other choice may be an ore of the same element, principal or secondary
         wrong_pool = [c for c in cands if c != answer and rows[c].get("ore_of") and rows[c]["ore_of"] != el
+                      and c not in a["lookalikes"] and answer not in rows[c]["lookalikes"]
                       and el not in str(rows[c].get("also_ore_of") or "") and rows[c]["root"] != a["root"]
                       and not is_rock(rows[c])]
         if len(wrong_pool) < 3:
@@ -862,7 +1031,8 @@ def gen_application(group_slug: str, rows: dict, pool: list[str], cands: list[st
         arow = rows[answer]
         if arow["group_row"]:
             continue
-        others = [c for c in cands if c != answer and not rows[c]["group_row"] and rows[c]["root"] != arow["root"]]
+        others = [c for c in cands if c != answer and not rows[c]["group_row"] and rows[c]["root"] != arow["root"]
+                  and c not in arow["lookalikes"] and answer not in rows[c]["lookalikes"]]
         for target in ax.application_candidates([arow]):
             if target["basis"] in EXCLUDED_BASES:
                 continue
@@ -951,6 +1121,37 @@ def gen_two_clue(group_slug: str, rows: dict, pool: list[str], cands: list[str],
     return out
 
 
+def gen_parent_rock(group_slug: str, rows: dict, pool: list[str], cands: list[str], log: BuildLog) -> list[Candidate]:
+    """'Which rock becomes X when it is metamorphosed?', against rocks that cannot be its parent."""
+    out: list[Candidate] = []
+    for child in pool:
+        parents = [s for s, r in rows.items() if (r.get("axes") or {}).get("metamorphic_to") == child
+                   and r["family"] == "sedimentary" and ok(r, "family")]
+        if not parents or not is_rock(rows[child]) or rows[child]["family"] != "metamorphic":
+            continue
+        answer = parents[0]
+        # sedimentary look-alikes could be parents too (sandstone and arkose also make quartzite), so every
+        # distractor is an igneous or a metamorphic rock
+        wrong_pool = [c for c in cands if rows[c]["family"] in ("igneous", "metamorphic") and c != child
+                      and rows[c]["root"] != rows[child]["root"] and not rows[c]["group_row"]
+                      and ok(rows[c], "family")]
+        if len(wrong_pool) < 3:
+            continue
+        wrong = wrong_pool[:3]
+        gid = f"{group_slug}:parent:{child}"
+        r2 = rng_for(gid)
+        choices, key = _place(display_name(rows[answer]), [display_name(rows[w]) for w in wrong], r2)
+        notes = {i: "That is an igneous or an already-metamorphic rock, not the sedimentary rock this one forms from."
+                 for i in range(len(choices)) if i != key}
+        blk = _checkpoint(gid, "Work backwards to the parent rock",
+                          f"Which of these rocks is metamorphosed into {display_name(rows[child])}?", choices, key,
+                          f"{display_name(rows[answer])} becomes {display_name(rows[child])} when it is first metamorphosed.",
+                          notes, "application",
+                          {"gen": "parent_rock", "child": child, "answer": answer, "wrong": wrong})
+        out.append(Candidate("parent_rock", "application", blk, blk["spec"]))
+    return out
+
+
 def gen_metamorphic_next(group_slug: str, rows: dict, pool: list[str], cands: list[str], log: BuildLog) -> list[Candidate]:
     """'what does it first become' for a rock whose product is a rock on the List (single-valued in the table)."""
     out: list[Candidate] = []
@@ -996,27 +1197,49 @@ def _chunks(items: list, n: int) -> list[list]:
     return out
 
 
-def _routine(kind: str, group: dict) -> dict:
-    if kind == "mineral":
-        steps = [
-            ("Look before you test", "Name the luster first: metallic or not. Then note color, crystal shape (habit) and whether you see flat shiny faces."),
-            ("Scratch it", "Fingernail is about 2.5 and glass or a steel nail about 5.5. Decide only softer than, or harder than, each tool."),
-            ("Read the break", "Flat, repeating shiny faces are cleavage; count the directions and note the angle. Curved or uneven breaks are fracture."),
-            ("Use the paper clues", "Acid reaction, streak color and magnetism are often printed for you. Take them as given and do not argue with them."),
-            ("Check it against the List", "Identification is limited to the 2027 National List, so choose from names that are on it and use your annotated copy."),
-            ("Write the reason", "A name with one observed property beats a bare name; if you are unsure between two, write the test that would separate them."),
-        ]
-    else:
-        steps = [
-            ("Texture first", "Are there crystals, grains, layers or glass? Texture sorts the rock into a family before you think about a name."),
-            ("Size the pieces", "Crystal size or grain size is the next ladder: glassy, fine, coarse, very coarse for igneous; mud, sand, gravel for clastic."),
-            ("Read the color and what it is made of", "Light means felsic or quartz-rich; dark means mafic. For sedimentary rocks, ask what the grains are."),
-            ("Use the paper clues", "A written acid result or hardness is a clue meant to settle look-alikes. Use it."),
-            ("Check it against the List", "Only List names count. Annotate your List copy with the single tell for each rock."),
-            ("Write the reason", "State the family, the texture and the one observation that decided it."),
-        ]
+ROUTINES = {
+    "mineral": [
+        ("Look before you test", "Name the luster first: metallic or not. Then note color, crystal shape (habit) and whether you see flat shiny faces."),
+        ("Scratch it", "In a field kit a fingernail is about 2.5, a copper coin about 3.5, an iron nail about 4.5, glass about 5.5 and a steel file about 6.5. Decide only softer than, or harder than, each tool."),
+        ("Read the break", "Flat, repeating shiny faces are cleavage; count the directions and note the angle. Curved or uneven breaks are fracture."),
+        ("Use the paper clues", "Acid reaction, streak color and magnetism are often printed for you. Take them as given."),
+        ("Check it against the List", "Identification is limited to the 2027 National List, so choose from names that are on it and use your annotated copy."),
+        ("Write the reason", "A name with one observed property beats a bare name; if you are unsure between two, write the test that would separate them."),
+    ],
+    "igneous": [
+        ("Glass, bubbles or crystals?", "Glassy rocks show no crystals, vesicular rocks are full of bubble holes, and crystalline rocks show interlocking grains."),
+        ("Size the crystals", "The crystal-size ladder runs glassy, fine, coarse, very coarse. Crystals large enough to see usually mean slow cooling underground (intrusive); crystals too small to see usually mean fast cooling at the surface (extrusive). Large crystals in a fine groundmass (porphyritic) mix the two, so judge the groundmass."),
+        ("Light or dark minerals", "Silica rises from ultramafic to mafic to intermediate to felsic. As a first guess, light rocks are rich in quartz and feldspar (felsic) and dark rocks are rich in pyroxene and olivine (mafic or ultramafic)."),
+        ("Use the paper clues", "A printed composition or texture is a clue meant to settle look-alikes. Use it."),
+        ("Check it against the List", "Only List names count. Annotate your List copy with the single tell for each rock."),
+        ("Write the reason", "State the texture, the composition and the one observation that decided it."),
+    ],
+    "sedimentary": [
+        ("Pieces, shells or crystals?", "Look for broken pieces (clastic), visible shells or ooids, interlocking crystals, or banding."),
+        ("Size and shape the pieces", "Gravel is larger than 2 mm, sand is 1/16 to 2 mm and mud is finer. Well-rounded pieces have usually been carried farther than sharp, angular ones."),
+        ("Ask about acid", "A written acid result separates carbonate rocks from silica- and salt-rich ones. HCl is never used at the event."),
+        ("Use the paper clues", "A printed hardness, use or composition is a clue meant to settle look-alikes. Use it."),
+        ("Check it against the List", "Only List names count. Annotate your List copy with the single tell for each rock."),
+        ("Write the reason", "State what it is made of, how big the pieces are and the one observation that decided it."),
+    ],
+    "metamorphic": [
+        ("Layers or interlocking grains?", "Aligned minerals or banding mean foliation; a uniform interlocking mass means little or no foliation."),
+        ("Climb the ladder", "For foliated rocks, grain coarseness rises with grade: slate, then phyllite, then schist, then gneiss."),
+        ("Name the visible minerals", "Mica flakes, garnet crystals or a soapy feel point to the parent rock and the conditions."),
+        ("Use the paper clues", "A printed parent rock, acid result or texture is a clue meant to settle look-alikes. Use it."),
+        ("Check it against the List", "Only List names count. Annotate your List copy with the single tell for each rock."),
+        ("Write the reason", "State foliated or not, the grade if foliated, and the one observation that decided it."),
+    ],
+}
+
+
+def _routine(kind: str, group: dict, rows: dict | None = None) -> dict:
+    key = "mineral"
+    if kind == "rock":
+        rows = rows or load_rows()
+        key = rows[group["specimens"][0]]["family"]
     return {"type": "steps", "heading": "How to identify these at a station",
-            "steps": [{"label": a, "detail": b} for a, b in steps]}
+            "steps": [{"label": a, "detail": b} for a, b in ROUTINES[key]]}
 
 
 _HOME = {sp: (g["unit"], gi) for gi, g in enumerate(GROUPS) for sp in g["specimens"]}
@@ -1074,7 +1297,7 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
             if b not in rows or frozenset((a, b)) in seen:
                 continue
             seen.add(frozenset((a, b)))
-            props = ax.distinguishing_properties(rows[a], rows[b])
+            props = [p for p in distinguishing(rows[a], rows[b]) if p["key"] in SEPARATING_LABEL]
             if not props:
                 # no measured property in the table splits them: set the two reliable tells side by side
                 ta, tb = safe_diag(rows[a]), safe_diag(rows[b])
@@ -1082,7 +1305,7 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
                     continue
                 pair_cards.append({
                     "name": f"{display_name(rows[a])} vs {display_name(rows[b])}",
-                    "cue": "No single measured test separates them: compare the tells",
+                    "cue": "Compare the tells",
                     "detail": f"{display_name(rows[a])}: {ta[0]}. {display_name(rows[b])}: {tb[0]}."})
                 pair_specs.append({"a": a, "b": b, "keys": [], "tells_only": True})
                 continue
@@ -1099,23 +1322,27 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
         })
     if not pair_cards:
         log.refuse(slug, "lookalike-block", "no look-alike pair among the members has a separating property in the table")
-    blocks.append(_routine(kind, group))
+    blocks.append(_routine(kind, group, rows))
     # worked example on the first pair that has two or more separating properties, else one with one
     ex = None
     inside = [spc for spc in pair_specs if spc["keys"] and spc["a"] in members and spc["b"] in members]
     anywhere = [spc for spc in pair_specs if spc["keys"]]
+    for spc in pair_specs:
+        spc["keys"] = [k for k in spc["keys"] if k in SEPARATING_LABEL]
     for pool_ in (inside, anywhere):
         if pool_:
             ex = max(pool_, key=lambda spc: len(spc["keys"]))
             break
     if ex:
         a, b = ex["a"], ex["b"]
-        props = ax.distinguishing_properties(rows[a], rows[b])
+        props = [p for p in distinguishing(rows[a], rows[b]) if p["key"] in SEPARATING_LABEL]
         steps = [f"Start with the photo: both {display_name(rows[a])} and {display_name(rows[b])} could fit what you see."]
         for p in props[:3]:
             steps.append(f"{p['label'][0].upper() + p['label'][1:]}: {p['detail']}.")
-        steps.append(f"Match the result you are given to one description. It names the specimen: "
-                     f"{display_name(rows[a])} or {display_name(rows[b])}.")
+        top = props[0]
+        steps.append(f"Suppose the paper prints a test result beside the specimen. If it says the specimen "
+                     f"{top['hint'][a]}, write {display_name(rows[a])}; if it says the specimen {top['hint'][b]}, "
+                     f"write {display_name(rows[b])}.")
         blocks.append({"id": f"{slug}-worked", "type": "worked_example",
                        "heading": f"Worked comparison: {display_name(rows[a])} or {display_name(rows[b])}?",
                        "prompt": "A photo fits two specimens on the List. Work out which test settles it.",
@@ -1132,6 +1359,7 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
     cps += gen_two_clue(slug, rows, pool, cands, log, rng)
     cps += gen_application(slug, rows, pool, cands, log)
     cps += gen_metamorphic_next(slug, rows, pool, cands, log)
+    cps += gen_parent_rock(slug, rows, pool, cands, log)
     # choose: first application ones then recall, one per generator family, up to 5; keep distinct answers
     chosen: list[Candidate] = []
     seen_gen = set()
@@ -1158,11 +1386,41 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
     # spread checkpoints through the lesson: after the first comparison, after look-alikes, after the routine, end
     # order by what they need the student to have seen: measured values first, look-alike tests after the
     # look-alike cards, whole-station applications last
-    needs = {"rank": 0, "unique_value": 0, "ore": 1, "next_grade": 1, "application": 2, "two_clue": 2, "lookalike": 3}
+    needs = {"rank": 0, "unique_value": 0, "ore": 1, "next_grade": 1, "application": 2, "two_clue": 2, "parent_rock": 1, "lookalike": 3}
     tail = sorted(chosen, key=lambda c: (needs.get(c.spec["gen"], 1), c.gen))
     for i, c in enumerate(tail):
         c.block["id"] = f"{slug}-check-{i + 1}"
+    # A check may only ask about facts the student was shown. Specimens that come from other lessons as choices get
+    # their own cards here, placed before the first check.
+    needed: set[str] = set()
+    for c in tail:
+        needed |= referenced(c.spec)
+    neighbours = sorted(needed - set(members), key=lambda s: display_name(rows[s]))
+    if neighbours:
+        at = max(i for i, b in enumerate(blocks) if "-compare-" in str(b.get("id", ""))) + 1
+        parts = _chunks(neighbours, 6)
+        for k, chunk in enumerate(parts):
+            blocks.insert(at + k, {
+                "id": f"{slug}-neighbours-{k + 1}", "type": "property_cards",
+                "heading": "Neighbours you will compare against" + (f" ({k + 1} of {len(parts)})" if len(parts) > 1 else ""),
+                "body": "The checks in this lesson also set your specimens against these others from the List. Their photos "
+                        "are in their own lessons; these cards give the facts the checks use.",
+                "cards": [card_for(rows[x]) for x in chunk],
+                "spec": {"slugs": chunk, "stated": {x: sorted(stated_fields(rows[x])) for x in chunk}},
+            })
     return {"group": group, "blocks": blocks, "checkpoints": [c.block for c in tail]}
+
+
+def referenced(spec: dict) -> set[str]:
+    """Every specimen a checkpoint names as an answer or a choice (a look-alike pair is on its own card)."""
+    g = spec["gen"]
+    if g in {"unique_value", "ore", "two_clue", "application", "parent_rock"}:
+        return {spec["answer"], *spec["wrong"]}
+    if g == "rank":
+        return set(spec["order"])
+    if g == "next_grade":
+        return {spec["from"], spec["to"], *spec["wrong"]}
+    return set()
 
 
 def interleave(blocks: list[dict], checkpoints: list[dict]) -> list[dict]:
@@ -1174,6 +1432,10 @@ def interleave(blocks: list[dict], checkpoints: list[dict]) -> list[dict]:
     out = [blocks[0]]
     rest = blocks[1:]
     anchors = [i for i, b in enumerate(rest) if b["type"] in {"property_cards", "steps", "worked_example"}]
+    # no check before every card it can draw on has been shown: the last comparison / neighbour block comes first
+    ready = max([i for i, b in enumerate(rest) if "-compare-" in str(b.get("id", "")) or "-neighbours-" in str(b.get("id", ""))],
+                default=0)
+    anchors = [i for i in anchors if i >= ready]
     cps = list(checkpoints)
     # spread the checkpoints over the anchors: later anchors take the surplus
     slots: dict[int, list[dict]] = {}

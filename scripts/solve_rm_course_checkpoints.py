@@ -14,6 +14,8 @@ proof either is wrong; it is the signal that decides whether the item is ambiguo
 """
 from __future__ import annotations
 
+import argparse
+import hashlib
 import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -40,7 +42,17 @@ def _independent_solve(provider, stem: str, choices: list) -> dict:
                                   json.dumps({"stem": stem, "choices": [str(c) for c in choices]})).payload
 
 
-def main() -> int:
+def fingerprint(block: dict) -> str:
+    """What the judges saw and what they were checked against: stem, choices, key. Ids are positional and move."""
+    return hashlib.sha256(json.dumps([block["question"], block["choices"], block["correct_index"]],
+                                     ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    ap.add_argument("--rounds", type=int, default=3)
+    ap.add_argument("--workers", type=int, default=8)
+    args = ap.parse_args(argv)
     provider = OpenAICompatibleProvider()
     if not provider.configured:
         print("no model provider configured", file=sys.stderr)
@@ -56,26 +68,35 @@ def main() -> int:
             ver = _verify(provider, b, b["question"], b["choices"], b["correct_index"], [])
             errors = ver.get("errors") or []
             passed = ver.get("passed") if isinstance(ver.get("passed"), bool) else not errors
-            return {"lesson": slug, "id": b["id"], "gen": b["spec"]["gen"], "agreed": agreed, "verdict": verdict,
-                    "solver_choice": solved.get("chosen_index"), "key": b["correct_index"],
+            return {"agreed": agreed, "verdict": verdict, "solver_choice": solved.get("chosen_index"),
                     "ambiguous": bool(solved.get("ambiguous")), "verifier_passed": passed,
-                    "verifier_errors": errors, "verifier_warnings": ver.get("warnings") or []}
+                    "verifier_errors": [str(e)[:200] for e in errors]}
         except Exception as exc:  # noqa: BLE001
-            return {"lesson": slug, "id": b["id"], "error": f"{type(exc).__name__}: {str(exc)[:120]}"}
+            return {"error": f"{type(exc).__name__}: {str(exc)[:120]}"}
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(judge, jobs))
-    REPORT.write_text(json.dumps({"table_sha256": course["table_sha256"], "checked": len(results), "results": results},
-                                 indent=1, ensure_ascii=False) + "\n")
-    errors = [r for r in results if "error" in r]
-    dis = [r for r in results if "error" not in r and not r["agreed"]]
-    vfail = [r for r in results if "error" not in r and r["verifier_passed"] is False]
-    print(f"{len(results)} checkpoints judged: {len(errors)} judge errors, {len(dis)} solver disagreements, "
-          f"{len(vfail)} verifier objections")
-    for r in dis + vfail:
-        print(" ", r["id"], r.get("verdict"), "key", r.get("key"), "solver", r.get("solver_choice"),
-              "|", "; ".join(str(e)[:100] for e in r.get("verifier_errors", [])))
-    return 0
+    rounds = []
+    for n in range(1, args.rounds + 1):
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            rounds.append(list(pool.map(judge, jobs)))
+        bad = sum(1 for r in rounds[-1] if "error" in r or not r["agreed"] or r["verifier_passed"] is False)
+        print(f"round {n}: {bad} of {len(jobs)} objected", flush=True)
+    results = []
+    for i, (slug, b) in enumerate(jobs):
+        per_round = [r[i] for r in rounds]
+        unanimous = all("error" not in x and x["agreed"] and x["verifier_passed"] is not False for x in per_round)
+        results.append({"lesson": slug, "id": b["id"], "gen": b["spec"]["gen"], "fingerprint": fingerprint(b),
+                        "key": b["correct_index"], "unanimous": unanimous, "rounds": per_round})
+    REPORT.write_text(json.dumps({
+        "table_sha256": course["table_sha256"], "judge": "blind solver (zero-based note added) + independent verifier",
+        "rounds": args.rounds, "checked": len(results), "unanimous": sum(r["unanimous"] for r in results),
+        "results": results}, indent=1, ensure_ascii=False) + "\n")
+    failed = [r for r in results if not r["unanimous"]]
+    print(f"{len(results)} checkpoints x {args.rounds} rounds: {len(results) - len(failed)} unanimous, {len(failed)} not")
+    for r in failed:
+        for n, x in enumerate(r["rounds"], start=1):
+            if "error" in x or not x["agreed"] or x["verifier_passed"] is False:
+                print(" ", r["id"], f"round {n}", x.get("error") or x["verdict"], "|", "; ".join(x.get("verifier_errors", []))[:200])
+    return 0 if not failed else 1
 
 
 if __name__ == "__main__":

@@ -108,6 +108,7 @@ def _variant(source: dict, seed: int) -> dict:
         return {
             "question_type": "single_choice",
             "stem": f"Transfer check: {source['stem']}",
+            "figures": source.get("figures", []),
             "choices": new_choices,
             "answer_spec": {**source["answer_spec"], "correct_index": new_correct},
             "explanation": source.get("explanation", ""),
@@ -117,6 +118,7 @@ def _variant(source: dict, seed: int) -> dict:
     return {
         "question_type": source["question_type"],
         "stem": f"Transfer check: {source['stem']}",
+        "figures": source.get("figures", []),
         "choices": source.get("choices", []),
         "answer_spec": source["answer_spec"],
         "explanation": source.get("explanation", ""),

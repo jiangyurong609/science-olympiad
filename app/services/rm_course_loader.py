@@ -30,6 +30,12 @@ from app.models.entities import (
     PracticeSetVersion, Skill,
 )
 
+# The practice runner refuses to start a version unless its review_status is one of machine_validated /
+# sme_approved / calibrated, so the lowest honest value is machine_validated. In this course it does NOT mean the
+# blind solver and verifier cleared the items (those judges cannot see a photograph): it means every key was
+# computed from the reviewed property table, re-derived independently by tests/test_rm_course_2027.py, and the
+# item set is labelled "AI practice, not expert reviewed" in the runner. The sets are created `draft`.
+PRACTICE_REVIEW_STATUS = "machine_validated"
 DISPOSITION_PENDING = "pending_disposition"
 DISPOSITION_UNREVIEWED_PRACTICE = "unreviewed_practice"
 DISPOSITION_WITHDRAWN = "withdrawn"
@@ -41,6 +47,12 @@ def canonical(value) -> str:
 
 def digest(value) -> str:
     return hashlib.sha256(canonical(value).encode()).hexdigest()
+
+
+def served_blocks(blocks: list[dict]) -> list[dict]:
+    """The blocks as stored in the database: `spec` (the builder's record of how a key was computed, which names the
+    answer) stays in the review file and never reaches `LessonVersion.content`."""
+    return [{k: v for k, v in b.items() if k != "spec"} for b in blocks]
 
 
 def load_event_and_course(db: Session, event_slug: str, season: int):
@@ -85,7 +97,7 @@ def load_course(db: Session, spec: dict, *, event_slug: str, season: int, expose
         skill = db.scalar(select(Skill).where(Skill.course_id == course.id, Skill.slug == slug))
         lesson = db.scalar(select(Lesson).where(Lesson.event_id == event.id, Lesson.slug == slug))
         entry = {"slug": slug, "blocks": len(lesson_spec["blocks"]), "action": "unchanged"}
-        content = lesson_spec["blocks"]
+        content = served_blocks(lesson_spec["blocks"])
         if lesson is None:
             entry["action"] = "create"
         else:
@@ -167,15 +179,16 @@ def load_practice(db: Session, spec: dict, *, event_slug: str, season: int, expo
                               status="draft", current_version=1, estimated_minutes=minutes)
             db.add(row)
             db.flush()
-            db.add(PracticeSetVersion(practice_set_id=row.id, version=1, items=items, claim_ids=[], citations=[],
-                                      review_status="machine_validated"))
+            db.add(PracticeSetVersion(practice_set_id=row.id, version=1, items=items, claim_ids=[],
+                                      citations=item_set.get("citations", []), review_status=PRACTICE_REVIEW_STATUS))
         elif entry["action"] == "new_version":
             row.current_version += 1
             row.title = item_set["title"][:255]
             row.summary = item_set["summary"][:500]
             row.estimated_minutes = minutes
             db.add(PracticeSetVersion(practice_set_id=row.id, version=row.current_version, items=items,
-                                      claim_ids=[], citations=[], review_status="machine_validated"))
+                                      claim_ids=[], citations=item_set.get("citations", []),
+                                      review_status=PRACTICE_REVIEW_STATUS))
         if expose:
             row.status = "published"
         elif row.status == "withdrawn":

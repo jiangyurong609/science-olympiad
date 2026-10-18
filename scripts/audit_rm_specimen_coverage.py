@@ -197,6 +197,8 @@ def evidence(corpus: dict, rows: dict, resolve) -> dict[str, dict]:
                     ev[s]["Xp"].add(ref)
                 if exam["published"]:
                     ev[s]["Xlive"].add(ref)
+                    if item["assets"]:
+                        ev[s]["Xplive"].add(ref)
             for url in item["assets"]:
                 s = resolve(url)
                 if s:
@@ -224,7 +226,7 @@ def merge(a: dict, b: dict) -> dict:
 
 def counts(ev: dict, slug: str) -> dict:
     d = ev.get(slug, {})
-    return {k: len(d.get(k, [])) for k in ("L", "Lp", "X", "Xp", "P", "Pp")}
+    return {k: len(d.get(k, [])) for k in ("L", "Lp", "X", "Xp", "Xlive", "Xplive", "P", "Pp")}
 
 
 def summarize(ev: dict, rows: dict) -> dict:
@@ -232,11 +234,12 @@ def summarize(ev: dict, rows: dict) -> dict:
     for label, pred in (
         ("named in a lesson", lambda c: c["L"] > 0),
         ("photo shown in a lesson", lambda c: c["Lp"] > 0),
-        ("named in an exam item", lambda c: c["X"] > 0),
-        ("in an exam item with a photo", lambda c: c["Xp"] > 0),
+        ("named in any exam item (published or not)", lambda c: c["X"] > 0),
+        ("named in a PUBLISHED exam item", lambda c: c["Xlive"] > 0),
+        ("in a PUBLISHED exam item with a photo", lambda c: c["Xplive"] > 0),
         ("in a practice item", lambda c: c["P"] > 0),
         ("photo drilled in practice", lambda c: c["Pp"] > 0),
-        ("any of: photo in lesson, exam photo item or practice photo", lambda c: c["Lp"] + c["Xp"] + c["Pp"] > 0),
+        ("any photo a student can open (lesson, published exam item, practice)", lambda c: c["Lp"] + c["Xplive"] + c["Pp"] > 0),
     ):
         out[label] = sum(1 for s in rows if pred(counts(ev, s)))
     return out
@@ -252,23 +255,27 @@ def render_md(rows, before, after, groups) -> str:
              "| measure | before | after |", "|---|---|---|"]
     for k in sb:
         lines.append(f"| {k} | {sb[k]} / {len(rows)} | {sa[k]} / {len(rows)} |")
-    lines += ["", "Columns below: L lessons naming it, Lp lessons showing its photo, X exam items naming it, "
-              "Xp exam items naming it with a photo, P practice items, Pp practice items with its photo. "
-              "Counts are `before -> after`.", "",
-              "| specimen | home lesson | L | Lp | X | Xp | P | Pp |", "|---|---|---|---|---|---|---|---|"]
+    lines += ["", "Columns below: L lessons naming it, Lp lessons showing its photo, X exam items naming it (any exam, "
+              "including unpublished imports), Xlive the same in published exams, Xp/Xplive those items that carry "
+              "a photo, P practice items, Pp practice items with its photo. Counts are `before -> after`.", "",
+              "| specimen | home lesson | L | Lp | X | Xlive | Xp | Xplive | P | Pp |", "|---|---|---|---|---|---|---|---|---|---|"]
     for s, r in rows.items():
         b, a = counts(before, s), counts(after, s)
-        cells = [f"{b[k]} -> {a[k]}" for k in ("L", "Lp", "X", "Xp", "P", "Pp")]
+        cells = [f"{b[k]} -> {a[k]}" for k in ("L", "Lp", "X", "Xlive", "Xp", "Xplive", "P", "Pp")]
         lines.append(f"| {r['list_name']}{'' if r['usable'] else ' *'} | {groups.get(s, '-')} | " + " | ".join(cells) + " |")
     lines += ["", "\\* `usable = false` in the property table: the photo is a group row, outcrop, landscape or cut stone, so "
               "it is shown in its lesson with an honest caption but is never a Speed-ID or station item.", ""]
     gaps_before = [r["list_name"] for s, r in rows.items() if counts(before, s)["L"] == 0]
+    no_live_photo = [r["list_name"] for s, r in rows.items() if counts(before, s)["Xplive"] == 0]
     lines += ["## Gaps before", "",
               f"- {len(gaps_before)} specimens are not named in any live lesson: {', '.join(gaps_before) or 'none'}.",
-              f"- {sb['photo shown in a lesson']} of {len(rows)} specimens have a photo in any lesson, so a student could "
-              f"not see most of the List before studying it.",
-              f"- {sb['named in an exam item']} are named in an exam item; "
-              f"{len([s for s in rows if counts(before, s)['Xp'] > 0])} in an exam item that also carries a photo."]
+              f"- {sb['photo shown in a lesson']} of {len(rows)} specimens have a photo in any lesson.",
+              f"- {len(no_live_photo)} specimens appear in no published photo exam item and no lesson photo, so a student "
+              f"has nothing to look at for them: {', '.join(no_live_photo)}.",
+              f"- {sb['named in any exam item (published or not)']} specimens are named in some exam item "
+              f"({sb['named in a PUBLISHED exam item']} in a published exam); "
+              f"{sb['in a PUBLISHED exam item with a photo']} appear in a published exam item that carries a photo "
+              f"(real-paper identification items: the key names the specimen, the photo is the paper's own)."]
     gaps_after = [r["list_name"] for s, r in rows.items() if counts(after, s)["Lp"] == 0]
     not_drilled = [r["list_name"] for s, r in rows.items() if r["usable"] and counts(after, s)["Pp"] == 0]
     lines += ["", "## Gaps after", "",

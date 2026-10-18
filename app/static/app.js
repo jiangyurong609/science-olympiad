@@ -4677,7 +4677,7 @@ function remediationQuestionMarkup(question, name, submitAttr, transferId, caseI
     : `<label class="field"><span>Your answer</span>
          <textarea name="${name}" rows="4" placeholder="Write your answer in your own words."></textarea>
        </label>`;
-  return `<div class="question"><h3>${escapeHtml(question.stem)}</h3>${field}`
+  return `<div class="question"><h3>${escapeHtml(question.stem)}</h3>${practiceFiguresMarkup(question)}${field}`
     + `<button class="button button-primary" type="button" ${submitAttr}="${transferId}" data-for-case="${caseId}">${label}</button></div>`;
 }
 

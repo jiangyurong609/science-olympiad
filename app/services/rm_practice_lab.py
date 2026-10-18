@@ -25,7 +25,8 @@ from pathlib import Path
 from PIL import Image
 
 from app.services import rm_axes as ax
-from app.services.rm_course import GROUPS, UNITS, one_tell, safe_diag
+from app.services import rm_course
+from app.services.rm_course import GROUPS, UNITS, one_tell
 from app.services.rm_exam_assembler import clean_credit
 from app.services.rm_station_generator import (
     Station, LETTERS, THEMES, VARIETY_SLUGS, StationGenerator, ref_name,
@@ -210,6 +211,7 @@ def speed_id_sets(gen: StationGenerator, photos: dict) -> list[dict]:
             sets.append({
                 "slug": sid, "title": title, "kind": "speed_id", "specimens": [s for s in order if s not in skipped],
                 "skipped": skipped, "practice_type": "identification", "items": items,
+                "citations": rm_course.citations(),
                 "summary": f"{len(items)} unlabeled specimen photos. Name each one, then check why. "
                            f"Station Sprint gives {SECONDS_PER_ITEM} seconds a photo.",
             })
@@ -222,9 +224,34 @@ def _label_list(st, slugs) -> list[str]:
     return [st.label(s) for s in slugs]
 
 
+# station-generator axis / recall field -> the table field it reads, so an item built on a CONTESTED field
+# (data/review/rm-course-2027/contested_fields.json) is dropped exactly as the lessons drop it
+AXIS_FIELD = {
+    "foliation": "foliation", "acid_reaction": "acid", "cleavage_count": "cleavage_planes", "streak": "streak_color",
+    "glass_scratch": "mohs", "harder_than_quartz": "mohs", "hardness": "mohs", "specific_gravity": "sg",
+    "luster": "metallic", "rock_family": "family", "mineral_family": "family", "igneous_silica": "silica",
+    "silica": "silica", "metamorphic_grade": "foliation",
+}
+FIELD_FIELD = {"family": "family", "streak": "streak_color", "cleavage_planes": "cleavage_planes", "metamorphic_to": "family"}
+
+
+def touches_contested(spec: dict) -> bool:
+    bad = rm_course.contested()
+    field = AXIS_FIELD.get(spec.get("axis")) or FIELD_FIELD.get(spec.get("field"))
+    if not field or not bad:
+        return False
+    slugs = set(spec.get("listed") or [])
+    for key in ("specimen", "answer"):
+        v = spec.get(key)
+        slugs |= set(v) if isinstance(v, list) else {v} if v else set()
+    return any(field in bad.get(x, {}) for x in slugs)
+
+
 def _convert(gen: StationGenerator, st, it: dict, photos: dict, rng: random.Random, item_id: str) -> dict | None:
     rows = gen.rows
     kind = it["kind"]
+    if touches_contested(it["spec"]):
+        return None
     listed = it["asset_slugs"]
     figs = [figure(photos[s], st.label(s)) for s in listed]
     spec = it["spec"]
@@ -366,7 +393,7 @@ def station_lab_sets(gen: StationGenerator, photos_for) -> list[dict]:
         if not stations:
             continue
         photos = photos_for([s for st, _ in stations for s in st.slugs])
-        out_items, dropped = [], []
+        out_items, dropped, item_specs = [], [], {}
         for st, items in stations:
             for n, it in enumerate(items, start=1):
                 if it["kind"] not in CONVERTED_KINDS:
@@ -377,11 +404,15 @@ def station_lab_sets(gen: StationGenerator, photos_for) -> list[dict]:
                 if conv is None:
                     dropped.append(it["kind"])
                     continue
-                conv["spec"] = {**it["spec"], "station": st.number}
+                # The generator's spec names the answer (the specimen, the keyed order). It lives beside the items in
+                # the review file and never inside an item, because everything inside an item except the key,
+                # explanation and notes is served to the student's browser.
+                item_specs[conv["id"]] = {**it["spec"], "station": st.number}
                 out_items.append(conv)
         sets.append({
             "slug": f"station-lab-{ti}-{theme}", "title": f"Station Lab: {spec['title']}", "kind": "station_lab",
-            "theme": theme, "practice_type": "identification", "items": out_items, "dropped_kinds": dropped,
+            "theme": theme, "practice_type": "identification", "items": out_items, "item_specs": item_specs,
+            "dropped_kinds": dropped, "citations": rm_course.citations(),
             "specimens": [s for st, _ in stations for s in st.slugs],
             "summary": f"Two stations of {len(out_items)} items in all: identify five specimens from photos, then "
                        f"classify, rank and apply. Station Sprint gives {SECONDS_PER_ITEM} seconds an item.",

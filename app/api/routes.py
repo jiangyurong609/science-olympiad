@@ -2974,6 +2974,8 @@ def answer_practice_item(
                     "transfer_source": {
                         "question_type": "single_choice",
                         "stem": item.get("prompt", "Identify the specimen."),
+                        # a photo item must still show its photo when it comes back as a transfer check
+                        "figures": item.get("figures") or [],
                         "choices": choices,
                         "answer_spec": {"correct_index": item.get("correct_index", 0)},
                         "explanation": item.get("explanation", ""),
@@ -4824,7 +4826,8 @@ def create_transfer(case_id: int, db: Session = Depends(get_db), user: User = De
     payload = transfer.question_payload
     return {
         "transfer_id": transfer.id, "status": case.status,
-        "question": {"stem": payload["stem"], "choices": payload.get("choices", []), "question_type": payload["question_type"]},
+        "question": {"stem": payload["stem"], "choices": payload.get("choices", []), "question_type": payload["question_type"],
+                     "figures": payload.get("figures", [])},
     }
 
 
@@ -4870,7 +4873,8 @@ def create_delayed_review(case_id: int, db: Session = Depends(get_db), user: Use
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     payload = transfer.question_payload
-    return {"transfer_id": transfer.id, "question": {"stem": payload["stem"], "choices": payload.get("choices", []), "question_type": payload["question_type"]}}
+    return {"transfer_id": transfer.id, "question": {"stem": payload["stem"], "choices": payload.get("choices", []), "question_type": payload["question_type"],
+                                                     "figures": payload.get("figures", [])}}
 
 
 @router.post("/remediation/delayed-review/{transfer_id}/submit")

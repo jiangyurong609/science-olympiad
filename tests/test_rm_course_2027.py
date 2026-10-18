@@ -32,9 +32,17 @@ def reset_db():
     yield
 
 
+_TRACKED: set[str] | None = None
+
+
 def tracked(path: str) -> bool:
-    out = subprocess.run(["git", "ls-files", "--error-unmatch", path], cwd=ROOT, capture_output=True, text=True)
-    return out.returncode == 0
+    """In the git index or HEAD (one `git ls-files` for the whole module, not one per photo)."""
+    global _TRACKED
+    if _TRACKED is None:
+        out = subprocess.run(["git", "ls-files", "app/static/media/rocks-and-minerals", "app/static/media/rocks-and-minerals-b-practice"],
+                             cwd=ROOT, capture_output=True, text=True, check=True)
+        _TRACKED = set(out.stdout.splitlines())
+    return path in _TRACKED
 
 
 CONTESTED = json.loads((SPEC_DIR / "contested_fields.json").read_text())["fields"]
@@ -254,6 +262,7 @@ def test_rank_checkpoints_have_one_correct_order_with_no_ties_and_no_uncertain_v
         order, axis = sp["order"], sp["axis"]
         assert 3 <= len(order) <= 4 and len(set(order)) == len(order)
         assert not any(ROWS[s]["group_row"] or s in VARIETIES for s in order)
+        assert axis not in RANK_MARGIN or not any(ROWS[s]["kind"] == "organic" for s in order)
 
         def key_of(s):
             if axis in ("hardness", "specific_gravity"):
@@ -386,6 +395,10 @@ def test_lookalike_checkpoints_name_a_test_that_splits_the_pair_and_foils_that_d
     assert seen >= 15
 
 
+def a_lookalikes(slug):
+    return set(ROWS[slug]["lookalikes"]) | {s for s, r in ROWS.items() if slug in r["lookalikes"]}
+
+
 def test_ore_and_next_grade_checkpoints():
     ore = [b for _, b in checkpoints() if b["spec"]["gen"] == "ore"]
     nxt = [b for _, b in checkpoints() if b["spec"]["gen"] == "next_grade"]
@@ -395,6 +408,7 @@ def test_ore_and_next_grade_checkpoints():
         assert ROWS[sp["answer"]]["ore_of"] == sp["element"] and ROWS[sp["answer"]]["family"] != "native element"
         assert ROWS[sp["answer"]]["list_name"].lower() != sp["element"]
         for w in sp["wrong"]:
+            assert w not in a_lookalikes(sp["answer"])
             assert ROWS[w]["ore_of"] and ROWS[w]["ore_of"] != sp["element"]
             assert sp["element"] not in str(ROWS[w].get("also_ore_of") or "")
     for b in nxt:
@@ -440,6 +454,7 @@ def test_application_checkpoints_have_one_choice_with_the_use_ore_or_hazard():
         kind, _, value = sp["basis"].partition("=")
         a, wrong = ROWS[sp["answer"]], [ROWS[w] for w in sp["wrong"]]
         assert len(wrong) == 3 and b["choices"][b["correct_index"]] == name(a)
+        assert not (set(sp["wrong"]) & a_lookalikes(sp["answer"])), "a look-alike may share the use"
         if kind == "primary_use":
             assert a["primary_use"] == value and certain(a, "use")
             assert all(w["primary_use"] != value for w in wrong)
@@ -457,9 +472,25 @@ def test_application_checkpoints_have_one_choice_with_the_use_ore_or_hazard():
     assert seen >= 8
 
 
+def test_parent_rock_checkpoints():
+    seen = 0
+    for _, b in checkpoints():
+        sp = b["spec"]
+        if sp["gen"] != "parent_rock":
+            continue
+        seen += 1
+        assert ROWS[sp["answer"]]["axes"]["metamorphic_to"] == sp["child"] and ROWS[sp["answer"]]["family"] == "sedimentary"
+        assert ROWS[sp["child"]]["family"] == "metamorphic"
+        # no sedimentary distractor: sandstone and arkose also make quartzite, chalk and coquina also make marble
+        assert all(ROWS[w]["family"] in ("igneous", "metamorphic") and certain(ROWS[w], "family") for w in sp["wrong"])
+        assert not any(ROWS[w]["axes"].get("metamorphic_to") == sp["child"] for w in sp["wrong"])
+        assert b["choices"][b["correct_index"]] == name(ROWS[sp["answer"]])
+    assert seen >= 2
+
+
 def test_every_checkpoint_spec_is_one_of_the_checked_generators():
     assert {b["spec"]["gen"] for _, b in checkpoints()} <= {
-        "unique_value", "rank", "lookalike", "ore", "next_grade", "two_clue", "application"}
+        "unique_value", "rank", "lookalike", "ore", "next_grade", "two_clue", "application", "parent_rock"}
 
 
 # --------------------------------------------------------------------------- uncertainty
@@ -499,8 +530,12 @@ def test_no_uncertain_value_is_stated_as_fact_on_a_card():
             for card, slug in zip(b["cards"], b["spec"]["slugs"]):
                 row, text = ROWS[slug], card["cue"] + " " + card["detail"]
                 stated_total += 1
-                unc = set(row.get("uncertain") or [])
+                unc = set(row.get("uncertain") or []) | set(CONTESTED.get(slug, {}))
                 assert not (unc & set(b["spec"]["stated"][slug])), (slug, unc)
+                if "acid" in CONTESTED.get(slug, {}):
+                    assert "Acid:" not in text, slug
+                if "foliation" in CONTESTED.get(slug, {}):
+                    assert "non-foliated" not in text.lower(), slug
                 if "mohs" in unc:
                     assert not re.search(r"Mohs \d", text), slug
                 if "sg" in unc:
@@ -509,8 +544,11 @@ def test_no_uncertain_value_is_stated_as_fact_on_a_card():
                     assert "streak" not in text.lower(), slug
                 if "metallic" in unc:
                     assert "Luster:" not in text, slug
+                if "family" in unc and row["kind"] == "mineral":
+                    assert not any(f" {w} " in f" {card['cue']} " for w in ("oxide", "silicate", "sulfide", "carbonate")) \
+                        or "family" not in b["spec"]["stated"][slug], slug
                 if "cleavage_planes" in unc:
-                    assert "Cleavage/fracture" not in text, slug
+                    assert "Breakage" not in text and "Cleavage directions" not in text, slug
                 if "family" in unc:
                     assert "family" not in b["spec"]["stated"][slug]
                 for axis in ("silica", "grain", "origin", "foliation"):
@@ -594,6 +632,31 @@ def test_practice_items_never_name_a_specimen_in_the_prompt():
         assert not hits, (it["id"], hits, it["prompt"])
 
 
+SERVED = {"id", "prompt", "property_profile", "figures", "choices", "correct_index", "explanation",
+          "misconception_by_choice"}
+HIDDEN_FROM_STUDENT = {"correct_index", "explanation", "misconception_by_choice"}
+
+
+def test_an_item_carries_nothing_beyond_what_the_runner_serves_and_no_spec_that_names_the_answer():
+    """`_safe_practice_item` strips only the key, the explanation and the notes. Anything else on an item, such as the
+    generator's spec (which holds the answer's slug or the keyed order), is sent to the browser verbatim."""
+    for s, it in all_practice_items():
+        assert set(it) == SERVED, (it["id"], set(it) ^ SERVED)
+    for s in PRACTICE["sets"]:
+        if s["kind"] == "station_lab":
+            assert set(s["item_specs"]) == {it["id"] for it in s["items"]}
+
+
+def test_the_served_item_never_contains_its_key(client=None):
+    from app.api.routes import _safe_practice_item
+    for s, it in all_practice_items():
+        served = _safe_practice_item(it)
+        assert not (set(served) & HIDDEN_FROM_STUDENT)
+        blob = json.dumps(served)
+        assert it["explanation"] not in blob or it["explanation"] in it["choices"]
+        assert set(served) == SERVED - HIDDEN_FROM_STUDENT
+
+
 def test_practice_items_are_gradeable_and_the_runner_will_not_crash_on_them():
     for s, it in all_practice_items():
         assert it["property_profile"] == []                 # the runner calls .map on it
@@ -645,7 +708,7 @@ def test_station_labs_cover_every_kind_the_real_papers_ask():
     kinds = set()
     for s in PRACTICE["sets"]:
         if s["kind"] == "station_lab":
-            kinds |= {it["spec"]["kind"] for it in s["items"]}
+            kinds |= {s["item_specs"][it["id"]]["kind"] for it in s["items"]}
     assert {"identify", "classify_set", "classify_one", "rank", "application", "recall_photo"} <= kinds
     assert len([s for s in PRACTICE["sets"] if s["kind"] == "station_lab"]) >= 10
     assert len([s for s in PRACTICE["sets"] if s["kind"] == "speed_id"]) >= 10
@@ -654,10 +717,10 @@ def test_station_labs_cover_every_kind_the_real_papers_ask():
 def test_station_identify_items_are_keyed_to_the_photo_shown():
     n = 0
     for s, it in all_practice_items():
-        if s["kind"] != "station_lab" or it["spec"]["kind"] != "identify":
+        if s["kind"] != "station_lab" or s["item_specs"][it["id"]]["kind"] != "identify":
             continue
         n += 1
-        slug = it["spec"]["specimen"]
+        slug = s["item_specs"][it["id"]]["specimen"]
         photo = PHOTO_MAP[OPAQUE.match(it["figures"][0]["url"]).group(1) + ".jpg"]["slug"]
         assert photo == slug
         base = re.sub(r"\s*\(.*?\)", "", name(ROWS[slug])).split("/")[0].strip().replace(" Group", "")
@@ -717,6 +780,8 @@ def test_loader_is_additive_idempotent_withheld_by_default_and_exposes_only_as_u
         assert {x["action"] for x in again["lessons"]} == {"unchanged"}
         assert db.scalar(select(func.count()).select_from(LessonVersion)) == n_lessons
         assert db.scalar(select(func.count()).select_from(LessonSkill)) == n_lessons
+        for v in db.scalars(select(LessonVersion)):
+            assert not any("spec" in b for b in v.content), "the builder's spec names the answer; it is not stored"
         # exposure = unreviewed_practice with the version pinned, and never a review decision
         loader.load_course(db, COURSE, expose=True, write=True, **kw)
         loader.load_practice(db, PRACTICE, expose=True, write=True, **kw)
@@ -840,3 +905,117 @@ def test_audit_after_spec_covers_every_specimen_with_a_lesson_photo():
     assert summary["photo shown in a lesson"] == 150
     assert summary["named in a lesson"] == 150
     assert summary["photo drilled in practice"] == len([r for r in ROWS.values() if r["usable"]])
+
+
+# --------------------------------------------------------------------------- the blind judges
+
+def test_the_solver_report_judged_exactly_the_checkpoints_in_the_course_and_all_were_unanimous():
+    """Checkpoint ids are positional and move when a lesson is reordered, so the report is matched on a fingerprint
+    of stem + choices + key, not on the id. A report for a different version of the course fails here."""
+    import hashlib
+    report = json.loads((SPEC_DIR / "solver_report.json").read_text())
+    assert report["table_sha256"] == COURSE["table_sha256"]
+    assert report["rounds"] >= 3, "one pass is not enough: a single dissent in any round rejects an item"
+    fp = lambda b: hashlib.sha256(json.dumps([b["question"], b["choices"], b["correct_index"]],
+                                             ensure_ascii=False).encode()).hexdigest()[:16]
+    now = {(slug, fp(b)): b["id"] for slug, b in checkpoints()}
+    judged = {(r["lesson"], r["fingerprint"]): r for r in report["results"]}
+    assert set(now) == set(judged), "solver_report.json is stale: re-run scripts.solve_rm_course_checkpoints"
+    for r in judged.values():
+        assert len(r["rounds"]) == report["rounds"]
+        assert r["unanimous"], (r["id"], [x.get("verdict") or x.get("error") for x in r["rounds"]])
+
+
+def test_no_a_an_slip_in_lessons_or_practice_text():
+    """The verifier caught 'Corundum is a oxide' in round 1; a generated sentence needs its article chosen, not typed."""
+    pat = re.compile(r"\b[Aa] (?=[aeio]\w)(?!one\b|eu)\w+|\b[Aa]n (?![aeiouh])\w+")
+    hits = []
+
+    def walk(n, where):
+        if isinstance(n, str):
+            hits.extend((where, m.group(0)) for m in pat.finditer(n))
+        elif isinstance(n, dict):
+            for k, v in n.items():
+                if k not in ("spec", "url", "source_url", "id"):
+                    walk(v, where)
+        elif isinstance(n, list):
+            for x in n:
+                walk(x, where)
+
+    for l in lessons():
+        walk(l["blocks"], l["slug"])
+    for s in PRACTICE["sets"]:
+        walk(s["items"], s["slug"])
+    assert hits == []
+
+
+def test_every_fact_a_checkpoint_needs_is_on_a_card_shown_before_it():
+    """The reviewer rejected 20 of 23 first-draft lessons for checks that asked about specimens or facts the lesson never
+    presented. A check may only draw on specimens that have a card in its own lesson, ahead of it, carrying the field."""
+    NEEDS = {  # axis -> the stated field its card must carry
+        "streak_color": "streak", "acid": "acid", "family": "family", "cleavage_planes": "cleavage_planes",
+        "metallic": "luster", "scratches_glass": "mohs", "setting": "setting", "silica": "silica",
+        "igneous_grain": "grain", "sed_grain": "grain", "foliation": "foliation", "rock_class": "rock_class",
+    }
+    checked = 0
+    for l in lessons():
+        shown: dict[str, set[str]] = {}
+        for b in l["blocks"]:
+            if b["type"] == "property_cards" and "stated" in b.get("spec", {}):
+                for slug, fields in b["spec"]["stated"].items():
+                    shown[slug] = set(fields)
+            if b["type"] != "checkpoint":
+                continue
+            sp = b["spec"]
+            refs = set()
+            if sp["gen"] in ("unique_value", "ore", "two_clue", "application"):
+                refs = {sp["answer"], *sp["wrong"]}
+            elif sp["gen"] == "rank":
+                refs = set(sp["order"])
+            elif sp["gen"] == "next_grade":
+                refs = {sp["from"], sp["to"], *sp["wrong"]}
+            if sp["gen"] == "parent_rock":
+                refs = {sp["answer"], *sp["wrong"]}
+            assert refs <= set(shown), (b["id"], refs - set(shown))
+            if sp["gen"] == "unique_value":
+                for s in refs:
+                    assert NEEDS[sp["axis"]] in shown[s], (b["id"], s, sp["axis"])
+            if sp["gen"] == "two_clue":
+                for s in refs:
+                    for axis in sp["axes"]:
+                        assert NEEDS[axis] in shown[s], (b["id"], s, axis)
+            if sp["gen"] == "rank":
+                need = {"hardness": "mohs", "specific_gravity": "sg", "silica": "silica", "igneous_crystal_size": "grain",
+                        "sediment_grain_size": "grain", "metamorphic_grade": "grade", "coal_rank": "coal_rank"}[sp["axis"]]
+                assert all(need in shown[s] for s in refs), (b["id"], sp["axis"])
+            if sp["gen"] == "ore":
+                assert all("ore_of" in shown[s] for s in refs), b["id"]
+            if sp["gen"] == "application":
+                kind, _, value = sp["basis"].partition("=")
+                need = {"primary_use": "use", "ore_of": "ore_of"}.get(kind)
+                if need:
+                    assert need in shown[sp["answer"]], (b["id"], sp["answer"])
+            if sp["gen"] == "next_grade":
+                assert "next" in shown[sp["from"]], b["id"]
+            if sp["gen"] == "parent_rock":
+                assert "next" in shown[sp["answer"]] and "rock_class" in shown[sp["answer"]], b["id"]
+            checked += 1
+    assert checked >= 100
+
+
+def test_contested_fields_are_not_stated_asked_or_used_to_separate_a_pair():
+    assert {"barite", "celestite-celestine", "marble-metamorphic", "serpentinite", "goethite-limonite"} <= set(CONTESTED)
+    for slug, fields in CONTESTED.items():
+        for field in fields:
+            for _, b in checkpoints():
+                sp = b["spec"]
+                names = {sp.get("answer"), sp.get("a"), sp.get("b"), sp.get("from"), *(sp.get("wrong") or []), *(sp.get("order") or [])}
+                if slug not in names:
+                    continue
+                axis_field = {"acid": "acid", "cleavage_planes": "cleavage_planes", "foliation": "foliation", "family": "family"}
+                if sp["gen"] == "unique_value":
+                    assert {"acid": "acid", "cleavage_planes": "cleavage_planes", "foliation": "foliation",
+                            "family": "family"}.get(sp["axis"]) != field, (b["id"], slug, field)
+                if sp["gen"] == "lookalike":
+                    assert sp["answer_key"] not in {"acid": "acid", "cleavage": "cleavage_planes", "foliation": "foliation"} \
+                        or {"acid": "acid", "cleavage": "cleavage_planes", "foliation": "foliation"}[sp["answer_key"]] != field

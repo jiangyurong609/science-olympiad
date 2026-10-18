@@ -263,6 +263,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "9 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -384,7 +395,7 @@
       "Sphalerite"
      ],
      "correct_index": 3,
-     "explanation": "Sphalerite: smells of rotten eggs when scratched with acid.",
+     "explanation": "Sphalerite.",
      "misconception_by_choice": {
       "0": "That is Chalcopyrite: brassy yellow, often tarnished iridescent.",
       "1": "That is Bornite: iridescent purple-blue tarnish ('peacock ore').",
@@ -527,6 +538,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "9 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -600,7 +622,7 @@
      "misconception_by_choice": {
       "1": "That is Azurite: deep azure blue.",
       "2": "That is Aragonite: polymorph of calcite (orthorhombic).",
-      "3": "That is Calcite: fizzes vigorously in cold dilute HCl."
+      "3": "That is Calcite: double refraction through clear rhombs."
      }
     },
     {
@@ -626,7 +648,7 @@
      "explanation": "Azurite: deep azure blue.",
      "misconception_by_choice": {
       "0": "That is Malachite: banded botryoidal green masses.",
-      "2": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "2": "That is Calcite: double refraction through clear rhombs.",
       "3": "That is Aragonite: polymorph of calcite (orthorhombic)."
      }
     },
@@ -679,7 +701,7 @@
      "correct_index": 3,
      "explanation": "Magnesite: white massive, porcelain-like.",
      "misconception_by_choice": {
-      "0": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "0": "That is Calcite: double refraction through clear rhombs.",
       "1": "That is Aragonite: polymorph of calcite (orthorhombic).",
       "2": "That is Azurite: deep azure blue."
      }
@@ -707,7 +729,7 @@
      "explanation": "Fluorite: cubes or octahedra in many colors.",
      "misconception_by_choice": {
       "1": "That is Aragonite: polymorph of calcite (orthorhombic).",
-      "2": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "2": "That is Calcite: double refraction through clear rhombs.",
       "3": "That is Azurite: deep azure blue."
      }
     },
@@ -733,7 +755,7 @@
      "correct_index": 3,
      "explanation": "Aragonite: polymorph of calcite (orthorhombic).",
      "misconception_by_choice": {
-      "0": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "0": "That is Calcite: double refraction through clear rhombs.",
       "1": "That is Alabaster: fine-grained massive white gypsum.",
       "2": "That is Gypsum: scratched by a fingernail."
      }
@@ -762,7 +784,7 @@
      "misconception_by_choice": {
       "1": "That is Azurite: deep azure blue.",
       "2": "That is Aragonite: polymorph of calcite (orthorhombic).",
-      "3": "That is Calcite: fizzes vigorously in cold dilute HCl."
+      "3": "That is Calcite: double refraction through clear rhombs."
      }
     },
     {
@@ -812,7 +834,7 @@
       "Malachite"
      ],
      "correct_index": 1,
-     "explanation": "Calcite: fizzes vigorously in cold dilute HCl.",
+     "explanation": "Calcite: double refraction through clear rhombs.",
      "misconception_by_choice": {
       "0": "That is Azurite: deep azure blue.",
       "2": "That is Aragonite: polymorph of calcite (orthorhombic).",
@@ -845,6 +867,17 @@
       "2": "That is Barite: unusually heavy for a pale non-metallic mineral.",
       "3": "That is Alabaster: fine-grained massive white gypsum."
      }
+    }
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
     }
    ],
    "summary": "11 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
@@ -1133,10 +1166,21 @@
      "correct_index": 2,
      "explanation": "Turquoise: robin's-egg blue to blue-green.",
      "misconception_by_choice": {
-      "0": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "0": "That is Calcite: double refraction through clear rhombs.",
       "1": "That is Azurite: deep azure blue.",
       "3": "That is Aragonite: polymorph of calcite (orthorhombic)."
      }
+    }
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
     }
    ],
    "summary": "10 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
@@ -1375,6 +1419,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "8 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -1609,6 +1664,17 @@
       "2": "That is Turquoise: robin's-egg blue to blue-green.",
       "3": "That is Aventurine: quartz with flaky mica (fuchsite) inclusions giving a spangled glitter."
      }
+    }
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
     }
    ],
    "summary": "8 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
@@ -1875,6 +1941,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "9 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -2109,6 +2186,17 @@
       "2": "That is Grossular: green to orange-brown calcium garnet.",
       "3": "That is Tourmaline: striated triangular-looking prisms."
      }
+    }
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
     }
    ],
    "summary": "8 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
@@ -2431,6 +2519,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "11 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -2749,6 +2848,17 @@
       "1": "That is Rhodonite: pink with black manganese-oxide veins.",
       "2": "That is Dioptase: emerald-green crystals on matrix."
      }
+    }
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
     }
    ],
    "summary": "11 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
@@ -3099,6 +3209,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "12 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -3363,6 +3484,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "9 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -3599,6 +3731,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "8 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -3807,6 +3950,17 @@
      }
     }
    ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
+   ],
    "summary": "7 unlabeled specimen photos. Name each one, then check why. Station Sprint gives 45 seconds a photo."
   },
   {
@@ -3843,12 +3997,6 @@
       "1": "That is Quartz Sandstone: mature, nearly pure quartz sand.",
       "3": "That is Arkose: pink or reddish feldspar-rich sandstone.",
       "4": "That is Greywacke: dark 'dirty' sandstone deposited by turbidity currents."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "conglomerate-sedimentary",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -3878,12 +4026,6 @@
       "2": "That is Quartz Sandstone: mature, nearly pure quartz sand.",
       "3": "That is Breccia: angular fragments: little transport.",
       "4": "That is Arkose: pink or reddish feldspar-rich sandstone."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "greywacke",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -3913,12 +4055,6 @@
       "2": "That is Quartz Sandstone: mature, nearly pure quartz sand.",
       "3": "That is Breccia: angular fragments: little transport.",
       "4": "That is Greywacke: dark 'dirty' sandstone deposited by turbidity currents."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "arkose",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -3948,12 +4084,6 @@
       "1": "That is Greywacke: dark 'dirty' sandstone deposited by turbidity currents.",
       "2": "That is Conglomerate: rounded pebbles.",
       "3": "That is Quartz Sandstone: mature, nearly pure quartz sand."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "breccia-sedimentary",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -3983,12 +4113,6 @@
       "2": "That is Conglomerate: rounded pebbles.",
       "3": "That is Breccia: angular fragments: little transport.",
       "4": "That is Arkose: pink or reddish feldspar-rich sandstone."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "quartz-sandstone",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -4044,23 +4168,6 @@
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "clast_size",
-      "value": "gravel",
-      "listed": [
-       "conglomerate-sedimentary",
-       "greywacke",
-       "arkose",
-       "breccia-sedimentary",
-       "quartz-sandstone"
-      ],
-      "answer": [
-       "conglomerate-sedimentary",
-       "breccia-sedimentary"
-      ],
-      "station": 2
      }
     },
     {
@@ -4118,19 +4225,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=glass-making and hydraulic-fracturing sand",
-      "listed": [
-       "conglomerate-sedimentary",
-       "greywacke",
-       "arkose",
-       "breccia-sedimentary",
-       "quartz-sandstone"
-      ],
-      "answer": "quartz-sandstone",
-      "station": 2
      }
     },
     {
@@ -4158,19 +4252,92 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "clast_size",
-      "specimen": "breccia-sedimentary",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-1-2-1": {
+     "kind": "identify",
+     "specimen": "conglomerate-sedimentary",
+     "hint": true,
+     "station": 2
+    },
+    "station-1-2-2": {
+     "kind": "identify",
+     "specimen": "greywacke",
+     "hint": false,
+     "station": 2
+    },
+    "station-1-2-3": {
+     "kind": "identify",
+     "specimen": "arkose",
+     "hint": false,
+     "station": 2
+    },
+    "station-1-2-4": {
+     "kind": "identify",
+     "specimen": "breccia-sedimentary",
+     "hint": true,
+     "station": 2
+    },
+    "station-1-2-5": {
+     "kind": "identify",
+     "specimen": "quartz-sandstone",
+     "hint": false,
+     "station": 2
+    },
+    "station-1-2-6": {
+     "kind": "classify_set",
+     "axis": "clast_size",
+     "value": "gravel",
+     "listed": [
+      "conglomerate-sedimentary",
+      "greywacke",
+      "arkose",
+      "breccia-sedimentary",
+      "quartz-sandstone"
+     ],
+     "answer": [
+      "conglomerate-sedimentary",
+      "breccia-sedimentary"
+     ],
+     "station": 2
+    },
+    "station-1-2-8": {
+     "kind": "application",
+     "basis": "primary_use=glass-making and hydraulic-fracturing sand",
+     "listed": [
+      "conglomerate-sedimentary",
+      "greywacke",
+      "arkose",
+      "breccia-sedimentary",
+      "quartz-sandstone"
+     ],
+     "answer": "quartz-sandstone",
+     "station": 2
+    },
+    "station-1-2-9": {
+     "kind": "recall_photo",
+     "field": "clast_size",
+     "specimen": "breccia-sedimentary",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "conglomerate-sedimentary",
@@ -4215,12 +4382,6 @@
       "2": "That is Obsidian: black volcanic glass.",
       "3": "That is Pumice: light, froth-like, floats on water.",
       "4": "That is Diorite: salt-and-pepper look."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "basalt-igneous",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4250,12 +4411,6 @@
       "1": "That is Pegmatite: extremely coarse crystals.",
       "2": "That is Basalt: dark, fine-grained, may have vesicles.",
       "4": "That is Pumice: light, froth-like, floats on water."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "obsidian-igneous",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4285,12 +4440,6 @@
       "1": "That is Pegmatite: extremely coarse crystals.",
       "2": "That is Pumice: light, froth-like, floats on water.",
       "3": "That is Obsidian: black volcanic glass."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "diorite-igneous",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4320,12 +4469,6 @@
       "1": "That is Diorite: salt-and-pepper look.",
       "3": "That is Pumice: light, froth-like, floats on water.",
       "4": "That is Obsidian: black volcanic glass."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "pegmatite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4355,12 +4498,6 @@
       "2": "That is Obsidian: black volcanic glass.",
       "3": "That is Diorite: salt-and-pepper look.",
       "4": "That is Basalt: dark, fine-grained, may have vesicles."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "pumice-igneous",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4416,23 +4553,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "igneous_setting",
-      "value": "intrusive",
-      "listed": [
-       "basalt-igneous",
-       "obsidian-igneous",
-       "diorite-igneous",
-       "pegmatite",
-       "pumice-igneous"
-      ],
-      "answer": [
-       "diorite-igneous",
-       "pegmatite"
-      ],
-      "station": 1
      }
     },
     {
@@ -4481,24 +4601,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "igneous_crystal_size",
-      "direction": "decreasing",
-      "listed": [
-       "basalt-igneous",
-       "obsidian-igneous",
-       "diorite-igneous",
-       "pegmatite"
-      ],
-      "answer": [
-       "pegmatite",
-       "diorite-igneous",
-       "basalt-igneous",
-       "obsidian-igneous"
-      ],
-      "station": 1
      }
     },
     {
@@ -4547,19 +4649,6 @@
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "igneous_silica",
-      "value": "mafic",
-      "listed": [
-       "basalt-igneous",
-       "obsidian-igneous",
-       "pegmatite",
-       "pumice-igneous"
-      ],
-      "answer": "basalt-igneous",
-      "station": 1
      }
     },
     {
@@ -4587,12 +4676,6 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "texture",
-      "specimen": "pegmatite",
-      "station": 1
      }
     },
     {
@@ -4622,12 +4705,6 @@
       "2": "That is Tuff: light, porous, made of volcanic ash.",
       "3": "That is Andesite: gray fine-grained lava, lighter than basalt.",
       "4": "That is Granite: visible interlocking quartz, pink or white feldspar and dark specks."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "peridotite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -4657,12 +4734,6 @@
       "2": "That is Gabbro: dark coarse-grained rock.",
       "3": "That is Andesite: gray fine-grained lava, lighter than basalt.",
       "4": "That is Tuff: light, porous, made of volcanic ash."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "granite-igneous",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -4692,12 +4763,6 @@
       "2": "That is Peridotite: olive-green granular rock.",
       "3": "That is Tuff: light, porous, made of volcanic ash.",
       "4": "That is Granite: visible interlocking quartz, pink or white feldspar and dark specks."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "gabbro-igneous",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -4727,12 +4792,6 @@
       "2": "That is Andesite: gray fine-grained lava, lighter than basalt.",
       "3": "That is Granite: visible interlocking quartz, pink or white feldspar and dark specks.",
       "4": "That is Peridotite: olive-green granular rock."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "tuff",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -4762,12 +4821,6 @@
       "2": "That is Peridotite: olive-green granular rock.",
       "3": "That is Granite: visible interlocking quartz, pink or white feldspar and dark specks.",
       "4": "That is Tuff: light, porous, made of volcanic ash."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "andesite-igneous",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -4823,24 +4876,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "igneous_setting",
-      "value": "intrusive",
-      "listed": [
-       "peridotite",
-       "granite-igneous",
-       "gabbro-igneous",
-       "tuff",
-       "andesite-igneous"
-      ],
-      "answer": [
-       "peridotite",
-       "granite-igneous",
-       "gabbro-igneous"
-      ],
-      "station": 2
      }
     },
     {
@@ -4868,15 +4903,149 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "texture",
-      "specimen": "gabbro-igneous",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-2-1-1": {
+     "kind": "identify",
+     "specimen": "basalt-igneous",
+     "hint": false,
+     "station": 1
+    },
+    "station-2-1-2": {
+     "kind": "identify",
+     "specimen": "obsidian-igneous",
+     "hint": false,
+     "station": 1
+    },
+    "station-2-1-3": {
+     "kind": "identify",
+     "specimen": "diorite-igneous",
+     "hint": false,
+     "station": 1
+    },
+    "station-2-1-4": {
+     "kind": "identify",
+     "specimen": "pegmatite",
+     "hint": false,
+     "station": 1
+    },
+    "station-2-1-5": {
+     "kind": "identify",
+     "specimen": "pumice-igneous",
+     "hint": false,
+     "station": 1
+    },
+    "station-2-1-6": {
+     "kind": "classify_set",
+     "axis": "igneous_setting",
+     "value": "intrusive",
+     "listed": [
+      "basalt-igneous",
+      "obsidian-igneous",
+      "diorite-igneous",
+      "pegmatite",
+      "pumice-igneous"
+     ],
+     "answer": [
+      "diorite-igneous",
+      "pegmatite"
+     ],
+     "station": 1
+    },
+    "station-2-1-7": {
+     "kind": "rank",
+     "axis": "igneous_crystal_size",
+     "direction": "decreasing",
+     "listed": [
+      "basalt-igneous",
+      "obsidian-igneous",
+      "diorite-igneous",
+      "pegmatite"
+     ],
+     "answer": [
+      "pegmatite",
+      "diorite-igneous",
+      "basalt-igneous",
+      "obsidian-igneous"
+     ],
+     "station": 1
+    },
+    "station-2-1-9": {
+     "kind": "classify_one",
+     "axis": "igneous_silica",
+     "value": "mafic",
+     "listed": [
+      "basalt-igneous",
+      "obsidian-igneous",
+      "pegmatite",
+      "pumice-igneous"
+     ],
+     "answer": "basalt-igneous",
+     "station": 1
+    },
+    "station-2-1-10": {
+     "kind": "recall_photo",
+     "field": "texture",
+     "specimen": "pegmatite",
+     "station": 1
+    },
+    "station-2-2-1": {
+     "kind": "identify",
+     "specimen": "peridotite",
+     "hint": true,
+     "station": 2
+    },
+    "station-2-2-2": {
+     "kind": "identify",
+     "specimen": "granite-igneous",
+     "hint": false,
+     "station": 2
+    },
+    "station-2-2-3": {
+     "kind": "identify",
+     "specimen": "gabbro-igneous",
+     "hint": true,
+     "station": 2
+    },
+    "station-2-2-4": {
+     "kind": "identify",
+     "specimen": "tuff",
+     "hint": false,
+     "station": 2
+    },
+    "station-2-2-5": {
+     "kind": "identify",
+     "specimen": "andesite-igneous",
+     "hint": false,
+     "station": 2
+    },
+    "station-2-2-6": {
+     "kind": "classify_set",
+     "axis": "igneous_setting",
+     "value": "intrusive",
+     "listed": [
+      "peridotite",
+      "granite-igneous",
+      "gabbro-igneous",
+      "tuff",
+      "andesite-igneous"
+     ],
+     "answer": [
+      "peridotite",
+      "granite-igneous",
+      "gabbro-igneous"
+     ],
+     "station": 2
+    },
+    "station-2-2-8": {
+     "kind": "recall_photo",
+     "field": "texture",
+     "specimen": "gabbro-igneous",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -4884,6 +5053,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "basalt-igneous",
@@ -4933,12 +5113,6 @@
       "2": "That is Chert: hard, conchoidal fracture.",
       "3": "That is Rock Gypsum: soft, scratched by a fingernail.",
       "4": "That is Fossil Limestone: visible fossils in a calcite matrix."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "bituminous-coal",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -4968,12 +5142,6 @@
       "2": "That is Fossil Limestone: visible fossils in a calcite matrix.",
       "3": "That is Rock Gypsum: soft, scratched by a fingernail.",
       "4": "That is Diatomite: very light, chalky, abrasive."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "chert-sedimentary",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5003,12 +5171,6 @@
       "2": "That is Fossil Limestone: visible fossils in a calcite matrix.",
       "3": "That is Diatomite: very light, chalky, abrasive.",
       "4": "That is Chert: hard, conchoidal fracture."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "rock-gypsum-sedimentary",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5038,12 +5200,6 @@
       "1": "That is Rock Gypsum: soft, scratched by a fingernail.",
       "2": "That is Bituminous coal: dull and bright bands.",
       "3": "That is Chert: hard, conchoidal fracture."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "fossil-limestone",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5073,12 +5229,6 @@
       "2": "That is Fossil Limestone: visible fossils in a calcite matrix.",
       "3": "That is Bituminous coal: dull and bright bands.",
       "4": "That is Chert: hard, conchoidal fracture."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "diatomite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5134,22 +5284,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "acid_reaction",
-      "value": "fizzes",
-      "listed": [
-       "bituminous-coal",
-       "chert-sedimentary",
-       "rock-gypsum-sedimentary",
-       "fossil-limestone",
-       "diatomite"
-      ],
-      "answer": [
-       "fossil-limestone"
-      ],
-      "station": 1
      }
     },
     {
@@ -5207,19 +5341,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=filter aid and mild abrasive",
-      "listed": [
-       "bituminous-coal",
-       "chert-sedimentary",
-       "rock-gypsum-sedimentary",
-       "fossil-limestone",
-       "diatomite"
-      ],
-      "answer": "diatomite",
-      "station": 1
      }
     },
     {
@@ -5268,19 +5389,6 @@
       "0": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "sedimentary_origin",
-      "value": "chemical",
-      "listed": [
-       "bituminous-coal",
-       "rock-gypsum-sedimentary",
-       "fossil-limestone",
-       "diatomite"
-      ],
-      "answer": "rock-gypsum-sedimentary",
-      "station": 1
      }
     },
     {
@@ -5308,19 +5416,104 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "metamorphic_to",
-      "specimen": "fossil-limestone",
-      "station": 1
      }
     }
    ],
+   "item_specs": {
+    "station-3-1-1": {
+     "kind": "identify",
+     "specimen": "bituminous-coal",
+     "hint": false,
+     "station": 1
+    },
+    "station-3-1-2": {
+     "kind": "identify",
+     "specimen": "chert-sedimentary",
+     "hint": false,
+     "station": 1
+    },
+    "station-3-1-3": {
+     "kind": "identify",
+     "specimen": "rock-gypsum-sedimentary",
+     "hint": false,
+     "station": 1
+    },
+    "station-3-1-4": {
+     "kind": "identify",
+     "specimen": "fossil-limestone",
+     "hint": false,
+     "station": 1
+    },
+    "station-3-1-5": {
+     "kind": "identify",
+     "specimen": "diatomite",
+     "hint": false,
+     "station": 1
+    },
+    "station-3-1-6": {
+     "kind": "classify_set",
+     "axis": "acid_reaction",
+     "value": "fizzes",
+     "listed": [
+      "bituminous-coal",
+      "chert-sedimentary",
+      "rock-gypsum-sedimentary",
+      "fossil-limestone",
+      "diatomite"
+     ],
+     "answer": [
+      "fossil-limestone"
+     ],
+     "station": 1
+    },
+    "station-3-1-8": {
+     "kind": "application",
+     "basis": "primary_use=filter aid and mild abrasive",
+     "listed": [
+      "bituminous-coal",
+      "chert-sedimentary",
+      "rock-gypsum-sedimentary",
+      "fossil-limestone",
+      "diatomite"
+     ],
+     "answer": "diatomite",
+     "station": 1
+    },
+    "station-3-1-9": {
+     "kind": "classify_one",
+     "axis": "sedimentary_origin",
+     "value": "chemical",
+     "listed": [
+      "bituminous-coal",
+      "rock-gypsum-sedimentary",
+      "fossil-limestone",
+      "diatomite"
+     ],
+     "answer": "rock-gypsum-sedimentary",
+     "station": 1
+    },
+    "station-3-1-10": {
+     "kind": "recall_photo",
+     "field": "metamorphic_to",
+     "specimen": "fossil-limestone",
+     "station": 1
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "bituminous-coal",
@@ -5365,12 +5558,6 @@
       "1": "That is Serpentinite: waxy green with slickensides.",
       "2": "That is Phyllite: silky sheen, wavy surface.",
       "4": "That is Quartzite: breaks through grains, not around them."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "gneiss-metamorphic",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5400,12 +5587,6 @@
       "1": "That is Gneiss: coarse light and dark bands.",
       "2": "That is Garnet Schist: red garnets in a flaky mica matrix.",
       "4": "That is Phyllite: silky sheen, wavy surface."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "serpentinite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5435,12 +5616,6 @@
       "1": "That is Garnet Schist: red garnets in a flaky mica matrix.",
       "2": "That is Quartzite: breaks through grains, not around them.",
       "3": "That is Serpentinite: waxy green with slickensides."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "phyllite-metamorphic",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5470,12 +5645,6 @@
       "2": "That is Gneiss: coarse light and dark bands.",
       "3": "That is Serpentinite: waxy green with slickensides.",
       "4": "That is Phyllite: silky sheen, wavy surface."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "quartzite-metamorphic",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5505,84 +5674,6 @@
       "1": "That is Quartzite: breaks through grains, not around them.",
       "2": "That is Gneiss: coarse light and dark bands.",
       "4": "That is Serpentinite: waxy green with slickensides."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "garnet-schist",
-      "hint": false,
-      "station": 1
-     }
-    },
-    {
-     "id": "station-4-1-6",
-     "prompt": "Which of the specimens 1A, 1B, 1C, 1D, 1E are non-foliated? Choose the complete set.",
-     "property_profile": [],
-     "figures": [
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/e7035edbe69b697fcf3b.jpg",
-       "alt": "Specimen 1A",
-       "label": "Specimen 1A",
-       "credit": "Photo: Siim",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/72ce866556478e84eb42.jpg",
-       "alt": "Specimen 1B",
-       "label": "Specimen 1B",
-       "credit": "Photo: Gabriel HM",
-       "license": "CC BY-SA 4.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/414f62467a61d45901b1.jpg",
-       "alt": "Specimen 1C",
-       "label": "Specimen 1C",
-       "credit": "Photo: EdwardEMeyer",
-       "license": "CC BY-SA 4.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/763861235416359e573a.jpg",
-       "alt": "Specimen 1D",
-       "label": "Specimen 1D",
-       "credit": "Photo: Gabriel Haute Maurienne",
-       "license": "CC BY-SA 4.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/cb861122f9fdd1266b63.jpg",
-       "alt": "Specimen 1E",
-       "label": "Specimen 1E",
-       "credit": "Photo: James St. John",
-       "license": "CC BY 2.0"
-      }
-     ],
-     "choices": [
-      "1A, 1B, 1C",
-      "1A, 1B",
-      "1B, 1D",
-      "1E"
-     ],
-     "correct_index": 2,
-     "explanation": "1B, 1D. All and only: 1B, 1D (foliation: 1A is foliated; 1B is non-foliated; 1C is foliated; 1D is non-foliated; 1E is foliated).",
-     "misconception_by_choice": {
-      "0": "That set leaves out a specimen that fits, or includes one that does not.",
-      "1": "That set leaves out a specimen that fits, or includes one that does not.",
-      "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "foliation",
-      "value": "non_foliated",
-      "listed": [
-       "gneiss-metamorphic",
-       "serpentinite",
-       "phyllite-metamorphic",
-       "quartzite-metamorphic",
-       "garnet-schist"
-      ],
-      "answer": [
-       "serpentinite",
-       "quartzite-metamorphic"
-      ],
-      "station": 1
      }
     },
     {
@@ -5624,22 +5715,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "metamorphic_grade",
-      "direction": "decreasing",
-      "listed": [
-       "gneiss-metamorphic",
-       "phyllite-metamorphic",
-       "garnet-schist"
-      ],
-      "answer": [
-       "gneiss-metamorphic",
-       "garnet-schist",
-       "phyllite-metamorphic"
-      ],
-      "station": 1
      }
     },
     {
@@ -5697,19 +5772,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "env_tag=asbestos",
-      "listed": [
-       "gneiss-metamorphic",
-       "serpentinite",
-       "phyllite-metamorphic",
-       "quartzite-metamorphic",
-       "garnet-schist"
-      ],
-      "answer": "serpentinite",
-      "station": 1
      }
     },
     {
@@ -5737,19 +5799,92 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "metamorphic_to",
-      "specimen": "phyllite-metamorphic",
-      "station": 1
      }
     }
    ],
+   "item_specs": {
+    "station-4-1-1": {
+     "kind": "identify",
+     "specimen": "gneiss-metamorphic",
+     "hint": false,
+     "station": 1
+    },
+    "station-4-1-2": {
+     "kind": "identify",
+     "specimen": "serpentinite",
+     "hint": false,
+     "station": 1
+    },
+    "station-4-1-3": {
+     "kind": "identify",
+     "specimen": "phyllite-metamorphic",
+     "hint": false,
+     "station": 1
+    },
+    "station-4-1-4": {
+     "kind": "identify",
+     "specimen": "quartzite-metamorphic",
+     "hint": false,
+     "station": 1
+    },
+    "station-4-1-5": {
+     "kind": "identify",
+     "specimen": "garnet-schist",
+     "hint": false,
+     "station": 1
+    },
+    "station-4-1-7": {
+     "kind": "rank",
+     "axis": "metamorphic_grade",
+     "direction": "decreasing",
+     "listed": [
+      "gneiss-metamorphic",
+      "phyllite-metamorphic",
+      "garnet-schist"
+     ],
+     "answer": [
+      "gneiss-metamorphic",
+      "garnet-schist",
+      "phyllite-metamorphic"
+     ],
+     "station": 1
+    },
+    "station-4-1-9": {
+     "kind": "application",
+     "basis": "env_tag=asbestos",
+     "listed": [
+      "gneiss-metamorphic",
+      "serpentinite",
+      "phyllite-metamorphic",
+      "quartzite-metamorphic",
+      "garnet-schist"
+     ],
+     "answer": "serpentinite",
+     "station": 1
+    },
+    "station-4-1-10": {
+     "kind": "recall_photo",
+     "field": "metamorphic_to",
+     "specimen": "phyllite-metamorphic",
+     "station": 1
+    }
+   },
    "dropped_kinds": [
+    "classify_set",
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "gneiss-metamorphic",
@@ -5758,7 +5893,7 @@
     "quartzite-metamorphic",
     "garnet-schist"
    ],
-   "summary": "Two stations of 9 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
+   "summary": "Two stations of 8 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
   },
   {
    "slug": "station-lab-5-metallic",
@@ -5790,16 +5925,10 @@
      "correct_index": 3,
      "explanation": "Stibnite: long bladed or needle-like crystals.",
      "misconception_by_choice": {
-      "0": "That is Sphalerite: smells of rotten eggs when scratched with acid.",
+      "0": "That is Sphalerite.",
       "1": "That is Diamond: hardest natural substance.",
       "2": "That is Copper: malleable and ductile.",
       "4": "That is Bornite: iridescent purple-blue tarnish ('peacock ore')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "stibnite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5826,15 +5955,9 @@
      "explanation": "Diamond: hardest natural substance.",
      "misconception_by_choice": {
       "0": "That is Copper: malleable and ductile.",
-      "1": "That is Sphalerite: smells of rotten eggs when scratched with acid.",
+      "1": "That is Sphalerite.",
       "2": "That is Bornite: iridescent purple-blue tarnish ('peacock ore').",
       "4": "That is Stibnite: long bladed or needle-like crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "diamond",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5863,13 +5986,7 @@
       "0": "That is Diamond: hardest natural substance.",
       "2": "That is Stibnite: long bladed or needle-like crystals.",
       "3": "That is Copper: malleable and ductile.",
-      "4": "That is Sphalerite: smells of rotten eggs when scratched with acid."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "bornite",
-      "hint": false,
-      "station": 1
+      "4": "That is Sphalerite."
      }
     },
     {
@@ -5893,18 +6010,12 @@
       "Bornite"
      ],
      "correct_index": 0,
-     "explanation": "Sphalerite: smells of rotten eggs when scratched with acid.",
+     "explanation": "Sphalerite.",
      "misconception_by_choice": {
       "1": "That is Copper: malleable and ductile.",
       "2": "That is Stibnite: long bladed or needle-like crystals.",
       "3": "That is Diamond: hardest natural substance.",
       "4": "That is Bornite: iridescent purple-blue tarnish ('peacock ore')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "sphalerite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5930,16 +6041,10 @@
      "correct_index": 1,
      "explanation": "Copper: malleable and ductile.",
      "misconception_by_choice": {
-      "0": "That is Sphalerite: smells of rotten eggs when scratched with acid.",
+      "0": "That is Sphalerite.",
       "2": "That is Diamond: hardest natural substance.",
       "3": "That is Bornite: iridescent purple-blue tarnish ('peacock ore').",
       "4": "That is Stibnite: long bladed or needle-like crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "copper",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -5988,21 +6093,6 @@
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "luster",
-      "value": "non_metallic",
-      "listed": [
-       "stibnite",
-       "diamond",
-       "bornite",
-       "copper"
-      ],
-      "answer": [
-       "diamond"
-      ],
-      "station": 1
      }
     },
     {
@@ -6058,26 +6148,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "stibnite",
-       "diamond",
-       "bornite",
-       "sphalerite",
-       "copper"
-      ],
-      "answer": [
-       "copper",
-       "bornite",
-       "stibnite",
-       "sphalerite",
-       "diamond"
-      ],
-      "station": 1
      }
     },
     {
@@ -6135,19 +6205,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=antimony",
-      "listed": [
-       "stibnite",
-       "diamond",
-       "bornite",
-       "sphalerite",
-       "copper"
-      ],
-      "answer": "stibnite",
-      "station": 1
      }
     },
     {
@@ -6187,18 +6244,6 @@
      "misconception_by_choice": {
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "streak",
-      "value": "gray",
-      "listed": [
-       "stibnite",
-       "diamond",
-       "bornite"
-      ],
-      "answer": "stibnite",
-      "station": 1
      }
     },
     {
@@ -6226,12 +6271,6 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "stibnite",
-      "station": 1
      }
     },
     {
@@ -6261,12 +6300,6 @@
       "1": "That is Graphite: marks paper.",
       "2": "That is Galena: very dense.",
       "4": "That is Pyrite: brassy yellow cubes with striations ('fool's gold')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "chalcopyrite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -6296,12 +6329,6 @@
       "1": "That is Chalcopyrite: brassy yellow, often tarnished iridescent.",
       "3": "That is Pyrite: brassy yellow cubes with striations ('fool's gold').",
       "4": "That is Magnetite: strongly attracted to a magnet."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "graphite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -6331,12 +6358,6 @@
       "2": "That is Galena: very dense.",
       "3": "That is Graphite: marks paper.",
       "4": "That is Pyrite: brassy yellow cubes with striations ('fool's gold')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "magnetite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -6366,12 +6387,6 @@
       "1": "That is Graphite: marks paper.",
       "2": "That is Chalcopyrite: brassy yellow, often tarnished iridescent.",
       "3": "That is Galena: very dense."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "pyrite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -6401,12 +6416,6 @@
       "2": "That is Graphite: marks paper.",
       "3": "That is Magnetite: strongly attracted to a magnet.",
       "4": "That is Chalcopyrite: brassy yellow, often tarnished iridescent."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "galena",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -6462,24 +6471,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "mineral_family",
-      "value": "sulfide",
-      "listed": [
-       "chalcopyrite",
-       "graphite",
-       "magnetite",
-       "pyrite",
-       "galena"
-      ],
-      "answer": [
-       "chalcopyrite",
-       "pyrite",
-       "galena"
-      ],
-      "station": 2
      }
     },
     {
@@ -6535,26 +6526,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "chalcopyrite",
-       "graphite",
-       "magnetite",
-       "pyrite",
-       "galena"
-      ],
-      "answer": [
-       "galena",
-       "magnetite",
-       "pyrite",
-       "chalcopyrite",
-       "graphite"
-      ],
-      "station": 2
      }
     },
     {
@@ -6612,19 +6583,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=making sulfuric acid",
-      "listed": [
-       "chalcopyrite",
-       "graphite",
-       "magnetite",
-       "pyrite",
-       "galena"
-      ],
-      "answer": "pyrite",
-      "station": 2
      }
     },
     {
@@ -6682,20 +6640,6 @@
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "cleavage_count",
-      "value": 1,
-      "listed": [
-       "chalcopyrite",
-       "graphite",
-       "magnetite",
-       "pyrite",
-       "galena"
-      ],
-      "answer": "graphite",
-      "station": 2
      }
     },
     {
@@ -6723,15 +6667,208 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "galena",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-5-1-1": {
+     "kind": "identify",
+     "specimen": "stibnite",
+     "hint": false,
+     "station": 1
+    },
+    "station-5-1-2": {
+     "kind": "identify",
+     "specimen": "diamond",
+     "hint": false,
+     "station": 1
+    },
+    "station-5-1-3": {
+     "kind": "identify",
+     "specimen": "bornite",
+     "hint": false,
+     "station": 1
+    },
+    "station-5-1-4": {
+     "kind": "identify",
+     "specimen": "sphalerite",
+     "hint": false,
+     "station": 1
+    },
+    "station-5-1-5": {
+     "kind": "identify",
+     "specimen": "copper",
+     "hint": false,
+     "station": 1
+    },
+    "station-5-1-6": {
+     "kind": "classify_set",
+     "axis": "luster",
+     "value": "non_metallic",
+     "listed": [
+      "stibnite",
+      "diamond",
+      "bornite",
+      "copper"
+     ],
+     "answer": [
+      "diamond"
+     ],
+     "station": 1
+    },
+    "station-5-1-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "stibnite",
+      "diamond",
+      "bornite",
+      "sphalerite",
+      "copper"
+     ],
+     "answer": [
+      "copper",
+      "bornite",
+      "stibnite",
+      "sphalerite",
+      "diamond"
+     ],
+     "station": 1
+    },
+    "station-5-1-9": {
+     "kind": "application",
+     "basis": "ore_of=antimony",
+     "listed": [
+      "stibnite",
+      "diamond",
+      "bornite",
+      "sphalerite",
+      "copper"
+     ],
+     "answer": "stibnite",
+     "station": 1
+    },
+    "station-5-1-10": {
+     "kind": "classify_one",
+     "axis": "streak",
+     "value": "gray",
+     "listed": [
+      "stibnite",
+      "diamond",
+      "bornite"
+     ],
+     "answer": "stibnite",
+     "station": 1
+    },
+    "station-5-1-11": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "stibnite",
+     "station": 1
+    },
+    "station-5-2-1": {
+     "kind": "identify",
+     "specimen": "chalcopyrite",
+     "hint": true,
+     "station": 2
+    },
+    "station-5-2-2": {
+     "kind": "identify",
+     "specimen": "graphite",
+     "hint": true,
+     "station": 2
+    },
+    "station-5-2-3": {
+     "kind": "identify",
+     "specimen": "magnetite",
+     "hint": false,
+     "station": 2
+    },
+    "station-5-2-4": {
+     "kind": "identify",
+     "specimen": "pyrite",
+     "hint": true,
+     "station": 2
+    },
+    "station-5-2-5": {
+     "kind": "identify",
+     "specimen": "galena",
+     "hint": true,
+     "station": 2
+    },
+    "station-5-2-6": {
+     "kind": "classify_set",
+     "axis": "mineral_family",
+     "value": "sulfide",
+     "listed": [
+      "chalcopyrite",
+      "graphite",
+      "magnetite",
+      "pyrite",
+      "galena"
+     ],
+     "answer": [
+      "chalcopyrite",
+      "pyrite",
+      "galena"
+     ],
+     "station": 2
+    },
+    "station-5-2-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "chalcopyrite",
+      "graphite",
+      "magnetite",
+      "pyrite",
+      "galena"
+     ],
+     "answer": [
+      "galena",
+      "magnetite",
+      "pyrite",
+      "chalcopyrite",
+      "graphite"
+     ],
+     "station": 2
+    },
+    "station-5-2-9": {
+     "kind": "application",
+     "basis": "primary_use=making sulfuric acid",
+     "listed": [
+      "chalcopyrite",
+      "graphite",
+      "magnetite",
+      "pyrite",
+      "galena"
+     ],
+     "answer": "pyrite",
+     "station": 2
+    },
+    "station-5-2-10": {
+     "kind": "classify_one",
+     "axis": "cleavage_count",
+     "value": 1,
+     "listed": [
+      "chalcopyrite",
+      "graphite",
+      "magnetite",
+      "pyrite",
+      "galena"
+     ],
+     "answer": "graphite",
+     "station": 2
+    },
+    "station-5-2-11": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "galena",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -6739,6 +6876,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "stibnite",
@@ -6788,12 +6936,6 @@
       "2": "That is Rhodochrosite: rose-pink to red banded or rhombs.",
       "3": "That is Gypsum: scratched by a fingernail.",
       "4": "That is Dolomite: fizzes weakly in cold dilute HCl unless powdered."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "azurite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -6823,12 +6965,6 @@
       "1": "That is Azurite: deep azure blue.",
       "3": "That is Barite: unusually heavy for a pale non-metallic mineral.",
       "4": "That is Rhodochrosite: rose-pink to red banded or rhombs."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "dolomite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -6858,12 +6994,6 @@
       "1": "That is Barite: unusually heavy for a pale non-metallic mineral.",
       "2": "That is Dolomite: fizzes weakly in cold dilute HCl unless powdered.",
       "3": "That is Gypsum: scratched by a fingernail."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "rhodochrosite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -6893,12 +7023,6 @@
       "2": "That is Gypsum: scratched by a fingernail.",
       "3": "That is Dolomite: fizzes weakly in cold dilute HCl unless powdered.",
       "4": "That is Azurite: deep azure blue."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "barite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -6928,12 +7052,6 @@
       "2": "That is Dolomite: fizzes weakly in cold dilute HCl unless powdered.",
       "3": "That is Rhodochrosite: rose-pink to red banded or rhombs.",
       "4": "That is Barite: unusually heavy for a pale non-metallic mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "gypsum",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -6989,24 +7107,6 @@
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "mineral_family",
-      "value": "carbonate",
-      "listed": [
-       "azurite",
-       "dolomite",
-       "rhodochrosite",
-       "barite",
-       "gypsum"
-      ],
-      "answer": [
-       "azurite",
-       "dolomite",
-       "rhodochrosite"
-      ],
-      "station": 1
      }
     },
     {
@@ -7062,26 +7162,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "increasing",
-      "listed": [
-       "azurite",
-       "dolomite",
-       "rhodochrosite",
-       "barite",
-       "gypsum"
-      ],
-      "answer": [
-       "gypsum",
-       "dolomite",
-       "rhodochrosite",
-       "azurite",
-       "barite"
-      ],
-      "station": 1
      }
     },
     {
@@ -7139,19 +7219,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=drywall and plaster",
-      "listed": [
-       "azurite",
-       "dolomite",
-       "rhodochrosite",
-       "barite",
-       "gypsum"
-      ],
-      "answer": "gypsum",
-      "station": 1
      }
     },
     {
@@ -7209,20 +7276,6 @@
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "streak",
-      "value": "blue",
-      "listed": [
-       "azurite",
-       "dolomite",
-       "rhodochrosite",
-       "barite",
-       "gypsum"
-      ],
-      "answer": "azurite",
-      "station": 1
      }
     },
     {
@@ -7250,12 +7303,6 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "barite",
-      "station": 1
      }
     },
     {
@@ -7281,16 +7328,10 @@
      "correct_index": 1,
      "explanation": "Malachite: banded botryoidal green masses.",
      "misconception_by_choice": {
-      "0": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "0": "That is Calcite: double refraction through clear rhombs.",
       "2": "That is Siderite: tan to brown rhombs.",
       "3": "That is Fluorite: cubes or octahedra in many colors.",
       "4": "That is Aragonite: polymorph of calcite (orthorhombic)."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "malachite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -7316,16 +7357,10 @@
      "correct_index": 0,
      "explanation": "Fluorite: cubes or octahedra in many colors.",
      "misconception_by_choice": {
-      "1": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "1": "That is Calcite: double refraction through clear rhombs.",
       "2": "That is Malachite: banded botryoidal green masses.",
       "3": "That is Aragonite: polymorph of calcite (orthorhombic).",
       "4": "That is Siderite: tan to brown rhombs."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "fluorite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -7349,18 +7384,12 @@
       "Aragonite"
      ],
      "correct_index": 0,
-     "explanation": "Calcite: fizzes vigorously in cold dilute HCl.",
+     "explanation": "Calcite: double refraction through clear rhombs.",
      "misconception_by_choice": {
       "1": "That is Fluorite: cubes or octahedra in many colors.",
       "2": "That is Siderite: tan to brown rhombs.",
       "3": "That is Malachite: banded botryoidal green masses.",
       "4": "That is Aragonite: polymorph of calcite (orthorhombic)."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "calcite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -7387,15 +7416,9 @@
      "explanation": "Aragonite: polymorph of calcite (orthorhombic).",
      "misconception_by_choice": {
       "0": "That is Siderite: tan to brown rhombs.",
-      "1": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "1": "That is Calcite: double refraction through clear rhombs.",
       "2": "That is Malachite: banded botryoidal green masses.",
       "4": "That is Fluorite: cubes or octahedra in many colors."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "aragonite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -7424,13 +7447,7 @@
       "0": "That is Malachite: banded botryoidal green masses.",
       "1": "That is Aragonite: polymorph of calcite (orthorhombic).",
       "2": "That is Fluorite: cubes or octahedra in many colors.",
-      "4": "That is Calcite: fizzes vigorously in cold dilute HCl."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "siderite",
-      "hint": false,
-      "station": 2
+      "4": "That is Calcite: double refraction through clear rhombs."
      }
     },
     {
@@ -7479,21 +7496,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "streak",
-      "value": "green",
-      "listed": [
-       "malachite",
-       "fluorite",
-       "calcite",
-       "aragonite"
-      ],
-      "answer": [
-       "malachite"
-      ],
-      "station": 2
      }
     },
     {
@@ -7542,24 +7544,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "increasing",
-      "listed": [
-       "malachite",
-       "fluorite",
-       "calcite",
-       "aragonite"
-      ],
-      "answer": [
-       "calcite",
-       "aragonite",
-       "fluorite",
-       "malachite"
-      ],
-      "station": 2
      }
     },
     {
@@ -7617,19 +7601,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=iron",
-      "listed": [
-       "malachite",
-       "fluorite",
-       "calcite",
-       "aragonite",
-       "siderite"
-      ],
-      "answer": "siderite",
-      "station": 2
      }
     },
     {
@@ -7669,18 +7640,6 @@
      "misconception_by_choice": {
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "cleavage_count",
-      "value": 4,
-      "listed": [
-       "fluorite",
-       "calcite",
-       "siderite"
-      ],
-      "answer": "fluorite",
-      "station": 2
      }
     },
     {
@@ -7708,15 +7667,206 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "streak",
-      "specimen": "malachite",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-6-1-1": {
+     "kind": "identify",
+     "specimen": "azurite",
+     "hint": false,
+     "station": 1
+    },
+    "station-6-1-2": {
+     "kind": "identify",
+     "specimen": "dolomite",
+     "hint": false,
+     "station": 1
+    },
+    "station-6-1-3": {
+     "kind": "identify",
+     "specimen": "rhodochrosite",
+     "hint": false,
+     "station": 1
+    },
+    "station-6-1-4": {
+     "kind": "identify",
+     "specimen": "barite",
+     "hint": false,
+     "station": 1
+    },
+    "station-6-1-5": {
+     "kind": "identify",
+     "specimen": "gypsum",
+     "hint": false,
+     "station": 1
+    },
+    "station-6-1-6": {
+     "kind": "classify_set",
+     "axis": "mineral_family",
+     "value": "carbonate",
+     "listed": [
+      "azurite",
+      "dolomite",
+      "rhodochrosite",
+      "barite",
+      "gypsum"
+     ],
+     "answer": [
+      "azurite",
+      "dolomite",
+      "rhodochrosite"
+     ],
+     "station": 1
+    },
+    "station-6-1-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "increasing",
+     "listed": [
+      "azurite",
+      "dolomite",
+      "rhodochrosite",
+      "barite",
+      "gypsum"
+     ],
+     "answer": [
+      "gypsum",
+      "dolomite",
+      "rhodochrosite",
+      "azurite",
+      "barite"
+     ],
+     "station": 1
+    },
+    "station-6-1-9": {
+     "kind": "application",
+     "basis": "primary_use=drywall and plaster",
+     "listed": [
+      "azurite",
+      "dolomite",
+      "rhodochrosite",
+      "barite",
+      "gypsum"
+     ],
+     "answer": "gypsum",
+     "station": 1
+    },
+    "station-6-1-10": {
+     "kind": "classify_one",
+     "axis": "streak",
+     "value": "blue",
+     "listed": [
+      "azurite",
+      "dolomite",
+      "rhodochrosite",
+      "barite",
+      "gypsum"
+     ],
+     "answer": "azurite",
+     "station": 1
+    },
+    "station-6-1-11": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "barite",
+     "station": 1
+    },
+    "station-6-2-1": {
+     "kind": "identify",
+     "specimen": "malachite",
+     "hint": false,
+     "station": 2
+    },
+    "station-6-2-2": {
+     "kind": "identify",
+     "specimen": "fluorite",
+     "hint": true,
+     "station": 2
+    },
+    "station-6-2-3": {
+     "kind": "identify",
+     "specimen": "calcite",
+     "hint": true,
+     "station": 2
+    },
+    "station-6-2-4": {
+     "kind": "identify",
+     "specimen": "aragonite",
+     "hint": true,
+     "station": 2
+    },
+    "station-6-2-5": {
+     "kind": "identify",
+     "specimen": "siderite",
+     "hint": false,
+     "station": 2
+    },
+    "station-6-2-6": {
+     "kind": "classify_set",
+     "axis": "streak",
+     "value": "green",
+     "listed": [
+      "malachite",
+      "fluorite",
+      "calcite",
+      "aragonite"
+     ],
+     "answer": [
+      "malachite"
+     ],
+     "station": 2
+    },
+    "station-6-2-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "increasing",
+     "listed": [
+      "malachite",
+      "fluorite",
+      "calcite",
+      "aragonite"
+     ],
+     "answer": [
+      "calcite",
+      "aragonite",
+      "fluorite",
+      "malachite"
+     ],
+     "station": 2
+    },
+    "station-6-2-9": {
+     "kind": "application",
+     "basis": "ore_of=iron",
+     "listed": [
+      "malachite",
+      "fluorite",
+      "calcite",
+      "aragonite",
+      "siderite"
+     ],
+     "answer": "siderite",
+     "station": 2
+    },
+    "station-6-2-10": {
+     "kind": "classify_one",
+     "axis": "cleavage_count",
+     "value": 4,
+     "listed": [
+      "fluorite",
+      "calcite",
+      "siderite"
+     ],
+     "answer": "fluorite",
+     "station": 2
+    },
+    "station-6-2-11": {
+     "kind": "recall_photo",
+     "field": "streak",
+     "specimen": "malachite",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -7724,6 +7874,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "azurite",
@@ -7773,12 +7934,6 @@
       "1": "That is Orthoclase: Mohs 6 reference mineral.",
       "3": "That is Halite: cubic cleavage.",
       "4": "That is Apatite: Mohs 5 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "fluorite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -7808,12 +7963,6 @@
       "2": "That is Kyanite: blue bladed crystals.",
       "3": "That is Halite: cubic cleavage.",
       "4": "That is Orthoclase: Mohs 6 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "apatite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -7843,12 +7992,6 @@
       "1": "That is Kyanite: blue bladed crystals.",
       "2": "That is Fluorite: cubes or octahedra in many colors.",
       "3": "That is Apatite: Mohs 5 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "orthoclase-feldspar",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -7878,12 +8021,6 @@
       "1": "That is Kyanite: blue bladed crystals.",
       "2": "That is Fluorite: cubes or octahedra in many colors.",
       "4": "That is Orthoclase: Mohs 6 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "halite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -7913,12 +8050,6 @@
       "1": "That is Apatite: Mohs 5 reference mineral.",
       "2": "That is Halite: cubic cleavage.",
       "3": "That is Orthoclase: Mohs 6 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "kyanite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -7967,21 +8098,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "glass_scratch",
-      "value": "scratches",
-      "listed": [
-       "fluorite",
-       "apatite",
-       "orthoclase-feldspar",
-       "halite"
-      ],
-      "answer": [
-       "orthoclase-feldspar"
-      ],
-      "station": 1
      }
     },
     {
@@ -8030,24 +8146,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "hardness",
-      "direction": "decreasing",
-      "listed": [
-       "fluorite",
-       "apatite",
-       "orthoclase-feldspar",
-       "halite"
-      ],
-      "answer": [
-       "orthoclase-feldspar",
-       "apatite",
-       "fluorite",
-       "halite"
-      ],
-      "station": 1
      }
     },
     {
@@ -8105,19 +8203,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "env_tag=fertilizer_runoff",
-      "listed": [
-       "fluorite",
-       "apatite",
-       "orthoclase-feldspar",
-       "halite",
-       "kyanite"
-      ],
-      "answer": "apatite",
-      "station": 1
      }
     },
     {
@@ -8175,20 +8260,6 @@
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "phosphate",
-      "listed": [
-       "fluorite",
-       "apatite",
-       "orthoclase-feldspar",
-       "halite",
-       "kyanite"
-      ],
-      "answer": "apatite",
-      "station": 1
      }
     },
     {
@@ -8216,12 +8287,6 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "cleavage_planes",
-      "specimen": "halite",
-      "station": 1
      }
     },
     {
@@ -8250,13 +8315,7 @@
       "0": "That is Gypsum: scratched by a fingernail.",
       "1": "That is Topaz: Mohs 8 reference mineral.",
       "2": "That is Diamond: hardest natural substance.",
-      "4": "That is Calcite: fizzes vigorously in cold dilute HCl."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "corundum",
-      "hint": false,
-      "station": 2
+      "4": "That is Calcite: double refraction through clear rhombs."
      }
     },
     {
@@ -8284,14 +8343,8 @@
      "misconception_by_choice": {
       "1": "That is Topaz: Mohs 8 reference mineral.",
       "2": "That is Gypsum: scratched by a fingernail.",
-      "3": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "3": "That is Calcite: double refraction through clear rhombs.",
       "4": "That is Corundum: Mohs 9, scratches topaz."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "diamond",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -8318,15 +8371,9 @@
      "explanation": "Topaz: Mohs 8 reference mineral.",
      "misconception_by_choice": {
       "0": "That is Corundum: Mohs 9, scratches topaz.",
-      "1": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "1": "That is Calcite: double refraction through clear rhombs.",
       "2": "That is Gypsum: scratched by a fingernail.",
       "4": "That is Diamond: hardest natural substance."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "topaz",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -8354,14 +8401,8 @@
      "misconception_by_choice": {
       "0": "That is Diamond: hardest natural substance.",
       "2": "That is Corundum: Mohs 9, scratches topaz.",
-      "3": "That is Calcite: fizzes vigorously in cold dilute HCl.",
+      "3": "That is Calcite: double refraction through clear rhombs.",
       "4": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "gypsum",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -8385,18 +8426,12 @@
       "Topaz"
      ],
      "correct_index": 3,
-     "explanation": "Calcite: fizzes vigorously in cold dilute HCl.",
+     "explanation": "Calcite: double refraction through clear rhombs.",
      "misconception_by_choice": {
       "0": "That is Corundum: Mohs 9, scratches topaz.",
       "1": "That is Gypsum: scratched by a fingernail.",
       "2": "That is Diamond: hardest natural substance.",
       "4": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "calcite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -8452,23 +8487,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "harder_than_quartz",
-      "value": "no",
-      "listed": [
-       "corundum",
-       "diamond",
-       "topaz",
-       "gypsum",
-       "calcite"
-      ],
-      "answer": [
-       "gypsum",
-       "calcite"
-      ],
-      "station": 2
      }
     },
     {
@@ -8524,26 +8542,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "hardness",
-      "direction": "increasing",
-      "listed": [
-       "corundum",
-       "diamond",
-       "topaz",
-       "gypsum",
-       "calcite"
-      ],
-      "answer": [
-       "gypsum",
-       "calcite",
-       "topaz",
-       "corundum",
-       "diamond"
-      ],
-      "station": 2
      }
     },
     {
@@ -8601,19 +8599,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=emery abrasives for sandpaper",
-      "listed": [
-       "corundum",
-       "diamond",
-       "topaz",
-       "gypsum",
-       "calcite"
-      ],
-      "answer": "corundum",
-      "station": 2
      }
     },
     {
@@ -8671,20 +8656,6 @@
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "native element",
-      "listed": [
-       "corundum",
-       "diamond",
-       "topaz",
-       "gypsum",
-       "calcite"
-      ],
-      "answer": "diamond",
-      "station": 2
      }
     },
     {
@@ -8712,15 +8683,207 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "gypsum",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-7-1-1": {
+     "kind": "identify",
+     "specimen": "fluorite",
+     "hint": false,
+     "station": 1
+    },
+    "station-7-1-2": {
+     "kind": "identify",
+     "specimen": "apatite",
+     "hint": false,
+     "station": 1
+    },
+    "station-7-1-3": {
+     "kind": "identify",
+     "specimen": "orthoclase-feldspar",
+     "hint": false,
+     "station": 1
+    },
+    "station-7-1-4": {
+     "kind": "identify",
+     "specimen": "halite",
+     "hint": false,
+     "station": 1
+    },
+    "station-7-1-5": {
+     "kind": "identify",
+     "specimen": "kyanite",
+     "hint": false,
+     "station": 1
+    },
+    "station-7-1-6": {
+     "kind": "classify_set",
+     "axis": "glass_scratch",
+     "value": "scratches",
+     "listed": [
+      "fluorite",
+      "apatite",
+      "orthoclase-feldspar",
+      "halite"
+     ],
+     "answer": [
+      "orthoclase-feldspar"
+     ],
+     "station": 1
+    },
+    "station-7-1-7": {
+     "kind": "rank",
+     "axis": "hardness",
+     "direction": "decreasing",
+     "listed": [
+      "fluorite",
+      "apatite",
+      "orthoclase-feldspar",
+      "halite"
+     ],
+     "answer": [
+      "orthoclase-feldspar",
+      "apatite",
+      "fluorite",
+      "halite"
+     ],
+     "station": 1
+    },
+    "station-7-1-9": {
+     "kind": "application",
+     "basis": "env_tag=fertilizer_runoff",
+     "listed": [
+      "fluorite",
+      "apatite",
+      "orthoclase-feldspar",
+      "halite",
+      "kyanite"
+     ],
+     "answer": "apatite",
+     "station": 1
+    },
+    "station-7-1-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "phosphate",
+     "listed": [
+      "fluorite",
+      "apatite",
+      "orthoclase-feldspar",
+      "halite",
+      "kyanite"
+     ],
+     "answer": "apatite",
+     "station": 1
+    },
+    "station-7-1-11": {
+     "kind": "recall_photo",
+     "field": "cleavage_planes",
+     "specimen": "halite",
+     "station": 1
+    },
+    "station-7-2-1": {
+     "kind": "identify",
+     "specimen": "corundum",
+     "hint": false,
+     "station": 2
+    },
+    "station-7-2-2": {
+     "kind": "identify",
+     "specimen": "diamond",
+     "hint": false,
+     "station": 2
+    },
+    "station-7-2-3": {
+     "kind": "identify",
+     "specimen": "topaz",
+     "hint": false,
+     "station": 2
+    },
+    "station-7-2-4": {
+     "kind": "identify",
+     "specimen": "gypsum",
+     "hint": true,
+     "station": 2
+    },
+    "station-7-2-5": {
+     "kind": "identify",
+     "specimen": "calcite",
+     "hint": true,
+     "station": 2
+    },
+    "station-7-2-6": {
+     "kind": "classify_set",
+     "axis": "harder_than_quartz",
+     "value": "no",
+     "listed": [
+      "corundum",
+      "diamond",
+      "topaz",
+      "gypsum",
+      "calcite"
+     ],
+     "answer": [
+      "gypsum",
+      "calcite"
+     ],
+     "station": 2
+    },
+    "station-7-2-7": {
+     "kind": "rank",
+     "axis": "hardness",
+     "direction": "increasing",
+     "listed": [
+      "corundum",
+      "diamond",
+      "topaz",
+      "gypsum",
+      "calcite"
+     ],
+     "answer": [
+      "gypsum",
+      "calcite",
+      "topaz",
+      "corundum",
+      "diamond"
+     ],
+     "station": 2
+    },
+    "station-7-2-9": {
+     "kind": "application",
+     "basis": "primary_use=emery abrasives for sandpaper",
+     "listed": [
+      "corundum",
+      "diamond",
+      "topaz",
+      "gypsum",
+      "calcite"
+     ],
+     "answer": "corundum",
+     "station": 2
+    },
+    "station-7-2-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "native element",
+     "listed": [
+      "corundum",
+      "diamond",
+      "topaz",
+      "gypsum",
+      "calcite"
+     ],
+     "answer": "diamond",
+     "station": 2
+    },
+    "station-7-2-11": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "gypsum",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -8728,6 +8891,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "fluorite",
@@ -8777,12 +8951,6 @@
       "1": "That is Pyromorphite: green barrel-shaped hexagonal crystals.",
       "3": "That is Ulexite: parallel fibers carry light like fiber optics ('TV rock').",
       "4": "That is Celestite: pale sky-blue tabular crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "turquoise",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -8812,12 +8980,6 @@
       "1": "That is Pyromorphite: green barrel-shaped hexagonal crystals.",
       "2": "That is Turquoise: robin's-egg blue to blue-green.",
       "3": "That is Halite: cubic cleavage."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "ulexite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -8847,12 +9009,6 @@
       "2": "That is Celestite: pale sky-blue tabular crystals.",
       "3": "That is Pyromorphite: green barrel-shaped hexagonal crystals.",
       "4": "That is Ulexite: parallel fibers carry light like fiber optics ('TV rock')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "halite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -8882,12 +9038,6 @@
       "1": "That is Pyromorphite: green barrel-shaped hexagonal crystals.",
       "2": "That is Turquoise: robin's-egg blue to blue-green.",
       "3": "That is Halite: cubic cleavage."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "celestite-celestine",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -8917,75 +9067,6 @@
       "2": "That is Celestite: pale sky-blue tabular crystals.",
       "3": "That is Turquoise: robin's-egg blue to blue-green.",
       "4": "That is Ulexite: parallel fibers carry light like fiber optics ('TV rock')."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "pyromorphite",
-      "hint": false,
-      "station": 1
-     }
-    },
-    {
-     "id": "station-8-1-6",
-     "prompt": "Which of the specimens 1A, 1B, 1C, 1D show exactly one cleavage direction? Choose the complete set.",
-     "property_profile": [],
-     "figures": [
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/5f6ffc388529230b7065.jpg",
-       "alt": "Specimen 1A",
-       "label": "Specimen 1A",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/3b432df75364b9bb63fc.jpg",
-       "alt": "Specimen 1B",
-       "label": "Specimen 1B",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/6bc452a951522b47f0e2.jpg",
-       "alt": "Specimen 1C",
-       "label": "Specimen 1C",
-       "credit": "Photo: Lech Darski",
-       "license": "CC BY-SA 4.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/15ca02fedf4f089b8016.jpg",
-       "alt": "Specimen 1D",
-       "label": "Specimen 1D",
-       "credit": "Photo: Ivar Leidus",
-       "license": "CC BY-SA 4.0"
-      }
-     ],
-     "choices": [
-      "1B",
-      "1A, 1B",
-      "1A",
-      "1A, 1D"
-     ],
-     "correct_index": 0,
-     "explanation": "1B. All and only: 1B (cleavage count: 1A shows no cleavage (it only fractures); 1B shows exactly one cleavage direction; 1C shows exactly three cleavage directions; 1D shows exactly three cleavage directions).",
-     "misconception_by_choice": {
-      "1": "That set leaves out a specimen that fits, or includes one that does not.",
-      "2": "That set leaves out a specimen that fits, or includes one that does not.",
-      "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 1,
-      "listed": [
-       "turquoise",
-       "ulexite",
-       "halite",
-       "celestite-celestine"
-      ],
-      "answer": [
-       "ulexite"
-      ],
-      "station": 1
      }
     },
     {
@@ -9027,22 +9108,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "hardness",
-      "direction": "increasing",
-      "listed": [
-       "turquoise",
-       "halite",
-       "celestite-celestine"
-      ],
-      "answer": [
-       "halite",
-       "celestite-celestine",
-       "turquoise"
-      ],
-      "station": 1
      }
     },
     {
@@ -9100,19 +9165,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=lead",
-      "listed": [
-       "turquoise",
-       "ulexite",
-       "halite",
-       "celestite-celestine",
-       "pyromorphite"
-      ],
-      "answer": "pyromorphite",
-      "station": 1
      }
     },
     {
@@ -9170,20 +9222,6 @@
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "sulfate",
-      "listed": [
-       "turquoise",
-       "ulexite",
-       "halite",
-       "celestite-celestine",
-       "pyromorphite"
-      ],
-      "answer": "celestite-celestine",
-      "station": 1
      }
     },
     {
@@ -9211,19 +9249,106 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "halite",
-      "station": 1
      }
     }
    ],
+   "item_specs": {
+    "station-8-1-1": {
+     "kind": "identify",
+     "specimen": "turquoise",
+     "hint": false,
+     "station": 1
+    },
+    "station-8-1-2": {
+     "kind": "identify",
+     "specimen": "ulexite",
+     "hint": false,
+     "station": 1
+    },
+    "station-8-1-3": {
+     "kind": "identify",
+     "specimen": "halite",
+     "hint": false,
+     "station": 1
+    },
+    "station-8-1-4": {
+     "kind": "identify",
+     "specimen": "celestite-celestine",
+     "hint": false,
+     "station": 1
+    },
+    "station-8-1-5": {
+     "kind": "identify",
+     "specimen": "pyromorphite",
+     "hint": false,
+     "station": 1
+    },
+    "station-8-1-7": {
+     "kind": "rank",
+     "axis": "hardness",
+     "direction": "increasing",
+     "listed": [
+      "turquoise",
+      "halite",
+      "celestite-celestine"
+     ],
+     "answer": [
+      "halite",
+      "celestite-celestine",
+      "turquoise"
+     ],
+     "station": 1
+    },
+    "station-8-1-9": {
+     "kind": "application",
+     "basis": "ore_of=lead",
+     "listed": [
+      "turquoise",
+      "ulexite",
+      "halite",
+      "celestite-celestine",
+      "pyromorphite"
+     ],
+     "answer": "pyromorphite",
+     "station": 1
+    },
+    "station-8-1-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "sulfate",
+     "listed": [
+      "turquoise",
+      "ulexite",
+      "halite",
+      "celestite-celestine",
+      "pyromorphite"
+     ],
+     "answer": "celestite-celestine",
+     "station": 1
+    },
+    "station-8-1-11": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "halite",
+     "station": 1
+    }
+   },
    "dropped_kinds": [
+    "classify_set",
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "turquoise",
@@ -9232,7 +9357,7 @@
     "celestite-celestine",
     "pyromorphite"
    ],
-   "summary": "Two stations of 10 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
+   "summary": "Two stations of 9 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
   },
   {
    "slug": "station-lab-9-silicates_framework",
@@ -9268,12 +9393,6 @@
       "1": "That is Grossular: green to orange-brown calcium garnet.",
       "3": "That is Amazonite: blue-green potassium feldspar.",
       "4": "That is Albite: white to gray tabular crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "topaz",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -9303,12 +9422,6 @@
       "2": "That is Albite: white to gray tabular crystals.",
       "3": "That is Amazonite: blue-green potassium feldspar.",
       "4": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "zircon",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -9338,12 +9451,6 @@
       "2": "That is Zircon: square prisms with pyramid ends.",
       "3": "That is Albite: white to gray tabular crystals.",
       "4": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "amazonite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -9373,12 +9480,6 @@
       "1": "That is Zircon: square prisms with pyramid ends.",
       "2": "That is Grossular: green to orange-brown calcium garnet.",
       "3": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "albite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -9408,12 +9509,6 @@
       "2": "That is Zircon: square prisms with pyramid ends.",
       "3": "That is Amazonite: blue-green potassium feldspar.",
       "4": "That is Topaz: Mohs 8 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "grossular",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -9462,21 +9557,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 1,
-      "listed": [
-       "topaz",
-       "amazonite",
-       "albite",
-       "grossular"
-      ],
-      "answer": [
-       "topaz"
-      ],
-      "station": 1
      }
     },
     {
@@ -9525,24 +9605,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "topaz",
-       "zircon",
-       "amazonite",
-       "albite"
-      ],
-      "answer": [
-       "zircon",
-       "topaz",
-       "albite",
-       "amazonite"
-      ],
-      "station": 1
      }
     },
     {
@@ -9600,19 +9662,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=zirconium",
-      "listed": [
-       "topaz",
-       "zircon",
-       "amazonite",
-       "albite",
-       "grossular"
-      ],
-      "answer": "zircon",
-      "station": 1
      }
     },
     {
@@ -9640,12 +9689,6 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "topaz",
-      "station": 1
      }
     },
     {
@@ -9675,12 +9718,6 @@
       "1": "That is Labradorite: flashes of blue-green color (labradorescence).",
       "2": "That is Orthoclase: Mohs 6 reference mineral.",
       "3": "That is Quartz: Mohs 7 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "epidote",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -9710,12 +9747,6 @@
       "2": "That is Orthoclase: Mohs 6 reference mineral.",
       "3": "That is Epidote: pistachio-green prisms.",
       "4": "That is Quartz: Mohs 7 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "labradorite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -9745,12 +9776,6 @@
       "1": "That is Quartz: Mohs 7 reference mineral.",
       "2": "That is Labradorite: flashes of blue-green color (labradorescence).",
       "3": "That is Epidote: pistachio-green prisms."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "beryl",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -9780,12 +9805,6 @@
       "1": "That is Epidote: pistachio-green prisms.",
       "2": "That is Quartz: Mohs 7 reference mineral.",
       "4": "That is Labradorite: flashes of blue-green color (labradorescence)."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "orthoclase-feldspar",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -9815,12 +9834,6 @@
       "2": "That is Orthoclase: Mohs 6 reference mineral.",
       "3": "That is Epidote: pistachio-green prisms.",
       "4": "That is Beryl: hexagonal prisms with flat ends."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "quartz",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -9869,21 +9882,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 0,
-      "listed": [
-       "epidote",
-       "labradorite",
-       "orthoclase-feldspar",
-       "quartz"
-      ],
-      "answer": [
-       "quartz"
-      ],
-      "station": 2
      }
     },
     {
@@ -9932,24 +9930,6 @@
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "increasing",
-      "listed": [
-       "epidote",
-       "labradorite",
-       "orthoclase-feldspar",
-       "quartz"
-      ],
-      "answer": [
-       "orthoclase-feldspar",
-       "quartz",
-       "labradorite",
-       "epidote"
-      ],
-      "station": 2
      }
     },
     {
@@ -10007,19 +9987,6 @@
       "1": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=beryllium",
-      "listed": [
-       "epidote",
-       "labradorite",
-       "beryl",
-       "orthoclase-feldspar",
-       "quartz"
-      ],
-      "answer": "beryl",
-      "station": 2
      }
     },
     {
@@ -10047,15 +10014,175 @@
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "streak",
-      "specimen": "orthoclase-feldspar",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-9-1-1": {
+     "kind": "identify",
+     "specimen": "topaz",
+     "hint": false,
+     "station": 1
+    },
+    "station-9-1-2": {
+     "kind": "identify",
+     "specimen": "zircon",
+     "hint": false,
+     "station": 1
+    },
+    "station-9-1-3": {
+     "kind": "identify",
+     "specimen": "amazonite",
+     "hint": false,
+     "station": 1
+    },
+    "station-9-1-4": {
+     "kind": "identify",
+     "specimen": "albite",
+     "hint": false,
+     "station": 1
+    },
+    "station-9-1-5": {
+     "kind": "identify",
+     "specimen": "grossular",
+     "hint": false,
+     "station": 1
+    },
+    "station-9-1-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 1,
+     "listed": [
+      "topaz",
+      "amazonite",
+      "albite",
+      "grossular"
+     ],
+     "answer": [
+      "topaz"
+     ],
+     "station": 1
+    },
+    "station-9-1-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "topaz",
+      "zircon",
+      "amazonite",
+      "albite"
+     ],
+     "answer": [
+      "zircon",
+      "topaz",
+      "albite",
+      "amazonite"
+     ],
+     "station": 1
+    },
+    "station-9-1-9": {
+     "kind": "application",
+     "basis": "ore_of=zirconium",
+     "listed": [
+      "topaz",
+      "zircon",
+      "amazonite",
+      "albite",
+      "grossular"
+     ],
+     "answer": "zircon",
+     "station": 1
+    },
+    "station-9-1-10": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "topaz",
+     "station": 1
+    },
+    "station-9-2-1": {
+     "kind": "identify",
+     "specimen": "epidote",
+     "hint": false,
+     "station": 2
+    },
+    "station-9-2-2": {
+     "kind": "identify",
+     "specimen": "labradorite",
+     "hint": false,
+     "station": 2
+    },
+    "station-9-2-3": {
+     "kind": "identify",
+     "specimen": "beryl",
+     "hint": true,
+     "station": 2
+    },
+    "station-9-2-4": {
+     "kind": "identify",
+     "specimen": "orthoclase-feldspar",
+     "hint": true,
+     "station": 2
+    },
+    "station-9-2-5": {
+     "kind": "identify",
+     "specimen": "quartz",
+     "hint": true,
+     "station": 2
+    },
+    "station-9-2-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 0,
+     "listed": [
+      "epidote",
+      "labradorite",
+      "orthoclase-feldspar",
+      "quartz"
+     ],
+     "answer": [
+      "quartz"
+     ],
+     "station": 2
+    },
+    "station-9-2-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "increasing",
+     "listed": [
+      "epidote",
+      "labradorite",
+      "orthoclase-feldspar",
+      "quartz"
+     ],
+     "answer": [
+      "orthoclase-feldspar",
+      "quartz",
+      "labradorite",
+      "epidote"
+     ],
+     "station": 2
+    },
+    "station-9-2-9": {
+     "kind": "application",
+     "basis": "ore_of=beryllium",
+     "listed": [
+      "epidote",
+      "labradorite",
+      "beryl",
+      "orthoclase-feldspar",
+      "quartz"
+     ],
+     "answer": "beryl",
+     "station": 2
+    },
+    "station-9-2-10": {
+     "kind": "recall_photo",
+     "field": "streak",
+     "specimen": "orthoclase-feldspar",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -10063,6 +10190,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "topaz",
@@ -10112,12 +10250,6 @@
       "1": "That is Biotite: black to dark brown flexible sheets.",
       "2": "That is Augite: stubby black eight-sided prisms.",
       "3": "That is Spodumene: large lath-like crystals in pegmatite."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "prehnite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -10147,12 +10279,6 @@
       "2": "That is Spodumene: large lath-like crystals in pegmatite.",
       "3": "That is Biotite: black to dark brown flexible sheets.",
       "4": "That is Prehnite: pale green botryoidal masses."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "augite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -10182,12 +10308,6 @@
       "2": "That is Prehnite: pale green botryoidal masses.",
       "3": "That is Spodumene: large lath-like crystals in pegmatite.",
       "4": "That is Biotite: black to dark brown flexible sheets."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "rhodonite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -10217,12 +10337,6 @@
       "1": "That is Rhodonite: pink with black manganese-oxide veins.",
       "3": "That is Prehnite: pale green botryoidal masses.",
       "4": "That is Biotite: black to dark brown flexible sheets."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "spodumene",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -10252,12 +10366,6 @@
       "1": "That is Rhodonite: pink with black manganese-oxide veins.",
       "2": "That is Spodumene: large lath-like crystals in pegmatite.",
       "4": "That is Augite: stubby black eight-sided prisms."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "biotite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -10313,23 +10421,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 1,
-      "listed": [
-       "prehnite",
-       "augite",
-       "rhodonite",
-       "spodumene",
-       "biotite"
-      ],
-      "answer": [
-       "prehnite",
-       "biotite"
-      ],
-      "station": 1
      }
     },
     {
@@ -10371,22 +10462,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "prehnite",
-       "rhodonite",
-       "spodumene"
-      ],
-      "answer": [
-       "rhodonite",
-       "spodumene",
-       "prehnite"
-      ],
-      "station": 1
      }
     },
     {
@@ -10444,19 +10519,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=lithium",
-      "listed": [
-       "prehnite",
-       "augite",
-       "rhodonite",
-       "spodumene",
-       "biotite"
-      ],
-      "answer": "spodumene",
-      "station": 1
      }
     },
     {
@@ -10496,18 +10558,6 @@
      "misconception_by_choice": {
       "0": "Recheck each specimen against the property in the question.",
       "1": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "glass_scratch",
-      "value": "does_not",
-      "listed": [
-       "prehnite",
-       "spodumene",
-       "biotite"
-      ],
-      "answer": "biotite",
-      "station": 1
      }
     },
     {
@@ -10535,12 +10585,6 @@
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "cleavage_planes",
-      "specimen": "biotite",
-      "station": 1
      }
     },
     {
@@ -10570,12 +10614,6 @@
       "1": "That is Tremolite: white to pale gray bladed or fibrous.",
       "3": "That is Kaolinite: white earthy clay.",
       "4": "That is Hornblende: black to dark green elongated prisms."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "willemite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -10605,12 +10643,6 @@
       "2": "That is Tremolite: white to pale gray bladed or fibrous.",
       "3": "That is Hornblende: black to dark green elongated prisms.",
       "4": "That is Kaolinite: white earthy clay."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "talc",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -10640,12 +10672,6 @@
       "1": "That is Kaolinite: white earthy clay.",
       "2": "That is Hornblende: black to dark green elongated prisms.",
       "3": "That is Talc: Mohs 1 reference mineral."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "tremolite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -10675,12 +10701,6 @@
       "1": "That is Tremolite: white to pale gray bladed or fibrous.",
       "2": "That is Talc: Mohs 1 reference mineral.",
       "3": "That is Kaolinite: white earthy clay."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "hornblende",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -10710,12 +10730,6 @@
       "2": "That is Talc: Mohs 1 reference mineral.",
       "3": "That is Willemite: fluoresces bright green under shortwave UV.",
       "4": "That is Tremolite: white to pale gray bladed or fibrous."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "kaolinite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -10757,20 +10771,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 1,
-      "listed": [
-       "talc",
-       "tremolite",
-       "hornblende"
-      ],
-      "answer": [
-       "talc"
-      ],
-      "station": 2
      }
     },
     {
@@ -10812,22 +10812,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "willemite",
-       "talc",
-       "tremolite"
-      ],
-      "answer": [
-       "willemite",
-       "tremolite",
-       "talc"
-      ],
-      "station": 2
      }
     },
     {
@@ -10885,19 +10869,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=zinc",
-      "listed": [
-       "willemite",
-       "talc",
-       "tremolite",
-       "hornblende",
-       "kaolinite"
-      ],
-      "answer": "willemite",
-      "station": 2
      }
     },
     {
@@ -10925,15 +10896,184 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "willemite",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-10-1-1": {
+     "kind": "identify",
+     "specimen": "prehnite",
+     "hint": false,
+     "station": 1
+    },
+    "station-10-1-2": {
+     "kind": "identify",
+     "specimen": "augite",
+     "hint": false,
+     "station": 1
+    },
+    "station-10-1-3": {
+     "kind": "identify",
+     "specimen": "rhodonite",
+     "hint": false,
+     "station": 1
+    },
+    "station-10-1-4": {
+     "kind": "identify",
+     "specimen": "spodumene",
+     "hint": false,
+     "station": 1
+    },
+    "station-10-1-5": {
+     "kind": "identify",
+     "specimen": "biotite",
+     "hint": false,
+     "station": 1
+    },
+    "station-10-1-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 1,
+     "listed": [
+      "prehnite",
+      "augite",
+      "rhodonite",
+      "spodumene",
+      "biotite"
+     ],
+     "answer": [
+      "prehnite",
+      "biotite"
+     ],
+     "station": 1
+    },
+    "station-10-1-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "prehnite",
+      "rhodonite",
+      "spodumene"
+     ],
+     "answer": [
+      "rhodonite",
+      "spodumene",
+      "prehnite"
+     ],
+     "station": 1
+    },
+    "station-10-1-9": {
+     "kind": "application",
+     "basis": "ore_of=lithium",
+     "listed": [
+      "prehnite",
+      "augite",
+      "rhodonite",
+      "spodumene",
+      "biotite"
+     ],
+     "answer": "spodumene",
+     "station": 1
+    },
+    "station-10-1-10": {
+     "kind": "classify_one",
+     "axis": "glass_scratch",
+     "value": "does_not",
+     "listed": [
+      "prehnite",
+      "spodumene",
+      "biotite"
+     ],
+     "answer": "biotite",
+     "station": 1
+    },
+    "station-10-1-11": {
+     "kind": "recall_photo",
+     "field": "cleavage_planes",
+     "specimen": "biotite",
+     "station": 1
+    },
+    "station-10-2-1": {
+     "kind": "identify",
+     "specimen": "willemite",
+     "hint": false,
+     "station": 2
+    },
+    "station-10-2-2": {
+     "kind": "identify",
+     "specimen": "talc",
+     "hint": true,
+     "station": 2
+    },
+    "station-10-2-3": {
+     "kind": "identify",
+     "specimen": "tremolite",
+     "hint": false,
+     "station": 2
+    },
+    "station-10-2-4": {
+     "kind": "identify",
+     "specimen": "hornblende",
+     "hint": false,
+     "station": 2
+    },
+    "station-10-2-5": {
+     "kind": "identify",
+     "specimen": "kaolinite",
+     "hint": true,
+     "station": 2
+    },
+    "station-10-2-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 1,
+     "listed": [
+      "talc",
+      "tremolite",
+      "hornblende"
+     ],
+     "answer": [
+      "talc"
+     ],
+     "station": 2
+    },
+    "station-10-2-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "willemite",
+      "talc",
+      "tremolite"
+     ],
+     "answer": [
+      "willemite",
+      "tremolite",
+      "talc"
+     ],
+     "station": 2
+    },
+    "station-10-2-9": {
+     "kind": "application",
+     "basis": "ore_of=zinc",
+     "listed": [
+      "willemite",
+      "talc",
+      "tremolite",
+      "hornblende",
+      "kaolinite"
+     ],
+     "answer": "willemite",
+     "station": 2
+    },
+    "station-10-2-10": {
+     "kind": "recall_photo",
+     "field": "family",
+     "specimen": "willemite",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_concept",
@@ -10941,6 +11081,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "prehnite",
@@ -10990,12 +11141,6 @@
       "1": "That is Kunzite: pink to lilac spodumene.",
       "3": "That is Opal: amorphous hydrous silica, not crystalline.",
       "4": "That is Tiger's Eye: golden-brown chatoyant quartz replacing crocidolite fibers."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "diamond",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11025,12 +11170,6 @@
       "2": "That is Diamond: hardest natural substance.",
       "3": "That is Kunzite: pink to lilac spodumene.",
       "4": "That is Opal: amorphous hydrous silica, not crystalline."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "aquamarine-beryl",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11060,12 +11199,6 @@
       "1": "That is Kunzite: pink to lilac spodumene.",
       "2": "That is Diamond: hardest natural substance.",
       "3": "That is Opal: amorphous hydrous silica, not crystalline."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "tiger-s-eye",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11095,12 +11228,6 @@
       "2": "That is Aquamarine: blue-green beryl colored by iron.",
       "3": "That is Opal: amorphous hydrous silica, not crystalline.",
       "4": "That is Tiger's Eye: golden-brown chatoyant quartz replacing crocidolite fibers."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "kunzite-spodumene",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11130,12 +11257,6 @@
       "1": "That is Tiger's Eye: golden-brown chatoyant quartz replacing crocidolite fibers.",
       "2": "That is Aquamarine: blue-green beryl colored by iron.",
       "3": "That is Diamond: hardest natural substance."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "opal",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11184,21 +11305,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 2,
-      "listed": [
-       "diamond",
-       "tiger-s-eye",
-       "kunzite-spodumene",
-       "opal"
-      ],
-      "answer": [
-       "kunzite-spodumene"
-      ],
-      "station": 1
      }
     },
     {
@@ -11240,22 +11346,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "hardness",
-      "direction": "decreasing",
-      "listed": [
-       "diamond",
-       "aquamarine-beryl",
-       "kunzite-spodumene"
-      ],
-      "answer": [
-       "diamond",
-       "aquamarine-beryl",
-       "kunzite-spodumene"
-      ],
-      "station": 1
      }
     },
     {
@@ -11313,19 +11403,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=drill bits and cutting tools",
-      "listed": [
-       "diamond",
-       "aquamarine-beryl",
-       "tiger-s-eye",
-       "kunzite-spodumene",
-       "opal"
-      ],
-      "answer": "diamond",
-      "station": 1
      }
     },
     {
@@ -11374,19 +11451,6 @@
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "native element",
-      "listed": [
-       "diamond",
-       "aquamarine-beryl",
-       "tiger-s-eye",
-       "kunzite-spodumene"
-      ],
-      "answer": "diamond",
-      "station": 1
      }
     },
     {
@@ -11416,12 +11480,6 @@
       "1": "That is Rose Quartz: pink massive quartz, rarely crystals.",
       "2": "That is Morganite: pink beryl colored by manganese.",
       "3": "That is Ruby: red corundum colored by chromium."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "hiddenite-spodumene",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -11451,12 +11509,6 @@
       "1": "That is Ruby: red corundum colored by chromium.",
       "2": "That is Zircon: square prisms with pyramid ends.",
       "3": "That is Morganite: pink beryl colored by manganese."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "rose-quartz",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -11486,12 +11538,6 @@
       "2": "That is Hiddenite: green spodumene.",
       "3": "That is Ruby: red corundum colored by chromium.",
       "4": "That is Zircon: square prisms with pyramid ends."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "morganite-beryl",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -11521,12 +11567,6 @@
       "2": "That is Rose Quartz: pink massive quartz, rarely crystals.",
       "3": "That is Hiddenite: green spodumene.",
       "4": "That is Morganite: pink beryl colored by manganese."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "ruby-corundum",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -11556,12 +11596,6 @@
       "2": "That is Morganite: pink beryl colored by manganese.",
       "3": "That is Ruby: red corundum colored by chromium.",
       "4": "That is Rose Quartz: pink massive quartz, rarely crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "zircon",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -11603,21 +11637,6 @@
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not.",
       "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "cleavage_count",
-      "value": 0,
-      "listed": [
-       "hiddenite-spodumene",
-       "rose-quartz",
-       "ruby-corundum"
-      ],
-      "answer": [
-       "rose-quartz",
-       "ruby-corundum"
-      ],
-      "station": 2
      }
     },
     {
@@ -11666,24 +11685,6 @@
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "decreasing",
-      "listed": [
-       "hiddenite-spodumene",
-       "rose-quartz",
-       "ruby-corundum",
-       "zircon"
-      ],
-      "answer": [
-       "zircon",
-       "ruby-corundum",
-       "hiddenite-spodumene",
-       "rose-quartz"
-      ],
-      "station": 2
      }
     },
     {
@@ -11741,19 +11742,6 @@
       "1": "That specimen does not fit this use.",
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "primary_use=radiometric dating of rocks",
-      "listed": [
-       "hiddenite-spodumene",
-       "rose-quartz",
-       "morganite-beryl",
-       "ruby-corundum",
-       "zircon"
-      ],
-      "answer": "zircon",
-      "station": 2
      }
     },
     {
@@ -11811,20 +11799,6 @@
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "oxide",
-      "listed": [
-       "hiddenite-spodumene",
-       "rose-quartz",
-       "morganite-beryl",
-       "ruby-corundum",
-       "zircon"
-      ],
-      "answer": "ruby-corundum",
-      "station": 2
      }
     },
     {
@@ -11852,15 +11826,194 @@
       "0": "The reviewed table gives a different value for this specimen.",
       "1": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "streak",
-      "specimen": "hiddenite-spodumene",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-11-1-1": {
+     "kind": "identify",
+     "specimen": "diamond",
+     "hint": false,
+     "station": 1
+    },
+    "station-11-1-2": {
+     "kind": "identify",
+     "specimen": "aquamarine-beryl",
+     "hint": false,
+     "station": 1
+    },
+    "station-11-1-3": {
+     "kind": "identify",
+     "specimen": "tiger-s-eye",
+     "hint": false,
+     "station": 1
+    },
+    "station-11-1-4": {
+     "kind": "identify",
+     "specimen": "kunzite-spodumene",
+     "hint": false,
+     "station": 1
+    },
+    "station-11-1-5": {
+     "kind": "identify",
+     "specimen": "opal",
+     "hint": false,
+     "station": 1
+    },
+    "station-11-1-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 2,
+     "listed": [
+      "diamond",
+      "tiger-s-eye",
+      "kunzite-spodumene",
+      "opal"
+     ],
+     "answer": [
+      "kunzite-spodumene"
+     ],
+     "station": 1
+    },
+    "station-11-1-7": {
+     "kind": "rank",
+     "axis": "hardness",
+     "direction": "decreasing",
+     "listed": [
+      "diamond",
+      "aquamarine-beryl",
+      "kunzite-spodumene"
+     ],
+     "answer": [
+      "diamond",
+      "aquamarine-beryl",
+      "kunzite-spodumene"
+     ],
+     "station": 1
+    },
+    "station-11-1-9": {
+     "kind": "application",
+     "basis": "primary_use=drill bits and cutting tools",
+     "listed": [
+      "diamond",
+      "aquamarine-beryl",
+      "tiger-s-eye",
+      "kunzite-spodumene",
+      "opal"
+     ],
+     "answer": "diamond",
+     "station": 1
+    },
+    "station-11-1-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "native element",
+     "listed": [
+      "diamond",
+      "aquamarine-beryl",
+      "tiger-s-eye",
+      "kunzite-spodumene"
+     ],
+     "answer": "diamond",
+     "station": 1
+    },
+    "station-11-2-1": {
+     "kind": "identify",
+     "specimen": "hiddenite-spodumene",
+     "hint": false,
+     "station": 2
+    },
+    "station-11-2-2": {
+     "kind": "identify",
+     "specimen": "rose-quartz",
+     "hint": true,
+     "station": 2
+    },
+    "station-11-2-3": {
+     "kind": "identify",
+     "specimen": "morganite-beryl",
+     "hint": true,
+     "station": 2
+    },
+    "station-11-2-4": {
+     "kind": "identify",
+     "specimen": "ruby-corundum",
+     "hint": false,
+     "station": 2
+    },
+    "station-11-2-5": {
+     "kind": "identify",
+     "specimen": "zircon",
+     "hint": false,
+     "station": 2
+    },
+    "station-11-2-6": {
+     "kind": "classify_set",
+     "axis": "cleavage_count",
+     "value": 0,
+     "listed": [
+      "hiddenite-spodumene",
+      "rose-quartz",
+      "ruby-corundum"
+     ],
+     "answer": [
+      "rose-quartz",
+      "ruby-corundum"
+     ],
+     "station": 2
+    },
+    "station-11-2-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "decreasing",
+     "listed": [
+      "hiddenite-spodumene",
+      "rose-quartz",
+      "ruby-corundum",
+      "zircon"
+     ],
+     "answer": [
+      "zircon",
+      "ruby-corundum",
+      "hiddenite-spodumene",
+      "rose-quartz"
+     ],
+     "station": 2
+    },
+    "station-11-2-9": {
+     "kind": "application",
+     "basis": "primary_use=radiometric dating of rocks",
+     "listed": [
+      "hiddenite-spodumene",
+      "rose-quartz",
+      "morganite-beryl",
+      "ruby-corundum",
+      "zircon"
+     ],
+     "answer": "zircon",
+     "station": 2
+    },
+    "station-11-2-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "oxide",
+     "listed": [
+      "hiddenite-spodumene",
+      "rose-quartz",
+      "morganite-beryl",
+      "ruby-corundum",
+      "zircon"
+     ],
+     "answer": "ruby-corundum",
+     "station": 2
+    },
+    "station-11-2-11": {
+     "kind": "recall_photo",
+     "field": "streak",
+     "specimen": "hiddenite-spodumene",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
     "explain",
     "recall_photo",
@@ -11869,6 +12022,17 @@
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "diamond",
@@ -11918,12 +12082,6 @@
       "1": "That is Corundum: Mohs 9, scratches topaz.",
       "3": "That is Spodumene: large lath-like crystals in pegmatite.",
       "4": "That is Willemite: fluoresces bright green under shortwave UV."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "goethite-limonite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11953,12 +12111,6 @@
       "1": "That is Goethite: yellowish-brown streak is diagnostic.",
       "2": "That is Willemite: fluoresces bright green under shortwave UV.",
       "3": "That is Zincite: orange-red masses, rare crystals."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "spodumene",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -11988,12 +12140,6 @@
       "2": "That is Goethite: yellowish-brown streak is diagnostic.",
       "3": "That is Willemite: fluoresces bright green under shortwave UV.",
       "4": "That is Corundum: Mohs 9, scratches topaz."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "zincite",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -12023,12 +12169,6 @@
       "2": "That is Spodumene: large lath-like crystals in pegmatite.",
       "3": "That is Willemite: fluoresces bright green under shortwave UV.",
       "4": "That is Goethite: yellowish-brown streak is diagnostic."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "corundum",
-      "hint": false,
-      "station": 1
      }
     },
     {
@@ -12058,85 +12198,6 @@
       "1": "That is Spodumene: large lath-like crystals in pegmatite.",
       "3": "That is Zincite: orange-red masses, rare crystals.",
       "4": "That is Goethite: yellowish-brown streak is diagnostic."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "willemite",
-      "hint": false,
-      "station": 1
-     }
-    },
-    {
-     "id": "station-12-1-6",
-     "prompt": "Which of the specimens 1A, 1B, 1C, 1D, 1E are oxide minerals? Choose the complete set.",
-     "property_profile": [],
-     "figures": [
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/58b38428f67447f80b7f.jpg",
-       "alt": "Specimen 1A",
-       "label": "Specimen 1A",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/8cf865b45fdc23b44788.jpg",
-       "alt": "Specimen 1B",
-       "label": "Specimen 1B",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/e9febbe6a3d8b9420c4e.jpg",
-       "alt": "Specimen 1C",
-       "label": "Specimen 1C",
-       "credit": "Photo: cobalt123",
-       "license": "CC BY-SA 2.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/cb78db0d5cfff13b1f28.jpg",
-       "alt": "Specimen 1D",
-       "label": "Specimen 1D",
-       "credit": "Photo: Ra'ike (see also Ra'ike on de.wikipedia",
-       "license": "CC BY-SA 3.0"
-      },
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/06871f36a8757765c43c.jpg",
-       "alt": "Specimen 1E",
-       "label": "Specimen 1E",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      }
-     ],
-     "choices": [
-      "1B, 1C, 1E",
-      "1A, 1B",
-      "1A, 1C, 1D",
-      "1A, 1B, 1C, 1E"
-     ],
-     "correct_index": 2,
-     "explanation": "1A, 1C, 1D. All and only: 1A, 1C, 1D (mineral family: 1A is an oxide mineral; 1B is a silicate mineral; 1C is an oxide mineral; 1D is an oxide mineral; 1E is a silicate mineral).",
-     "misconception_by_choice": {
-      "0": "That set leaves out a specimen that fits, or includes one that does not.",
-      "1": "That set leaves out a specimen that fits, or includes one that does not.",
-      "3": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "mineral_family",
-      "value": "oxide",
-      "listed": [
-       "goethite-limonite",
-       "spodumene",
-       "zincite",
-       "corundum",
-       "willemite"
-      ],
-      "answer": [
-       "goethite-limonite",
-       "zincite",
-       "corundum"
-      ],
-      "station": 1
      }
     },
     {
@@ -12178,22 +12239,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "1": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "specific_gravity",
-      "direction": "increasing",
-      "listed": [
-       "spodumene",
-       "zincite",
-       "corundum"
-      ],
-      "answer": [
-       "spodumene",
-       "corundum",
-       "zincite"
-      ],
-      "station": 1
      }
     },
     {
@@ -12251,19 +12296,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=lithium",
-      "listed": [
-       "goethite-limonite",
-       "spodumene",
-       "zincite",
-       "corundum",
-       "willemite"
-      ],
-      "answer": "spodumene",
-      "station": 1
      }
     },
     {
@@ -12312,52 +12344,6 @@
       "1": "Recheck each specimen against the property in the question.",
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "streak",
-      "value": "brown",
-      "listed": [
-       "goethite-limonite",
-       "spodumene",
-       "corundum",
-       "willemite"
-      ],
-      "answer": "goethite-limonite",
-      "station": 1
-     }
-    },
-    {
-     "id": "station-12-1-11",
-     "prompt": "Specimen 1A: To which mineral family (chemical class) does this mineral belong?",
-     "property_profile": [],
-     "figures": [
-      {
-       "url": "/static/media/rocks-and-minerals-b-practice/58b38428f67447f80b7f.jpg",
-       "alt": "Specimen 1A",
-       "label": "Specimen 1A",
-       "credit": "Photo: Robert M. Lavinsky",
-       "license": "CC BY-SA 3.0"
-      }
-     ],
-     "choices": [
-      "borate",
-      "oxide",
-      "halide",
-      "native element"
-     ],
-     "correct_index": 1,
-     "explanation": "oxide. Taken from the specimen's row in the reviewed table.",
-     "misconception_by_choice": {
-      "0": "The reviewed table gives a different value for this specimen.",
-      "2": "The reviewed table gives a different value for this specimen.",
-      "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "family",
-      "specimen": "goethite-limonite",
-      "station": 1
      }
     },
     {
@@ -12387,12 +12373,6 @@
       "2": "That is Stibnite: long bladed or needle-like crystals.",
       "3": "That is Azurite: deep azure blue.",
       "4": "That is Lepidolite: lilac to pink scaly mica."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "magnetite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -12422,12 +12402,6 @@
       "1": "That is Stibnite: long bladed or needle-like crystals.",
       "3": "That is Malachite: banded botryoidal green masses.",
       "4": "That is Magnetite: strongly attracted to a magnet."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "lepidolite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -12457,12 +12431,6 @@
       "1": "That is Stibnite: long bladed or needle-like crystals.",
       "2": "That is Azurite: deep azure blue.",
       "3": "That is Lepidolite: lilac to pink scaly mica."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "malachite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -12492,12 +12460,6 @@
       "1": "That is Malachite: banded botryoidal green masses.",
       "3": "That is Stibnite: long bladed or needle-like crystals.",
       "4": "That is Lepidolite: lilac to pink scaly mica."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "azurite",
-      "hint": true,
-      "station": 2
      }
     },
     {
@@ -12527,12 +12489,6 @@
       "2": "That is Azurite: deep azure blue.",
       "3": "That is Lepidolite: lilac to pink scaly mica.",
       "4": "That is Magnetite: strongly attracted to a magnet."
-     },
-     "spec": {
-      "kind": "identify",
-      "specimen": "stibnite",
-      "hint": false,
-      "station": 2
      }
     },
     {
@@ -12588,22 +12544,6 @@
       "0": "That set leaves out a specimen that fits, or includes one that does not.",
       "1": "That set leaves out a specimen that fits, or includes one that does not.",
       "2": "That set leaves out a specimen that fits, or includes one that does not."
-     },
-     "spec": {
-      "kind": "classify_set",
-      "axis": "magnetism",
-      "value": "magnetic",
-      "listed": [
-       "magnetite",
-       "lepidolite",
-       "malachite",
-       "azurite",
-       "stibnite"
-      ],
-      "answer": [
-       "magnetite"
-      ],
-      "station": 2
      }
     },
     {
@@ -12652,24 +12592,6 @@
       "0": "In that order, at least one pair is the wrong way round.",
       "2": "In that order, at least one pair is the wrong way round.",
       "3": "In that order, at least one pair is the wrong way round."
-     },
-     "spec": {
-      "kind": "rank",
-      "axis": "hardness",
-      "direction": "decreasing",
-      "listed": [
-       "magnetite",
-       "lepidolite",
-       "malachite",
-       "stibnite"
-      ],
-      "answer": [
-       "magnetite",
-       "malachite",
-       "lepidolite",
-       "stibnite"
-      ],
-      "station": 2
      }
     },
     {
@@ -12727,19 +12649,6 @@
       "2": "That specimen does not fit this use.",
       "3": "That specimen does not fit this use.",
       "4": "That specimen does not fit this use."
-     },
-     "spec": {
-      "kind": "application",
-      "basis": "ore_of=iron",
-      "listed": [
-       "magnetite",
-       "lepidolite",
-       "malachite",
-       "azurite",
-       "stibnite"
-      ],
-      "answer": "magnetite",
-      "station": 2
      }
     },
     {
@@ -12797,20 +12706,6 @@
       "2": "Recheck each specimen against the property in the question.",
       "3": "Recheck each specimen against the property in the question.",
       "4": "Recheck each specimen against the property in the question."
-     },
-     "spec": {
-      "kind": "classify_one",
-      "axis": "mineral_family",
-      "value": "oxide",
-      "listed": [
-       "magnetite",
-       "lepidolite",
-       "malachite",
-       "azurite",
-       "stibnite"
-      ],
-      "answer": "magnetite",
-      "station": 2
      }
     },
     {
@@ -12838,22 +12733,200 @@
       "1": "The reviewed table gives a different value for this specimen.",
       "2": "The reviewed table gives a different value for this specimen.",
       "3": "The reviewed table gives a different value for this specimen."
-     },
-     "spec": {
-      "kind": "recall_photo",
-      "field": "cleavage_planes",
-      "specimen": "lepidolite",
-      "station": 2
      }
     }
    ],
+   "item_specs": {
+    "station-12-1-1": {
+     "kind": "identify",
+     "specimen": "goethite-limonite",
+     "hint": false,
+     "station": 1
+    },
+    "station-12-1-2": {
+     "kind": "identify",
+     "specimen": "spodumene",
+     "hint": false,
+     "station": 1
+    },
+    "station-12-1-3": {
+     "kind": "identify",
+     "specimen": "zincite",
+     "hint": false,
+     "station": 1
+    },
+    "station-12-1-4": {
+     "kind": "identify",
+     "specimen": "corundum",
+     "hint": false,
+     "station": 1
+    },
+    "station-12-1-5": {
+     "kind": "identify",
+     "specimen": "willemite",
+     "hint": false,
+     "station": 1
+    },
+    "station-12-1-7": {
+     "kind": "rank",
+     "axis": "specific_gravity",
+     "direction": "increasing",
+     "listed": [
+      "spodumene",
+      "zincite",
+      "corundum"
+     ],
+     "answer": [
+      "spodumene",
+      "corundum",
+      "zincite"
+     ],
+     "station": 1
+    },
+    "station-12-1-9": {
+     "kind": "application",
+     "basis": "ore_of=lithium",
+     "listed": [
+      "goethite-limonite",
+      "spodumene",
+      "zincite",
+      "corundum",
+      "willemite"
+     ],
+     "answer": "spodumene",
+     "station": 1
+    },
+    "station-12-1-10": {
+     "kind": "classify_one",
+     "axis": "streak",
+     "value": "brown",
+     "listed": [
+      "goethite-limonite",
+      "spodumene",
+      "corundum",
+      "willemite"
+     ],
+     "answer": "goethite-limonite",
+     "station": 1
+    },
+    "station-12-2-1": {
+     "kind": "identify",
+     "specimen": "magnetite",
+     "hint": false,
+     "station": 2
+    },
+    "station-12-2-2": {
+     "kind": "identify",
+     "specimen": "lepidolite",
+     "hint": false,
+     "station": 2
+    },
+    "station-12-2-3": {
+     "kind": "identify",
+     "specimen": "malachite",
+     "hint": true,
+     "station": 2
+    },
+    "station-12-2-4": {
+     "kind": "identify",
+     "specimen": "azurite",
+     "hint": true,
+     "station": 2
+    },
+    "station-12-2-5": {
+     "kind": "identify",
+     "specimen": "stibnite",
+     "hint": false,
+     "station": 2
+    },
+    "station-12-2-6": {
+     "kind": "classify_set",
+     "axis": "magnetism",
+     "value": "magnetic",
+     "listed": [
+      "magnetite",
+      "lepidolite",
+      "malachite",
+      "azurite",
+      "stibnite"
+     ],
+     "answer": [
+      "magnetite"
+     ],
+     "station": 2
+    },
+    "station-12-2-7": {
+     "kind": "rank",
+     "axis": "hardness",
+     "direction": "decreasing",
+     "listed": [
+      "magnetite",
+      "lepidolite",
+      "malachite",
+      "stibnite"
+     ],
+     "answer": [
+      "magnetite",
+      "malachite",
+      "lepidolite",
+      "stibnite"
+     ],
+     "station": 2
+    },
+    "station-12-2-9": {
+     "kind": "application",
+     "basis": "ore_of=iron",
+     "listed": [
+      "magnetite",
+      "lepidolite",
+      "malachite",
+      "azurite",
+      "stibnite"
+     ],
+     "answer": "magnetite",
+     "station": 2
+    },
+    "station-12-2-10": {
+     "kind": "classify_one",
+     "axis": "mineral_family",
+     "value": "oxide",
+     "listed": [
+      "magnetite",
+      "lepidolite",
+      "malachite",
+      "azurite",
+      "stibnite"
+     ],
+     "answer": "magnetite",
+     "station": 2
+    },
+    "station-12-2-11": {
+     "kind": "recall_photo",
+     "field": "cleavage_planes",
+     "specimen": "lepidolite",
+     "station": 2
+    }
+   },
    "dropped_kinds": [
+    "classify_set",
     "explain",
+    "recall_photo",
     "recall_concept",
     "recall_concept",
     "explain",
     "recall_concept",
     "recall_concept"
+   ],
+   "citations": [
+    {
+     "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+     "publisher": "Science Olympiad platform",
+     "url": "",
+     "kind": "reviewed_property_table",
+     "path": "data/rocks_minerals/specimen_properties_2027.json",
+     "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+     "source_passage_id": null
+    }
    ],
    "specimens": [
     "goethite-limonite",
@@ -12867,7 +12940,7 @@
     "azurite",
     "stibnite"
    ],
-   "summary": "Two stations of 20 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
+   "summary": "Two stations of 18 items in all: identify five specimens from photos, then classify, rank and apply. Station Sprint gives 45 seconds an item."
   }
  ],
  "photo_files": [

@@ -1,1576 +1,3715 @@
 {
  "table_sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
- "checked": 111,
+ "judge": "blind solver (zero-based note added) + independent verifier",
+ "rounds": 3,
+ "checked": 109,
+ "unanimous": 109,
  "results": [
   {
    "lesson": "photo-lab-native-elements",
    "id": "native-elements-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "rank",
+   "fingerprint": "8495587832e19ed9",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-native-elements",
    "id": "native-elements-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "rank",
+   "fingerprint": "2f4a5f56442c7ea3",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The hardness test is the best listed discriminator, but it requires a reference material or known hardness tool and may damage the specimen.",
-    "The explanation could note that gold is much softer (Mohs 2.5–3) than pyrite (Mohs 6–6.5); both typically have metallic luster, and neither reacts noticeably with dilute HCl."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-native-elements",
    "id": "native-elements-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "application",
+   "fingerprint": "60e545762ed97c15",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-native-elements",
    "id": "native-elements-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "4be969fda945ed2c",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-native-elements",
    "id": "native-elements-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "9d718f5ad8d16fb8",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-sulfides",
    "id": "sulfides-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "rank",
+   "fingerprint": "c9fb6d266d0cd939",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The statement is historically and educationally accurate, but modern sulfuric acid production more commonly uses elemental sulfur or sulfur dioxide recovered from metal smelting rather than pyrite."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-sulfides",
    "id": "sulfides-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The scratch test should be performed carefully: use a known reference mineral or tool, and distinguish a true scratch from powder or surface alteration.",
-    "Cleavage descriptions can vary by specimen, but hardness is the clearest and most reliable choice here."
+   "gen": "rank",
+   "fingerprint": "007e198f0f80fd54",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-sulfides",
    "id": "sulfides-photo-lab-check-3",
    "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "fingerprint": "c2161a57ba432c00",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-sulfides",
    "id": "sulfides-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "application",
+   "fingerprint": "bf324046da62ab25",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-sulfides",
    "id": "sulfides-photo-lab-check-5",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Specific-gravity values can vary slightly by specimen and reference, but the listed ranges remain sufficiently separated to produce an unambiguous order.",
-    "No learner age or grade level is specified, so age appropriateness can only be assessed generally."
+   "gen": "lookalike",
+   "fingerprint": "6ec508ed438d3c58",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-oxides",
    "id": "oxides-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "gen": "rank",
+   "fingerprint": "abf6cf68fc4da282",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-oxides",
    "id": "oxides-photo-lab-check-2",
-   "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "rank",
+   "fingerprint": "08fab1c7932ea382",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-oxides",
    "id": "oxides-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "ore",
+   "fingerprint": "89898a695cef519c",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-oxides",
    "id": "oxides-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "7b7cd48df28d30f3",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-oxides",
    "id": "oxides-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "517a7cfde90a5754",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-carbonates",
    "id": "carbonates-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Dolomite can react weakly with cold dilute HCl even on a fresh surface; the explanation appropriately notes stronger reaction when powdered."
+   "gen": "rank",
+   "fingerprint": "f24a4319b760746a",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-carbonates",
    "id": "carbonates-photo-lab-check-2",
-   "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "562dd8e5574d13d9",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-carbonates",
    "id": "carbonates-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "ore",
+   "fingerprint": "4b70855f6bc3e317",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-carbonates",
    "id": "carbonates-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "gen": "two_clue",
+   "fingerprint": "fb891457505f5181",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-carbonates",
    "id": "carbonates-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "84db6537f3bde3bb",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-halides-sulfates",
    "id": "halides-sulfates-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "911274858b1608ac",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-halides-sulfates",
    "id": "halides-sulfates-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "aca24e6331b31114",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-halides-sulfates",
    "id": "halides-sulfates-photo-lab-check-3",
    "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "fingerprint": "8063aa2062bc2de4",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-halides-sulfates",
    "id": "halides-sulfates-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The question implicitly refers to the Mohs scratch-hardness scale; stating this explicitly in the stem would improve clarity.",
-    "“Apatite Group” is a mineral group rather than a single mineral, though its standard Mohs hardness is approximately 5."
+   "gen": "application",
+   "fingerprint": "8444e3dcae21b0d4",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-halides-sulfates",
    "id": "halides-sulfates-photo-lab-check-5",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "b79ad2b7d8d56216",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-phosphates-borates",
    "id": "phosphates-borates-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "rank",
+   "fingerprint": "f15b760ca9c14e2a",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The wording 'specimen' is slightly imprecise; 'mineral' or 'mineral group' would be clearer.",
-    "Apatite Group is a broad classification; phosphate fertilizer is primarily produced from apatite, especially fluorapatite."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-phosphates-borates",
    "id": "phosphates-borates-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "efe108caa1517580",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-phosphates-borates",
    "id": "phosphates-borates-photo-lab-check-3",
    "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "fingerprint": "84adcc720f7f69fc",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Apatite Group is a mineral group rather than a single mineral; 'apatite' or 'phosphorite' would be more precise. Nevertheless, it is the clearly intended answer and the item remains unambiguous."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-phosphates-borates",
    "id": "phosphates-borates-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "application",
+   "fingerprint": "67d14931031bdaaa",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-phosphates-borates",
    "id": "phosphates-borates-photo-lab-check-5",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed without the target learner age or grade level. Mineral names and specific-gravity concepts may be advanced for younger learners."
+   "gen": "lookalike",
+   "fingerprint": "6d8b487742c47ca0",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-quartz-crystals",
    "id": "quartz-crystals-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Hardness values can vary slightly and weathered or altered specimens may give ambiguous scratch-test results, but the stated distinction is scientifically standard.",
-    "Age appropriateness cannot be fully assessed without a specified learner age, though the question uses generally accessible terminology."
+   "gen": "unique_value",
+   "fingerprint": "b8479cc8393287c4",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-quartz-crystals",
    "id": "quartz-crystals-photo-lab-check-2",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "9adee39cbd13ebba",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-crystals",
    "id": "quartz-crystals-photo-lab-check-3",
    "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "fingerprint": "8b320fc5bf3118dd",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Glass hardness can vary by composition, though ordinary glass is typically around Mohs 5.5 and is scratched by quartz.",
-    "\"Apatite Group\" is a mineral group rather than a specific specimen, but its typical hardness is about 5 and does not create ambiguity with rose quartz."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-quartz-crystals",
    "id": "quartz-crystals-photo-lab-check-4",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "684be6ddd0f487ed",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-crystals",
    "id": "quartz-crystals-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "28d9af80aed0377b",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-microcrystalline",
    "id": "quartz-microcrystalline-photo-lab-check-1",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "493e776205c74585",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-microcrystalline",
    "id": "quartz-microcrystalline-photo-lab-check-2",
    "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "fingerprint": "196c9bfc63fe2c66",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-microcrystalline",
    "id": "quartz-microcrystalline-photo-lab-check-3",
    "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "fingerprint": "6cf7cf02573cdef3",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-microcrystalline",
    "id": "quartz-microcrystalline-photo-lab-check-4",
    "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "fingerprint": "55a31611e62b9ca9",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-quartz-microcrystalline",
    "id": "quartz-microcrystalline-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "af2b15703f71ed58",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-feldspars",
    "id": "feldspars-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "57c246a0f0caadaf",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-feldspars",
    "id": "feldspars-photo-lab-check-2",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "unique_value",
+   "fingerprint": "ac58d273b141fa46",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-feldspars",
    "id": "feldspars-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "unique_value",
+   "fingerprint": "90f49de319c968eb",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed because no target age or grade level is specified."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-feldspars",
    "id": "feldspars-photo-lab-check-4",
    "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "fingerprint": "4be7acc9a02555d1",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The phrase \"cleavage directions\" could be made more precise by referring to two cleavage planes or orientations. Albite has two cleavage directions, commonly described as perfect in one direction and good in the other."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-feldspars",
    "id": "feldspars-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "8c332617fbae305f",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-pyroxene-amphibole",
    "id": "pyroxene-amphibole-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Hornblende can occasionally occur in fibrous forms, so the question may have slight technical ambiguity. Actinolite is nevertheless the standard and best answer among the choices.",
-    "The term \"asbestiform\" is technical; consider defining it if the item is intended for younger or introductory learners."
+   "gen": "unique_value",
+   "fingerprint": "a5685cd1747b539f",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-pyroxene-amphibole",
    "id": "pyroxene-amphibole-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed because the target learner age or grade level is not specified."
+   "gen": "unique_value",
+   "fingerprint": "b02188e7fbec5478",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-pyroxene-amphibole",
    "id": "pyroxene-amphibole-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "eb6a06bfac79333a",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-pyroxene-amphibole",
    "id": "pyroxene-amphibole-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "76b6e4ad9825dc32",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-pyroxene-amphibole",
    "id": "pyroxene-amphibole-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "gen": "lookalike",
+   "fingerprint": "1a1fb364c2381101",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-micas-clays",
    "id": "micas-clays-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "fedea348bff3eff9",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-micas-clays",
    "id": "micas-clays-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "ore",
+   "fingerprint": "066a8f5b05a1b2e1",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-micas-clays",
    "id": "micas-clays-photo-lab-check-3",
-   "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "application",
+   "fingerprint": "ced48a0fafe4d01a",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-micas-clays",
    "id": "micas-clays-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "d7e7894af746b8db",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-micas-clays",
    "id": "micas-clays-photo-lab-check-5",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "032b0d53b83f8151",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-garnets-index-silicates",
    "id": "garnets-index-silicates-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "f9b5abc4f5c69414",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-garnets-index-silicates",
    "id": "garnets-index-silicates-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "rank",
+   "fingerprint": "f245b4969e98329c",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Epidote is typically described as having one perfect cleavage direction, while grossular has no cleavage. The wording '0 cleavage directions' is understandable but 'no cleavage' is clearer.",
-    "Cleavage can be difficult to observe in hand specimens, so the test is diagnostic when cleavage is visible."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-garnets-index-silicates",
    "id": "garnets-index-silicates-photo-lab-check-3",
    "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "fingerprint": "17df772f754cef04",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-garnets-index-silicates",
    "id": "garnets-index-silicates-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "application",
+   "fingerprint": "0cbc683b20740375",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-garnets-index-silicates",
    "id": "garnets-index-silicates-photo-lab-check-5",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
+   "gen": "lookalike",
+   "fingerprint": "b3c7dfce36c8b914",
    "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-beryl-spodumene",
    "id": "gems-beryl-spodumene-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "aba3be16fba5d2e0",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-beryl-spodumene",
    "id": "gems-beryl-spodumene-photo-lab-check-2",
-   "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "c5d631d3a27a1547",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-beryl-spodumene",
    "id": "gems-beryl-spodumene-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "ore",
+   "fingerprint": "a9b08af1cc13da00",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-beryl-spodumene",
    "id": "gems-beryl-spodumene-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "ec506feb40084c5e",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-beryl-spodumene",
    "id": "gems-beryl-spodumene-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed without a specified learner age or grade level."
+   "gen": "lookalike",
+   "fingerprint": "2873dd3314723add",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-gems-corundum-olivine-organic",
    "id": "gems-corundum-olivine-organic-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "gen": "rank",
+   "fingerprint": "3b0db50a02b7b107",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Emery is technically a granular rock or mixture, primarily containing corundum with spinel-group minerals and magnetite; the explanation would be more precise as: \"Corundum is the primary abrasive mineral in emery.\"",
-    "Peridot is a gem variety of olivine, so \"Peridot (olivine)\" and \"Olivine\" are partially overlapping distractors."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-gems-corundum-olivine-organic",
    "id": "gems-corundum-olivine-organic-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "A scratch test can damage a specimen or gemstone; it should be performed cautiously on an inconspicuous area.",
-    "Hardness values are approximate ranges: corundum is Mohs 9, while tourmaline is typically about Mohs 7–7.5."
+   "gen": "unique_value",
+   "fingerprint": "2f28b3b87c45ba49",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-gems-corundum-olivine-organic",
    "id": "gems-corundum-olivine-organic-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "gen": "application",
+   "fingerprint": "8cea07390f013323",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-corundum-olivine-organic",
    "id": "gems-corundum-olivine-organic-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "two_clue",
+   "fingerprint": "9cc0aa95fe8afc8a",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-gems-corundum-olivine-organic",
    "id": "gems-corundum-olivine-organic-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "lookalike",
+   "fingerprint": "a3436ae205e0ff82",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The explanation should say \"an oxide\" rather than \"a oxide.\"",
-    "For greater precision, state that corundum has no cleavage and exhibits conchoidal or uneven fracture."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-other-silicates",
    "id": "other-silicates-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Hardness values are approximate and can vary somewhat by specimen; the scratch test should be performed carefully to avoid damaging samples."
+   "gen": "rank",
+   "fingerprint": "f264b13d38c230a4",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-other-silicates",
    "id": "other-silicates-photo-lab-check-2",
-   "gen": "ore",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "fae060b2d66fe769",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-other-silicates",
    "id": "other-silicates-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "ore",
+   "fingerprint": "0dc2de2fa14c69c3",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-other-silicates",
    "id": "other-silicates-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": false,
-   "verdict": "solver_disagrees_with_key",
-   "solver_choice": 0,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "two_clue",
+   "fingerprint": "cb4e5dacfd6dbe6d",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-other-silicates",
    "id": "other-silicates-photo-lab-check-5",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "No learner age or grade level was provided, so age appropriateness cannot be fully assessed."
+   "gen": "lookalike",
+   "fingerprint": "dd20b66dfc7ccc01",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-intrusive-igneous",
    "id": "intrusive-igneous-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The distinction is based on typical texture: granite is coarse-grained and rhyolite is fine-grained. Exceptions such as porphyritic rhyolite or unusually fine-grained granite can occur, but they do not undermine the intended answer."
+   "gen": "rank",
+   "fingerprint": "074d08338f7d1447",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-intrusive-igneous",
    "id": "intrusive-igneous-photo-lab-check-2",
    "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "fingerprint": "c18ecf230a8bf6dc",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Obsidian is glassy and technically contains no crystals, so “finest crystals” is slightly imprecise; it is conventionally placed before fine-grained andesite in this ordering. Crystal size can also vary within andesite, granite, and pegmatite, though the intended textbook order is unambiguous."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-intrusive-igneous",
    "id": "intrusive-igneous-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The stated order and correct answer are scientifically appropriate for the conventional ultramafic-to-felsic classification. However, the explanation's claim that 'none of the values overlap' is overly absolute because actual silica-content ranges can meet or slightly overlap near classification boundaries."
+   "gen": "unique_value",
+   "fingerprint": "11cbcee1eb215887",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-intrusive-igneous",
    "id": "intrusive-igneous-photo-lab-check-4",
    "gen": "two_clue",
-   "agreed": false,
-   "verdict": "solver_reports_ambiguous",
-   "solver_choice": 2,
+   "fingerprint": "6fd71d7980653a61",
    "key": 2,
-   "ambiguous": true,
-   "verifier_passed": false,
-   "verifier_errors": [
-    "The question has more than one plausible correct answer: both Granite and Pegmatite are typically coarse-grained and felsic in composition.",
-    "The marked answer (Granite) is consistent with the explanation, but the item does not distinguish it from Pegmatite."
-   ],
-   "verifier_warnings": [
-    "To make Granite the single unambiguous answer, specify a typical igneous rock texture or exclude exceptionally coarse-grained rocks such as pegmatite.",
-    "The explanation is factually correct but could explain why Pegmatite is not intended as the answer."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-intrusive-igneous",
    "id": "intrusive-igneous-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "gen": "lookalike",
+   "fingerprint": "3c7d71f2b57400eb",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-extrusive-igneous",
    "id": "extrusive-igneous-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "rank",
+   "fingerprint": "95137ba261cdc528",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-extrusive-igneous",
    "id": "extrusive-igneous-photo-lab-check-2",
    "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Obsidian is glassy and contains no crystals, so describing it as having the finest crystals is a simplification; it is appropriately placed first when ranking by crystal size/degree of crystallinity."
+   "fingerprint": "5ecfb8896a950fdc",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-extrusive-igneous",
    "id": "extrusive-igneous-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The stated order and keyed answer are scientifically correct for typical compositions: Peridotite < Basalt < Andesite < Rhyolite.",
-    "The explanation's claim that 'none of the values overlap' is somewhat absolute because natural compositional ranges can vary; 'typical silica content generally increases in this order' would be more precise.",
-    "Age appropriateness cannot be fully assessed because the learner's age or grade level is not specified."
+   "gen": "unique_value",
+   "fingerprint": "2a3403cce2277f06",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-extrusive-igneous",
    "id": "extrusive-igneous-photo-lab-check-4",
    "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
+   "fingerprint": "c41b7a36d857da1e",
    "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Obsidian is typically felsic but glassy rather than fine-grained, so the wording could be clarified to distinguish aphanitic texture from glassy texture."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-extrusive-igneous",
    "id": "extrusive-igneous-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "ee49ac7216b3c2f3",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-clastic-sedimentary",
    "id": "clastic-sedimentary-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "gen": "rank",
+   "fingerprint": "ced9c2dab0d925a7",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Sandstone can also be used as a source of glass-making and hydraulic-fracturing sand, but quartz sandstone is the more specific and best-supported answer because of its high quartz content."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-clastic-sedimentary",
    "id": "clastic-sedimentary-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "For geological precision, 'clast roundness' would be preferable to 'grain roundness,' since conglomerate and breccia are distinguished by the shape of their gravel-sized clasts."
+   "gen": "unique_value",
+   "fingerprint": "1f2cf78a64c0cf81",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-clastic-sedimentary",
    "id": "clastic-sedimentary-photo-lab-check-3",
    "gen": "next_grade",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
+   "fingerprint": "7fae4daaea13033c",
    "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-clastic-sedimentary",
    "id": "clastic-sedimentary-photo-lab-check-4",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "gen": "application",
+   "fingerprint": "fd2aba743c40bf12",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-clastic-sedimentary",
    "id": "clastic-sedimentary-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "e445edac68584e34",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-carbonate-rocks",
    "id": "carbonate-rocks-photo-lab-check-1",
-   "gen": "next_grade",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The phrase \"first metamorphosed\" is slightly awkward; limestone generally metamorphoses into marble, though the precise product can vary with composition and metamorphic conditions."
+   "gen": "unique_value",
+   "fingerprint": "c5a331a00cf26e7c",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-carbonate-rocks",
    "id": "carbonate-rocks-photo-lab-check-2",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
-  },
-  {
-   "lesson": "photo-lab-carbonate-rocks",
-   "id": "carbonate-rocks-photo-lab-check-3",
    "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "In natural specimens, conglomerate or breccia containing carbonate clasts or cement, and carbonate-rich arkose, may also fizz. The item assumes typical compositions and an introductory geology context."
+   "fingerprint": "5e1f848346068729",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-carbonate-rocks",
-   "id": "carbonate-rocks-photo-lab-check-4",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The stem refers to a 'specimen,' while the choices are rock names rather than depicted specimens; consider rephrasing as 'Which rock is sedimentary?'"
+   "id": "carbonate-rocks-photo-lab-check-3",
+   "gen": "next_grade",
+   "fingerprint": "e0a3b2582684c0df",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-evaporite-silica-iron",
    "id": "evaporite-silica-iron-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "90c836035dcacbe8",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-evaporite-silica-iron",
    "id": "evaporite-silica-iron-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The hardness difference is valid for typical pure specimens, but impurities or weathering may affect the scratch result. A reference mineral or tool should be specified for maximum clarity."
+   "gen": "application",
+   "fingerprint": "77f99e4ef878c207",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-evaporite-silica-iron",
    "id": "evaporite-silica-iron-photo-lab-check-3",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "f75d28546341f5e1",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-coal-bauxite",
    "id": "coal-bauxite-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "“Specimen” is somewhat unusual wording; “Which material or rock is burned for electric power generation?” would be clearer."
+   "gen": "rank",
+   "fingerprint": "b1ba674c17813513",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-coal-bauxite",
    "id": "coal-bauxite-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed without knowing the learners' age or grade level."
+   "gen": "unique_value",
+   "fingerprint": "cfc57a3c50c2f489",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-coal-bauxite",
    "id": "coal-bauxite-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The rank labels '1, 2, 3' are informal because coal classification systems may include additional ranks, such as subbituminous; however, the stated order among the three listed types is correct."
+   "gen": "application",
+   "fingerprint": "be061ccfc7084701",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-coal-bauxite",
    "id": "coal-bauxite-photo-lab-check-4",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "lookalike",
+   "fingerprint": "184411e61e8b6094",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-foliated-metamorphic",
    "id": "foliated-metamorphic-photo-lab-check-1",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The explanation is broadly correct, but assigning slate universally to “grade 1” and phyllite to “grade 2” is an oversimplification; metamorphic grades are not fixed numbered categories in all classification schemes."
+   "gen": "rank",
+   "fingerprint": "84d8f012abdf962f",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-foliated-metamorphic",
    "id": "foliated-metamorphic-photo-lab-check-2",
-   "gen": "next_grade",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 2,
-   "key": 2,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
+   "gen": "unique_value",
+   "fingerprint": "44607b9a8b11c93f",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
   },
   {
    "lesson": "photo-lab-foliated-metamorphic",
    "id": "foliated-metamorphic-photo-lab-check-3",
-   "gen": "rank",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The canonical textbook sequence is correct: Slate < Phyllite < Mica Schist < Gneiss. However, metamorphic grades are continuous and may overlap in natural settings, so the statements 'grade 1–4' and 'None of the values overlap' are pedagogical simplifications rather than strict scientific rules."
+   "gen": "next_grade",
+   "fingerprint": "e2e97ca1995e0d93",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-foliated-metamorphic",
    "id": "foliated-metamorphic-photo-lab-check-4",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed because the learners' age or grade level is not provided.",
-    "The answer is unambiguous under standard introductory geology classifications, although marble, quartzite, or serpentinite can develop fabric or foliation under some geological conditions."
+   "gen": "parent_rock",
+   "fingerprint": "2d67828dec481ff7",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-foliated-metamorphic",
    "id": "foliated-metamorphic-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": false,
-   "verdict": "solver_reports_ambiguous",
-   "solver_choice": 3,
-   "key": 3,
-   "ambiguous": true,
-   "verifier_passed": false,
-   "verifier_errors": [
+   "gen": "lookalike",
+   "fingerprint": "e446abb872d80e03",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
     {
-     "check": "single unambiguous answer",
-     "message": "Both Anthracite and Phyllite are metamorphic rocks, so the item has two defensible correct answers."
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
     },
     {
-     "check": "answer consistency",
-     "message": "The keyed answer, Phyllite, is correct, but Anthracite is also metamorphic and should be addressed or replaced."
-    }
-   ],
-   "verifier_warnings": [
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
     {
-     "check": "factual support",
-     "message": "Anthracite forms through metamorphism of bituminous coal and is commonly classified as a metamorphic rock."
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
     }
    ]
   },
   {
    "lesson": "photo-lab-non-foliated-metamorphic",
    "id": "non-foliated-metamorphic-photo-lab-check-1",
-   "gen": "application",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": false,
-   "verifier_errors": [
-    "The answer is not fully unambiguous: serpentinite commonly contains fibrous chrysotile asbestos, but amphibolite can also contain asbestiform amphibole minerals such as tremolite or actinolite."
-   ],
-   "verifier_warnings": [
-    "The item would be clearer if it specified chrysotile or asked which rock is most commonly associated with fibrous asbestos.",
-    "The explanation is factually correct for serpentinite and is consistent with the keyed answer."
+   "gen": "unique_value",
+   "fingerprint": "225ff7851e52e973",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-non-foliated-metamorphic",
    "id": "non-foliated-metamorphic-photo-lab-check-2",
-   "gen": "lookalike",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
+   "gen": "unique_value",
+   "fingerprint": "fa4ba3eb4b5c4848",
    "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "The distinction is generally valid: calcite-rich marble reacts with dilute HCl, while quartzite does not.",
-    "For precision, reaction may be weak or absent in dolomitic or impure marble, and testing a freshly broken or powdered surface improves reliability."
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-non-foliated-metamorphic",
    "id": "non-foliated-metamorphic-photo-lab-check-3",
-   "gen": "two_clue",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 1,
-   "key": 1,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Effervescence intensity can vary with the marble's mineral composition; the statement is correct for calcite-rich marble."
+   "gen": "parent_rock",
+   "fingerprint": "1f9056c8a6ce63ec",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
   },
   {
    "lesson": "photo-lab-non-foliated-metamorphic",
    "id": "non-foliated-metamorphic-photo-lab-check-4",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": [
-    "Age appropriateness cannot be fully assessed because the target learner age or grade level is not specified."
+   "gen": "parent_rock",
+   "fingerprint": "1f14c8719374138a",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
    ]
-  },
-  {
-   "lesson": "photo-lab-non-foliated-metamorphic",
-   "id": "non-foliated-metamorphic-photo-lab-check-5",
-   "gen": "unique_value",
-   "agreed": true,
-   "verdict": "solver_agrees",
-   "solver_choice": 0,
-   "key": 0,
-   "ambiguous": false,
-   "verifier_passed": true,
-   "verifier_errors": [],
-   "verifier_warnings": []
   }
  ]
 }

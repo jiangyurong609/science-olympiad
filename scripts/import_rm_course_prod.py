@@ -15,9 +15,21 @@ or leave alone. Nothing is written without BOTH `--apply` and SOPLAT_PROD_WRITE=
     # rollback: withdraws exactly the rows this importer owns (never deletes)
     SOPLAT_PROD_WRITE=1 PYTHONPATH=. python -m scripts.import_rm_course_prod --apply --rollback
 
-Order matters: the practice photos (app/static/media/rocks-and-minerals-b-practice/) and the lesson photos
-(app/static/media/rocks-and-minerals/) ship with the app image, so DEPLOY FIRST. A lesson or practice set
-imported before the deploy points at files production does not have yet.
+Prerequisites, in order (none of this has been done):
+  1. DEPLOY FIRST. The practice photos (app/static/media/rocks-and-minerals-b-practice/, 130 files) and the lesson
+     photos (app/static/media/rocks-and-minerals/) ship with the app image, and so do the practice-runner change
+     that draws item photos (app.js) and the remediation change that carries a photo into the Error Notebook
+     transfer check (routes.py, remediation.py). Rows imported before the deploy point at files production lacks,
+     and a published photo item would be answered without its photo.
+  2. Run this importer as a dry run and read the plan. It opens the database READ ONLY.
+  3. `--apply` creates everything withheld. Read the lessons in the admin queue before `--expose`.
+
+What `review_status = machine_validated` means on the practice versions: the runner will not start a version
+with any lower status. Here it does NOT mean the blind solver and verifier cleared the items (they cannot see
+a photograph). It means every key was computed from the reviewed property table, re-derived by
+tests/test_rm_course_2027.py, and the runner labels the set "AI practice, not expert reviewed". The lesson
+checkpoints, which are text, were blind-solved and verified in three unanimous rounds
+(data/review/rm-course-2027/solver_report.json).
 
 Idempotent: rows are found by slug (event by slug + season), so a second run changes nothing. A lesson
 whose content changed gets a new version and is withheld again unless `--expose` is repeated.
