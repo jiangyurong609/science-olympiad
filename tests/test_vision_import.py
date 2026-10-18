@@ -264,9 +264,8 @@ def test_prod_import_is_unpublished_idempotent_and_retires_not_deletes(tmp_path,
         assert prov["tournament"] == "Test Inv" and prov["year"] == 2026 and prov["division"] == "B"
         assert prov["vision_import_version"] == vi.VISION_IMPORT_VERSION
         assert exam.blueprint["import_kind"] == "past_test" and prov["key_source"] == "key.pdf"
-        # the disposition is whatever classify_exam earned, never a hand-set value
-        from app.services.student_visibility import classify_exam
-        assert exam.disposition == classify_exam(db, exam)
+        # same disposition as every transcribed past test, so the exam can be started once published
+        assert exam.disposition == "imported_practice" and exam.release_class == "imported_practice"
         again = vi.import_unpublished(db, event, ext, **kw)
         assert again["action"] == "skipped_exists" and again["exam_ids"] == [exam.id]
         third = vi.import_unpublished(db, event, ext, replace=True, **kw)

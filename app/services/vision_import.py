@@ -787,9 +787,10 @@ def build_into_db(db, event, exam_source, key_source, ext: Extraction, slug: str
         exam.published = False
     db.flush()
     disposition = classify_exam(db, exam) if exam else None
-    if exam is not None and not published:
-        # an unpublished exam never carries a hand-set disposition: the classifier decides
-        exam.disposition = disposition
+    # The disposition is whatever build_exam gives every transcribed past test
+    # (`imported_practice`: answerable, keyed, labelled as unreviewed). The classifier's verdict is
+    # reported alongside, not stored: it would mark every draft-status import `unreviewed_practice`,
+    # which refuses new attempts, so no vision-imported paper could ever be started.
     return {"questions": len(questions), "served": len(servable),
             "drafts": len(questions) - len(servable),
             "with_images": sum(1 for q in servable if q.assets),
