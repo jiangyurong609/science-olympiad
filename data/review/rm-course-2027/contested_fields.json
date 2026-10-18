@@ -1,0 +1,11 @@
+{
+ "meta": {
+  "purpose": "Table fields that the blind verifier contested when a checkpoint was keyed on them. They are treated exactly like an entry in a row's `uncertain` list by the course builder and its tests: never stated, never keyed. The property table itself is not edited here; the owner of the table decides.",
+  "authored": "2026-10-17"
+ },
+ "fields": {
+  "barite": {
+   "cleavage_planes": "Table says 3 (perfect basal and prismatic). The independent verifier counted 2 directions for barite and rejected 'exactly 2 cleavage directions' as having two answers (Albite and Barite). References count the third direction differently."
+  }
+ }
+}

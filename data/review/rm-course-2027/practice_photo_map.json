@@ -1,0 +1,522 @@
+{
+ "4c4c5dd4eb8ff281c6b6.jpg": {
+  "slug": "actinolite",
+  "sha256": "4c4c5dd4eb8ff281c6b63ec1bf4e26a7b5032edaac690369a67d7cd7ad44ed5c"
+ },
+ "3097fb9a5f83d28eb023.jpg": {
+  "slug": "agate-chalcedony",
+  "sha256": "3097fb9a5f83d28eb0238143f314ee80a656011483ebec886734e12c77654697"
+ },
+ "d34081e77a1718aa88b0.jpg": {
+  "slug": "alabaster-massive-gypsum",
+  "sha256": "d34081e77a1718aa88b095788983e64f957d0430598bea8d754a523f5b3a6af0"
+ },
+ "cbfd1215e09a9f22f53f.jpg": {
+  "slug": "albite",
+  "sha256": "cbfd1215e09a9f22f53fea2e96e6067a92b571c50d2115d5e20c908e54c6480a"
+ },
+ "2c458895e8f4b0cfa8ce.jpg": {
+  "slug": "almandine-garnet",
+  "sha256": "2c458895e8f4b0cfa8cec5bc88ac0f0c83d27159373cb11082d694db5eb5a109"
+ },
+ "7fede95564a5bb78399e.jpg": {
+  "slug": "amazonite",
+  "sha256": "7fede95564a5bb78399e6981d9ca8b3eceb6b4ad5dd6b0c48a0a7e18a7e7f2bb"
+ },
+ "44f3013000aa7375a380.jpg": {
+  "slug": "amber",
+  "sha256": "44f3013000aa7375a380472ac77a96dfec99ed8b2fd3016579513e05c7ee4628"
+ },
+ "5ee3495377b3d4f5b507.jpg": {
+  "slug": "amethyst",
+  "sha256": "5ee3495377b3d4f5b50792340a1c5b8f1bf23bdde8ebbd159b488827d817692b"
+ },
+ "9f690a5177cbb2cb60cc.jpg": {
+  "slug": "andesite-igneous",
+  "sha256": "9f690a5177cbb2cb60cc39ce529a2237f3842c901ac2de22db4d91ab57ec97d7"
+ },
+ "27a47fedea2a7d3a71c3.jpg": {
+  "slug": "anthracite",
+  "sha256": "27a47fedea2a7d3a71c3dbc7eabc39c1a376be6e33e682edef2785cc072c5a18"
+ },
+ "8ccad435abd7386c9c79.jpg": {
+  "slug": "apatite",
+  "sha256": "8ccad435abd7386c9c79b7f4d4c988143b114234b1e902641ec8dd5135eb72b5"
+ },
+ "b8551ef276a27482bfa2.jpg": {
+  "slug": "apophyllite",
+  "sha256": "b8551ef276a27482bfa2c86b7ded7f3e9a7d4f4210d886594d27362b0038939e"
+ },
+ "47df4daf5ab2a38425ab.jpg": {
+  "slug": "aquamarine-beryl",
+  "sha256": "47df4daf5ab2a38425abba2f352c2babeb919ad588eb2a9a5f039df35b4e2d42"
+ },
+ "0d0c1b78cba67588f225.jpg": {
+  "slug": "aragonite",
+  "sha256": "0d0c1b78cba67588f225b68577a28fd50ee70047d0e45767f9ad42332c8be8fd"
+ },
+ "67648fd43bcf1b042534.jpg": {
+  "slug": "arkose",
+  "sha256": "67648fd43bcf1b042534162176b65fe2eb771d7aac4f797f1c03a61dfc7a6518"
+ },
+ "bce812a11b9381a59548.jpg": {
+  "slug": "augite",
+  "sha256": "bce812a11b9381a5954822f1e9251e54ac1a084f35792e114038ae445f376896"
+ },
+ "af85487f32fd7ae605f0.jpg": {
+  "slug": "aventurine",
+  "sha256": "af85487f32fd7ae605f0065efbc3aa9f2db1258a552aa5eaf7b2d65b58c49a1a"
+ },
+ "99bb737aad946914b4d6.jpg": {
+  "slug": "azurite",
+  "sha256": "99bb737aad946914b4d6a6fbcfef32dc4ba3eeb8a2bcca123bd14fa3955c8447"
+ },
+ "e5ec2a728f8f82a8e30b.jpg": {
+  "slug": "barite",
+  "sha256": "e5ec2a728f8f82a8e30b94cf105c84ca66dfad9ddceadb70fdfda9b49876455e"
+ },
+ "c87464bb462b67591753.jpg": {
+  "slug": "basalt-igneous",
+  "sha256": "c87464bb462b6759175375628e1a146a625eba42d0d2a0876479e1f0b93facd0"
+ },
+ "0084b980f85a20e28691.jpg": {
+  "slug": "bauxite",
+  "sha256": "0084b980f85a20e286911342e968ba631a73ca574fcfe43c9dad8ec73ba99e57"
+ },
+ "e324533c851ec81e0c4b.jpg": {
+  "slug": "beryl",
+  "sha256": "e324533c851ec81e0c4b4b0706b0e6ca556f7ac72626c0a3d2a7c84daef49981"
+ },
+ "296b270386974f711d9c.jpg": {
+  "slug": "biotite",
+  "sha256": "296b270386974f711d9c7c23eb18a9717eeeb5e06c5c5fd317cd4118942c3a35"
+ },
+ "c034869b0b9d8e19be41.jpg": {
+  "slug": "bituminous-coal",
+  "sha256": "c034869b0b9d8e19be4105e242338f13ed00118da5f592dff3fc23d2a1cda474"
+ },
+ "ee360eeb32901208100e.jpg": {
+  "slug": "bornite",
+  "sha256": "ee360eeb32901208100ed26f500a6d18cc46625a3da16f59b438c48b44ab72a2"
+ },
+ "6075a72357a9aefefb33.jpg": {
+  "slug": "breccia-sedimentary",
+  "sha256": "6075a72357a9aefefb33608f56903350f82ff0150bc42e8e9947ba0b97d4b36e"
+ },
+ "f2a377476d80ad8c018c.jpg": {
+  "slug": "calcite",
+  "sha256": "f2a377476d80ad8c018c95c776e3d265e334ce36e31e93fd8bcea2ce4e6e5564"
+ },
+ "15ca02fedf4f089b8016.jpg": {
+  "slug": "celestite-celestine",
+  "sha256": "15ca02fedf4f089b801608cf7b652e7700be6d8dad609201d71e585232ccdb54"
+ },
+ "5f97899d649a1ddfec07.jpg": {
+  "slug": "chalcopyrite",
+  "sha256": "5f97899d649a1ddfec071d39a433afc762292d3fad85e0d3e0917314d8366701"
+ },
+ "e3e64aeb402cb4dda43b.jpg": {
+  "slug": "chert-sedimentary",
+  "sha256": "e3e64aeb402cb4dda43b449b03fd855c64740d3d1c239e73a67dbde2f55aa6f3"
+ },
+ "cc91ef22eaa1cde41a4c.jpg": {
+  "slug": "chrysocolla",
+  "sha256": "cc91ef22eaa1cde41a4c0e79a2cc6ab8754fc699be69eb3ad8f0bade83a4b406"
+ },
+ "47f25f7dde7abf133cf5.jpg": {
+  "slug": "citrine",
+  "sha256": "47f25f7dde7abf133cf58f83f12d038634ad753da5b4dbfe8bccdda068e218e6"
+ },
+ "d7aaca8114312cd0d2c2.jpg": {
+  "slug": "conglomerate-sedimentary",
+  "sha256": "d7aaca8114312cd0d2c2255ea63baef8eedd28417301566664673a1d07f23560"
+ },
+ "7d9f2b3b0ab7e8afe558.jpg": {
+  "slug": "copper",
+  "sha256": "7d9f2b3b0ab7e8afe558859cfbf349d1c56257ac88d826fbf8676669d85456df"
+ },
+ "a359ec1dd5b811dcc705.jpg": {
+  "slug": "coquina",
+  "sha256": "a359ec1dd5b811dcc70528d76d3a896303d307b8bd544a97d08f55b1929afe13"
+ },
+ "cb78db0d5cfff13b1f28.jpg": {
+  "slug": "corundum",
+  "sha256": "cb78db0d5cfff13b1f28ec8443b9a2fde9b0eebea38999e943ed24b7ba7e8144"
+ },
+ "94fe033720a731cbf99b.jpg": {
+  "slug": "diamond",
+  "sha256": "94fe033720a731cbf99be99f269effe6f377501f1ec2faffcc99967428abe7fc"
+ },
+ "51c55b5857ccb4ed5013.jpg": {
+  "slug": "diatomite",
+  "sha256": "51c55b5857ccb4ed5013197cafc0cc245ffcfddc83ec8adf47ddcef52a515113"
+ },
+ "a680fd63da6f8f5a9977.jpg": {
+  "slug": "dioptase",
+  "sha256": "a680fd63da6f8f5a99776b6cb662bf9b849ac2ee75473adf15c483655e9d53ee"
+ },
+ "9ce855978d83ac8bf88c.jpg": {
+  "slug": "diorite-igneous",
+  "sha256": "9ce855978d83ac8bf88c4fb098289f2b9372f524a30d91c8bd9d73c6f6977eb9"
+ },
+ "68a04d0aba7721243876.jpg": {
+  "slug": "dolomite",
+  "sha256": "68a04d0aba772124387625ba5bbfc907fc568760af95aabedcb17bfe45214e44"
+ },
+ "6c4e7a95ed0ef32ed605.jpg": {
+  "slug": "emerald-beryl",
+  "sha256": "6c4e7a95ed0ef32ed605a3fd9e6dc80207fe9776287257443f02ec57ba3152bc"
+ },
+ "d46a74db7542e988400e.jpg": {
+  "slug": "epidote",
+  "sha256": "d46a74db7542e988400e38e928fda4b71adb8253359cc09c71c738d7400ff946"
+ },
+ "6d76e9453c1f3fa3402d.jpg": {
+  "slug": "fluorite",
+  "sha256": "6d76e9453c1f3fa3402ddb0fa9059251abe0e950b391aa8cbdf0923ce8edb7ee"
+ },
+ "b883d51c5d172b315b10.jpg": {
+  "slug": "fossil-limestone",
+  "sha256": "b883d51c5d172b315b105da885776c4003dfb597625512395e494f8d57b33aee"
+ },
+ "1d06fd57f0a1a8c8c452.jpg": {
+  "slug": "gabbro-igneous",
+  "sha256": "1d06fd57f0a1a8c8c4522715bbc2add19877766d4cd75211e24eb428d7f2ef1d"
+ },
+ "f40831f7405abe4b33cb.jpg": {
+  "slug": "galena",
+  "sha256": "f40831f7405abe4b33cbcd2064e4392cd9f9170c909c5fddbc4074da861e00a4"
+ },
+ "cb861122f9fdd1266b63.jpg": {
+  "slug": "garnet-schist",
+  "sha256": "cb861122f9fdd1266b631603e557b21adb5c91e6f5f87bc8ff9b5400e2894e6f"
+ },
+ "e7035edbe69b697fcf3b.jpg": {
+  "slug": "gneiss-metamorphic",
+  "sha256": "e7035edbe69b697fcf3b2c8a170733e8be94ca3419c25dea65a228cbe208f358"
+ },
+ "58b38428f67447f80b7f.jpg": {
+  "slug": "goethite-limonite",
+  "sha256": "58b38428f67447f80b7f80cffbe0bd01be4c8b0fd28e0897aceaa7bfbd8070ff"
+ },
+ "05c50fc59d9ab62af0a0.jpg": {
+  "slug": "gold",
+  "sha256": "05c50fc59d9ab62af0a0a9a593633296ddd3740b34da7e1ede1877ffda8160b5"
+ },
+ "d5f453e6569661fda81b.jpg": {
+  "slug": "granite-igneous",
+  "sha256": "d5f453e6569661fda81bdf61ba987cc402b6c4e9e03b2b7677cb66a3196fb6d7"
+ },
+ "3663d3411cf01709672b.jpg": {
+  "slug": "graphite",
+  "sha256": "3663d3411cf01709672b4a9410f03b05d26c9be39521663847aa5c6af35575c8"
+ },
+ "1472989316b769956651.jpg": {
+  "slug": "greywacke",
+  "sha256": "1472989316b769956651f96e8017fab694b78a1ace0af23d0c2fc62d07af94fe"
+ },
+ "fe9952d9a2f66e824798.jpg": {
+  "slug": "grossular",
+  "sha256": "fe9952d9a2f66e824798e176eb87076e4a9e70b572cc7e3a9691b850494813ed"
+ },
+ "e3c9282ac3e5b4107487.jpg": {
+  "slug": "gypsum",
+  "sha256": "e3c9282ac3e5b4107487fa1cd904da68697dd59470c97217b68436310ba802d1"
+ },
+ "6bc452a951522b47f0e2.jpg": {
+  "slug": "halite",
+  "sha256": "6bc452a951522b47f0e2031719a2279314a6391239aa49a16fae153cee2d4f1f"
+ },
+ "32eab837c4cd3c0197a2.jpg": {
+  "slug": "hematite",
+  "sha256": "32eab837c4cd3c0197a2d1d039e8d8f4b6a51ce8eefb903456782de7f10ffd35"
+ },
+ "b6940b91f19edabc2bf2.jpg": {
+  "slug": "hiddenite-spodumene",
+  "sha256": "b6940b91f19edabc2bf24ceb339c4830179924e6cc85ec5c90bc340a57a20de4"
+ },
+ "44ca9d376da2b63ac2ab.jpg": {
+  "slug": "hornblende",
+  "sha256": "44ca9d376da2b63ac2ab42d4565b85843225088273f5c010ddce98936527567d"
+ },
+ "d8d33fc4d535b57d5ac2.jpg": {
+  "slug": "jasper",
+  "sha256": "d8d33fc4d535b57d5ac238c5493bde3fda1d1a831071accf2517a2f61a63974e"
+ },
+ "8e096fc11f8dc9e29dd7.jpg": {
+  "slug": "kaolinite",
+  "sha256": "8e096fc11f8dc9e29dd78bbccb0794fdcd3c470c9478ecb3e2226684f4f057fb"
+ },
+ "f97b9a5ff23ea7fec498.jpg": {
+  "slug": "kunzite-spodumene",
+  "sha256": "f97b9a5ff23ea7fec498708a2fa070925ebfc06a0a668c226899eaaea4497b9c"
+ },
+ "1180459805bc50a91e4f.jpg": {
+  "slug": "kyanite",
+  "sha256": "1180459805bc50a91e4fba42e749b9079768ea8d118f6cd42cb5e57f4dad2895"
+ },
+ "c41f3b510ca392e8e1fd.jpg": {
+  "slug": "labradorite",
+  "sha256": "c41f3b510ca392e8e1fdfc58f8f1983eadce1d84b5f3f62436f1080fb77dfc97"
+ },
+ "75813258fa9548541520.jpg": {
+  "slug": "lepidolite",
+  "sha256": "75813258fa95485415203e121131d382852b5037fdfe4c77411fa953aab05061"
+ },
+ "1a7fc94baa63a93f5f85.jpg": {
+  "slug": "lignite",
+  "sha256": "1a7fc94baa63a93f5f85b81f23da69e3dff1c1cf45070dc7d036675185c4ae3a"
+ },
+ "39849190ef37453c0337.jpg": {
+  "slug": "magnesite",
+  "sha256": "39849190ef37453c0337169e00fffff3b097cd7d9adbbf5a5e2dbd1d05985fbf"
+ },
+ "7fb1abadd2d09ed1b3eb.jpg": {
+  "slug": "magnetite",
+  "sha256": "7fb1abadd2d09ed1b3ebb22b639b1f51250e484c89c1a53f1abcbefa3553381f"
+ },
+ "e88bde9e7375cedd0007.jpg": {
+  "slug": "malachite",
+  "sha256": "e88bde9e7375cedd00073780081e5ff63ceaffcbb462d5dc5b14758558c06d4a"
+ },
+ "988b23db12a6e40360d9.jpg": {
+  "slug": "mica-schist",
+  "sha256": "988b23db12a6e40360d922d0d70c7de68af6a94d1286fa3c7ef56794e3fde9ab"
+ },
+ "037f05c045eb3bc6c381.jpg": {
+  "slug": "milky-quartz",
+  "sha256": "037f05c045eb3bc6c381375ba3619eccb838ba5c0d03749fcfda380a6e9a134f"
+ },
+ "2031a92e1aa199a4f915.jpg": {
+  "slug": "morganite-beryl",
+  "sha256": "2031a92e1aa199a4f9159aee746761c914594843b5d9bace48b51ca764cc0050"
+ },
+ "78656aa49d4ba00996e0.jpg": {
+  "slug": "muscovite-mica",
+  "sha256": "78656aa49d4ba00996e0f6e52d3915dab65ab83410c5b91e229fa2ee15e2ec19"
+ },
+ "e451d3dae82407404a38.jpg": {
+  "slug": "obsidian-igneous",
+  "sha256": "e451d3dae82407404a38676877aa79897bdf025a1cd79feb60a13353ce610e4e"
+ },
+ "b1bb6ce969624e0162f5.jpg": {
+  "slug": "olivine",
+  "sha256": "b1bb6ce969624e0162f5d3b0c2bce539860744d1231c20034d258d57e272dec2"
+ },
+ "ee238df6d01fcc46e49e.jpg": {
+  "slug": "oolitic-limestone",
+  "sha256": "ee238df6d01fcc46e49e5d02cb1adb8e5788cfd8992d219cd4e796651a179032"
+ },
+ "f29696f3b7f23ad17001.jpg": {
+  "slug": "opal",
+  "sha256": "f29696f3b7f23ad170011db14a5711cf3b74961040c1f6f1e5246cd12237ab77"
+ },
+ "07ca60985908569d1f01.jpg": {
+  "slug": "orthoclase-feldspar",
+  "sha256": "07ca60985908569d1f01c8897036ec747e0efd15e0d1ea8ed24ad8cdb6ec1da9"
+ },
+ "3c9e1b24c6c87eeee1db.jpg": {
+  "slug": "pearl",
+  "sha256": "3c9e1b24c6c87eeee1db490767eb15ef34b4d0604e52cebe7ebbe1da7ff5ad04"
+ },
+ "961cbcbf172b171d9175.jpg": {
+  "slug": "pegmatite",
+  "sha256": "961cbcbf172b171d91752bdc35aef7e4bcc5d19cccad44aca0926f37d407e38e"
+ },
+ "c28a74d78bc0eef8da48.jpg": {
+  "slug": "peridot-olivine",
+  "sha256": "c28a74d78bc0eef8da48b0da9a27a9f702bf3514e069459cffcf110d7727e8af"
+ },
+ "5797c880a313188f7a83.jpg": {
+  "slug": "peridotite",
+  "sha256": "5797c880a313188f7a83ed64ed24dfa6adf3e343a306629bdc559500cd1a29e4"
+ },
+ "414f62467a61d45901b1.jpg": {
+  "slug": "phyllite-metamorphic",
+  "sha256": "414f62467a61d45901b1730b815f6f9adcc02695e33d95571ee058baba594a8e"
+ },
+ "691e6463b36498adf18d.jpg": {
+  "slug": "prehnite",
+  "sha256": "691e6463b36498adf18d8bffab320972058f6c4e007c50cd9d3703be82a60113"
+ },
+ "a92ba0f29087c8391cf1.jpg": {
+  "slug": "pumice-igneous",
+  "sha256": "a92ba0f29087c8391cf1a69d7bfeefbe275175a222de4681cf9d41c300a4f1d3"
+ },
+ "2501727f8defc0bcb0d3.jpg": {
+  "slug": "pyrite",
+  "sha256": "2501727f8defc0bcb0d34c5253c2c6ca546a65544751bcaa006a77a7761a5871"
+ },
+ "9bae008211f1f480ba5e.jpg": {
+  "slug": "pyrolusite",
+  "sha256": "9bae008211f1f480ba5e07d786716fb6519944a3830de729b9ef885f611badbb"
+ },
+ "03021787b6637e935fdc.jpg": {
+  "slug": "pyromorphite",
+  "sha256": "03021787b6637e935fdc1662db38e3b4c6b33a2ddc4cb26a61c36f5d471da88d"
+ },
+ "84d88f21babc76ef563f.jpg": {
+  "slug": "quartz",
+  "sha256": "84d88f21babc76ef563f4092ffbb92f6c43e76205043658162642a27aa624199"
+ },
+ "7c3bb1663cb884b80430.jpg": {
+  "slug": "quartz-sandstone",
+  "sha256": "7c3bb1663cb884b80430ac47b5ab1481ad4f6c2360af0a7367d085ef9e6b1fc4"
+ },
+ "763861235416359e573a.jpg": {
+  "slug": "quartzite-metamorphic",
+  "sha256": "763861235416359e573aa9b1ca34f09ec129c32a6f5df2d32644bf54f36d3864"
+ },
+ "c84f8eadd591f8fd6a5e.jpg": {
+  "slug": "rhodochrosite",
+  "sha256": "c84f8eadd591f8fd6a5e0d3ee31c4fea2b5d5272927b5979ca35262d4d0d0a4f"
+ },
+ "6a58551d7d17c98d5ec7.jpg": {
+  "slug": "rhodonite",
+  "sha256": "6a58551d7d17c98d5ec7158a866741cbfa8804ace9b582976ea8981c70234a43"
+ },
+ "275c30e135fdf17c20e2.jpg": {
+  "slug": "rock-crystal",
+  "sha256": "275c30e135fdf17c20e26df2477a3e975544bff407628fea3da206475f52e977"
+ },
+ "9d3cb1752575a9a18d69.jpg": {
+  "slug": "rock-gypsum-sedimentary",
+  "sha256": "9d3cb1752575a9a18d695d72516c3767c445212e8f5d95c5b4cfc58c078518c5"
+ },
+ "c3f281881d92f3a17fac.jpg": {
+  "slug": "rock-salt-halite",
+  "sha256": "c3f281881d92f3a17fac102a8418cce19bfceae60e5d7ddf0c1dc371a0f1207d"
+ },
+ "00b674d9e74af20578fd.jpg": {
+  "slug": "rose-quartz",
+  "sha256": "00b674d9e74af20578fde374d0bb17ce6af1859ce71ec5bca0837c5a47a67083"
+ },
+ "79cc7c4674d49409d068.jpg": {
+  "slug": "ruby-corundum",
+  "sha256": "79cc7c4674d49409d0685963035a0be73f8848a38fa0ba9d3bd268294fb4dc0e"
+ },
+ "fc11e79ec8e53b2e8cc3.jpg": {
+  "slug": "rutile",
+  "sha256": "fc11e79ec8e53b2e8cc35f82f60b00d2a913df27ca3f069721e8639d88ec18c5"
+ },
+ "aa54aae3edcbc3a78e59.jpg": {
+  "slug": "sandstone-sedimentary",
+  "sha256": "aa54aae3edcbc3a78e59f3b4afdf745653b8549491257d2c7dc25dd2a3fedfc8"
+ },
+ "870a84618909a006f120.jpg": {
+  "slug": "satin-spar-fibrous-gypsum",
+  "sha256": "870a84618909a006f12026aad459110342b3bac9e48a546d66b908d6d38eea7d"
+ },
+ "8dd45ad357f34bfd9d86.jpg": {
+  "slug": "scoria",
+  "sha256": "8dd45ad357f34bfd9d8603a0f852bfb58cb70f860730f596608b9234feee5c79"
+ },
+ "7b89c85d2aa34e876427.jpg": {
+  "slug": "selenite-crystalline-gypsum",
+  "sha256": "7b89c85d2aa34e876427539e03aa24d17c8fcdfa1e788f325d1bcc87f8458d03"
+ },
+ "72ce866556478e84eb42.jpg": {
+  "slug": "serpentinite",
+  "sha256": "72ce866556478e84eb4234528ff22812d8829c1696ea2b090d03f81c58bcc489"
+ },
+ "5122960c76831948a0b2.jpg": {
+  "slug": "siderite",
+  "sha256": "5122960c76831948a0b25fcfdb9b613c4d416f2a4dcbc458788484ffee7e50cc"
+ },
+ "35b830f2905c7700282d.jpg": {
+  "slug": "silver",
+  "sha256": "35b830f2905c7700282d994c18846dafc1685ebee89b56c0756975baaadbebf8"
+ },
+ "c4bdc7f61ec74988e036.jpg": {
+  "slug": "smoky-quartz",
+  "sha256": "c4bdc7f61ec74988e036efffd96aa3599fda216ff80a4c993aa737426527f8ea"
+ },
+ "ed40a34257aec29f49e6.jpg": {
+  "slug": "sodalite",
+  "sha256": "ed40a34257aec29f49e6da8d2d1b64e0f4e7fd6587d3bde5124ba2ba47bbd365"
+ },
+ "2ca65da57aab28fead2c.jpg": {
+  "slug": "sphalerite",
+  "sha256": "2ca65da57aab28fead2c78bce2c4d4595927bd82e41b623ce7ec3bde212ed5ec"
+ },
+ "8cf865b45fdc23b44788.jpg": {
+  "slug": "spodumene",
+  "sha256": "8cf865b45fdc23b44788702660ad8e85cdc7b7ea1449a9ab563029b7a08e8983"
+ },
+ "263720d4da1ee2b7f1f5.jpg": {
+  "slug": "staurolite",
+  "sha256": "263720d4da1ee2b7f1f5ddd05e66e28710c3bb22d26c5cce998318053142ed64"
+ },
+ "69348679aee04991bd49.jpg": {
+  "slug": "stibnite",
+  "sha256": "69348679aee04991bd49244cfc5f9b613bfe970430edbeb83747af78ad1158cf"
+ },
+ "a01d89b1bd55e28016bc.jpg": {
+  "slug": "stilbite",
+  "sha256": "a01d89b1bd55e28016bcdbe6a0bd1d9a4c905b1945fb2df95cb217b694c68c76"
+ },
+ "1c16af9c2940e92493d4.jpg": {
+  "slug": "sulfur",
+  "sha256": "1c16af9c2940e92493d4969ef6872701c43578e2996eb1660b49c1c4a52d7a1d"
+ },
+ "f5273c2a5d819f9dd28a.jpg": {
+  "slug": "syenite",
+  "sha256": "f5273c2a5d819f9dd28a0cc329aed4bf3101936cf330c8319699c7facf14bbac"
+ },
+ "64e51536551860c36f4f.jpg": {
+  "slug": "talc",
+  "sha256": "64e51536551860c36f4f74ebdbcfe9ba6891007ee0d177d904dddd0a933a0518"
+ },
+ "9cafabf4e82b4a4c86db.jpg": {
+  "slug": "talc-schist-soapstone",
+  "sha256": "9cafabf4e82b4a4c86dbe6fbc4bf69369c32a016503e15c7df1104206930a048"
+ },
+ "6edb72d78e534f060972.jpg": {
+  "slug": "tiger-s-eye",
+  "sha256": "6edb72d78e534f06097233083454f7a2dac8cf8642bb93d17776b302891f75ac"
+ },
+ "32cda3869de53d45c86c.jpg": {
+  "slug": "topaz",
+  "sha256": "32cda3869de53d45c86cc84bbfc24a77703391161b0bc9d8ca8f411a151e91ee"
+ },
+ "075b65fa3c1b138d05bb.jpg": {
+  "slug": "tourmaline",
+  "sha256": "075b65fa3c1b138d05bbd4df4feec82d427a7bad52f65cdf831b439844016dfc"
+ },
+ "3fe55b1311114a4de3c2.jpg": {
+  "slug": "tremolite",
+  "sha256": "3fe55b1311114a4de3c2d517a295bca37a54a3824a95fe983b5117ef32489862"
+ },
+ "7cbbe37b4f3a189ba2c4.jpg": {
+  "slug": "tuff",
+  "sha256": "7cbbe37b4f3a189ba2c4dc234149acabfd617a823cb0d3e4ef54d5bd943c68ea"
+ },
+ "5f6ffc388529230b7065.jpg": {
+  "slug": "turquoise",
+  "sha256": "5f6ffc388529230b7065911ddecce0a5335b9ba34fbbb6426f80e2efcba1562f"
+ },
+ "3b432df75364b9bb63fc.jpg": {
+  "slug": "ulexite",
+  "sha256": "3b432df75364b9bb63fc04e6e5b70708ed6db944808cc861232643220aeabb16"
+ },
+ "cd06ab0f697a1e55f47c.jpg": {
+  "slug": "vanadinite",
+  "sha256": "cd06ab0f697a1e55f47c96401878fc8f4705d704c6f6e24983a003052fb9cb87"
+ },
+ "06871f36a8757765c43c.jpg": {
+  "slug": "willemite",
+  "sha256": "06871f36a8757765c43caa295f486eaabc92eb63db6e93b506750e3d06113c29"
+ },
+ "be99da0589758778d433.jpg": {
+  "slug": "wollastonite",
+  "sha256": "be99da0589758778d4339fb3398e7e7c912655cb2af429dbfd79dec5390c950a"
+ },
+ "e9febbe6a3d8b9420c4e.jpg": {
+  "slug": "zincite",
+  "sha256": "e9febbe6a3d8b9420c4e029719a5de997b859cca89861c0f8263b7943c6240cd"
+ },
+ "0483e39314098e0f7494.jpg": {
+  "slug": "zircon",
+  "sha256": "0483e39314098e0f7494371dd88925d918013317230bfef26ac383f3d5b8646d"
+ }
+}

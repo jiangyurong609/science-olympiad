@@ -3451,6 +3451,15 @@ function startPracticeTimer() {
   if (!state.practiceSubmitting && Date.now() < deadline) state.practiceTimer = setInterval(tick, 250);
 }
 
+// Specimen photographs on a practice item. Each carries its own credit and licence, because the
+// photographs are CC BY / CC BY-SA and the credit must be visible where the photo is used. Alt text
+// is the station label only: the lab's whole point is that the photo does not name the specimen.
+function practiceFiguresMarkup(item) {
+  const figures = Array.isArray(item.figures) ? item.figures : [];
+  if (!figures.length) return '';
+  return `<div class="image-gallery practice-figures">${figures.map(fig => `<figure><img src="${mediaUrl(fig.url)}" alt="${escapeHtml(fig.alt || 'Specimen photograph')}" width="760" height="570" decoding="async"><figcaption>${fig.label ? `<strong>${escapeHtml(fig.label)}</strong>` : ''}${fig.credit ? `<small>${escapeHtml(fig.credit)}${fig.license ? ` · ${escapeHtml(fig.license)}` : ''}</small>` : ''}</figcaption></figure>`).join('')}</div>`;
+}
+
 function renderPracticeItem() {
   const session = state.practiceSession;
   const item = session.current_item;
@@ -3468,7 +3477,7 @@ function renderPracticeItem() {
   }
   $('practice-item').className = 'practice-item surface';
   const experience = eventExperience();
-  $('practice-item').innerHTML = `<p class="kicker">${escapeHtml(experience.itemLabel)} ${session.current_index + 1}</p><h1 id="practice-runner-title">Analyze the Evidence</h1><p class="block-lede">${escapeHtml(item.prompt)}</p><div class="evidence-board">${item.property_profile.map(property => `<div class="evidence-tile"><span>${escapeHtml(property.label)}</span><strong>${escapeHtml(property.value)}</strong></div>`).join('')}</div><form id="practice-answer-form"><fieldset class="choices"><legend>Choose the conclusion best supported by all the evidence.</legend>${item.choices.map((choice, index) => `<label class="choice"><input type="radio" name="practice-answer" value="${index}" required><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit">Commit Answer</button><div id="practice-feedback" class="practice-feedback" aria-live="polite" hidden></div></form>`;
+  $('practice-item').innerHTML = `<p class="kicker">${escapeHtml(experience.itemLabel)} ${session.current_index + 1}</p><h1 id="practice-runner-title">Analyze the Evidence</h1><p class="block-lede">${escapeHtml(item.prompt)}</p>${practiceFiguresMarkup(item)}<div class="evidence-board">${item.property_profile.map(property => `<div class="evidence-tile"><span>${escapeHtml(property.label)}</span><strong>${escapeHtml(property.value)}</strong></div>`).join('')}</div><form id="practice-answer-form"><fieldset class="choices"><legend>Choose the conclusion best supported by all the evidence.</legend>${item.choices.map((choice, index) => `<label class="choice"><input type="radio" name="practice-answer" value="${index}" required><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit">Commit Answer</button><div id="practice-feedback" class="practice-feedback" aria-live="polite" hidden></div></form>`;
   $('practice-item').focus({ preventScroll: true });
   window.scrollTo({ top: 0, behavior: preferredScrollBehavior() });
   startPracticeTimer();
