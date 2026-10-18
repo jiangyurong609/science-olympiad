@@ -53,6 +53,10 @@ def parse_args(argv=None):
     ap.add_argument("--db-url", default=f"sqlite:///{ROOT}/vision_import_scratch.db")
     ap.add_argument("--division", default="B")
     ap.add_argument("--season", type=int, default=2026)
+    ap.add_argument("--event-id", type=int, default=None,
+                    help="prod: target this Event row (its slug may carry a season suffix such as "
+                         "-2027); --event-slug stays the media/figure-URL slug. Must match "
+                         "--event-slug as a slug prefix and --division.")
     ap.add_argument("--model", default=None, help="deployment override (default: OPENAI_MODEL)")
     ap.add_argument("--total-points", type=float, default=None,
                     help="the paper's stated total points, if the model could not read it")
@@ -175,8 +179,17 @@ def main(argv=None) -> int:
             from app.models.entities import Event
             from sqlalchemy import select
             with SessionLocal() as db:
-                event = db.scalar(select(Event).where(Event.slug == args.event_slug,
-                                                      Event.season == args.season))
+                if args.event_id is not None:
+                    event = db.get(Event, args.event_id)
+                    if event is not None and not (
+                            event.slug.startswith(args.event_slug)
+                            and event.division == args.division):
+                        print(f"refusing: event {args.event_id} is {event.slug!r}/{event.division!r}, "
+                              f"not {args.event_slug!r}/{args.division!r}")
+                        return 2
+                else:
+                    event = db.scalar(select(Event).where(Event.slug == args.event_slug,
+                                                          Event.season == args.season))
                 if event is None:
                     print(f"refusing: no event {args.event_slug!r} season {args.season}")
                     return 2
