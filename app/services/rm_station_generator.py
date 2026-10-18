@@ -156,6 +156,15 @@ THEMES = {
 
 # --------------------------------------------------------------------------- small helpers
 
+def _prop_family(key: str) -> str:
+    return {"cleavage_angle": "cleavage"}.get(key, key)
+
+
+def hp_key_for(st, a: str, b: str) -> str:
+    """Key of the property printed as the test result on the ID items of the pair (a, b)."""
+    return st.hint_key[a][0]
+
+
 def ref_name(row: dict) -> str:
     """The name written in the key for an identification item."""
     base = re.sub(r"\s*\(.*?\)", "", row["list_name"]).strip()
@@ -520,7 +529,12 @@ class StationGenerator:
             la, lb = st.label(a), st.label(b)
             used = None
             if hard:
-                used, props = props[0], props[1:]
+                used = next(p for p in props if p["key"] == hp_key_for(st, a, b))
+                fam = _prop_family(used["key"])
+                used_words = {used["label"].lower(), *[x.lower() for x in used["synonyms"]]}
+                props = [p for p in props if p is not used and _prop_family(p["key"]) != fam]
+                if not props:
+                    continue
                 stem = (f"Specimens {la} and {lb} look alike. The test result given for each on its identification "
                         f"question separates them. Name a DIFFERENT property that also differentiates them, and say "
                         f"how the two specimens differ in it.")
@@ -530,7 +544,12 @@ class StationGenerator:
             if self._leaks(stem, all_slugs):
                 continue
             primary = props[0]
-            accepted = sorted({s.lower() for p in props for s in [p["label"], *p["synonyms"]]})
+            accepted = {s.lower() for p in props for s in [p["label"], *p["synonyms"]]}
+            if used is not None:
+                accepted -= used_words                         # the hinted property's words earn nothing
+                if primary["label"].lower() in used_words:
+                    continue
+            accepted = sorted(accepted)
             rub = ("Full credit for any listed property with the correct contrast: "
                    + " | ".join(f"{p['label']}: {p['detail']}" for p in props)
                    + ". Naming a property without the contrast earns half.")
@@ -571,8 +590,7 @@ class StationGenerator:
             lab = st.label(s)
             if not is_rock(r) and r["kind"] == "mineral" and not r.get("group_row") and certain(r, "family") \
                     and r["family"] in ax.FAMILY_ACCEPT:
-                cands.append((s, "family", f"Specimen {lab}: To which mineral family does this mineral belong "
-                              f"(for example carbonate, sulfide, silicate)?", r["family"],
+                cands.append((s, "family", f"Specimen {lab}: To which mineral family (chemical class) does this mineral belong?", r["family"],
                               ax.FAMILY_ACCEPT[r["family"]]))
             if not is_rock(r) and r.get("formula_simple") and certain(r, "formula"):
                 cands.append((s, "formula", f"Specimen {lab}: What is the chemical formula of this mineral?",
@@ -589,12 +607,12 @@ class StationGenerator:
             if r["family"] == "igneous" and ax.texture_term(r):
                 t = ax.texture_term(r)
                 cands.append((s, "texture", f"Specimen {lab}: What textural term describes the crystal size of this "
-                              f"igneous rock (for example glassy, aphanitic, phaneritic)?", t, ax.TEXTURE_ACCEPT[t]))
+                              f"igneous rock?", t, ax.TEXTURE_ACCEPT[t]))
             if r["family"] == "sedimentary" and r["axes"]["origin"] == "clastic" and certain(r, "grain") \
                     and r["axes"]["grain"] in ("gravel", "sand"):
                 g = r["axes"]["grain"]
-                cands.append((s, "clast_size", f"Specimen {lab}: Is this rock made of gravel-sized clasts or "
-                              f"sand-sized grains? (Answer gravel or sand.)", g,
+                cands.append((s, "clast_size", f"Specimen {lab}: Which Udden-Wentworth size class makes up the grains or "
+                              f"clasts of this rock?", g,
                               {"gravel": ["gravel", "gravel-sized", "pebbles", "pebble-sized"],
                                "sand": ["sand", "sand-sized", "sandy"]}[g]))
             to = (r.get("axes") or {}).get("metamorphic_to") if is_rock(r) else None

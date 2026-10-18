@@ -943,7 +943,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 1B: Is this rock made of gravel-sized clasts or sand-sized grains? (Answer gravel or sand.)",
+     "stem": "Specimen 1B: Which Udden-Wentworth size class makes up the grains or clasts of this rock?",
      "asset_slugs": [
       "breccia-sedimentary"
      ],
@@ -988,23 +988,23 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What is the name for a fragment of rock or mineral that makes up a clastic sedimentary rock?",
+     "stem": "What sedimentary structure forms small wavy ridges that record the direction of a past current?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Clast",
+     "reference_answer": "Ripple marks",
      "accepted": [
-      "clast",
-      "clasts",
-      "grain",
-      "sediment grain"
+      "current ripples",
+      "ripple mark",
+      "ripple marks",
+      "ripples"
      ],
-     "rubric": "Concept fact 'clast-grain' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'ripples' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "clast-grain"
+      "fact_id": "ripples"
      },
      "position": 10,
      "label": "1.5",
@@ -1554,7 +1554,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 2D: What textural term describes the crystal size of this igneous rock (for example glassy, aphanitic, phaneritic)?",
+     "stem": "Specimen 2D: What textural term describes the crystal size of this igneous rock?",
      "asset_slugs": [
       "andesite-igneous"
      ],
@@ -3018,21 +3018,21 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes the intensity of metamorphism, from low to high temperature and pressure?",
+     "stem": "What type of metamorphism occurs when country rock is baked next to a magma intrusion?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Metamorphic grade",
+     "reference_answer": "Contact metamorphism",
      "accepted": [
-      "grade",
-      "metamorphic grade"
+      "contact",
+      "contact metamorphism"
      ],
-     "rubric": "Concept fact 'grade-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'contact-meta' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "grade-def"
+      "fact_id": "contact-meta"
      },
      "position": 45,
      "label": "4.6",
@@ -3045,21 +3045,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes the parallel alignment of platy minerals in a metamorphic rock?",
+     "stem": "What term is used for the original rock that undergoes metamorphism?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Foliation",
+     "reference_answer": "Protolith",
      "accepted": [
-      "foliated",
-      "foliation"
+      "parent",
+      "parent rock",
+      "protolith"
      ],
-     "rubric": "Concept fact 'foliation-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'protolith' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "foliation-def"
+      "fact_id": "protolith"
      },
      "position": 46,
      "label": "4.7",
@@ -3752,7 +3753,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 5C: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 5C: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "bornite"
      ],
@@ -3798,23 +3799,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What is the name of the scale used to rank minerals by scratch hardness?",
+     "stem": "What term describes a mineral's resistance to breaking, bending or crushing, such as brittle or malleable?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Mohs scale",
+     "reference_answer": "Tenacity",
      "accepted": [
-      "mohs",
-      "mohs hardness scale",
-      "mohs scale",
-      "mohs' scale"
+      "tenacity"
      ],
-     "rubric": "Concept fact 'mohs-scale' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'tenacity' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "mohs-scale"
+      "fact_id": "tenacity"
      },
      "position": 58,
      "label": "5.7",
@@ -4552,7 +4550,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 6E: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 6E: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "malachite"
      ],
@@ -6183,20 +6181,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes mineral breakage that does not follow flat planes, such as conchoidal breakage?",
+     "stem": "Which red-streaked iron oxide is the most important ore of iron?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "easy",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Fracture",
+     "reference_answer": "Hematite",
      "accepted": [
-      "fracture"
+      "hematite"
      ],
-     "rubric": "Concept fact 'fracture-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'hematite-ore' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "fracture-def"
+      "fact_id": "hematite-ore"
      },
      "position": 97,
      "label": "8.7",
@@ -6442,6 +6440,38 @@
      "theme": "silicates_framework",
      "kind": "rank",
      "reason": "hardness over ['Albite', 'Topaz', 'Grossular', 'Staurolite']: tie: Albite [6, 6.5] and Grossular [6.5, 7] overlap on Mohs hardness; tie: Grossular [6.5, 7] and Staurolite [7, 7.5] overlap on Mohs hardness"
+    }
+   ],
+   "concept_swaps": [
+    {
+     "station": 1,
+     "old": "clast-grain",
+     "new": "ripples",
+     "why": "its answer is printed in a identify stem"
+    },
+    {
+     "station": 4,
+     "old": "grade-def",
+     "new": "contact-meta",
+     "why": "its answer is printed in a rank stem"
+    },
+    {
+     "station": 4,
+     "old": "foliation-def",
+     "new": "protolith",
+     "why": "its answer is printed in a classify_set stem"
+    },
+    {
+     "station": 5,
+     "old": "mohs-scale",
+     "new": "tenacity",
+     "why": "its answer is printed in a identify stem"
+    },
+    {
+     "station": 8,
+     "old": "fracture-def",
+     "new": "hematite-ore",
+     "why": "its answer is printed in a recall_photo stem"
     }
    ]
   },
@@ -7297,7 +7327,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 1A: What textural term describes the crystal size of this igneous rock (for example glassy, aphanitic, phaneritic)?",
+     "stem": "Specimen 1A: What textural term describes the crystal size of this igneous rock?",
      "asset_slugs": [
       "peridotite"
      ],
@@ -8021,22 +8051,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Which gas is released when a carbonate mineral reacts with dilute hydrochloric acid?",
+     "stem": "Which coal on the list has the lowest carbon content and is the lowest rank?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Carbon dioxide",
+     "reference_answer": "Lignite",
      "accepted": [
-      "carbon dioxide",
-      "co2",
-      "co₂"
+      "lignite"
      ],
-     "rubric": "Concept fact 'co2-fizz' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'coal-rank-bottom' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "co2-fizz"
+      "fact_id": "coal-rank-bottom"
      },
      "position": 22,
      "label": "2.6",
@@ -8763,22 +8791,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes a mineral that grows as long, thin, flexible fibers, such as the form that makes asbestos?",
+     "stem": "What term is used for the original rock that undergoes metamorphism?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "easy",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Asbestiform",
+     "reference_answer": "Protolith",
      "accepted": [
-      "asbestiform",
-      "asbestos",
-      "fibrous"
+      "parent",
+      "parent rock",
+      "protolith"
      ],
-     "rubric": "Concept fact 'asbestos' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'protolith' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "asbestos"
+      "fact_id": "protolith"
      },
      "position": 34,
      "label": "3.6",
@@ -10340,7 +10368,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 5B: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 5B: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "pyromorphite"
      ],
@@ -10384,20 +10412,21 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes mineral breakage that does not follow flat planes, such as conchoidal breakage?",
+     "stem": "Which rock-cycle process turns solid rock into magma?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Fracture",
+     "reference_answer": "Melting",
      "accepted": [
-      "fracture"
+      "melting",
+      "partial melting"
      ],
-     "rubric": "Concept fact 'fracture-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'melting' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "fracture-def"
+      "fact_id": "melting"
      },
      "position": 60,
      "label": "5.7",
@@ -10410,22 +10439,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Weathering and erosion break rock into what loose material?",
+     "stem": "Which Mohs index mineral has a hardness of 8?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Sediment",
+     "reference_answer": "Topaz",
      "accepted": [
-      "clasts",
-      "sediment",
-      "sediments"
+      "topaz"
      ],
-     "rubric": "Concept fact 'weathering-sediment' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'mohs-8' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "weathering-sediment"
+      "fact_id": "mohs-8"
      },
      "position": 61,
      "label": "5.8",
@@ -11000,7 +11027,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 6A: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 6A: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "hornblende"
      ],
@@ -11814,7 +11841,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 7E: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 7E: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "chrysocolla"
      ],
@@ -11859,21 +11886,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes how the surface of a mineral reflects light (for example metallic, vitreous or pearly)?",
+     "stem": "Minerals made of a single element, such as copper or sulfur, belong to which mineral family?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "easy",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Luster",
+     "reference_answer": "Native elements",
      "accepted": [
-      "luster",
-      "lustre"
+      "native",
+      "native element",
+      "native elements"
      ],
-     "rubric": "Concept fact 'luster-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'native-elements' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "luster-def"
+      "fact_id": "native-elements"
      },
      "position": 85,
      "label": "7.7",
@@ -11886,21 +11914,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes a rock or mineral deposit that can be mined at a profit for a metal?",
+     "stem": "Which mineral on the list is the principal ore of lead?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "easy",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Ore",
+     "reference_answer": "Galena",
      "accepted": [
-      "an ore",
-      "ore"
+      "galena"
      ],
-     "rubric": "Concept fact 'ore-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'galena-ore' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "ore-def"
+      "fact_id": "galena-ore"
      },
      "position": 86,
      "label": "7.8",
@@ -12616,7 +12643,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 8C: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 8C: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "sodalite"
      ],
@@ -12661,23 +12688,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What is the name of the scale used to rank minerals by scratch hardness?",
+     "stem": "What term is used for minerals that share one chemical formula but have different crystal structures?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Mohs scale",
+     "reference_answer": "Polymorphs",
      "accepted": [
-      "mohs",
-      "mohs hardness scale",
-      "mohs scale",
-      "mohs' scale"
+      "polymorph",
+      "polymorphism",
+      "polymorphs"
      ],
-     "rubric": "Concept fact 'mohs-scale' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'polymorph' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "mohs-scale"
+      "fact_id": "polymorph"
      },
      "position": 98,
      "label": "8.7",
@@ -12690,24 +12716,23 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "About what Mohs hardness does a fingernail have?",
+     "stem": "What sedimentary structure forms small wavy ridges that record the direction of a past current?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "2.5",
+     "reference_answer": "Ripple marks",
      "accepted": [
-      "2 to 2.5",
-      "2-2.5",
-      "2.5",
-      "2.5 (about)",
-      "about 2.5"
+      "current ripples",
+      "ripple mark",
+      "ripple marks",
+      "ripples"
      ],
-     "rubric": "Concept fact 'fingernail' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'ripples' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "fingernail"
+      "fact_id": "ripples"
      },
      "position": 99,
      "label": "8.8",
@@ -12902,6 +12927,56 @@
      "theme": "carbonates",
      "kind": "rank",
      "reason": "specific_gravity over ['Rhodochrosite', 'Calcite', 'Sodalite', 'Siderite', 'Malachite']: tie: Rhodochrosite [3.4, 3.7] and Malachite [3.6, 4.05] overlap on specific gravity; tie: Malachite [3.6, 4.05] and Siderite [3.96, 3.96] overlap on specific gravity"
+    }
+   ],
+   "concept_swaps": [
+    {
+     "station": 2,
+     "old": "co2-fizz",
+     "new": "coal-rank-bottom",
+     "why": "its answer is printed in a application stem"
+    },
+    {
+     "station": 3,
+     "old": "asbestos",
+     "new": "protolith",
+     "why": "its answer is printed in a application stem"
+    },
+    {
+     "station": 5,
+     "old": "fracture-def",
+     "new": "melting",
+     "why": "its answer is printed in a recall_photo stem"
+    },
+    {
+     "station": 5,
+     "old": "weathering-sediment",
+     "new": "mohs-8",
+     "why": "its giveaway term 'sediment' is printed in a classify_one stem"
+    },
+    {
+     "station": 7,
+     "old": "luster-def",
+     "new": "native-elements",
+     "why": "it has the same answer as a explain item"
+    },
+    {
+     "station": 7,
+     "old": "ore-def",
+     "new": "galena-ore",
+     "why": "its answer is printed in a application stem"
+    },
+    {
+     "station": 8,
+     "old": "mohs-scale",
+     "new": "polymorph",
+     "why": "its answer is printed in a rank stem"
+    },
+    {
+     "station": 8,
+     "old": "fingernail",
+     "new": "ripples",
+     "why": "its answer is printed in a identify stem"
     }
    ]
   },
@@ -14460,7 +14535,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 2A: What textural term describes the crystal size of this igneous rock (for example glassy, aphanitic, phaneritic)?",
+     "stem": "Specimen 2A: What textural term describes the crystal size of this igneous rock?",
      "asset_slugs": [
       "andesite-igneous"
      ],
@@ -16839,7 +16914,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 5C: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 5C: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "almandine-garnet"
      ],
@@ -16912,20 +16987,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes a mineral's tendency to break along flat planes of weak bonding?",
+     "stem": "What term describes a mineral that produces an electric charge when it is squeezed?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Cleavage",
+     "reference_answer": "Piezoelectricity",
      "accepted": [
-      "cleavage"
+      "piezoelectric",
+      "piezoelectric effect",
+      "piezoelectricity"
      ],
-     "rubric": "Concept fact 'cleavage-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'piezo' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "cleavage-def"
+      "fact_id": "piezo"
      },
      "position": 61,
      "label": "5.8",
@@ -17504,7 +17581,7 @@
      "kind": "recall_photo",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "Specimen 6C: To which mineral family does this mineral belong (for example carbonate, sulfide, silicate)?",
+     "stem": "Specimen 6C: To which mineral family (chemical class) does this mineral belong?",
      "asset_slugs": [
       "kunzite-spodumene"
      ],
@@ -17549,20 +17626,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes the color of a mineral's powder when it is rubbed on an unglazed porcelain plate?",
+     "stem": "Which Mohs index mineral has a hardness of 5?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Streak",
+     "reference_answer": "Apatite",
      "accepted": [
-      "streak"
+      "apatite"
      ],
-     "rubric": "Concept fact 'streak-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'mohs-5' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "streak-def"
+      "fact_id": "mohs-5"
      },
      "position": 72,
      "label": "6.6",
@@ -17575,20 +17652,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes a naturally occurring, inorganic, crystalline solid with a definite chemical composition?",
+     "stem": "What term is used for minerals that share one chemical formula but have different crystal structures?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Mineral",
+     "reference_answer": "Polymorphs",
      "accepted": [
-      "mineral"
+      "polymorph",
+      "polymorphism",
+      "polymorphs"
      ],
-     "rubric": "Concept fact 'mineral-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'polymorph' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "mineral-def"
+      "fact_id": "polymorph"
      },
      "position": 73,
      "label": "6.7",
@@ -18315,23 +18394,20 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What is the name of the scale used to rank minerals by scratch hardness?",
+     "stem": "Which mineral on the list is the principal ore of zinc?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Mohs scale",
+     "reference_answer": "Sphalerite",
      "accepted": [
-      "mohs",
-      "mohs hardness scale",
-      "mohs scale",
-      "mohs' scale"
+      "sphalerite"
      ],
-     "rubric": "Concept fact 'mohs-scale' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'sphalerite-ore' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "mohs-scale"
+      "fact_id": "sphalerite-ore"
      },
      "position": 85,
      "label": "7.7",
@@ -18344,21 +18420,24 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes how the surface of a mineral reflects light (for example metallic, vitreous or pearly)?",
+     "stem": "At what type of plate boundary is basalt mainly erupted to build new oceanic crust?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Luster",
+     "reference_answer": "Divergent boundary",
      "accepted": [
-      "luster",
-      "lustre"
+      "divergent",
+      "divergent boundary",
+      "divergent plate boundary",
+      "mid-ocean ridge",
+      "spreading ridge"
      ],
-     "rubric": "Concept fact 'luster-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'divergent-basalt' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "luster-def"
+      "fact_id": "divergent-basalt"
      },
      "position": 86,
      "label": "7.8",
@@ -18834,21 +18913,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What type of metamorphism affects large regions, typically during mountain building?",
+     "stem": "What term is used for the original rock that undergoes metamorphism?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Regional metamorphism",
+     "reference_answer": "Protolith",
      "accepted": [
-      "regional",
-      "regional metamorphism"
+      "parent",
+      "parent rock",
+      "protolith"
      ],
-     "rubric": "Concept fact 'regional-meta' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'protolith' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "regional-meta"
+      "fact_id": "protolith"
      },
      "position": 95,
      "label": "8.4",
@@ -18861,21 +18941,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes the parallel alignment of platy minerals in a metamorphic rock?",
+     "stem": "Which gas is released when a carbonate mineral reacts with dilute hydrochloric acid?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Foliation",
+     "reference_answer": "Carbon dioxide",
      "accepted": [
-      "foliated",
-      "foliation"
+      "carbon dioxide",
+      "co2",
+      "co₂"
      ],
-     "rubric": "Concept fact 'foliation-def' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'co2-fizz' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "foliation-def"
+      "fact_id": "co2-fizz"
      },
      "position": 96,
      "label": "8.5",
@@ -19118,6 +19199,50 @@
      "theme": "metamorphic",
      "kind": "application",
      "reason": "no application with a unique answer among the five specimens"
+    }
+   ],
+   "concept_swaps": [
+    {
+     "station": 5,
+     "old": "cleavage-def",
+     "new": "piezo",
+     "why": "it has the same answer as a explain item"
+    },
+    {
+     "station": 6,
+     "old": "streak-def",
+     "new": "mohs-5",
+     "why": "it has the same answer as a explain item"
+    },
+    {
+     "station": 6,
+     "old": "mineral-def",
+     "new": "polymorph",
+     "why": "its answer is printed in a identify stem"
+    },
+    {
+     "station": 7,
+     "old": "mohs-scale",
+     "new": "sphalerite-ore",
+     "why": "its answer is printed in a rank stem"
+    },
+    {
+     "station": 7,
+     "old": "luster-def",
+     "new": "divergent-basalt",
+     "why": "its answer is printed in a classify_set stem"
+    },
+    {
+     "station": 8,
+     "old": "regional-meta",
+     "new": "protolith",
+     "why": "its answer is printed in a recall_photo stem"
+    },
+    {
+     "station": 8,
+     "old": "foliation-def",
+     "new": "co2-fizz",
+     "why": "its answer is printed in a classify_set stem"
     }
    ]
   }

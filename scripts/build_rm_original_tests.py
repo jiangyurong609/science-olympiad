@@ -110,9 +110,14 @@ def cmd_load_or_retire(args) -> int:
                 for t in tests]
         print("PROD DRY-RUN (nothing written):", json.dumps(plan, indent=1))
         return 0
-    if prod and os.environ.get("DATABASE_URL", "").startswith("sqlite"):
-        print("refusing: prod target with a sqlite DATABASE_URL", file=sys.stderr)
-        return 2
+    if prod:
+        # settings fall back to ./science_olympiad.db when DATABASE_URL is unset, which would look like a
+        # prod import while writing the local file; so an unset or sqlite URL is refused outright
+        url = os.environ.get("DATABASE_URL", "")
+        if not url or url.startswith("sqlite"):
+            print("refusing: --target prod-unpublished --apply needs DATABASE_URL set to the prod database "
+                  "(Cloud SQL proxy); it is unset or sqlite", file=sys.stderr)
+            return 2
 
     from sqlalchemy import select
     from app.core.database import Base, SessionLocal, engine

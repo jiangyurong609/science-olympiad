@@ -683,6 +683,72 @@ def test_cli_refuses_a_prod_write_without_the_double_opt_in(monkeypatch, capsys)
     assert cli.main(["load", "--target", "prod-unpublished", "--event-id", "61", "--apply"]) == 2
     assert cli.main(["load", "--target", "prod-unpublished"]) == 2
     assert cli.main(["load", "--db-url", "postgresql://x/y"]) == 2
+    # a prod apply with the double opt-in but no (or a sqlite) DATABASE_URL must not fall back to the local file
+    monkeypatch.setenv("SOPLAT_PROD_WRITE", "1")
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    assert cli.main(["load", "--target", "prod-unpublished", "--event-id", "61", "--apply"]) == 2
+    monkeypatch.setenv("DATABASE_URL", "sqlite:///./science_olympiad.db")
+    assert cli.main(["load", "--target", "prod-unpublished", "--event-id", "61", "--apply"]) == 2
+    monkeypatch.delenv("SOPLAT_PROD_WRITE", raising=False)
     capsys.readouterr()
     assert cli.main(["load", "--target", "prod-unpublished", "--event-id", "61"]) == 0       # dry run
     assert "PROD DRY-RUN (nothing written)" in capsys.readouterr().out
+
+
+# ----------------------------------------------------------------------------- cross-item giveaways
+
+def _words(text) -> list:
+    return norm(text).split()
+
+
+def test_no_stem_prints_the_answer_of_another_item_in_the_test(spec, facts):
+    """A no-photo fact must not be spoiled by (or spoil) any other item of the same test."""
+    for t in spec["tests"]:
+        for it in t["items"]:
+            if it["kind"] != "recall_concept":
+                continue
+            fact = facts[it["spec"]["fact_id"]]
+            answers = {norm(a) for a in fact["accepted"] if len(a) >= 3 and not re.fullmatch(r"[\d. ]+", norm(a))}
+            for other in t["items"]:
+                if other is it:
+                    continue
+                hay_words = _words(other["stem"] + " " + " ".join(other["choices"]))
+                hay = " " + " ".join(hay_words) + " "
+                for a in answers:
+                    assert f" {a} " not in hay, (t["test_id"], it["stem"], "answer printed in", other["stem"])
+                    if " " not in a and len(a) >= 7:
+                        root = a[:-2]
+                        assert not any(w.startswith(root) for w in hay_words), (it["stem"], a, other["stem"])
+                for term in fact.get("giveaway_terms", []):
+                    assert not re.search(r"\b" + re.escape(term.lower()), other["stem"].lower()), (it["stem"], term, other["stem"])
+                if other["kind"] != "classify_one":
+                    assert norm(other["reference_answer"]) not in answers, (it["stem"], other["stem"])
+
+
+def test_recall_stems_do_not_list_their_answer_among_examples(spec):
+    for t, it in all_items(spec):
+        if it["kind"] == "recall_photo":
+            assert "for example" not in it["stem"].lower() and "answer " not in it["stem"].lower(), it["stem"]
+
+
+def test_a_hard_pair_explain_item_does_not_accept_the_property_already_given_as_a_hint(spec):
+    synonyms = {"acid": ["acid test", "acid reaction", "reaction to acid", "hcl test", "effervescence", "fizz test",
+                         "reaction to hcl", "reactivity with acid", "reaction to dilute hydrochloric acid"],
+                "hardness": ["hardness", "mohs hardness", "scratch test", "relative hardness", "hardness test", "scratch hardness"],
+                "specific_gravity": ["specific gravity", "density", "heft", "relative density"],
+                "cleavage": ["cleavage", "cleavage planes", "cleavage directions", "cleavage angles", "cleavage angle"],
+                "cleavage_angle": ["cleavage", "cleavage planes", "cleavage directions", "cleavage angles", "cleavage angle"],
+                "streak": ["streak", "streak color", "streak test"], "luster": ["luster", "lustre"],
+                "roundness": ["grain roundedness", "roundness", "angularity"],
+                "composition": ["composition", "silica content", "mineral composition"],
+                "texture": ["crystal size", "grain size", "texture"], "grade": ["grain size", "metamorphic grade", "coarseness"],
+                "color_luster": ["color and luster", "color", "luster"]}
+    seen = 0
+    for t, it in all_items(spec):
+        if it["kind"] == "explain" and it["spec"]["excluded_key"]:
+            seen += 1
+            acc = {norm(a) for a in it["accepted"]}
+            for word in synonyms[it["spec"]["excluded_key"]]:
+                assert norm(word) not in acc, (t["test_id"], it["label"], word)
+            assert norm(it["reference_answer"]) in acc
+    assert seen >= 1

@@ -136,6 +136,87 @@ def build_assets(item: dict, station: dict, photo_map: dict) -> list[dict]:
 
 # --------------------------------------------------------------------------- assembling
 
+def _n(text: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9' ]+", " ", str(text).lower())).strip()
+
+
+def _forms(answer: str) -> set[str]:
+    """The answer and its obvious inflections (foliation / foliated, melting / melt)."""
+    out = {answer, answer + "s"}
+    for suffix, repl in (("ion", ("ed", "e", "es", "ing")), ("ed", ("ion", "ing", "e")), ("ing", ("ed", "e")),
+                         ("ity", ("e",)), ("ic", ("ism",))):
+        if answer.endswith(suffix) and len(answer) > len(suffix) + 3:
+            out |= {answer[: -len(suffix)] + r for r in repl}
+    return out
+
+
+def concept_conflict(fact: dict, others: list[dict]) -> str | None:
+    """Why `fact` must not sit in a test whose other items are `others` (None = it can).
+
+    A fact is spoiled when its answer is printed in another stem (including the ID items' printed
+    test results and a recall stem's wording), when one of its giveaway terms is, or when it has the
+    same answer as another item (so answering one would hand over the other).
+    """
+    answers = {_n(a) for a in fact["accepted"] if len(a) >= 3}
+    forms = set().union(*[_forms(a) for a in answers]) if answers else set()
+    terms = [t.lower() for t in fact.get("giveaway_terms", [])]
+    for it in others:
+        hay = " " + _n(it["stem"] + " " + " ".join(it["choices"])) + " "
+        if any(len(f) >= 4 and f" {f} " in hay for f in forms):
+            return f"its answer is printed in a {it['kind']} stem"
+        low = it["stem"].lower()
+        for t in terms:
+            if re.search(r"\b" + re.escape(t), low):
+                return f"its giveaway term {t!r} is printed in a {it['kind']} stem"
+        refs = {_n(it["reference_answer"])}
+        if it["kind"] in ("identify", "explain", "recall_photo", "recall_concept"):
+            refs |= {_n(x) for x in it["accepted"]}
+        if answers & refs:
+            return f"it has the same answer as a {it['kind']} item"
+    return None
+
+
+def repair_concepts(gen: StationGenerator, stations: list, all_slugs: list[str], seed) -> list[dict]:
+    """Swap every no-photo fact that another item in the test spoils (or that it spoils)."""
+    rng = random.Random(f"{seed}:repair")
+    swaps = []
+    everything = lambda: [it for st in stations for it in st.items]
+    used = {it["spec"]["fact_id"] for it in everything() if it["kind"] == "recall_concept"}
+    tag_map = {"clastic": ["clastic"], "igneous": ["igneous"], "chem_sed": ["chem_sed"], "metamorphic": ["metamorphic"],
+               "metallic": ["metallic"], "carbonates": ["carbonates"], "mohs": ["general"],
+               "salts": ["general", "chem_sed"], "silicates_framework": ["silicates"],
+               "silicates_sheet_chain": ["silicates"], "gems": ["general", "silicates"], "oxides_ores": ["metallic"]}
+    for st in stations:
+        for idx, it in enumerate(list(st.items)):
+            if it["kind"] != "recall_concept":
+                continue
+            fact = next(f for f in gen.facts if f["id"] == it["spec"]["fact_id"])
+            others = [o for o in everything() if o is not it]
+            why = concept_conflict(fact, others)
+            if why is None:
+                continue
+            pool = [f for f in gen.facts if f["id"] not in used]
+            rng.shuffle(pool)
+            pool.sort(key=lambda f: not (set(f["themes"]) & set(tag_map[st.theme])))
+            for cand in pool:
+                if gen._leaks(cand["question"], all_slugs) or gen._leaks(cand["answer"], all_slugs):
+                    continue
+                if concept_conflict(cand, others):
+                    continue
+                new = gen._base(st, "recall_concept", "recall", cand["question"], [], "short_answer",
+                                reference_answer=cand["answer"], accepted=cand["accepted"],
+                                rubric=f"Concept fact '{cand['id']}' ({cand['source'][:60]}...).",
+                                spec={"kind": "recall_concept", "fact_id": cand["id"]})
+                st.items[idx] = new
+                used.discard(fact["id"])
+                used.add(cand["id"])
+                swaps.append({"station": st.number, "old": fact["id"], "new": cand["id"], "why": why})
+                break
+            else:
+                raise RuntimeError(f"no replacement fact for {fact['id']} ({why})")
+    return swaps
+
+
 def _station(number, theme, tier, slugs, pairs, gen):
     st = Station(number=number, theme=theme, tier=tier, title=THEMES[theme]["title"], slugs=list(slugs), pairs=list(pairs))
     st.hints = gen.pair_hints(st)
@@ -190,6 +271,8 @@ def assemble_test(gen: StationGenerator, plan: dict, prior_counts: dict) -> dict
         refusal_log += [{"station": st.number, "theme": st.theme, "kind": r.kind, "reason": r.reason}
                         for r in st.refusals]
 
+    swaps = repair_concepts(gen, stations, all_slugs, plan["seed"])
+
     # numbering and serialisation
     out_stations, out_items, pos = [], [], 0
     for st in stations:
@@ -218,7 +301,7 @@ def assemble_test(gen: StationGenerator, plan: dict, prior_counts: dict) -> dict
         "duration_minutes": exam_profile.TARGET["duration_minutes"],
         "stations": out_stations, "items": out_items, "profile": summary,
         "profile_violations": exam_profile.check_profile(summary),
-        "refusals": refusal_log,
+        "refusals": refusal_log, "concept_swaps": swaps,
     }
 
 

@@ -2,7 +2,8 @@
  "meta": {
   "schema_version": 1,
   "note": "Facts for the no-photo recall item of each station. Each stem is checked against the names of the specimens in the same test; a fact that names one of them is skipped for that test.",
-  "review_status": "authored 2026-10-17; not geologist-reviewed"
+  "review_status": "authored 2026-10-17; not geologist-reviewed",
+  "giveaway_terms": "words that, if printed in ANOTHER stem of the same test, give this fact's answer away; the assembler swaps such a fact for another"
  },
  "facts": [
   {
@@ -21,7 +22,10 @@
     "mohs scale",
     "mohs' scale"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "mohs"
+   ]
   },
   {
    "id": "mohs-5",
@@ -88,7 +92,10 @@
     "2.5 (about)",
     "about 2.5"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "fingernail"
+   ]
   },
   {
    "id": "streak-def",
@@ -101,7 +108,10 @@
    "accepted": [
     "streak"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "streak"
+   ]
   },
   {
    "id": "luster-def",
@@ -116,7 +126,11 @@
     "luster",
     "lustre"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "luster",
+    "lustre"
+   ]
   },
   {
    "id": "cleavage-def",
@@ -130,7 +144,10 @@
    "accepted": [
     "cleavage"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "cleavage"
+   ]
   },
   {
    "id": "fracture-def",
@@ -143,7 +160,10 @@
    "accepted": [
     "fracture"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "fracture"
+   ]
   },
   {
    "id": "mineral-def",
@@ -155,7 +175,10 @@
    "accepted": [
     "mineral"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "mineral"
+   ]
   },
   {
    "id": "polymorph",
@@ -170,7 +193,10 @@
     "polymorphism",
     "polymorphs"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "polymorph"
+   ]
   },
   {
    "id": "tenacity",
@@ -183,7 +209,10 @@
    "accepted": [
     "tenacity"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "tenacity"
+   ]
   },
   {
    "id": "diaphaneity",
@@ -197,7 +226,11 @@
     "diaphaneity",
     "transparency"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "diaphanei",
+    "transparen"
+   ]
   },
   {
    "id": "double-refraction",
@@ -211,7 +244,11 @@
     "birefringence",
     "double refraction"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "double refraction",
+    "birefring"
+   ]
   },
   {
    "id": "co2-fizz",
@@ -227,7 +264,10 @@
     "co2",
     "co₂"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "carbon dioxide"
+   ]
   },
   {
    "id": "native-elements",
@@ -241,7 +281,10 @@
     "native element",
     "native elements"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "native element"
+   ]
   },
   {
    "id": "metallic-luster",
@@ -254,7 +297,10 @@
     "metallic",
     "metallic luster"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "metallic luster"
+   ]
   },
   {
    "id": "piezo",
@@ -269,7 +315,10 @@
     "piezoelectric effect",
     "piezoelectricity"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "piezoelectric"
+   ]
   },
   {
    "id": "bowen",
@@ -285,7 +334,10 @@
     "bowen's series",
     "bowens reaction series"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "bowen"
+   ]
   },
   {
    "id": "phaneritic",
@@ -298,7 +350,10 @@
     "phaneritic",
     "phaneritic texture"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "phaneritic"
+   ]
   },
   {
    "id": "aphanitic",
@@ -311,7 +366,10 @@
     "aphanitic",
     "aphanitic texture"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "aphanitic"
+   ]
   },
   {
    "id": "porphyritic",
@@ -324,7 +382,10 @@
     "porphyritic",
     "porphyritic texture"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "porphyr"
+   ]
   },
   {
    "id": "batholith",
@@ -336,7 +397,10 @@
    "accepted": [
     "batholith"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "batholith"
+   ]
   },
   {
    "id": "felsic-silica",
@@ -349,7 +413,10 @@
     "felsic",
     "felsic magma"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "felsic"
+   ]
   },
   {
    "id": "divergent-basalt",
@@ -365,7 +432,10 @@
     "mid-ocean ridge",
     "spreading ridge"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "divergent"
+   ]
   },
   {
    "id": "vesicles",
@@ -378,7 +448,10 @@
     "vesicle",
     "vesicles"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "vesicle"
+   ]
   },
   {
    "id": "silica-explosive",
@@ -392,7 +465,10 @@
     "more",
     "more explosive"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "explosive"
+   ]
   },
   {
    "id": "wentworth",
@@ -408,7 +484,10 @@
     "wentworth",
     "wentworth scale"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "wentworth"
+   ]
   },
   {
    "id": "lithification",
@@ -421,7 +500,10 @@
    "accepted": [
     "lithification"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "lithif"
+   ]
   },
   {
    "id": "compaction",
@@ -433,7 +515,10 @@
    "accepted": [
     "compaction"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "compaction"
+   ]
   },
   {
    "id": "cementation",
@@ -446,7 +531,10 @@
    "accepted": [
     "cementation"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "cementation"
+   ]
   },
   {
    "id": "ripples",
@@ -461,7 +549,10 @@
     "ripple marks",
     "ripples"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "ripple"
+   ]
   },
   {
    "id": "mud-cracks",
@@ -476,7 +567,11 @@
     "mud cracks",
     "mudcracks"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "mud crack",
+    "desiccation"
+   ]
   },
   {
    "id": "delta",
@@ -488,7 +583,10 @@
    "accepted": [
     "delta"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "delta"
+   ]
   },
   {
    "id": "evaporites",
@@ -502,7 +600,10 @@
     "evaporite deposits",
     "evaporites"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "evaporite"
+   ]
   },
   {
    "id": "clast-grain",
@@ -517,7 +618,10 @@
     "grain",
     "sediment grain"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "clast"
+   ]
   },
   {
    "id": "sorting",
@@ -531,7 +635,11 @@
     "sorted",
     "sorting"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "sorting",
+    "sorted"
+   ]
   },
   {
    "id": "contact-meta",
@@ -544,7 +652,10 @@
     "contact",
     "contact metamorphism"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "contact metamorph"
+   ]
   },
   {
    "id": "regional-meta",
@@ -557,7 +668,10 @@
     "regional",
     "regional metamorphism"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "regional metamorph"
+   ]
   },
   {
    "id": "protolith",
@@ -571,7 +685,10 @@
     "parent rock",
     "protolith"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "protolith"
+   ]
   },
   {
    "id": "foliation-def",
@@ -584,7 +701,10 @@
     "foliated",
     "foliation"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "foliat"
+   ]
   },
   {
    "id": "index-minerals",
@@ -598,7 +718,10 @@
     "index mineral",
     "index minerals"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "index mineral"
+   ]
   },
   {
    "id": "grade-def",
@@ -611,7 +734,11 @@
     "grade",
     "metamorphic grade"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "metamorphic grade",
+    "grade of"
+   ]
   },
   {
    "id": "melting",
@@ -625,7 +752,10 @@
     "melting",
     "partial melting"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "melting"
+   ]
   },
   {
    "id": "weathering-sediment",
@@ -640,7 +770,10 @@
     "sediment",
     "sediments"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "sediment"
+   ]
   },
   {
    "id": "ore-def",
@@ -653,7 +786,10 @@
     "an ore",
     "ore"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "ore"
+   ]
   },
   {
    "id": "quartz-formula",
@@ -782,7 +918,11 @@
     "asbestos",
     "fibrous"
    ],
-   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed"
+   "source": "standard geology/mineralogy textbook fact (Mohs scale, Bowen's series, sedimentary and metamorphic terminology); not geologist-reviewed",
+   "giveaway_terms": [
+    "asbestiform",
+    "asbestos"
+   ]
   },
   {
    "id": "pegmatite-def",
