@@ -34,6 +34,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# drawing the Dynamic Planet hydrology figures (scripts/build_dp_original_tests.py generate --render); the
+# PNGs are committed, so neither the tests nor the Cloud Run image need matplotlib
+figures = [
+  "matplotlib>=3.8,<4",
+]
 dev = [
   "pytest>=8,<9",
   "pytest-cov>=5,<7",

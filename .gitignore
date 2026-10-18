@@ -42,3 +42,8 @@ app/static/media/**/*.webp
 *.mp4
 review-packet-*.json
 .manifest.lock
+
+# Original generated Dynamic Planet (Earth's Fresh Waters) hydrology figures: drawn from data by
+# app/services/dp_figures.py, opaque hash names, tracked so a deploy ships them with the exams.
+!app/static/media/dynamic-planet-2027-original/
+!app/static/media/dynamic-planet-2027-original/*.png
