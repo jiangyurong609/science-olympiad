@@ -52,3 +52,8 @@ review-packet-*.json
 # app/services/dp_figures.py, opaque hash names, tracked so a deploy ships them with the exams.
 !app/static/media/dynamic-planet-2027-original/
 !app/static/media/dynamic-planet-2027-original/*.png
+
+# Starter-pack exam figure replacements: served by live exams, must ship from a clean checkout
+!app/static/media/rocks-and-minerals-open/
+!app/static/media/rocks-and-minerals-open/*.jpg
+!app/static/media/rocks-and-minerals-open/*.png
