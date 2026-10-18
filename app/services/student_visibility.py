@@ -127,7 +127,7 @@ def is_unreviewed_practice(exam: Exam) -> bool:
 # evidence, so `item_clears_every_gate` refuses them; this narrower gate serves them, labelled as
 # unreviewed machine practice, and nothing else. A question qualifies only with ALL of: a computed-key
 # import kind, `original`, a recorded data source and spec hash, and a key the scorer can grade.
-COMPUTED_KEY_IMPORT_KINDS = {"generated_original_station", "generated_original_hydrology"}
+COMPUTED_KEY_IMPORT_KINDS = {"generated_original_station", "generated_original_hydrology", "generated_original_coaster"}
 
 
 def item_has_computed_key(question: Question) -> bool:

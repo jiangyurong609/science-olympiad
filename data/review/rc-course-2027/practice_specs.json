@@ -1,0 +1,948 @@
+{
+ "rc-practice-scoring-1": {
+  "spec": {
+   "template": "size_score",
+   "params": {
+    "h_t": 260,
+    "w_t": 238,
+    "l_t": 455
+   },
+   "mode": "mc"
+  },
+  "key_value": 74.7,
+  "key_text": "74.7 points"
+ },
+ "rc-practice-scoring-2": {
+  "spec": {
+   "template": "time_score",
+   "params": {
+    "target_s": 60,
+    "run_cs": 6120
+   },
+   "mode": "mc"
+  },
+  "key_value": 295,
+  "key_text": "295 points"
+ },
+ "rc-practice-scoring-3": {
+  "spec": {
+   "template": "elev_loop",
+   "params": {
+    "elevators": [
+     1,
+     2
+    ],
+    "loop_t": 82
+   },
+   "mode": "mc"
+  },
+  "key_value": 124,
+  "key_text": "124.0 points"
+ },
+ "rc-practice-scoring-4": {
+  "spec": {
+   "template": "run_score",
+   "params": {
+    "sheet": {
+     "h_t": 494,
+     "w_t": 114,
+     "l_t": 764,
+     "run_cs": 5630,
+     "target_s": 58,
+     "finished": true,
+     "elevators": [
+      1,
+      2
+     ],
+     "loop_t": null
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": 412.8,
+  "key_text": "412.8 points"
+ },
+ "rc-practice-scoring-5": {
+  "spec": {
+   "template": "final_score",
+   "params": {
+    "sheets": [
+     {
+      "h_t": 289,
+      "w_t": 224,
+      "l_t": 433,
+      "run_cs": 5410,
+      "target_s": 55,
+      "finished": true,
+      "elevators": [
+       1,
+       2
+      ],
+      "loop_t": null
+     },
+     {
+      "h_t": 441,
+      "w_t": 189,
+      "l_t": 698,
+      "run_cs": 4820,
+      "target_s": 55,
+      "finished": true,
+      "elevators": [
+       1,
+       2
+      ],
+      "loop_t": 127
+     }
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": 445.4,
+  "key_text": "445.4 points"
+ },
+ "rc-practice-scoring-6": {
+  "spec": {
+   "template": "unfinished",
+   "params": {
+    "h_t": 296,
+    "w_t": 143,
+    "l_t": 431,
+    "loop_t": 122,
+    "elevators": [
+     1
+    ],
+    "target_s": 52
+   },
+   "mode": "mc"
+  },
+  "key_value": 169.0,
+  "key_text": "169.0 points"
+ },
+ "rc-practice-scoring-7": {
+  "spec": {
+   "template": "best_design",
+   "params": {
+    "T": 36,
+    "designs": [
+     {
+      "name": "A",
+      "h_t": 231,
+      "w_t": 113,
+      "l_t": 708,
+      "cs": 2930,
+      "elev": [
+       2
+      ],
+      "loop_t": null
+     },
+     {
+      "name": "B",
+      "h_t": 461,
+      "w_t": 173,
+      "l_t": 502,
+      "cs": 2910,
+      "elev": [
+       1
+      ],
+      "loop_t": 111
+     },
+     {
+      "name": "C",
+      "h_t": 440,
+      "w_t": 277,
+      "l_t": 387,
+      "cs": 2820,
+      "elev": [
+       1
+      ],
+      "loop_t": 67
+     },
+     {
+      "name": "D",
+      "h_t": 492,
+      "w_t": 204,
+      "l_t": 715,
+      "cs": 3920,
+      "elev": [
+       2
+      ],
+      "loop_t": null
+     }
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": "B",
+  "key_text": "Design B"
+ },
+ "rc-practice-scoring-8": {
+  "spec": {
+   "template": "tradeoff",
+   "params": {
+    "dh": 25,
+    "dl": 13,
+    "L": 14,
+    "x": 22,
+    "t": 10,
+    "s": 3
+   },
+   "mode": "mc"
+  },
+  "key_value": 20,
+  "key_text": "(b) add a Loop 14 cm high"
+ },
+ "rc-practice-scoring-9": {
+  "spec": {
+   "template": "tiebreak",
+   "params": {
+    "a": {
+     "loop": 24,
+     "size": 72,
+     "time": 180,
+     "t_run": 31
+    },
+    "b": {
+     "loop": 24,
+     "size": 63,
+     "time": 189,
+     "t_run": 31
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "Team A",
+  "key_text": "Team A, because of the higher Size Score"
+ },
+ "rc-practice-scoring-10": {
+  "spec": {
+   "template": "tier",
+   "params": {
+    "impounded": false,
+    "design": {}
+   },
+   "mode": "mc"
+  },
+  "key_value": "Tier 3",
+  "key_text": "Tier 3"
+ },
+ "rc-practice-rules-1": {
+  "spec": {
+   "template": "legality",
+   "params": {
+    "design": {
+     "stored_energy": true
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "3.e.stored",
+  "key_text": "Rule 3.e: no stored energy such as rubber bands"
+ },
+ "rc-practice-rules-2": {
+  "spec": {
+   "template": "legality",
+   "params": {
+    "design": {
+     "ball_diameter_cm": 0.9
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "3.c",
+  "key_text": "Rule 3.c: the ball diameter and visibility"
+ },
+ "rc-practice-rules-3": {
+  "spec": {
+   "template": "legality",
+   "params": {
+    "design": {
+     "eye_protection": false
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "2.c",
+  "key_text": "Rule 2.c: eye protection at all times"
+ },
+ "rc-practice-rules-4": {
+  "spec": {
+   "template": "tier",
+   "params": {
+    "impounded": true,
+    "design": {}
+   },
+   "mode": "mc"
+  },
+  "key_value": "Tier 1",
+  "key_text": "Tier 1"
+ },
+ "rc-practice-rules-5": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "adjust"
+   },
+   "mode": "mc"
+  },
+  "key_value": "adjust",
+  "key_text": "Participants may adjust their Roller Coaster before each run, for example by modifying or swapping track parts, swapping the ball or leveling, but may not change the Start and Finish Lines."
+ },
+ "rc-practice-rules-6": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "tiebreak_first"
+   },
+   "mode": "mc"
+  },
+  "key_value": "tiebreak_first",
+  "key_text": "Ties are broken first by the highest Loop Score, then by the highest Size Score, then by the highest Time Score."
+ },
+ "rc-practice-rules-7": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "start_finish"
+   },
+   "mode": "mc"
+  },
+  "key_value": "start_finish",
+  "key_text": "There must be exactly one clearly labeled Start Line and exactly one clearly labeled Finish Line, each running perpendicular to the direction of ball travel."
+ },
+ "rc-practice-rules-8": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "run_time"
+   },
+   "mode": "mc"
+  },
+  "key_value": "run_time",
+  "key_text": "Three timekeepers are suggested, and the median of their times is recorded as the Run Time."
+ },
+ "rc-practice-rules-9": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "pencil"
+   },
+   "mode": "mc"
+  },
+  "key_value": "pencil",
+  "key_text": "The Event Supervisor's #2 pencil holds the ball at the start, and it is released when the participant removes the pencil from the track."
+ },
+ "rc-practice-rules-10": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "size_formula"
+   },
+   "mode": "mc"
+  },
+  "key_value": "size_formula",
+  "key_text": "Size Score = (60 - height) + (30 - width) + (80 - length), with each measurement in cm to the nearest 0.1 cm."
+ },
+ "rc-practice-energy-slopes-1": {
+  "spec": {
+   "template": "v_roll",
+   "params": {
+    "h_cm": 22,
+    "k": 0.666667
+   },
+   "mode": "mc"
+  },
+  "key_value": 1.61,
+  "key_text": "1.61 m/s"
+ },
+ "rc-practice-energy-slopes-2": {
+  "spec": {
+   "template": "v_roll",
+   "params": {
+    "h_cm": 34,
+    "k": 0.666667
+   },
+   "mode": "mc"
+  },
+  "key_value": 2.0,
+  "key_text": "2.00 m/s"
+ },
+ "rc-practice-energy-slopes-3": {
+  "spec": {
+   "template": "slope_accel",
+   "params": {
+    "rise_cm": 4,
+    "length_cm": 60,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 46.7,
+  "key_text": "46.7 cm/s^2"
+ },
+ "rc-practice-energy-slopes-4": {
+  "spec": {
+   "template": "slope_time",
+   "params": {
+    "rise_cm": 2,
+    "length_cm": 60,
+    "k": 0.4,
+    "s_cm": 60
+   },
+   "mode": "mc"
+  },
+  "key_value": 2.27,
+  "key_text": "2.27 s"
+ },
+ "rc-practice-energy-slopes-5": {
+  "spec": {
+   "template": "rise_for_time",
+   "params": {
+    "target_s": 60,
+    "length_cm": 240,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 0.46,
+  "key_text": "0.46 mm"
+ },
+ "rc-practice-energy-slopes-6": {
+  "spec": {
+   "template": "stop_distance",
+   "params": {
+    "v": 0.2,
+    "crr": 0.015,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 19.0,
+  "key_text": "19.0 cm"
+ },
+ "rc-practice-energy-slopes-7": {
+  "spec": {
+   "template": "efficiency",
+   "params": {
+    "h_cm": 30,
+    "v_meas": 1.74,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 28.0,
+  "key_text": "28 %"
+ },
+ "rc-practice-energy-slopes-8": {
+  "spec": {
+   "template": "rail_accel",
+   "params": {
+    "r_cm": 0.95,
+    "d_cm": 0.95,
+    "slope": 0.03,
+    "k_ball": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 19.2,
+  "key_text": "19.2 cm/s^2"
+ },
+ "rc-practice-energy-slopes-9": {
+  "spec": {
+   "template": "wider_rails",
+   "params": {
+    "r": 1.25,
+    "d1": 0.88,
+    "d2": 1.25
+   },
+   "mode": "mc"
+  },
+  "key_value": [
+   0.88,
+   1.25
+  ],
+  "key_text": "The 1.25 cm spacing, because the ball rolls on a smaller effective radius and more of its energy goes into spin"
+ },
+ "rc-practice-energy-slopes-10": {
+  "spec": {
+   "template": "avg_speed",
+   "params": {
+    "path_cm": 420,
+    "target_s": 55
+   },
+   "mode": "mc"
+  },
+  "key_value": 7.6,
+  "key_text": "7.6 cm/s"
+ },
+ "rc-practice-loops-machines-1": {
+  "spec": {
+   "template": "loop_min_drop",
+   "params": {
+    "R_cm": 9,
+    "r_cm": 0.8,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 22.1,
+  "key_text": "22.1 cm"
+ },
+ "rc-practice-loops-machines-2": {
+  "spec": {
+   "template": "loop_completes",
+   "params": {
+    "R_cm": 6,
+    "r_cm": 1.0,
+    "drop_cm": 17.6
+   },
+   "mode": "mc"
+  },
+  "key_value": true,
+  "key_text": "Yes, the drop is at least the minimum needed"
+ },
+ "rc-practice-loops-machines-3": {
+  "spec": {
+   "template": "g_load",
+   "params": {
+    "drop_cm": 22,
+    "rc_cm": 5,
+    "k": 0.4
+   },
+   "mode": "mc"
+  },
+  "key_value": 7.29,
+  "key_text": "7.29 x m g"
+ },
+ "rc-practice-loops-machines-4": {
+  "spec": {
+   "template": "centripetal",
+   "params": {
+    "v": 0.6,
+    "r_cm": 5
+   },
+   "mode": "mc"
+  },
+  "key_value": 7.2,
+  "key_text": "7.2 m/s^2"
+ },
+ "rc-practice-loops-machines-5": {
+  "spec": {
+   "template": "lever_ima",
+   "params": {
+    "effort_arm_cm": 10,
+    "load_arm_cm": 15
+   },
+   "mode": "mc"
+  },
+  "key_value": 0.67,
+  "key_text": "0.67"
+ },
+ "rc-practice-loops-machines-6": {
+  "spec": {
+   "template": "lever_class",
+   "params": {
+    "f": 9,
+    "l": 20,
+    "e": 14
+   },
+   "mode": "mc"
+  },
+  "key_value": 3,
+  "key_text": "Third-class (effort between fulcrum and load)"
+ },
+ "rc-practice-loops-machines-7": {
+  "spec": {
+   "template": "compound_ima",
+   "params": {
+    "effort_arm_cm": 4,
+    "load_arm_cm": 10,
+    "r_effort_cm": 2.0,
+    "r_load_cm": 5.0
+   },
+   "mode": "mc"
+  },
+  "key_value": 0.16,
+  "key_text": "0.160"
+ },
+ "rc-practice-loops-machines-8": {
+  "spec": {
+   "template": "effort_travel",
+   "params": {
+    "ima": 0.5,
+    "lift_cm": 12
+   },
+   "mode": "mc"
+  },
+  "key_value": 6.0,
+  "key_text": "6.00 cm"
+ },
+ "rc-practice-loops-machines-9": {
+  "spec": {
+   "template": "lift_work",
+   "params": {
+    "m_g": 5,
+    "lift_cm": 12
+   },
+   "mode": "mc"
+  },
+  "key_value": 5.88,
+  "key_text": "5.88 mJ"
+ },
+ "rc-practice-loops-machines-10": {
+  "spec": {
+   "template": "loop_completes",
+   "params": {
+    "R_cm": 6,
+    "r_cm": 1.0,
+    "drop_cm": 12.2
+   },
+   "mode": "mc"
+  },
+  "key_value": false,
+  "key_text": "No, the drop is less than the minimum needed"
+ },
+ "rc-practice-tuning-1": {
+  "spec": {
+   "template": "interpolate",
+   "params": {
+    "points": [
+     [
+      7,
+      35.0
+     ],
+     [
+      8,
+      36.2
+     ],
+     [
+      10,
+      38.4
+     ],
+     [
+      15,
+      43.9
+     ]
+    ],
+    "target_s": 41
+   },
+   "mode": "mc"
+  },
+  "key_value": 12.4,
+  "key_text": "12.4 mm"
+ },
+ "rc-practice-tuning-2": {
+  "spec": {
+   "template": "sensitivity_adjust",
+   "params": {
+    "sens_s_per_mm": -2.0,
+    "setting_mm": 6,
+    "target_s": 40,
+    "measured_s": 44.5
+   },
+   "mode": "mc"
+  },
+  "key_value": 8.25,
+  "key_text": "8.25 mm"
+ },
+ "rc-practice-tuning-3": {
+  "spec": {
+   "template": "stats",
+   "params": {
+    "runs": [
+     42.0,
+     43.0,
+     41.5,
+     43.0,
+     42.7,
+     41.5
+    ],
+    "stat": "median"
+   },
+   "mode": "mc"
+  },
+  "key_value": 42.35,
+  "key_text": "42.35 s"
+ },
+ "rc-practice-tuning-4": {
+  "spec": {
+   "template": "stats",
+   "params": {
+    "runs": [
+     49.2,
+     50.0,
+     49.4,
+     50.0,
+     48.5,
+     48.2
+    ],
+    "stat": "sd"
+   },
+   "mode": "mc"
+  },
+  "key_value": 0.75,
+  "key_text": "0.75 s"
+ },
+ "rc-practice-tuning-5": {
+  "spec": {
+   "template": "median_timekeepers",
+   "params": {
+    "times": [
+     47.8,
+     47.7,
+     40.6
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": 47.7,
+  "key_text": "47.7 s"
+ },
+ "rc-practice-tuning-6": {
+  "spec": {
+   "template": "expected_time_score",
+   "params": {
+    "target_s": 40,
+    "runs": [
+     42.2,
+     43.3,
+     40.6,
+     40.3,
+     39.6
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": 194.0,
+  "key_text": "194.0 points"
+ },
+ "rc-practice-tuning-7": {
+  "spec": {
+   "template": "avg_speed",
+   "params": {
+    "path_cm": 420,
+    "target_s": 60
+   },
+   "mode": "mc"
+  },
+  "key_value": 7.0,
+  "key_text": "7.0 cm/s"
+ },
+ "rc-practice-tuning-8": {
+  "spec": {
+   "template": "interpolate",
+   "params": {
+    "points": [
+     [
+      4,
+      39.1
+     ],
+     [
+      5,
+      38.0
+     ],
+     [
+      11,
+      32.7
+     ],
+     [
+      16,
+      28.1
+     ]
+    ],
+    "target_s": 30
+   },
+   "mode": "mc"
+  },
+  "key_value": 13.9,
+  "key_text": "13.9 mm"
+ },
+ "rc-practice-tuning-9": {
+  "spec": {
+   "template": "sensitivity_adjust",
+   "params": {
+    "sens_s_per_mm": -1.2,
+    "setting_mm": 10,
+    "target_s": 40,
+    "measured_s": 43.5
+   },
+   "mode": "mc"
+  },
+  "key_value": 12.92,
+  "key_text": "12.92 mm"
+ },
+ "rc-practice-tuning-10": {
+  "spec": {
+   "template": "stats",
+   "params": {
+    "runs": [
+     41.4,
+     41.2,
+     41.0,
+     41.0,
+     41.4,
+     42.0
+    ],
+    "stat": "mean"
+   },
+   "mode": "mc"
+  },
+  "key_value": 41.33,
+  "key_text": "41.33 s"
+ },
+ "rc-practice-day-1": {
+  "spec": {
+   "template": "practice_runs",
+   "params": {
+    "target_s": 60,
+    "setup_s": 90,
+    "overhead_s": 30
+   },
+   "mode": "mc"
+  },
+  "key_value": 2,
+  "key_text": "2 runs"
+ },
+ "rc-practice-day-2": {
+  "spec": {
+   "template": "practice_runs",
+   "params": {
+    "target_s": 40,
+    "setup_s": 120,
+    "overhead_s": 25
+   },
+   "mode": "mc"
+  },
+  "key_value": 3,
+  "key_text": "3 runs"
+ },
+ "rc-practice-day-3": {
+  "spec": {
+   "template": "median_timekeepers",
+   "params": {
+    "times": [
+     49.7,
+     42.0,
+     39.7
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": 42.0,
+  "key_text": "42.0 s"
+ },
+ "rc-practice-day-4": {
+  "spec": {
+   "template": "tier",
+   "params": {
+    "impounded": true,
+    "design": {
+     "stop_mechanism": false
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "Tier 2",
+  "key_text": "Tier 2"
+ },
+ "rc-practice-day-5": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "setup_minutes"
+   },
+   "mode": "mc"
+  },
+  "key_value": "setup_minutes",
+  "key_text": "Teams get 8 minutes to set up and complete up to two scorable runs, with as many practice runs as they want in that time."
+ },
+ "rc-practice-day-6": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "type2"
+   },
+   "mode": "mc"
+  },
+  "key_value": "type2",
+  "key_text": "Type 2 is a second-class lever combined with a pulley, with an IMA of less than 1, that raises the ball vertically at least 10 cm."
+ },
+ "rc-practice-day-7": {
+  "spec": {
+   "template": "fact",
+   "params": {
+    "fact": "elevator_once"
+   },
+   "mode": "mc"
+  },
+  "key_value": "elevator_once",
+  "key_text": "Each type of Elevator may earn points only once."
+ },
+ "rc-practice-day-8": {
+  "spec": {
+   "template": "time_score",
+   "params": {
+    "target_s": 48,
+    "run_cs": 5420
+   },
+   "mode": "mc"
+  },
+  "key_value": 210,
+  "key_text": "210 points"
+ },
+ "rc-practice-day-9": {
+  "spec": {
+   "template": "final_score",
+   "params": {
+    "sheets": [
+     {
+      "h_t": 466,
+      "w_t": 196,
+      "l_t": 577,
+      "run_cs": 5920,
+      "target_s": 60,
+      "finished": true,
+      "elevators": [
+       1
+      ],
+      "loop_t": null
+     },
+     {
+      "h_t": 290,
+      "w_t": 251,
+      "l_t": 358,
+      "run_cs": 5830,
+      "target_s": 60,
+      "finished": true,
+      "elevators": [],
+      "loop_t": 148
+     }
+    ]
+   },
+   "mode": "mc"
+  },
+  "key_value": 412.1,
+  "key_text": "412.1 points"
+ },
+ "rc-practice-day-10": {
+  "spec": {
+   "template": "tiebreak",
+   "params": {
+    "a": {
+     "loop": 36,
+     "size": 88,
+     "time": 190,
+     "t_run": 33
+    },
+    "b": {
+     "loop": 36,
+     "size": 76,
+     "time": 202,
+     "t_run": 33
+    }
+   },
+   "mode": "mc"
+  },
+  "key_value": "Team A",
+  "key_text": "Team A, because of the higher Size Score"
+ }
+}

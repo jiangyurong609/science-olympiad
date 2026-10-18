@@ -1,0 +1,185 @@
+{
+ "concepts": [
+  "From Height to Speed: Potential and Kinetic Energy",
+  "Science Olympiad Roller Coaster: Energy, Timing, and Rule-Ready Engineering",
+  "Reading the Scoring Function as a Design Brief",
+  "Constraints, Impound, and Staying Legal",
+  "Where the Energy Goes: Friction and Rolling Resistance",
+  "Rolling, Not Sliding: Why the Ball Matters",
+  "Controlling Run Time: Path Length, Slope, and Speed",
+  "Tunable Design and Calibration",
+  "Loop Physics: Staying on the Track at the Top",
+  "Elevators: Levers, Wheel and Axle, and Pulleys",
+  "Construction, Transport, and the Automatic Stop",
+  "A Testing Programme and Competition Day"
+ ],
+ "skills": [
+  {
+   "slug": "reading-the-scoring-function",
+   "name": "Reading the Scoring Function as a Design Brief",
+   "status": "review_required",
+   "unit_id": 21,
+   "sequence": 10
+  },
+  {
+   "slug": "constraints-and-legality",
+   "name": "Constraints, Impound, and Staying Legal",
+   "status": "review_required",
+   "unit_id": 21,
+   "sequence": 20
+  },
+  {
+   "slug": "potential-to-kinetic-energy",
+   "name": "From Height to Speed: Potential and Kinetic Energy",
+   "status": "review_required",
+   "unit_id": 22,
+   "sequence": 30
+  },
+  {
+   "slug": "friction-and-rolling-resistance",
+   "name": "Where the Energy Goes: Friction and Rolling Resistance",
+   "status": "review_required",
+   "unit_id": 22,
+   "sequence": 40
+  },
+  {
+   "slug": "rolling-spheres-and-inertia",
+   "name": "Rolling, Not Sliding: Why the Ball Matters",
+   "status": "review_required",
+   "unit_id": 22,
+   "sequence": 50
+  },
+  {
+   "slug": "controlling-run-time",
+   "name": "Controlling Run Time: Path Length, Slope, and Speed",
+   "status": "review_required",
+   "unit_id": 23,
+   "sequence": 60
+  },
+  {
+   "slug": "tunable-design-and-calibration",
+   "name": "Tunable Design and Calibration",
+   "status": "review_required",
+   "unit_id": 23,
+   "sequence": 70
+  },
+  {
+   "slug": "loop-physics-and-geometry",
+   "name": "Loop Physics: Staying on the Track at the Top",
+   "status": "review_required",
+   "unit_id": 24,
+   "sequence": 80
+  },
+  {
+   "slug": "elevators-levers-and-pulleys",
+   "name": "Elevators: Levers, Wheel and Axle, and Pulleys",
+   "status": "review_required",
+   "unit_id": 24,
+   "sequence": 90
+  },
+  {
+   "slug": "construction-and-stopping",
+   "name": "Construction, Transport, and the Automatic Stop",
+   "status": "review_required",
+   "unit_id": 25,
+   "sequence": 100
+  },
+  {
+   "slug": "testing-programme-and-competition-day",
+   "name": "A Testing Programme and Competition Day",
+   "status": "review_required",
+   "unit_id": 25,
+   "sequence": 110
+  }
+ ],
+ "units": [
+  {
+   "slug": "the-event-and-the-score",
+   "title": "The Event and the Score",
+   "summary": "In a build event the scoring function is the design brief. Read it first, because it says plainly where the points are and which instincts to distrust.",
+   "sequence": 10,
+   "status": "review_required"
+  },
+  {
+   "slug": "energy-on-a-track",
+   "title": "Energy on a Gravity Track",
+   "summary": "Height is the only fuel the device gets. Everything after the release is that energy being spent.",
+   "sequence": 20,
+   "status": "review_required"
+  },
+  {
+   "slug": "hitting-the-target-time",
+   "title": "Hitting the Target Time",
+   "summary": "The target time is revealed on the day, so the device has to be tunable rather than fast.",
+   "sequence": 30,
+   "status": "review_required"
+  },
+  {
+   "slug": "loops-and-elevators",
+   "title": "Loops and Elevators",
+   "summary": "These are the optional point sources, and each is a physics problem with a legality condition attached.",
+   "sequence": 40,
+   "status": "review_required"
+  },
+  {
+   "slug": "build-test-compete",
+   "title": "Build, Test, and Compete",
+   "summary": "A device that works once is not finished; the score comes from the better of two runs on an unfamiliar table.",
+   "sequence": 50,
+   "status": "review_required"
+  }
+ ],
+ "practice": [],
+ "lessons": [
+  {
+   "slug": "potential-to-kinetic-energy",
+   "sequence": 30
+  },
+  {
+   "slug": "reading-the-scoring-function",
+   "sequence": 10
+  },
+  {
+   "slug": "constraints-and-legality",
+   "sequence": 20
+  },
+  {
+   "slug": "controlling-run-time",
+   "sequence": 60
+  },
+  {
+   "slug": "tunable-design-and-calibration",
+   "sequence": 70
+  },
+  {
+   "slug": "friction-and-rolling-resistance",
+   "sequence": 40
+  },
+  {
+   "slug": "rolling-spheres-and-inertia",
+   "sequence": 50
+  },
+  {
+   "slug": "loop-physics-and-geometry",
+   "sequence": 80
+  },
+  {
+   "slug": "elevators-levers-and-pulleys",
+   "sequence": 90
+  },
+  {
+   "slug": "construction-and-stopping",
+   "sequence": 100
+  },
+  {
+   "slug": "testing-programme-and-competition-day",
+   "sequence": 110
+  },
+  {
+   "slug": "video-835-science-olympiad-roller-coaster-energy-timing-and-rule-ready-engineering",
+   "sequence": 9000
+  }
+ ],
+ "rc_prefixed_lessons_anywhere": [],
+ "exams_titles": []
+}

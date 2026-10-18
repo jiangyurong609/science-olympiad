@@ -66,7 +66,10 @@ def load_event_and_course(db: Session, event_slug: str, season: int):
 
 
 def _unit_summary(unit: dict) -> str:
-    return "Specimen photographs, side-by-side properties, look-alike tests and checks, one lesson per family."
+    # a spec that names its own unit summary (the Roller Coaster course) is used as written; the Rocks and Minerals
+    # spec has none, so its stored text is unchanged
+    return unit.get("summary") or \
+        "Specimen photographs, side-by-side properties, look-alike tests and checks, one lesson per family."
 
 
 def load_course(db: Session, spec: dict, *, event_slug: str, season: int, expose: bool, write: bool) -> dict:

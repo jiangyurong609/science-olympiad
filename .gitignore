@@ -53,6 +53,11 @@ review-packet-*.json
 !app/static/media/dynamic-planet-2027-original/
 !app/static/media/dynamic-planet-2027-original/*.png
 
+# Original generated Roller Coaster B 2027 test figures (drawn from data by app/services/rc_figures.py, opaque hash
+# names) tracked so a deploy ships them with the exams. The course figures carry their own .gitignore and manifest.
+!app/static/media/roller-coaster-2027-original/
+!app/static/media/roller-coaster-2027-original/*.png
+
 # Starter-pack exam figure replacements: served by live exams, must ship from a clean checkout
 !app/static/media/rocks-and-minerals-open/
 !app/static/media/rocks-and-minerals-open/*.jpg

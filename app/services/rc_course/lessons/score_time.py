@@ -160,7 +160,7 @@ def build(figs: C.Figures) -> C.Lesson:
     other = "Run A (early by 4 s)" if sb > sa else "Run B (late by 3 s)"
     b.check(C.checkpoint(
         f"{SLUG}-c3", "Early or late?",
-        f"The Target Time is {T2} s. Run A finishes in {D.fmt_cs(a_cs)} s and Run B finishes in {D.fmt_cs(b_cs)} s. Which run has the higher Time Score?",
+        f"The Target Time is {T2} s. In each of two scorable runs the ball crosses the Finish Line without leaving the device or stalling. Run A has a Run Time of {D.fmt_cs(a_cs)} s and Run B has a Run Time of {D.fmt_cs(b_cs)} s. Count only whole seconds completed, as rule 5.e counts full seconds. Which run has the higher Time Score?",
         better, [(other, "Compares only the distance from the target; the bonus and penalty are not symmetric in full seconds."),
                  ("They tie, because each is within 5 s of the target", "Being close to the target is not the rule; the score is bonus minus penalty."),
                  ("Neither: a run that misses the Target Time scores zero", "A finishing run always scores; only a run that never finishes has a zero Time Score (rule 4.k).")],
@@ -185,13 +185,13 @@ def build(figs: C.Figures) -> C.Lesson:
         ({"target_s": 30, "finish_s": 70.0}, "the ball would cross the Finish Line at 70 s"),
     ]
     reason_text = {"finish": "The ball crosses the Finish Line", "twice_target": "Twice the Target Time elapses",
-                   "left_device": "The ball leaves the device", "stopped": "The ball stops moving for more than 3 seconds"}
+                   "left_device": "The ball leaves the device", "stopped": "The ball stops moving and does not begin to move again within 3 seconds"}
     for i, (kw, desc) in enumerate(cases[:3], start=1):
         t_end, why, fin = D.timing_end(**kw)
         wrong = [reason_text[r] for r in reason_text if r != why][:3]
         b.check(C.checkpoint(
             f"{SLUG}-c{4 + i}", "What ends the run?",
-            f"Target Time {kw['target_s']} s. In a scorable run {desc}. Which event ends the timing first?",
+            f"Target Time {kw['target_s']} s. In a scorable run {desc}. Only the events named in this sentence happen; no other timing-ending event occurs. Which event ends the timing first?",
             reason_text[why], [(w, "Timing stops at the first of the four events in rule 4.j, not the last.") for w in wrong],
             f"Rule 4.j: timing stops at the first event. Here it is at {D.fmt_cs(int(round(t_end * 100)))} s. Finished: {'yes' if fin else 'no, so the Time Score is 0 (rule 4.k)'}.",
             "application", rng, kind="timing_end", inputs=kw, answer=why, rules=["4.j.i", "4.j.ii", "4.j.iii", "4.j.iv", "4.k"]))
