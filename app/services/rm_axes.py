@@ -448,7 +448,7 @@ def distinguishing_properties(a: dict, b: dict) -> list[dict]:
                 ["mineral composition", "silica content", "color", "felsic vs mafic", "mafic content",
                  "mineral content", "colour"],
                 f"{display_name(a)} is {sa_}; {display_name(b)} is {sb_}",
-                {a["slug"]: f"has a {sa_} composition", b["slug"]: f"has a {sb_} composition"})
+                {a["slug"]: f"is {sa_} in composition", b["slug"]: f"is {sb_} in composition"})
     if both_rock and a["family"] == b["family"] == "sedimentary":
         ga_, gb_ = _sed_grain(a), _sed_grain(b)
         if ga_ is not None and gb_ is not None and ga_ != gb_:

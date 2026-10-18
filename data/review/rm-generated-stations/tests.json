@@ -104,8 +104,8 @@
       ]
      ],
      "hints": {
-      "granite-igneous": "has a felsic composition",
-      "diorite-igneous": "has a intermediate composition"
+      "granite-igneous": "is felsic in composition",
+      "diorite-igneous": "is intermediate in composition"
      }
     },
     {
@@ -1085,7 +1085,7 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 2B: Identify the rock/mineral shown. (Test result: it has a intermediate composition.)",
+     "stem": "Specimen 2B: Identify the rock/mineral shown. (Test result: it is intermediate in composition.)",
      "asset_slugs": [
       "diorite-igneous"
      ],
@@ -1211,7 +1211,7 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 2E: Identify the rock/mineral shown. (Test result: it has a felsic composition.)",
+     "stem": "Specimen 2E: Identify the rock/mineral shown. (Test result: it is felsic in composition.)",
      "asset_slugs": [
       "granite-igneous"
      ],
