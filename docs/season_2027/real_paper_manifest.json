@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rm-kraemer-2018",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-scioly-exchange/Division B/Rocks and Minerals/rocksminerals_2018_b_kraemer_test.pdf",
+  "key": "public-scioly-exchange/Division B/Rocks and Minerals/rocksminerals_2018_b_kraemer_key.pdf",
+  "tournament": "Kraemer Invitational (scioly.org exchange)",
+  "year": 2018,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "rm-rickards-2026",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-rsoi-2026-B/Division B/Rocks and Minerals/RSOI Rocks and Minerals B 2026 Test.pdf",
+  "key": "public-rsoi-2026-B/Division B/Rocks and Minerals/RSOI Rocks and Minerals B 2026 Key.pdf",
+  "tournament": "Rickards Invitational",
+  "year": 2026,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "rm-ut-inv-2025",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-atx-inv-2025/Division B/Rocks and Minerals/Rocks_and_Minerals_Stations_Div_B (1).pdf",
+  "key": "public-atx-inv-2025/Division B/Rocks and Minerals/Rocks and Minerals Div B answer Key .pdf",
+  "tournament": "UT Invitational",
+  "year": 2025,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "rm-rickards-2021",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-rsoi-2022-B/Division B/Rocks and Minerals/Rocks and Minerals_B_test.pdf",
+  "key": "public-rsoi-2022-B/Division B/Rocks and Minerals/RocksAndMinerals_B_Answers.pdf",
+  "tournament": "Rickards Invitational (Nov 2021, scilympiad print)",
+  "year": 2021,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "rm-uflorida-2018",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-scioly-exchange/Division B/Rocks and Minerals/rocksminerals_2018_b_uflorida_test.pdf",
+  "key": "public-scioly-exchange/Division B/Rocks and Minerals/rocksminerals_2018_b_uflorida_key.pdf",
+  "tournament": "UF North Regional",
+  "year": 2018,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "rm-atx-reg-2026",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-atx-reg-2026/Division B/Rocks and Minerals/R_u0026M Division B Test.pdf",
+  "key": "public-atx-reg-2026/Division B/Rocks and Minerals/R_u0026M Division B Key.pdf",
+  "tournament": "UT Regionals (ATX)",
+  "year": 2026,
+  "division": "B",
+  "note": "test cover prints 'Rocks and Minerals C Parameters' (typo); key cover says B"
+ },
+ {
+  "id": "rm-rickards-2022",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-rsoi-2023-B/Division B/Rocks and Minerals/Rocks and Minerals Division B TEST Rickards Invitational 2022.pdf",
+  "key": "public-rsoi-2023-B/Division B/Rocks and Minerals/Rocks and Minerals Division B KEY Rickards Invitational 2022.pdf",
+  "tournament": "Rickards Invitational",
+  "year": 2022,
+  "division": "B",
+  "note": "scanned, no text layer"
+ },
+ {
+  "id": "rm-ut-regional-2023",
+  "event_slug": "rocks-and-minerals-b",
+  "pdf": "public-atx-f8/Division B/Rocks and Minerals/Rocks and Minerals Stations.pdf",
+  "key": "public-atx-f8/Division B/Rocks and Minerals/_KEY__Rocks_and_Minerals_BC.pdf",
+  "tournament": "UT Regional",
+  "year": 2023,
+  "division": "B/C",
+  "note": "key has no text layer"
+ },
+ {
+  "id": "dp-purdue-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "Div B/Dynamic Planet/Exam_DynamicPlanet_Purdue2025_B.pdf",
+  "key": "Div B/Dynamic Planet/Key_DynamicPlanet_Purdue2025_B.pdf",
+  "tournament": "Purdue Invitational",
+  "year": 2025,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-bullso-2026",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "BullSO 2026 Division B/Dynamic Planet B/BullSO26 Dynamic Planet B Test.pdf",
+  "key": "BullSO 2026 Division B/Dynamic Planet B/BullSO26 Dynamic Planet B KEY.pdf",
+  "tournament": "BullSO (USF)",
+  "year": 2026,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-bullso-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "Division B Tests and Answer Keys/Dynamic Planet (1)/2025_B_BULLSO_DP_EXAM.pdf",
+  "key": "Division B Tests and Answer Keys/Dynamic Planet (1)/2025_B_BULLSO_DP_KEY (1).pdf",
+  "tournament": "BullSO (USF)",
+  "year": 2025,
+  "division": "B",
+  "note": "no text layer"
+ },
+ {
+  "id": "dp-atx-f11",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f11/Division B/Dynamic Planet/Division B Exam.pdf",
+  "key": "public-atx-f11/Division B/Dynamic Planet/Division B Key.pdf",
+  "tournament": "ATX archive f11 (year not printed)",
+  "year": null,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-atx-f12",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f12/Division B/Dynamic Planet/Division B Exam.pdf",
+  "key": "public-atx-f12/Division B/Dynamic Planet/Division B Key.pdf",
+  "tournament": "ATX archive f12 (year not printed)",
+  "year": null,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-ut-inv-2019",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f13/Division B/Dynamic Planet/Test.pdf",
+  "key": "public-atx-f13/Division B/Dynamic Planet/Key.pdf",
+  "tournament": "UT Invitational",
+  "year": 2019,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-ut-regional-2020",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f14/Division B/Dynamic Planet/TX_Regional_Test.pdf",
+  "key": "public-atx-f14/Division B/Dynamic Planet/TX_Regional_Test_Answer_KEY.pdf",
+  "tournament": "UT Regional",
+  "year": 2020,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-atx-regional-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f6/Division B/Dynamic Planet/UT_Regional_Sp25___Dynamic_Planet_Exam.pdf",
+  "key": "public-atx-f6/Division B/Dynamic Planet/ATX Regionals Science Olympiad DP ANSWER KEY 2025(1).pdf",
+  "tournament": "ATX Regional",
+  "year": 2025,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-atx-regional-2023",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f7/Division B/Dynamic Planet/ATX Regionals Science Olympiad DP TEST.pdf",
+  "key": "public-atx-f7/Division B/Dynamic Planet/ATX Regionals Science Olympiad DP Answer Key.pdf",
+  "tournament": "ATX Regional",
+  "year": 2023,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-ut-regional-2023",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-f8/Division B/Dynamic Planet/UT DP Exam.pdf",
+  "key": "public-atx-f8/Division B/Dynamic Planet/UT DP Key.pdf",
+  "tournament": "UT Regional",
+  "year": 2023,
+  "division": "B/C",
+  "note": "priority: freshwater"
+ },
+ {
+  "id": "dp-ut-inv-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-inv-2025/Division B/Dynamic Planet/_EXAM_ 2025 UT Invitational Dynamic Planet.pdf",
+  "key": "public-atx-inv-2025/Division B/Dynamic Planet/_Key_ 2025 UT Invitational Dynamic Planet.pdf",
+  "tournament": "UT Invitational",
+  "year": 2025,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-atx-reg-2026",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-atx-reg-2026/Division B/Dynamic Planet/Dynamic_Planet_BC_Exam.pdf",
+  "key": "public-atx-reg-2026/Division B/Dynamic Planet/Dynamic_Planet_BC_Answer_Key.pdf",
+  "tournament": "UT Regionals (ATX)",
+  "year": 2026,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-rickards-2021",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-rsoi-2022-B/Division B/Dynamic Planet/DynamicPlanet_B_test.pdf",
+  "key": "public-rsoi-2022-B/Division B/Dynamic Planet/DynamicPlanet_B_Answers.pdf",
+  "tournament": "Rickards Invitational (Nov 2021, scilympiad print)",
+  "year": 2021,
+  "division": "B",
+  "note": "priority: freshwater"
+ },
+ {
+  "id": "dp-rickards-2026",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-rsoi-2026-B/Division B/Dynamic Planet/RSOI Dynamic Planet B 2026 Test.pdf",
+  "key": "public-rsoi-2026-B/Division B/Dynamic Planet/RSOI Dynamic Planet B 2026 Key.pdf",
+  "tournament": "Rickards Invitational",
+  "year": 2026,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-uw-river-falls-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "2025 UW River Falls Border Battle Tests/7 dynamic planet/DONE 7 SO Print 16 Dynamic Planets - Exam booklet.pdf",
+  "key": "2025 UW River Falls Border Battle Tests/7 dynamic planet/DONE 7 SO Print 3 Dynamic Planets -Answer Key.pdf",
+  "tournament": "UW River Falls Border Battle",
+  "year": 2025,
+  "division": "B",
+  "note": "division not printed on cover; verify"
+ },
+ {
+  "id": "dp-kraemer-2018",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2018_b_kraemer_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2018_b_kraemer_key.pdf",
+  "tournament": "Kraemer Invitational (exchange)",
+  "year": 2018,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-uflorida-2019",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2019_b_uflorida_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2019_b_uflorida_key.pdf",
+  "tournament": "UF North Regional (exchange)",
+  "year": 2019,
+  "division": "B",
+  "note": ""
+ },
+ {
+  "id": "dp-ssss-celerity-2021",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-celerity_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-celerity_key.pdf",
+  "tournament": "SSSS (exchange) Celerity",
+  "year": 2021,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-ssss-kg-2021",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-kg123456789_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-kg123456789_key.pdf",
+  "tournament": "SSSS (exchange) kg123456789",
+  "year": 2021,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-ssss-trevorbosh-2021",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-trevorbosh_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2021_bc_ssss-trevorbosh_key.pdf",
+  "tournament": "SSSS (exchange) trevorbosh",
+  "year": 2021,
+  "division": "B/C",
+  "note": ""
+ },
+ {
+  "id": "dp-ssss-thenerdicat-2022",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2022_bc_ssss-thenerdicat_test.pdf",
+  "key": "public-scioly-exchange/Division B/Dynamic Planet/dynamicplanet_2022_bc_ssss-thenerdicat_key.pdf",
+  "tournament": "SSSS (exchange) thenerdicat",
+  "year": 2022,
+  "division": "B/C",
+  "note": "priority: freshwater"
+ },
+ {
+  "id": "dp-usc-2025",
+  "event_slug": "dynamic-planet-b",
+  "pdf": "data/import-reports/converted/2025 USC Dynamic Planet B Test.pdf",
+  "key": "data/import-reports/converted/2025 USC Dynamic Planet B Answer Key.pdf",
+  "tournament": "USC Invitational",
+  "year": 2025,
+  "division": "B",
+  "note": "converted from .docx with soffice"
+ }
+]

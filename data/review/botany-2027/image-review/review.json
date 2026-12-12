@@ -1,0 +1,261 @@
+{
+  "checks": {
+    "course-stem": {
+      "input_sha256": "fdbec65395c225f1b4b1cb444131ae70c17ba32c79656d54446becdf4187a26f",
+      "blind": {
+        "visible_features": [
+          "Transverse tissue organization with a large central region of relatively large, thin-walled polygonal cells.",
+          "Numerous discrete vascular-looking bundles arranged around the periphery in a ring-like pattern.",
+          "Bundles contain smaller, more densely packed cells with larger open-looking conducting elements.",
+          "An outer boundary is visible around most of the field, with a lobed or undulating contour.",
+          "The lower margin of the tissue reaches the image edge, so the section is incomplete there.",
+          "No continuous longitudinal conducting elements are shown; this is not a longitudinal view."
+        ],
+        "best_supported_structure": "Partial transverse section of a stem-like plant axis with central pith-like parenchyma and peripheral vascular bundles; the complete outer circumference is not visible.",
+        "identification_limits": [
+          "No scale is supplied, so absolute size cannot be inferred.",
+          "The cropped lower edge prevents assessment of the complete outline or circumference.",
+          "Stain appearance alone does not establish tissue chemistry or definitive organ identity.",
+          "The image does not support a more specific taxonomic identification."
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The clover/Trifolium identity is supported as source-reported context and is consistent with the visible transverse stem architecture, not established taxonomically from pixels alone.",
+          "The image shows only a partial transverse section; the lower boundary reaches the image edge and the complete circumference is not visible.",
+          "No scale is present, so absolute dimensions and tissue-size claims cannot be inferred.",
+          "CC0 support is based on the retained PDF attribution text identifying \u201cClover stem \u00a9 Berkshire Community College Bioscience Image Library\u201d as CC0; this is evidence of the source-page rights statement, not independent human approval."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "course-leaf": {
+      "input_sha256": "1d028436d6168792fbf5488796cb1bb7c63c8f7a3aa4f568987653fd98e7df36",
+      "blind": {
+        "visible_features": [
+          "A thin, horizontally extended plant tissue section with its lateral extent continuing beyond both image edges.",
+          "A continuous outer layer of relatively regular cells along the upper surface.",
+          "A differentiated internal region beneath the upper surface containing elongated, tightly packed cells.",
+          "A deeper region of more irregularly arranged cells with conspicuous intercellular spaces.",
+          "A localized thickened, downward-projecting region near the center with a curved outer boundary visible within the field.",
+          "Within this thickened region, a compact cluster of smaller cells surrounds larger, rounded cell profiles consistent with a vascular-bundle-like area.",
+          "The field shows a transverse tissue architecture rather than longitudinally oriented conducting elements."
+        ],
+        "best_supported_structure": "A partial transverse section of a flattened plant lamina with a localized thickened vascular-bundle-containing region; it is not a complete whole-organ circumference.",
+        "identification_limits": [
+          "The lateral boundaries are cropped at the left and right image edges, so the complete width and overall outline are not visible.",
+          "No scale is supplied, so absolute dimensions cannot be inferred.",
+          "Stain appearance alone does not establish chemical composition or tissue identity.",
+          "The image does not support a definite organ, species, or source identification."
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The pixels support a partial transverse section of a flattened leaf with palisade-like, spongy-like, and vascular-bundle-like regions, but cannot independently establish lilac or any species.",
+          "The source caption explicitly reports the context as a lilac leaf; this is source-reported identity evidence, not blind species identification from pixels.",
+          "The lateral field is cropped at both edges, so complete leaf width and whole-organ geometry are not visible.",
+          "No scale is present; absolute dimensions cannot be inferred.",
+          "Stain appearance alone does not establish chemical composition or definitive tissue identity.",
+          "The supplied rights evidence explicitly lists 'Lilac leaf' by Berkshire Community College Bioscience Image Library as CC0, while the book's general CC BY-SA license applies except where otherwise noted.",
+          "The evidence verifies the credited media item and its stated CC0 status, but does not independently establish the original photographer beyond the named image library."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "paper1-stem": {
+      "input_sha256": "da0f57fc5b2524e5844bcfa50a71bccb543793cc588963800b35e9364c895720",
+      "blind": {
+        "visible_features": [
+          "Partial transverse tissue field with a curved outer boundary visible along the upper edge; the lateral and lower boundaries are cropped by the image edges.",
+          "Many discrete, roughly circular to oval vascular bundles are embedded throughout the surrounding tissue, with a higher concentration near the curved outer region.",
+          "Bundles contain groups of larger open-looking conducting cells surrounded by smaller, darker-staining cells or a compact sheath-like outline.",
+          "The intervening ground tissue consists of numerous polygonal parenchyma-like cells with relatively thin visible walls.",
+          "No complete circumference or full organ outline is visible."
+        ],
+        "best_supported_structure": "A cropped transverse section containing dispersed vascular bundles within parenchymatous ground tissue, rather than an isolated longitudinal conducting element.",
+        "identification_limits": [
+          "The image does not show the entire organ or a complete circumference, so whole stem, leaf, or root identity cannot be established.",
+          "No scale is supplied, so physical size and tissue dimensions cannot be inferred.",
+          "Stain appearance alone does not establish tissue chemistry or anatomical identity beyond the visible organization."
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The pixels support a partial transverse tissue field with numerous dispersed vascular bundles in ground tissue, consistent with the retained Fig. 5 caption: \u201cZea (corn, a monocot), stem cross section showing numerous vascular bundles embedded in ground tissue.\u201d",
+          "Corn/Zea identity is source-reported context and is not independently established from the pixels alone.",
+          "The image is cropped: no complete circumference or full organ outline is visible.",
+          "No scale is supplied; physical dimensions cannot be inferred.",
+          "The retained rights evidence explicitly identifies \u201cZea\u201d as a Berkshire Community College Bioscience Image Library image licensed under CC0; the book\u2019s general CC BY-SA license is stated to have exceptions."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "course-root": {
+      "input_sha256": "d3213511371a7e7f2f2d437efebd2bc469bc22960092fd2971e7d4bed4cec9ca",
+      "blind": {
+        "visible_features": [
+          "Transverse section with a prominent roughly circular, internally organized conducting-tissue region near the right side of the field.",
+          "The conducting region contains several larger open lumens interspersed with smaller, densely packed cells.",
+          "A conspicuous ring or partial ring of relatively compact, dark-outlined cells surrounds the conducting region.",
+          "Loosely arranged, mostly larger parenchymatous cells occupy the surrounding field.",
+          "The surrounding tissue extends to the image edges; the left edge includes an irregular external boundary or torn/cropped margin.",
+          "No complete circumference of the whole organ is visible."
+        ],
+        "best_supported_structure": "A cropped transverse vascular bundle or conducting-tissue region embedded in surrounding parenchyma, rather than a complete stem, leaf, or root section.",
+        "identification_limits": [
+          "The outer boundary is incomplete at the image edges, especially on the left, so a whole-organ identity cannot be established.",
+          "No scale is supplied, so physical size cannot be inferred.",
+          "The image supports architectural description but not definitive identification of organ, species, or tissue chemistry.",
+          "Stain appearance alone is not sufficient to assign chemical composition."
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The pixels show a labeled, cropped transverse root section with cortex, endodermis, pericycle, phloem, and xylem; they do not establish a species or genus independently.",
+          "Only part of the section is visible: the complete outer circumference is absent, especially at the left edge.",
+          "No scale or magnification is visible or supplied; physical dimensions cannot be inferred.",
+          "The CC BY-SA 4.0 conclusion depends on the supplied PDF rights text and the absence of a root-image-specific exception; the evidence identifies the source publication but not an independently verified original photographer."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "paper2-leaf": {
+      "input_sha256": "f2dd05fd0f7a0bee57d9013534060bd57556600a2a3a75b0823635a9f649286b",
+      "blind": {
+        "visible_features": [
+          "Elongated, flattened tissue strip in transverse section",
+          "A continuous outer cell layer is visible along the upper and lower margins, while the left and right ends are cropped by the image edges",
+          "Internal ground tissue contains many rounded to irregular cells with conspicuous intercellular spaces",
+          "Multiple discrete vascular bundles are distributed across the section",
+          "A larger central vascular bundle contains several prominent open lumens and denser cellular regions around them",
+          "Smaller vascular bundles show clustered circular conducting elements",
+          "Occasional localized surface projections or enlarged marginal cells are visible",
+          "No scale is supplied, so absolute tissue or cell dimensions cannot be inferred"
+        ],
+        "best_supported_structure": "Partial transverse section of a flattened plant organ or lamina containing multiple vascular bundles, including one larger central bundle; it is not a complete whole-organ circumference and is not merely an isolated longitudinal conducting element.",
+        "identification_limits": [
+          "The cropped lateral edges prevent assessment of the full width or complete circumference of the organ",
+          "The image does not establish whether the flattened organ is a leaf, stem-like structure, or another plant part",
+          "Stain appearance alone does not establish chemical composition or tissue identity",
+          "No scale is available"
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The biological identity is supported by the source caption and page-specific context, not established to species or genus level from pixels alone.",
+          "The image shows only a partial transverse section; lateral edges are cropped and the complete organ geometry cannot be assessed.",
+          "Pixels support a flattened plant-organ section with multiple vascular bundles, but cannot independently prove that it is a corn leaf rather than another anatomically similar plant part.",
+          "No scale or magnification is visible, so absolute dimensions cannot be inferred.",
+          "The supplied CC0 conclusion depends on the retained PDF attribution text; the named institution is an image credit and is not, by itself, independent photographer identity evidence.",
+          "This is automated evidence evaluation only and is not human approval."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "paper1-vessels": {
+      "input_sha256": "44f7f9ed052afcc05f1ecc1e51fbf6102a0ccd1c03cba21d08d5d5e9d3a75140",
+      "blind": {
+        "visible_features": [
+          "Predominantly longitudinally oriented, parallel rows of elongated cells and tube-like elements",
+          "Several narrow, strongly outlined elongated strands with thickened walls",
+          "A central elongated conducting element shows repeated transverse/oblique wall bands along its length",
+          "Adjacent elongated cells contain scattered dark inclusions or markings",
+          "The right side contains larger, irregular polygonal cells with relatively thin boundaries and prominent intercellular spaces",
+          "The longitudinal elements continue beyond the top and bottom image edges",
+          "The field is cropped laterally and does not show a complete outer boundary or circumference"
+        ],
+        "best_supported_structure": "A cropped longitudinal view of vascular/conducting elements with adjacent parenchymatous tissue, rather than a complete stem, leaf, or root section",
+        "identification_limits": [
+          "No scale is supplied, so physical size and tissue dimensions cannot be inferred",
+          "The crop does not establish the complete organ or tissue-system boundary",
+          "The visible architecture alone does not support a more specific organ or taxonomic identification",
+          "Color differences are not interpreted as particular chemical compositions"
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "The pixels support a cropped longitudinal view of vascular or conducting elements with adjacent parenchymatous tissue, consistent with the retained caption \"Longitudinal section showing vessels.\"",
+          "The image does not establish a complete stem, leaf, root, organ boundary, genus, or species from pixels alone.",
+          "No scale is visible or supplied; physical dimensions cannot be inferred.",
+          "The retained source-page text is duplicated and OCR-garbled in places, but the relevant caption remains legible enough to establish longitudinal vessels.",
+          "Rights support depends on the retained PDF attribution text identifying the applicable longitudinal-section image as created by Berkshire Community College Bioscience Image Library and licensed CC0; source credit alone is not being used as identity evidence."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    },
+    "paper2-bundle": {
+      "input_sha256": "d19d7e42dce948a1eb5338d81874af0f3c0a7f9483aaa729d79a6dfd6bff7337",
+      "blind": {
+        "visible_features": [
+          "Partial transverse plant-tissue section with a curved outer boundary visible along the left edge, while tissue continues beyond the other image edges.",
+          "Multiple zones of polygonal cells with varied lumen sizes and wall thicknesses.",
+          "A dense central-to-left region of relatively small, closely packed cells.",
+          "A right-sided region containing numerous large circular to oval open lumens bounded by conspicuously thick walls, interspersed with smaller cells.",
+          "A gradual transition between the denser small-celled region and the larger-lumen region.",
+          "The field does not show a complete circumference of the organ."
+        ],
+        "best_supported_structure": "A cropped transverse section through a vascular/conducting tissue region within a larger plant organ, rather than a longitudinal view of conducting elements or an isolated complete vascular bundle.",
+        "identification_limits": [
+          "No scale is supplied, so physical size and organ dimensions cannot be inferred.",
+          "The cropped field lacks a complete outer boundary, preventing determination of the whole organ outline.",
+          "The visible architecture alone does not securely identify the organ, tissue identity, or conducting-cell type.",
+          "Stain colors are not interpreted as chemical composition."
+        ],
+        "legible": true
+      },
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "identity_supported": true,
+        "rights_supported": true,
+        "limitations": [
+          "Pixels support only a partial transverse plant-tissue section containing vascular/conducting tissue; they do not establish a genus or species.",
+          "The visible field lacks a complete organ circumference and is not sufficient to infer whole-organ geometry.",
+          "No scale is present, so physical dimensions and cell-size claims cannot be inferred.",
+          "Stain colors are not independently interpretable as chemical composition.",
+          "The source caption supports contextual identification as a dicot stem cross section showing a vascular bundle; the image alone does not prove the full captioned context.",
+          "CC0 support is based on the supplied chapter-specific media-attribution text identifying the relevant Berkshire Community College Bioscience Image Library media as CC0; this is source evidence, not independent photographer verification.",
+          "This is automated evidence only and does not constitute human or subject-matter-expert approval."
+        ]
+      },
+      "passed": true,
+      "model": "gpt-5.6-luna"
+    }
+  }
+}

@@ -1,0 +1,3665 @@
+{
+ "papers": {
+  "rsoi-rocks-and-minerals-b-2026-test": {
+   "paper": "RSOI Rocks and Minerals B 2026 Test",
+   "source_pdf": "RSOI Rocks and Minerals B 2026 Test.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p2.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      348.4,
+      539.1,
+      479.6,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "1B",
+     "sha256": "c15ea28d8f2fd2ea25e1083828e6008e803ddaebba2e0c05f343c4e90544c2cc",
+     "width": 339,
+     "height": 338,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F2.jpg",
+     "page": 2,
+     "bbox_pt": [
+      132.4,
+      539.1,
+      312.4,
+      659.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "1A",
+     "sha256": "7fef7cdcaddd020559421e5cb0c61da43c53f5f874019be69daeee1b7a4e8619",
+     "width": 460,
+     "height": 310,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F3.jpg",
+     "page": 2,
+     "bbox_pt": [
+      110.2,
+      367.5,
+      274.5,
+      503.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "1C",
+     "sha256": "112b2e0586a702d3a007c0bb42c3db00339f6a6df1c690b0f5efde42802fe4a4",
+     "width": 421,
+     "height": 350,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F4.jpg",
+     "page": 2,
+     "bbox_pt": [
+      326.2,
+      367.5,
+      501.8,
+      503.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "1D",
+     "sha256": "01e75bd019ce1f76f580a256b495cdb23267a9d7b1d82d50ee99e6a3fa50a2bc",
+     "width": 449,
+     "height": 350,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F5.jpg",
+     "page": 2,
+     "bbox_pt": [
+      91.1,
+      171.1,
+      260.6,
+      330.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "1E",
+     "sha256": "ad6369170ffcb60dc086afcb0a4f6034795b7fc15b2841faac571c6ade6094f7",
+     "width": 434,
+     "height": 410,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p2-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p2-F6.jpg",
+     "page": 2,
+     "bbox_pt": [
+      307.1,
+      171.1,
+      520.9,
+      331.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "1F",
+     "sha256": "bb65e21a020f2304c95a2e6ffa5d90c0635009afb04d665d37843bd00cb950e1",
+     "width": 545,
+     "height": 411,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      86.6,
+      539.1,
+      280.1,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "2A",
+     "sha256": "e97cf22d7799a1fb3ba4064ceb4169e7dfe129da3b4ca8d87a3050566dcf78e3",
+     "width": 494,
+     "height": 338,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F2.jpg",
+     "page": 5,
+     "bbox_pt": [
+      302.6,
+      539.1,
+      525.4,
+      669.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "2B",
+     "sha256": "8eba3905a2e23322ea07d56d78ae3020789b284ae29b1011e7555c7ce9c9a0f7",
+     "width": 567,
+     "height": 337,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F3.jpg",
+     "page": 5,
+     "bbox_pt": [
+      106.1,
+      366.0,
+      297.4,
+      502.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "2C",
+     "sha256": "b1e85045ce95b18ad6fabfce9db32d79314d5bcd0168a91c224350a3c35fb60d",
+     "width": 488,
+     "height": 352,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F4.jpg",
+     "page": 5,
+     "bbox_pt": [
+      322.1,
+      366.0,
+      505.9,
+      503.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "2D",
+     "sha256": "47abf4243b4a48f8fc031848de796826e71e843f47b3ff17462be848cd35f4e1",
+     "width": 469,
+     "height": 354,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F5.jpg",
+     "page": 5,
+     "bbox_pt": [
+      108.4,
+      197.3,
+      299.6,
+      330.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "2E",
+     "sha256": "d891c2b3711efe224b769abdad6906b1442a0de7437d82377ed54cfe963566d7",
+     "width": 489,
+     "height": 342,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p5-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p5-F6.jpg",
+     "page": 5,
+     "bbox_pt": [
+      324.4,
+      197.3,
+      503.6,
+      328.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "2F",
+     "sha256": "09c8346169ee1f437362d1efe37f67f171f0e75b051884360d063650b39e1b58",
+     "width": 459,
+     "height": 338,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      313.9,
+      506.1,
+      514.1,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "3B",
+     "sha256": "823a26f72d1206959b7f88a0f7280cdcc95ec964e4a9ce0bced0d7f24d0f7ae4",
+     "width": 511,
+     "height": 420,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F2.jpg",
+     "page": 8,
+     "bbox_pt": [
+      97.9,
+      506.1,
+      287.6,
+      668.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "3A",
+     "sha256": "871f2f5482b95fd021e752d6a33cc8dd86304c509e0d8da33dd5a8ccedc2d4b9",
+     "width": 485,
+     "height": 417,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F3.jpg",
+     "page": 8,
+     "bbox_pt": [
+      121.9,
+      341.2,
+      312.4,
+      470.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "3C",
+     "sha256": "8273465e3f52e78088f74c165cd0db46950b548903496f18f3272e9fbf7e0a1b",
+     "width": 486,
+     "height": 332,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F4.jpg",
+     "page": 8,
+     "bbox_pt": [
+      337.9,
+      341.2,
+      490.1,
+      468.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "3D",
+     "sha256": "2590087fbe0ecc6ddcee7d9163c9c286419e21f10467ac97862a7fc795dc0006",
+     "width": 391,
+     "height": 326,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F5.jpg",
+     "page": 8,
+     "bbox_pt": [
+      85.5,
+      197.3,
+      270.8,
+      305.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "3E",
+     "sha256": "2b55d530cd6a8e40094936d768f44139e716d0ea3b58427b5b0c48575a766fb8",
+     "width": 473,
+     "height": 280,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F6.jpg",
+     "page": 8,
+     "bbox_pt": [
+      301.5,
+      197.3,
+      526.5,
+      304.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "3F",
+     "sha256": "3cf471e8e6d810199ff85059a65bdde73ff70197cb9b8667c673e05f4990bc0d",
+     "width": 573,
+     "height": 278,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F7",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F7.jpg",
+     "page": 8,
+     "bbox_pt": [
+      176.2,
+      82.6,
+      273.0,
+      159.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "3Bi",
+     "sha256": "49018d71f05eda188c3ab5b041349ea4f629e8e879e709c23591600acebbc71b",
+     "width": 252,
+     "height": 203,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F8",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p8-F8.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p8-F8.jpg",
+     "page": 8,
+     "bbox_pt": [
+      320.2,
+      82.6,
+      435.8,
+      161.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "3Di",
+     "sha256": "2625be5ce70165628920008087dc66923b5f175d1a660b5fbc4bbf3baeb187cd",
+     "width": 299,
+     "height": 207,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p11-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      94.1,
+      522.6,
+      283.9,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "4A",
+     "sha256": "41d81400747bf203788cca6330afea57c9af7af3e84b575ea83d1934ab297dd6",
+     "width": 484,
+     "height": 379,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p11-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p11-F2.jpg",
+     "page": 11,
+     "bbox_pt": [
+      310.1,
+      522.6,
+      517.9,
+      668.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "4B",
+     "sha256": "eb38bb3e5389626ae203d8110a07f7958d63bcf184be8b0746845ae97994d218",
+     "width": 529,
+     "height": 374,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p11-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p11-F3.jpg",
+     "page": 11,
+     "bbox_pt": [
+      91.9,
+      351.7,
+      278.6,
+      486.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "4C",
+     "sha256": "535d6272bea40adea17a5c088e8765debf6f9bcf7d54cb8255ab6f5e674847e0",
+     "width": 477,
+     "height": 347,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p11-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p11-F4.jpg",
+     "page": 11,
+     "bbox_pt": [
+      307.9,
+      351.7,
+      520.1,
+      486.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "4D",
+     "sha256": "8a7fcd42a73e023e3f97b0fc0c259a8ecd0e335b3cfa97508bc72f97164388ae",
+     "width": 541,
+     "height": 345,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p11-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p11-F5.jpg",
+     "page": 11,
+     "bbox_pt": [
+      215.2,
+      186.1,
+      396.8,
+      315.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "4E",
+     "sha256": "d0eb741b3d29e7f0730f8401eacda1a8aec7eb82ebef529eefb8217409fb1d70",
+     "width": 463,
+     "height": 334,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F1.jpg",
+     "page": 14,
+     "bbox_pt": [
+      342.4,
+      538.4,
+      485.6,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "5B",
+     "sha256": "9cbb1899831bcca49853baf95a7e925e0503a4a228dbc77f65b4616f4b80bf1d",
+     "width": 369,
+     "height": 340,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F2.jpg",
+     "page": 14,
+     "bbox_pt": [
+      126.4,
+      538.4,
+      331.1,
+      659.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "5A",
+     "sha256": "60455d9efd764a68d03dc07efbaecd7c0a6b97f4b7401e83d32a510cb6a592a7",
+     "width": 522,
+     "height": 314,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F3.jpg",
+     "page": 14,
+     "bbox_pt": [
+      73.6,
+      345.9,
+      293.5,
+      517.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "5C",
+     "sha256": "4240894fa3fa85062e2114153ac3cb28aaef496ff4294c2a702dcac20fa4726f",
+     "width": 560,
+     "height": 440,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F4.jpg",
+     "page": 14,
+     "bbox_pt": [
+      308.2,
+      359.4,
+      519.8,
+      501.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "5D",
+     "sha256": "84d786219d3054db852eb6db66ce2a1b9810a838a096a66e23262e5b956ba119",
+     "width": 539,
+     "height": 366,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F5.jpg",
+     "page": 14,
+     "bbox_pt": [
+      96.8,
+      176.6,
+      284.2,
+      322.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "5E",
+     "sha256": "b48f0a254d6205eaba2fe1467e9620468a856a37b149e1fd6d19306091fcdf80",
+     "width": 479,
+     "height": 376,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p14-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p14-F6.jpg",
+     "page": 14,
+     "bbox_pt": [
+      312.8,
+      176.6,
+      515.2,
+      321.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "5F",
+     "sha256": "971d7a4ea2f6d89a2a9417c52c2b020391bef00c993e1a6382af27c7f2faa1f0",
+     "width": 517,
+     "height": 372,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F1.jpg",
+     "page": 17,
+     "bbox_pt": [
+      343.5,
+      557.1,
+      484.5,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "6B",
+     "sha256": "ba59162422b511c2a4bbf6df99580268e5d35b5e06616a0a095619210149b4db",
+     "width": 363,
+     "height": 293,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F2.jpg",
+     "page": 17,
+     "bbox_pt": [
+      127.5,
+      557.1,
+      315.8,
+      668.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "6A",
+     "sha256": "5339a88016a8d9aa81d276e4f5781801070236bfd09cb080d4d5e662de6d68b4",
+     "width": 481,
+     "height": 290,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F3.jpg",
+     "page": 17,
+     "bbox_pt": [
+      74.6,
+      353.2,
+      220.1,
+      521.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "6C",
+     "sha256": "0524bfe7948410c7e633e2af1ddda35a88d01c8c0b85f2de67ca9988f745502d",
+     "width": 374,
+     "height": 430,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F4.jpg",
+     "page": 17,
+     "bbox_pt": [
+      290.6,
+      353.2,
+      537.4,
+      487.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "6D",
+     "sha256": "77f3cde4747a939fed2f980b192365972c6d0934428471f7df62cfa977ecfa75",
+     "width": 627,
+     "height": 345,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F5.jpg",
+     "page": 17,
+     "bbox_pt": [
+      79.8,
+      158.1,
+      296.9,
+      317.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "6E",
+     "sha256": "f52abb1bc01edc980e749e62ca5ea7869e080985620abf33ebe64392212759e9",
+     "width": 553,
+     "height": 407,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p17-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p17-F6.jpg",
+     "page": 17,
+     "bbox_pt": [
+      336.4,
+      158.1,
+      491.6,
+      316.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "6F",
+     "sha256": "aec79b91a1d6d2d0b6f7b414121208ee6ad3c03ba7fd818d23186b400376d126",
+     "width": 399,
+     "height": 405,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p20-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p20-F1.jpg",
+     "page": 20,
+     "bbox_pt": [
+      309.4,
+      551.9,
+      518.6,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "7B",
+     "sha256": "697ebd91415c05c35b4344660c47a59c7fac7ee433645b3750fbfc38abfac568",
+     "width": 533,
+     "height": 306,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p20-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p20-F2.jpg",
+     "page": 20,
+     "bbox_pt": [
+      93.4,
+      551.9,
+      288.4,
+      643.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "7A",
+     "sha256": "1e8510aa60ade0698fc346bc8cd927bb299157d9a041352cc5e86bf693f50131",
+     "width": 497,
+     "height": 239,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p20-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p20-F3.jpg",
+     "page": 20,
+     "bbox_pt": [
+      111.8,
+      360.7,
+      305.2,
+      513.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "7C",
+     "sha256": "4c325e6e5e01f10e4982e82f7d7255c1f0e0addf95c81033c02d2ad5e27c3d8f",
+     "width": 494,
+     "height": 391,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p20-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p20-F4.jpg",
+     "page": 20,
+     "bbox_pt": [
+      327.8,
+      360.7,
+      500.2,
+      516.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "7D",
+     "sha256": "136e5e85e5391890407443f3976a73f6757220537ab50f953ed6ac5a7b70bbb0",
+     "width": 441,
+     "height": 398,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F1.jpg",
+     "page": 23,
+     "bbox_pt": [
+      337.5,
+      517.4,
+      490.5,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "8B",
+     "sha256": "256cc5d6e3e16849c68390392f80550e3e3787c5e2fce17fb14791367ca421d9",
+     "width": 393,
+     "height": 392,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F2.jpg",
+     "page": 23,
+     "bbox_pt": [
+      121.5,
+      517.4,
+      303.0,
+      564.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "8A",
+     "sha256": "f2bf7aedf326103a0b35c53ee277727d27cc2ed3e29bd7b08c13368bcc79b809",
+     "width": 464,
+     "height": 128,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F3.jpg",
+     "page": 23,
+     "bbox_pt": [
+      111.0,
+      350.2,
+      219.0,
+      481.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "8C",
+     "sha256": "8942c634ef914144621f94fb3673cd2f69db9ef1dd53203ecd7c65aeac54a544",
+     "width": 280,
+     "height": 338,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F4.jpg",
+     "page": 23,
+     "bbox_pt": [
+      327.0,
+      350.2,
+      501.0,
+      480.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "8D",
+     "sha256": "ea170f67f0fff45d38dce19003f7828b283b738cc1828bee44e9934b491be3d5",
+     "width": 445,
+     "height": 336,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F5.jpg",
+     "page": 23,
+     "bbox_pt": [
+      118.1,
+      192.1,
+      293.6,
+      314.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "8E",
+     "sha256": "ef9b71aef007534ea81368a7881a97912baf28dc6b85746302ad33b334868196",
+     "width": 449,
+     "height": 315,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p23-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p23-F6.jpg",
+     "page": 23,
+     "bbox_pt": [
+      334.1,
+      192.1,
+      493.9,
+      312.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "8F",
+     "sha256": "364ae563660a84b6941cebb8be0e2da0e92376b975af06345a94494ce03b615a",
+     "width": 409,
+     "height": 310,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F1.jpg",
+     "page": 26,
+     "bbox_pt": [
+      138.0,
+      549.6,
+      323.2,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "9A",
+     "sha256": "03a394d0c367ec2a12ec481cb462c94ec89e8fcd2632a1668904b3a6f3fcddf0",
+     "width": 473,
+     "height": 311,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F2.jpg",
+     "page": 26,
+     "bbox_pt": [
+      354.0,
+      549.6,
+      474.0,
+      669.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "9B",
+     "sha256": "fb435015e5e6738adfaedf1b2075d8158c716e020396294ea2f660e73a872fe6",
+     "width": 310,
+     "height": 310,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F3.jpg",
+     "page": 26,
+     "bbox_pt": [
+      87.0,
+      357.0,
+      246.0,
+      513.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "9C",
+     "sha256": "3a109f77395567b5dc65bdd9c6a76023e943c3a62ceeb073d270c4db05e8346c",
+     "width": 408,
+     "height": 402,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F4.jpg",
+     "page": 26,
+     "bbox_pt": [
+      303.0,
+      357.0,
+      525.0,
+      511.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "9D",
+     "sha256": "403ac841232a82d4897ca086f397a7edb10ef2f9fd8fcb7f14d35634df7d875b",
+     "width": 565,
+     "height": 396,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F5.jpg",
+     "page": 26,
+     "bbox_pt": [
+      137.6,
+      199.6,
+      326.6,
+      321.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "9E",
+     "sha256": "ea1c3d144301dd9eccc08d920bfdbf9861cb52906659e58b7d3e6262fa1e5a5a",
+     "width": 482,
+     "height": 314,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p26.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p26-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p26-F6.jpg",
+     "page": 26,
+     "bbox_pt": [
+      353.6,
+      199.6,
+      474.4,
+      320.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "9F",
+     "sha256": "04e0915946231d77cdf5a71f8b870f5a68c22b85d85539c398da45516a149dc3",
+     "width": 311,
+     "height": 312,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F1",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F1.jpg",
+     "page": 29,
+     "bbox_pt": [
+      109.9,
+      484.4,
+      290.6,
+      670.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "10A",
+     "sha256": "de4d5bc8ca9f4597255b8841fa4456131d39dcbe8bf06746f7f688d54a3ec8eb",
+     "width": 462,
+     "height": 475,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F2",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F2.jpg",
+     "page": 29,
+     "bbox_pt": [
+      325.9,
+      484.4,
+      502.1,
+      666.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "10B",
+     "sha256": "853d78a095b2314fb121071cffea28288c2b78fc7364e09fa957a7cd65857d23",
+     "width": 451,
+     "height": 466,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F3",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F3.jpg",
+     "page": 29,
+     "bbox_pt": [
+      133.1,
+      324.0,
+      322.1,
+      448.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "10C",
+     "sha256": "9595d4a1d579f9522429437dbc415dc0ec3138c7ec6f0d89dcdd9882f1b274f3",
+     "width": 483,
+     "height": 322,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F4",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F4.jpg",
+     "page": 29,
+     "bbox_pt": [
+      349.1,
+      318.3,
+      478.9,
+      447.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "10D",
+     "sha256": "87307b30f2794d11973c63f58d5f1a7250eba9bfe285385de37978022df07d54",
+     "width": 335,
+     "height": 334,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F5",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F5.jpg",
+     "page": 29,
+     "bbox_pt": [
+      120.4,
+      171.1,
+      317.6,
+      285.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "10E",
+     "sha256": "282a267165548b88379faf2ad2d325f2d339acdef7d4cd040cb8a38f10c3a04f",
+     "width": 504,
+     "height": 297,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p29.F6",
+     "file": "rsoi-rocks-and-minerals-b-2026-test-p29-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rsoi-rocks-and-minerals-b-2026-test-p29-F6.jpg",
+     "page": 29,
+     "bbox_pt": [
+      336.4,
+      171.1,
+      491.6,
+      288.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "10F",
+     "sha256": "92b5b68200d916e3c1d715be3b87a6c2a2824afbf8a062bfe1e35be231065e80",
+     "width": 399,
+     "height": 303,
+     "source_paper": "RSOI Rocks and Minerals B 2026 Test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "rocksminerals-2018-b-kraemer-test": {
+   "paper": "rocksminerals_2018_b_kraemer_test",
+   "source_pdf": "rocksminerals_2018_b_kraemer_test.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p2.F1",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      73.5,
+      525.0,
+      198.8,
+      643.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "1",
+     "sha256": "527d15d9d8f2c688a1d9fdcde3278cacf97e4a2d784434c87ffb203150e7969a",
+     "width": 323,
+     "height": 306,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F2",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F2.jpg",
+     "page": 2,
+     "bbox_pt": [
+      210.0,
+      525.0,
+      328.5,
+      643.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "2",
+     "sha256": "9017b7e7b3ea578acf7a4a1416a4c40da8e8a8e7867599cff90c0dce4f567af5",
+     "width": 306,
+     "height": 306,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F3",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F3.jpg",
+     "page": 2,
+     "bbox_pt": [
+      342.8,
+      525.0,
+      519.8,
+      643.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "3",
+     "sha256": "55a42f3a71f35882f0307574e58766bff152f5a3dd08b5deadbc9a223d1ef23e",
+     "width": 453,
+     "height": 306,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F4",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F4.jpg",
+     "page": 2,
+     "bbox_pt": [
+      73.5,
+      360.0,
+      225.0,
+      474.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "4",
+     "sha256": "e8c11b2d2a124e46e0c5cb26d7d284085049aa631c9104f60536fe1f7b7b2bbb",
+     "width": 389,
+     "height": 295,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F5",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F5.jpg",
+     "page": 2,
+     "bbox_pt": [
+      247.5,
+      360.0,
+      369.8,
+      472.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "5",
+     "sha256": "bce0d158477b01f502d10530a2d1ebcd08c87220229bdc1647104389b6229848",
+     "width": 316,
+     "height": 292,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F6",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F6.jpg",
+     "page": 2,
+     "bbox_pt": [
+      383.2,
+      360.0,
+      529.5,
+      470.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "6",
+     "sha256": "753f3360f375890853bffc5bbf875fc3c4ca15535c97d57dba8549a95320446c",
+     "width": 375,
+     "height": 286,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F7",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F7.jpg",
+     "page": 2,
+     "bbox_pt": [
+      73.5,
+      202.5,
+      204.0,
+      307.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "7",
+     "sha256": "351d974385cfbcba1619e2f212d306228dec52d9acb3f7da7c8e853fd15094ee",
+     "width": 336,
+     "height": 272,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F8",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F8.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F8.jpg",
+     "page": 2,
+     "bbox_pt": [
+      223.5,
+      202.5,
+      371.2,
+      309.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "8",
+     "sha256": "7f3a11c0435b89e43788324b41694a029f17c27b031e6b4f07b3c969dfac65c6",
+     "width": 380,
+     "height": 276,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F9",
+     "file": "rocksminerals-2018-b-kraemer-test-p2-F9.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p2-F9.jpg",
+     "page": 2,
+     "bbox_pt": [
+      390.8,
+      202.5,
+      529.5,
+      307.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "9",
+     "sha256": "6c54f7f227877643a79b7d01132bbe97998adce5963c816f3e77586d4af1499a",
+     "width": 357,
+     "height": 272,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F1",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F1.jpg",
+     "page": 3,
+     "bbox_pt": [
+      73.5,
+      606.0,
+      201.7,
+      718.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "10",
+     "sha256": "05e2dd9eb4ec9e3d2b3f0100cd2bcb36fc8d63259eb8ff2a21d977edc90dd5a8",
+     "width": 331,
+     "height": 292,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F10",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F10.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F10.jpg",
+     "page": 3,
+     "bbox_pt": [
+      237.8,
+      117.0,
+      375.0,
+      231.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "20",
+     "sha256": "cd95997e6e3cc6c22effaa6913c0fdc3cca9dfc0f3d568ed9b75632026325c3a",
+     "width": 353,
+     "height": 295,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F11",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F11.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F11.jpg",
+     "page": 3,
+     "bbox_pt": [
+      389.2,
+      117.0,
+      536.2,
+      232.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "21",
+     "sha256": "9244ca910736d5e30ca34a39b35e786ab53606d33d7f320b8eb47243ef238d6c",
+     "width": 377,
+     "height": 299,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F12",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F12.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F12.jpg",
+     "page": 3,
+     "bbox_pt": [
+      73.5,
+      117.0,
+      229.5,
+      227.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "19",
+     "sha256": "fcc31040f86d415c4ee67f54212e51995f15b91f6ef8a2c3a17d3f6fedf57bfb",
+     "width": 400,
+     "height": 286,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F2",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F2.jpg",
+     "page": 3,
+     "bbox_pt": [
+      221.2,
+      606.0,
+      372.0,
+      717.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "11",
+     "sha256": "c7469aa4f4aa0ffea0b9cf6bb0ddd99df3a4c9574b66a20e990315ddff98f04c",
+     "width": 387,
+     "height": 290,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F3",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F3.jpg",
+     "page": 3,
+     "bbox_pt": [
+      391.5,
+      606.0,
+      536.2,
+      699.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "12",
+     "sha256": "c4a31ca7ace62c994324ee763120f429276977c8b4a39e740466edc769bf3537",
+     "width": 372,
+     "height": 245,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F4",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F4.jpg",
+     "page": 3,
+     "bbox_pt": [
+      73.5,
+      439.5,
+      217.5,
+      553.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "13",
+     "sha256": "19aa1a433063911fe9b21a19fbbd2c315dd8fa3666de1875722315e3702d1af8",
+     "width": 370,
+     "height": 295,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F5",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F5.jpg",
+     "page": 3,
+     "bbox_pt": [
+      231.8,
+      439.5,
+      387.8,
+      552.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "14",
+     "sha256": "3d2668de9dd2a16cbddc70ae2f99c4ce262810b3891a20570491b4c27c927ebe",
+     "width": 400,
+     "height": 293,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F6",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F6.jpg",
+     "page": 3,
+     "bbox_pt": [
+      404.2,
+      439.5,
+      534.8,
+      570.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "15",
+     "sha256": "dd73cc418f31399e9dcfc4253b153e0e7eccd8a46da917271145da4bb38636f5",
+     "width": 336,
+     "height": 336,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F7",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F7.jpg",
+     "page": 3,
+     "bbox_pt": [
+      73.5,
+      283.5,
+      225.0,
+      384.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "16",
+     "sha256": "999836003576a8066214b9b93355e91d1bced6e8afe0e2225a1d96295582783c",
+     "width": 389,
+     "height": 263,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F8",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F8.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F8.jpg",
+     "page": 3,
+     "bbox_pt": [
+      236.2,
+      283.5,
+      372.0,
+      386.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "17",
+     "sha256": "ef703b60fa8f7a2840274412b63536d1581cd113b7ee8c02c45964c5d27e8574",
+     "width": 350,
+     "height": 267,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F9",
+     "file": "rocksminerals-2018-b-kraemer-test-p3-F9.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p3-F9.jpg",
+     "page": 3,
+     "bbox_pt": [
+      383.2,
+      283.5,
+      522.0,
+      388.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "18",
+     "sha256": "e827ef571eb5046ca2ab586d44ff8869716f235f8e49edd7e2877fa485c0a155",
+     "width": 357,
+     "height": 273,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "rocksminerals-2018-b-kraemer-test-p6-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      73.5,
+      547.5,
+      297.8,
+      673.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "e3cfe4f343d8d5ddcbde1ed7fc4e9a441e90b95f07b53254d2bddf55362e41b2",
+     "width": 571,
+     "height": 325,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F2",
+     "file": "rocksminerals-2018-b-kraemer-test-p6-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocksminerals-2018-b-kraemer-test-p6-F2.jpg",
+     "page": 6,
+     "bbox_pt": [
+      73.5,
+      249.0,
+      201.0,
+      376.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "2146cdc47c213b654a16b0c0d2ff5e175ce4f23ac2f0417aebfaa4fd679cdd94",
+     "width": 329,
+     "height": 329,
+     "source_paper": "rocksminerals_2018_b_kraemer_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "rocks-and-minerals-stations-div-b-1": {
+   "paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+   "source_pdf": "Rocks_and_Minerals_Stations_Div_B (1).pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p1.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F1.jpg",
+     "page": 1,
+     "bbox_pt": [
+      119.7,
+      622.3,
+      263.3,
+      719.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "3d806b5faa3e1e40ebc2efaef3a6a76e29682e1c7db3030299339838a86919b4",
+     "width": 369,
+     "height": 253,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p1.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F2.jpg",
+     "page": 1,
+     "bbox_pt": [
+      263.6,
+      621.9,
+      361.8,
+      720.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "d7d0dd83295f62e3dbd92aa6b4e847a422236cdb8f60e1ba197b5436f02fd9d0",
+     "width": 255,
+     "height": 256,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p1.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F3.jpg",
+     "page": 1,
+     "bbox_pt": [
+      361.9,
+      622.6,
+      492.0,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "2c282e8b2d379bea23966a50981945737f84318e697c21f8f207c6694921c314",
+     "width": 336,
+     "height": 267,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p1.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F4.jpg",
+     "page": 1,
+     "bbox_pt": [
+      110.6,
+      472.6,
+      216.1,
+      585.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "7b468fbee8a604837fa76c693358eb3eb6c5f2d6cbcf503ed11923c085d917b9",
+     "width": 274,
+     "height": 293,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p1.F5",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F5.jpg",
+     "page": 1,
+     "bbox_pt": [
+      216.1,
+      472.6,
+      387.1,
+      586.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "ca059cd2bfa4a742bacbba865e68ac3a275d9942ed710486ecf62447d50ed0be",
+     "width": 437,
+     "height": 295,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p1.F6",
+     "file": "rocks-and-minerals-stations-div-b-1-p1-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p1-F6.jpg",
+     "page": 1,
+     "bbox_pt": [
+      387.1,
+      473.1,
+      501.4,
+      585.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "F",
+     "sha256": "ff8230f41651de2bcaf44b0d2ad7f9e3f2d3c20a9b12560de5a547c4e9d9de74",
+     "width": 296,
+     "height": 290,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p2-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      135.3,
+      641.5,
+      227.3,
+      733.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "b375b7d7ab8f683032cccc1ecc48cdd311b10d8cea91e95e0c2fe26dfee6af1b",
+     "width": 240,
+     "height": 240,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p2-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p2-F2.jpg",
+     "page": 2,
+     "bbox_pt": [
+      227.3,
+      641.6,
+      296.4,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "e441a1ad60e0eeb276a0face96677bb5e04addee44f436bb29ef1d05c1d0742e",
+     "width": 182,
+     "height": 244,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p2-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p2-F3.jpg",
+     "page": 2,
+     "bbox_pt": [
+      296.4,
+      641.9,
+      401.6,
+      736.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "29b447ad012895d25122e594d5eceb7c882689c1f095528f739f3126b8607f4c",
+     "width": 274,
+     "height": 246,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F7",
+     "file": "rocks-and-minerals-stations-div-b-1-p2-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p2-F7.jpg",
+     "page": 2,
+     "bbox_pt": [
+      90.0,
+      139.7,
+      196.1,
+      275.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "03a353d0174af3c8111e019a4debdbca0ff9cc6fcdca7af3466eeae105dbf224",
+     "width": 275,
+     "height": 350,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      73.8,
+      617.7,
+      223.8,
+      717.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "6c74a3ff0af631358bd929ef0214e0bd9ce91ce8bab1a0b3d09949e009d13f31",
+     "width": 385,
+     "height": 260,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F2.jpg",
+     "page": 4,
+     "bbox_pt": [
+      226.3,
+      617.3,
+      372.9,
+      722.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "6659e8f5acb987c9d8bf5b9ce31cd69ea134a8270adb8ff1982f77103eb97942",
+     "width": 377,
+     "height": 272,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F3.jpg",
+     "page": 4,
+     "bbox_pt": [
+      375.8,
+      617.1,
+      538.2,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "700b574c9e8150f43065a8d064edeb72e9e8bbfb7d8dd976547f14ef59e93e57",
+     "width": 416,
+     "height": 281,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F4.jpg",
+     "page": 4,
+     "bbox_pt": [
+      71.8,
+      449.3,
+      159.4,
+      577.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "57ae0da4270dd0617dd9d308881612f8bb099eb752e54e3b027f227a73e9d08b",
+     "width": 229,
+     "height": 329,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F5",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F5.jpg",
+     "page": 4,
+     "bbox_pt": [
+      161.9,
+      449.3,
+      336.2,
+      580.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "43f62b527306f2b59b8b349d045b0e5a16e3b8bc0b6192d6e99cf8602f6a5aa0",
+     "width": 446,
+     "height": 336,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F6",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F6.jpg",
+     "page": 4,
+     "bbox_pt": [
+      338.6,
+      449.3,
+      540.2,
+      581.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "F",
+     "sha256": "d214a74e52206b812cf7aadf12dc0b1e255bdd58dd9f6559e69e04dd9c2cee90",
+     "width": 514,
+     "height": 341,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F7",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F7.jpg",
+     "page": 4,
+     "bbox_pt": [
+      229.2,
+      154.7,
+      327.0,
+      253.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "Structure 3",
+     "sha256": "118a2ab4d9181e9622d3e5cc147852a98b5563805f09985b012cc0a4ca8f7b47",
+     "width": 254,
+     "height": 258,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F8",
+     "file": "rocks-and-minerals-stations-div-b-1-p4-F8.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p4-F8.jpg",
+     "page": 4,
+     "bbox_pt": [
+      161.5,
+      154.9,
+      226.8,
+      235.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "Structure 2",
+     "sha256": "76a7b6d6a685450ffe6f9da041e6036395185f9265c9d3bdc01a76c3c89d53b1",
+     "width": 173,
+     "height": 212,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p5-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      55.2,
+      603.7,
+      228.7,
+      723.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "f3a229e5bc902751fd76c2218a725d5a6db8942ad9a07288d3080578daeafa24",
+     "width": 443,
+     "height": 309,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p5-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p5-F2.jpg",
+     "page": 5,
+     "bbox_pt": [
+      231.7,
+      603.3,
+      414.8,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "e5ab0a09a3b813d849f227baa88d86c09cb1ec4e13d2757c81c1546f54314e07",
+     "width": 467,
+     "height": 315,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p5-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p5-F3.jpg",
+     "page": 5,
+     "bbox_pt": [
+      417.3,
+      603.3,
+      556.1,
+      724.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "23790cdadcd93a7e56c826c352f3334eb3017a836d05087424bf7e1af6a326ac",
+     "width": 357,
+     "height": 314,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p5-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p5-F4.jpg",
+     "page": 5,
+     "bbox_pt": [
+      72.0,
+      177.0,
+      485.6,
+      439.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "6",
+     "sha256": "19255abd96bea6dfaf575e3872c7349490f25e96fcd1cb4c976322050db6d7b2",
+     "width": 1044,
+     "height": 666,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p6-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      36.0,
+      620.6,
+      173.1,
+      723.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "48699419a505681e6062ccb52d1f38f44cd07b5af2b35b55552d25ea5ac93eb7",
+     "width": 352,
+     "height": 268,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p6-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p6-F2.jpg",
+     "page": 6,
+     "bbox_pt": [
+      175.6,
+      620.4,
+      329.8,
+      721.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "2ef1e0f958d360cde28a0fbce4c352756e377d96c14dcb717c136e6b13f556aa",
+     "width": 396,
+     "height": 262,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p6-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p6-F3.jpg",
+     "page": 6,
+     "bbox_pt": [
+      332.5,
+      620.5,
+      453.5,
+      723.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "ae4320c142863ec34518eed09036210ab437af41795e13583b901a6f8634bdc3",
+     "width": 312,
+     "height": 268,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p6-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p6-F4.jpg",
+     "page": 6,
+     "bbox_pt": [
+      456.5,
+      620.5,
+      561.4,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "643e3d1acbfbe48793fcd6ba954efd7730fd80b91d3bdb745aef23b2acb602c5",
+     "width": 272,
+     "height": 272,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F5",
+     "file": "rocks-and-minerals-stations-div-b-1-p6-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p6-F5.jpg",
+     "page": 6,
+     "bbox_pt": [
+      54.0,
+      223.0,
+      224.1,
+      339.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "5",
+     "sha256": "c5b4d299d322b2b2e7fb9f5aab448d927ead0fbc63970ce7bb0953bbc3903ed8",
+     "width": 435,
+     "height": 301,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p7-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      36.0,
+      605.4,
+      176.3,
+      722.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "37182b89817b150797cd57dde80eb2d5f386f110fa226cc3e2ec9c1b12edad6f",
+     "width": 360,
+     "height": 303,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p7-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p7-F2.jpg",
+     "page": 7,
+     "bbox_pt": [
+      179.4,
+      605.4,
+      346.8,
+      717.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "0d66242183f2fcc50dc2c33a90ca061aff4c8fd2de89cf83c6e9932f3c99d36f",
+     "width": 429,
+     "height": 289,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p7-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p7-F3.jpg",
+     "page": 7,
+     "bbox_pt": [
+      347.4,
+      605.4,
+      495.1,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "f86c0ba97541b9d4ee5365ac20889ed9f259f70c88ba84ce25e714c64ba8fb28",
+     "width": 379,
+     "height": 310,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p7-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p7-F4.jpg",
+     "page": 7,
+     "bbox_pt": [
+      72.0,
+      160.4,
+      319.6,
+      360.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "eea41d0eafff3fe1ab4049d9d1507b4c8f3cbdb3adc099faeaff4f98a37a90c4",
+     "width": 629,
+     "height": 512,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p8-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      36.0,
+      624.9,
+      178.1,
+      722.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "647bf77fa6a63d880366f7de488ac3a28beab160356c109f6d5f8a70ac9aef54",
+     "width": 365,
+     "height": 254,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p8-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p8-F2.jpg",
+     "page": 8,
+     "bbox_pt": [
+      180.9,
+      624.9,
+      290.7,
+      722.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "93d5bc392afd7de8f11d33ada39f6d8af74f2dacec49569c5b223eab67352ef8",
+     "width": 284,
+     "height": 254,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p8-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p8-F3.jpg",
+     "page": 8,
+     "bbox_pt": [
+      293.1,
+      625.6,
+      426.1,
+      725.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "19907e5b265e1a1b1745fbb36c906f13d5d2496e0051cc9c6c25ec935fab6e3c",
+     "width": 343,
+     "height": 259,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p8-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p8-F4.jpg",
+     "page": 8,
+     "bbox_pt": [
+      429.1,
+      624.9,
+      550.8,
+      719.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "4be21e0f1c7f19425d643169eb7f3dcb83ac5a7ed0de2c52cfb892f4f93dfc8c",
+     "width": 315,
+     "height": 247,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F5",
+     "file": "rocks-and-minerals-stations-div-b-1-p8-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p8-F5.jpg",
+     "page": 8,
+     "bbox_pt": [
+      36.0,
+      279.0,
+      242.6,
+      463.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "16eb8342c0c63fe2050950a0223f0275667bd404736ef773e649d2f4fde25a5d",
+     "width": 526,
+     "height": 471,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      36.0,
+      569.0,
+      210.3,
+      698.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "8777e570176b517bb14e9e4f349dc7e12b572dc000516587d6f62db0ac7cc367",
+     "width": 445,
+     "height": 335,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F10",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F10.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F10.jpg",
+     "page": 10,
+     "bbox_pt": [
+      36.0,
+      63.7,
+      206.4,
+      190.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "J",
+     "sha256": "1ca6369d6bf892e0a8e38379bf70d988c6f3e09cebfd50fbc732472d4ffedc2d",
+     "width": 436,
+     "height": 326,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F11",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F11.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F11.jpg",
+     "page": 10,
+     "bbox_pt": [
+      209.4,
+      63.7,
+      369.6,
+      191.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "K",
+     "sha256": "8d1216f2202653bbbad27c342380791ec92b98a0881b53e17debf989800289a9",
+     "width": 411,
+     "height": 330,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F12",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F12.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F12.jpg",
+     "page": 10,
+     "bbox_pt": [
+      372.4,
+      64.2,
+      554.7,
+      197.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "L",
+     "sha256": "95b5673722a5dab153fddc3d1ec4eb1207503cd3e009a0c10a33aebf81221d4d",
+     "width": 466,
+     "height": 343,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F2",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F2.jpg",
+     "page": 10,
+     "bbox_pt": [
+      212.8,
+      568.9,
+      366.6,
+      700.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "f215661ba4eb8199ff9f6e456ceb0cd90a0bfbd0809f961df34d184521eff777",
+     "width": 395,
+     "height": 339,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F3",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F3.jpg",
+     "page": 10,
+     "bbox_pt": [
+      369.7,
+      568.5,
+      547.5,
+      695.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "418d0f406cff93f4fa533efcc0c050a805dcf1756ea508384d9a71ac02166442",
+     "width": 454,
+     "height": 328,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F4",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F4.jpg",
+     "page": 10,
+     "bbox_pt": [
+      36.0,
+      391.2,
+      175.1,
+      530.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "a52d14320007fbb7073e90540c4a8b1fbfee401cb1fa03dd0ad1d4b97e3e893a",
+     "width": 357,
+     "height": 357,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F5",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F5.jpg",
+     "page": 10,
+     "bbox_pt": [
+      177.9,
+      390.8,
+      378.4,
+      524.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "3d33cca38fbd09e36d0e6723331ed54a4d943ab17037cee228483d20fe64b976",
+     "width": 511,
+     "height": 345,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F6",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F6.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F6.jpg",
+     "page": 10,
+     "bbox_pt": [
+      381.4,
+      390.8,
+      520.2,
+      527.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "F",
+     "sha256": "1a9da27514a9d9dbf58729244b00dcf62d74c6d5f256756d2955000a93aaccd1",
+     "width": 357,
+     "height": 352,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F7",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F7.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F7.jpg",
+     "page": 10,
+     "bbox_pt": [
+      164.4,
+      232.8,
+      353.9,
+      355.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "G",
+     "sha256": "9b8937649ed85f69f1567b1e0e4c6160f69cdab6987f41cb9b2dffb71223a3c4",
+     "width": 483,
+     "height": 317,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F8",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F8.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F8.jpg",
+     "page": 10,
+     "bbox_pt": [
+      36.0,
+      232.5,
+      161.5,
+      349.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "H",
+     "sha256": "6bff8824bfc8f08f23665029547d38d357ff64ea4b747bdde159fdbf6224a9c8",
+     "width": 323,
+     "height": 303,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F9",
+     "file": "rocks-and-minerals-stations-div-b-1-p10-F9.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-div-b-1-p10-F9.jpg",
+     "page": 10,
+     "bbox_pt": [
+      356.4,
+      232.5,
+      561.0,
+      347.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "I",
+     "sha256": "bab7b35e21cb0de39e3d500e25ea7d5c697f66e2c868e86e3e127bc8f0e1b1ad",
+     "width": 522,
+     "height": 296,
+     "source_paper": "Rocks_and_Minerals_Stations_Div_B (1)",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "rocksminerals-2018-b-uflorida-test": {
+   "paper": "rocksminerals_2018_b_uflorida_test",
+   "source_pdf": "rocksminerals_2018_b_uflorida_test.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "rocks-and-minerals-b-test": {
+   "paper": "Rocks and Minerals_B_test",
+   "source_pdf": "Rocks and Minerals_B_test.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p2.F1",
+     "file": "rocks-and-minerals-b-test-p2-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      91.0,
+      660.0,
+      149.0,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "2add9c1ed0e79b7fc9456e7ed356ba67b4e5ef4214ec7d85f029e39481ff1bce",
+     "width": 155,
+     "height": 197,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F1",
+     "file": "rocks-and-minerals-b-test-p4-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      91.0,
+      464.0,
+      391.0,
+      621.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "f392b1b4b5a4f5e91de5ad1fec95666b284f24a78e48f4797e92fe41f00df037",
+     "width": 760,
+     "height": 404,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "rocks-and-minerals-b-test-p5-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      38.5,
+      535.0,
+      338.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "bf0efc446b54eac2cc209cbde4bb5006873d6caf1eb4a2fd6d496a2daaa2669b",
+     "width": 760,
+     "height": 510,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "rocks-and-minerals-b-test-p6-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      38.5,
+      613.0,
+      246.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "d90ab91c11624ae95a165aaea622a506e9526466015f5075a2686a6df38bbd5c",
+     "width": 530,
+     "height": 315,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F2",
+     "file": "rocks-and-minerals-b-test-p6-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p6-F2.jpg",
+     "page": 6,
+     "bbox_pt": [
+      91.0,
+      222.0,
+      391.0,
+      447.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "9fe5ab7c6001f41f9f4ecfab4dbf78905336f5f09902d11e2f1c32807fef55a3",
+     "width": 760,
+     "height": 573,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F1",
+     "file": "rocks-and-minerals-b-test-p7-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      91.0,
+      325.0,
+      262.5,
+      514.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "25",
+     "sha256": "fe92947a111ac119b028b798a07e63ecc78b216e6943e31ffa9382d8ecb609b0",
+     "width": 439,
+     "height": 482,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "rocks-and-minerals-b-test-p8-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      38.5,
+      385.5,
+      338.5,
+      670.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "f77da9b4368383f54b82c9ef6f89bc6516313561ff4cac6c021bfa7bf75402cd",
+     "width": 760,
+     "height": 722,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "rocks-and-minerals-b-test-p9-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      91.0,
+      222.0,
+      391.0,
+      414.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "36",
+     "sha256": "510750d26ca4886883e7f458fda30c4c8a2bd3e9f93426f1b5601a7293e7354f",
+     "width": 760,
+     "height": 490,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "rocks-and-minerals-b-test-p10-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      91.0,
+      160.5,
+      316.0,
+      460.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "40",
+     "sha256": "b98d015385a95b3e2ee7e0d472fa4f677adc50b399eaf619a633db1a5e8b3b68",
+     "width": 572,
+     "height": 760,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p11.F1",
+     "file": "rocks-and-minerals-b-test-p11-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      38.5,
+      314.0,
+      338.5,
+      596.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "A-H",
+     "sha256": "92adbb69b57243b5d7db3ed05a53d93ed69fe033e67c34b02e1d00ceec60b7fc",
+     "width": 760,
+     "height": 715,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F1",
+     "file": "rocks-and-minerals-b-test-p12-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p12-F1.jpg",
+     "page": 12,
+     "bbox_pt": [
+      91.0,
+      260.5,
+      387.0,
+      424.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "50",
+     "sha256": "65c4c8b7b12e4d1dd4cba0afbd6c37933254d8662c0a8e08b79d6b37036b91c1",
+     "width": 750,
+     "height": 420,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F1",
+     "file": "rocks-and-minerals-b-test-p13-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      38.5,
+      571.0,
+      334.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "60b9cfb622042ec8309325e94e3bb3c31830b88994479ad1a87f4eb2c72e4e21",
+     "width": 750,
+     "height": 420,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F1",
+     "file": "rocks-and-minerals-b-test-p14-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p14-F1.jpg",
+     "page": 14,
+     "bbox_pt": [
+      38.5,
+      536.5,
+      338.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "1adf05cbbf37ae7e80db78ef7537e75f697a309026f4ec0d699b97160fe314fd",
+     "width": 760,
+     "height": 507,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p14.F2",
+     "file": "rocks-and-minerals-b-test-p14-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p14-F2.jpg",
+     "page": 14,
+     "bbox_pt": [
+      91.0,
+      227.5,
+      234.0,
+      334.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "e406b040f43691ae19b89d4e87a9c17574992343e2648fa0e63e20f6284d2ff7",
+     "width": 367,
+     "height": 277,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p15.F1",
+     "file": "rocks-and-minerals-b-test-p15-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p15-F1.jpg",
+     "page": 15,
+     "bbox_pt": [
+      91.0,
+      539.5,
+      341.0,
+      664.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "b758502fc09197fe02ad91c23d5db0ebb326c21415f54ef61d925145483c1893",
+     "width": 635,
+     "height": 322,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F1",
+     "file": "rocks-and-minerals-b-test-p16-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p16-F1.jpg",
+     "page": 16,
+     "bbox_pt": [
+      91.0,
+      377.0,
+      391.0,
+      593.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "64",
+     "sha256": "2084fec437de261d8bb8f87e68bd2873c76abc37db804887d8fef211fe284dfd",
+     "width": 760,
+     "height": 551,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F1",
+     "file": "rocks-and-minerals-b-test-p17-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p17-F1.jpg",
+     "page": 17,
+     "bbox_pt": [
+      38.5,
+      605.5,
+      188.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "67",
+     "sha256": "07d7161ee1091041d77c3fff0c2a07fa837a2c990f20441d49ed901fe5b689d8",
+     "width": 385,
+     "height": 334,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p17.F2",
+     "file": "rocks-and-minerals-b-test-p17-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p17-F2.jpg",
+     "page": 17,
+     "bbox_pt": [
+      91.0,
+      264.0,
+      391.0,
+      502.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "68",
+     "sha256": "09d8df851a958832463e84b36d5a4a116c58e6037994ff4535826a3e116294ba",
+     "width": 760,
+     "height": 605,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p18.F1",
+     "file": "rocks-and-minerals-b-test-p18-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p18-F1.jpg",
+     "page": 18,
+     "bbox_pt": [
+      38.5,
+      402.5,
+      338.5,
+      696.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "bff3dbd98e3a53058b1ac79aee0ed1833019721347f4da476ebed6b1c50d1df9",
+     "width": 760,
+     "height": 744,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p19.F1",
+     "file": "rocks-and-minerals-b-test-p19-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p19-F1.jpg",
+     "page": 19,
+     "bbox_pt": [
+      38.5,
+      297.0,
+      338.5,
+      561.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "A, E, G",
+     "sha256": "c65d64fa66198976066cdeff74627439bf4933fca8b7e190b709abf0306590de",
+     "width": 760,
+     "height": 671,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p20.F1",
+     "file": "rocks-and-minerals-b-test-p20-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p20-F1.jpg",
+     "page": 20,
+     "bbox_pt": [
+      38.5,
+      441.0,
+      461.0,
+      628.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "273076dec6cd2ed0ea97e4bf6457df7f2af7ad9cf12a9c269fd72f10d0289bb8",
+     "width": 1066,
+     "height": 478,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p22.F1",
+     "file": "rocks-and-minerals-b-test-p22-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p22-F1.jpg",
+     "page": 22,
+     "bbox_pt": [
+      38.5,
+      561.5,
+      417.0,
+      729.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "3af16100a75e0f625521a5889cf2323a6ad06d1d8d251f9fe0845a1f2d2d82a8",
+     "width": 956,
+     "height": 430,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p23.F1",
+     "file": "rocks-and-minerals-b-test-p23-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p23-F1.jpg",
+     "page": 23,
+     "bbox_pt": [
+      91.0,
+      518.5,
+      341.0,
+      729.5
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "345263e018b7d60e8a6567c52888cdf9145f3b74b4ffa91ea9f937421b47c1b5",
+     "width": 635,
+     "height": 538,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p24.F1",
+     "file": "rocks-and-minerals-b-test-p24-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p24-F1.jpg",
+     "page": 24,
+     "bbox_pt": [
+      38.5,
+      549.5,
+      338.5,
+      735.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "203eb1f57755c83f236d5d159f2e2aa2bc515d35c5c39a6aa7fe5bc90d82eed2",
+     "width": 760,
+     "height": 474,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p24.F2",
+     "file": "rocks-and-minerals-b-test-p24-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p24-F2.jpg",
+     "page": 24,
+     "bbox_pt": [
+      91.0,
+      80.0,
+      281.0,
+      249.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "556c320feb77f9b394800a65915c6dd563443b238757f5eb44f1dafbf6f3e155",
+     "width": 485,
+     "height": 433,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p25.F1",
+     "file": "rocks-and-minerals-b-test-p25-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-b-test-p25-F1.jpg",
+     "page": 25,
+     "bbox_pt": [
+      91.0,
+      388.5,
+      391.0,
+      557.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "97",
+     "sha256": "e4ccdc527c6757aa92c948ddeaa810a737472cfa5a28428597bb6aee7a7b9e3e",
+     "width": 760,
+     "height": 431,
+     "source_paper": "Rocks and Minerals_B_test",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "rocks-and-minerals-stations": {
+   "paper": "Rocks and Minerals Stations",
+   "source_pdf": "Rocks and Minerals Stations.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p2.F1",
+     "file": "rocks-and-minerals-stations-p2-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p2-F1.jpg",
+     "page": 2,
+     "bbox_pt": [
+      325.4,
+      468.5,
+      468.0,
+      624.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "e3aff7695a2c737cda81d97348fe9365e5c4d2f3d56662560555135e3033fa82",
+     "width": 367,
+     "height": 399,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p2.F2",
+     "file": "rocks-and-minerals-stations-p2-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p2-F2.jpg",
+     "page": 2,
+     "bbox_pt": [
+      146.2,
+      484.6,
+      266.2,
+      604.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "733456e6b62f8c9ff4b31fa450cad6b5d013644bfa6c706b77f4678174c813d2",
+     "width": 310,
+     "height": 310,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p3.F1",
+     "file": "rocks-and-minerals-stations-p3-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p3-F1.jpg",
+     "page": 3,
+     "bbox_pt": [
+      178.6,
+      491.3,
+      384.7,
+      628.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "1f397174bba4c6a274c3d5672f862f55dfd1dae0c668cd16803eb18cad31d44a",
+     "width": 525,
+     "height": 353,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F1",
+     "file": "rocks-and-minerals-stations-p4-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p4-F1.jpg",
+     "page": 4,
+     "bbox_pt": [
+      70.6,
+      543.8,
+      192.0,
+      672.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "0c5d8ab93706d9942ce8cf6c0c1369a57e332f9c9401cf034266d9b6a7b5c5ff",
+     "width": 314,
+     "height": 332,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F2",
+     "file": "rocks-and-minerals-stations-p4-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p4-F2.jpg",
+     "page": 4,
+     "bbox_pt": [
+      198.7,
+      519.6,
+      352.6,
+      670.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "d0eb3aee281844c60852de17d39ee3f1cdfd2b91415783214c6b8d3d2ef4ab24",
+     "width": 395,
+     "height": 388,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F3",
+     "file": "rocks-and-minerals-stations-p4-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p4-F3.jpg",
+     "page": 4,
+     "bbox_pt": [
+      363.8,
+      545.3,
+      551.5,
+      670.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "29f87a103aa064f52333728b89e9cacbf579d19b4aaa627275751c645d19c387",
+     "width": 479,
+     "height": 323,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F4",
+     "file": "rocks-and-minerals-stations-p4-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p4-F4.jpg",
+     "page": 4,
+     "bbox_pt": [
+      72.0,
+      413.8,
+      230.2,
+      534.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "56822d5667e0da8e1e3291c4ca52b5c31443d11f911574705c2b26fd61d8c146",
+     "width": 405,
+     "height": 310,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p4.F5",
+     "file": "rocks-and-minerals-stations-p4-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p4-F5.jpg",
+     "page": 4,
+     "bbox_pt": [
+      279.8,
+      414.7,
+      454.6,
+      542.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "ddda9d14f1a1590f70eaf130b5747579342778da66d6b5f3de44a6caacce5e7d",
+     "width": 447,
+     "height": 329,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F1",
+     "file": "rocks-and-minerals-stations-p5-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p5-F1.jpg",
+     "page": 5,
+     "bbox_pt": [
+      366.0,
+      520.6,
+      507.8,
+      675.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "1a8bfba201a4d26b5e4016d8c202d3585dfa4c395bd390cc123581248b6abd6e",
+     "width": 364,
+     "height": 398,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F2",
+     "file": "rocks-and-minerals-stations-p5-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p5-F2.jpg",
+     "page": 5,
+     "bbox_pt": [
+      50.2,
+      495.9,
+      193.4,
+      650.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "fac9398887e072842c865fa8e99e42f78ef01a03b2639913c112d6fdb2b39d5f",
+     "width": 368,
+     "height": 398,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F3",
+     "file": "rocks-and-minerals-stations-p5-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p5-F3.jpg",
+     "page": 5,
+     "bbox_pt": [
+      201.1,
+      541.4,
+      362.2,
+      653.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "c1dda5a643c19539b6a0feeb9e7e5558945f3c98cd70ca29e69ef3378faeecaa",
+     "width": 413,
+     "height": 291,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F4",
+     "file": "rocks-and-minerals-stations-p5-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p5-F4.jpg",
+     "page": 5,
+     "bbox_pt": [
+      273.9,
+      379.9,
+      475.4,
+      560.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "5d6c7fb93a00ab8c65cfd1da3671d770b30706519405814654924910a20f7123",
+     "width": 514,
+     "height": 461,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p5.F5",
+     "file": "rocks-and-minerals-stations-p5-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p5-F5.jpg",
+     "page": 5,
+     "bbox_pt": [
+      117.8,
+      414.7,
+      271.4,
+      528.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "f7a2f2d07fc10ba6a420aeb33a1f671ac3b3be878adbf140c979a84a20785b3c",
+     "width": 394,
+     "height": 294,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F1",
+     "file": "rocks-and-minerals-stations-p7-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      94.6,
+      383.3,
+      517.2,
+      596.2
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "2859686240fa81a7132be73dbd96c2390a71028e8b61b087b382d6ca2153a123",
+     "width": 1067,
+     "height": 542,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "rocks-and-minerals-stations-p9-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      77.3,
+      532.6,
+      227.3,
+      682.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "63a6a155a69f5db0d4e53f731ec42e4fd774da577cc99f28a0ead7c0ebef3461",
+     "width": 385,
+     "height": 385,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F2",
+     "file": "rocks-and-minerals-stations-p9-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p9-F2.jpg",
+     "page": 9,
+     "bbox_pt": [
+      258.0,
+      538.6,
+      371.3,
+      651.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "bc8341134053a5ae2f05a61b60ddbc51f4ba51c9f4ca4ceccacf23a3c0f0d794",
+     "width": 293,
+     "height": 293,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F3",
+     "file": "rocks-and-minerals-stations-p9-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p9-F3.jpg",
+     "page": 9,
+     "bbox_pt": [
+      390.5,
+      542.6,
+      573.6,
+      663.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "82d5c991a0abdb7339d76a38bd6ef2b897bf49b688a224820e7bc30d6340b024",
+     "width": 467,
+     "height": 313,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F4",
+     "file": "rocks-and-minerals-stations-p9-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p9-F4.jpg",
+     "page": 9,
+     "bbox_pt": [
+      280.6,
+      398.4,
+      475.2,
+      525.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "319ba75948adfe0e834c81617ff1e071e5656dd05c627080c958214b5d5e64d5",
+     "width": 497,
+     "height": 329,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F5",
+     "file": "rocks-and-minerals-stations-p9-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p9-F5.jpg",
+     "page": 9,
+     "bbox_pt": [
+      123.1,
+      401.3,
+      237.1,
+      507.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "0d017764e5941e0b591f58bf5d8c2ffba539a1a29885364adccd01ee9392c07c",
+     "width": 295,
+     "height": 276,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "rocks-and-minerals-stations-p10-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      338.9,
+      506.6,
+      619.1,
+      698.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "0aa4b507db2af6027e15d5f1ad80cd17153db3963630a67a75e8e68b6378a8ce",
+     "width": 688,
+     "height": 490,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F2",
+     "file": "rocks-and-minerals-stations-p10-F2.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p10-F2.jpg",
+     "page": 10,
+     "bbox_pt": [
+      241.4,
+      536.2,
+      369.8,
+      664.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "B",
+     "sha256": "9583d2f482b436a43d3c4e39752532d2beaba61a53e09d03faa192e4037fdd16",
+     "width": 331,
+     "height": 331,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F3",
+     "file": "rocks-and-minerals-stations-p10-F3.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p10-F3.jpg",
+     "page": 10,
+     "bbox_pt": [
+      76.6,
+      554.9,
+      190.6,
+      630.7
+     ],
+     "kind": "embedded",
+     "specimen_label": "A",
+     "sha256": "ef78e131a1eaeff240de9e915f48fde4b01ebd29c417973c2aef1924ebd6f9a9",
+     "width": 295,
+     "height": 199,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F4",
+     "file": "rocks-and-minerals-stations-p10-F4.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p10-F4.jpg",
+     "page": 10,
+     "bbox_pt": [
+      35.3,
+      419.3,
+      243.4,
+      525.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "D",
+     "sha256": "2b3677dc9cc7149fd0ef17c5bd73fed3664a3bf00bb5ff3fb7b1d922cc3f3f38",
+     "width": 530,
+     "height": 276,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F5",
+     "file": "rocks-and-minerals-stations-p10-F5.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-stations-p10-F5.jpg",
+     "page": 10,
+     "bbox_pt": [
+      256.9,
+      399.6,
+      480.9,
+      525.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "E",
+     "sha256": "5326efdab7c707978e2e8d35ad9127c335dc58aeea3c47c8f94ec7ed0d5d7ed7",
+     "width": 570,
+     "height": 325,
+     "source_paper": "Rocks and Minerals Stations",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  },
+  "r-u0026m-division-b-test": {
+   "paper": "R_u0026M Division B Test",
+   "source_pdf": "R_u0026M Division B Test.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": []
+  },
+  "rocks-and-minerals-division-b-test-rickards-invitational-202": {
+   "paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+   "source_pdf": "Rocks and Minerals Division B TEST Rickards Invitational 2022.pdf",
+   "event_slug": "rocks-and-minerals-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p1.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p1-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p1-F1.jpg",
+     "page": 1,
+     "bbox_pt": [
+      39.5,
+      303.0,
+      295.9,
+      559.4
+     ],
+     "kind": "embedded",
+     "specimen_label": "12",
+     "sha256": "886870ff304d16158abb7e618979b64085893e3b05531234cb4c82738250b2f3",
+     "width": 651,
+     "height": 651,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p6.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p6-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p6-F1.jpg",
+     "page": 6,
+     "bbox_pt": [
+      39.5,
+      435.6,
+      276.4,
+      736.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "19d154e96eba797bbfa17f0b5737b5228dc16f3db8604518ac700bac8ce15688",
+     "width": 602,
+     "height": 762,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p7.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p7-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p7-F1.jpg",
+     "page": 7,
+     "bbox_pt": [
+      39.5,
+      272.4,
+      243.8,
+      572.9
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "ab88921df73996a0d23f1af5dd4e40fb264688da1ba1da80057a75c3b6c99c0a",
+     "width": 521,
+     "height": 762,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p8.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p8-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p8-F1.jpg",
+     "page": 8,
+     "bbox_pt": [
+      39.5,
+      219.4,
+      340.0,
+      419.6
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "e802ffdb3d610e91daf29eba5d43db0bec979567265449ffadb75956f450770e",
+     "width": 761,
+     "height": 511,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p9.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p9-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p9-F1.jpg",
+     "page": 9,
+     "bbox_pt": [
+      39.5,
+      286.4,
+      289.9,
+      512.8
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "cab42ccfdd165d7a6ce5f67385941f8ab9c4aab926640ce21b428c153cf2e6fd",
+     "width": 636,
+     "height": 575,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p10.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p10-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p10-F1.jpg",
+     "page": 10,
+     "bbox_pt": [
+      39.5,
+      114.7,
+      340.0,
+      329.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "911b2e5851abc8dd82f865cc6d731f04b43861896db7c4f0572e4f4230143599",
+     "width": 761,
+     "height": 546,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p12.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p12-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p12-F1.jpg",
+     "page": 12,
+     "bbox_pt": [
+      39.5,
+      543.7,
+      295.9,
+      736.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "0debb3b1628b153130ddb0afd091d712b573fc519fc7e57ff370ea3070802203",
+     "width": 651,
+     "height": 491,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p13.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p13-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      39.5,
+      147.4,
+      340.0,
+      239.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "A, B, C",
+     "sha256": "32230f7bc7b035438d4b55dffbcc8bfb9fe570d1c53831641eb48faabc1543a8",
+     "width": 761,
+     "height": 239,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    },
+    {
+     "id": "p16.F1",
+     "file": "rocks-and-minerals-division-b-test-rickards-invitational-202-p16-F1.jpg",
+     "url": "/static/media/rocks-and-minerals-b-real/rocks-and-minerals-division-b-test-rickards-invitational-202-p16-F1.jpg",
+     "page": 16,
+     "bbox_pt": [
+      39.5,
+      510.2,
+      334.0,
+      736.1
+     ],
+     "kind": "embedded",
+     "specimen_label": "C",
+     "sha256": "aa533cd318953d2b18cb20c4d755a77346a075c71d1277c4b0d0a86878adf6ca",
+     "width": 746,
+     "height": 575,
+     "source_paper": "Rocks and Minerals Division B TEST Rickards Invitational 2022",
+     "license": "from published past test \u2014 internal practice use"
+    }
+   ]
+  }
+ }
+}

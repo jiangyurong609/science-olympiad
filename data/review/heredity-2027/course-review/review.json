@@ -1,0 +1,560 @@
+{
+  "checks": {
+    "heredity-core-2027-pedigree": {
+      "input_sha256": "45a99879e1d81fb91d8e186add8f7bafff2830839ee84d10410c8c248a36f842",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-pedigree-check-1",
+            "index": 0,
+            "reason": "Autosomal recessive inheritance allows two unaffected carrier parents to have an affected daughter."
+          },
+          {
+            "id": "heredity-core-2027-pedigree-check-2",
+            "index": 2,
+            "reason": "The probability of an affected child from two heterozygous carriers is 1/4; multiplying by the 1/2 probability of being a son gives 1/8 = 12.5%."
+          },
+          {
+            "id": "heredity-core-2027-pedigree-check-3",
+            "index": 2,
+            "reason": "An affected father passes his altered X chromosome to every daughter, making them unaffected carriers with a non-carrier mother, and passes his Y chromosome to every son, who remains unaffected."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The image is relevant to checkpoint 1 but largely redundant for checkpoints 2 and 3; the latter are nevertheless self-contained and have unambiguous keys.",
+          "The lesson appropriately limits conclusions to a fully penetrant, single-locus model with no new variants or phenocopies. In real pedigrees, reduced penetrance, variable expressivity, de novo variants, and phenocopies can weaken these incompatibility arguments; this limitation is stated but could be repeated near the checkpoints.",
+          "The transfer task correctly treats the unaffected daughter as a possible rather than definite carrier; under Aa \u00d7 Aa, her conditional carrier probability would be 2/3 if that calculation were requested."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-dihybrid": {
+      "input_sha256": "4feb4efeea85229e7574475dd8ac6ca893ef5af2731c02d6939d41378079ff88",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-dihybrid-check-1",
+            "index": 3,
+            "reason": "P(aa)=1/4 and P(B_)=3/4; independent assortment gives (1/4)(3/4)=3/16."
+          },
+          {
+            "id": "heredity-core-2027-dihybrid-check-2",
+            "index": 3,
+            "reason": "Expected counts are 90, 30, 30, and 10. \u03c7\u00b2 = (1\u00b2/90)+(3\u00b2/30)+(\u22122\u00b2/30)+(\u22122\u00b2/10) = 0.844, approximately."
+          },
+          {
+            "id": "heredity-core-2027-dihybrid-check-3",
+            "index": 3,
+            "reason": "The 9:3:3:1 prediction applies specifically to AaBb \u00d7 AaBb under the stated assumptions; AaBb \u00d7 Aabb has different expected proportions."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The diagram is scientifically sufficient, but the right-side labels (\u201cParents\u201d and \u201cGametes: row / column\u201d) overlap and may be harder to read at smaller display sizes; reposition or simplify them for better usability.",
+          "The lesson calculates \u03c7\u00b2 but intentionally does not provide degrees of freedom, a critical value, or a p-value. This is appropriately disclosed, but consider making the limited scope of the inference especially prominent wherever the title says \u201ctest its assumptions.\u201d"
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-crosses": {
+      "input_sha256": "de16e300446a3039feb3cba0d3474f6851ef27bfc954b59b48fce832ed68d290",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-crosses-check-1",
+            "index": 2,
+            "reason": "An unaffected offspring must be AA or Aa; among Aa \u00d7 Aa offspring, the conditional ratio is 1 AA : 2 Aa, so P(Aa | unaffected) = 2/3."
+          },
+          {
+            "id": "heredity-core-2027-crosses-check-2",
+            "index": 0,
+            "reason": "With an aa tester, a recessive aa offspring must receive an a allele from the dominant-phenotype parent, establishing that parent is Aa."
+          },
+          {
+            "id": "heredity-core-2027-crosses-check-3",
+            "index": 0,
+            "reason": "If the parent is Aa, each offspring has a 1/2 chance of being dominant, so eight all-dominant offspring have probability (1/2)^8 = 1/256. This supports AA over Aa but does not prove AA."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate and appropriately scoped to Regional Mendelian crosses, segregation, probability, independent assortment, and test-cross inference.",
+          "The 9:3:3:1 dataset is described as broadly consistent without presenting a formal statistical test; this is appropriate because the lesson explicitly labels the observations synthetic and does not claim empirical calibration.",
+          "The diagram and its labels are sufficient for the taught monohybrid and test-cross concepts. Written construction and transfer activities are clearly unsaved and unscored, while the three MC checkpoints have unambiguous keys and correct arithmetic."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-division": {
+      "input_sha256": "4e0ddd528f8841043a07d81264dd726a5f7a716bf27da55ec3d78aaf7c65809b",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-division-check-1",
+            "index": 1,
+            "reason": "After meiosis I, homologous chromosomes have separated, producing haploid cells with 4 chromosomes; sister chromatids remain joined, so each chromosome has 2 chromatids."
+          },
+          {
+            "id": "heredity-core-2027-division-check-2",
+            "index": 1,
+            "reason": "Anaphase I separates homologous chromosomes while sister chromatids remain joined at their centromeres."
+          },
+          {
+            "id": "heredity-core-2027-division-check-3",
+            "index": 3,
+            "reason": "The 47 chromosomes include XY sex chromosomes and three copies of chromosome 21, indicating 47,XY,+21 (trisomy 21)."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The statement that meiosis I reduces 2n to n is accurate for each resulting daughter cell after cytokinesis, but could be phrased more explicitly to avoid confusion during anaphase I, when the whole cell still contains both chromosome sets.",
+          "The lesson appropriately limits the CDC image to structural-change interpretation; students should not infer a clinical diagnosis or exact deletion breakpoint from it."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-replication": {
+      "input_sha256": "50bdde3aeecff3ce58294b011d8d078246a0b37cb089e7021606a47fa70b9086",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-replication-check-1",
+            "index": 0,
+            "reason": "A template running 5\u2032\u21923\u2032 toward a right-moving fork is the lagging-strand template, requiring repeated primers and Okazaki fragments synthesized away from the fork."
+          },
+          {
+            "id": "heredity-core-2027-replication-check-2",
+            "index": 0,
+            "reason": "The complementary template is antiparallel: 5\u2032-CAGT-3\u2032 pairs with 3\u2032-GTCA-5\u2032."
+          },
+          {
+            "id": "heredity-core-2027-replication-check-3",
+            "index": 1,
+            "reason": "At an error rate of 1 per 1,000,000 bases, 2,000,000 bases yield an expected 2 errors."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-mutation": {
+      "input_sha256": "6b5cae43f61290c9f97abda563cdc3164f061571584ba79e4fa56a7f514e5e79",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-mutation-check-1",
+            "index": 1,
+            "reason": "Changing GAA to GTA is a one-base substitution; the corresponding mRNA codon changes from GAA (Glu) to GUA (Val), producing a missense change."
+          },
+          {
+            "id": "heredity-core-2027-mutation-check-2",
+            "index": 1,
+            "reason": "One A is inserted after six bases, so the insertion is one base and shifts the downstream codon grouping, causing a frameshift."
+          },
+          {
+            "id": "heredity-core-2027-mutation-check-3",
+            "index": 2,
+            "reason": "Deleting the three-base TTT codon removes Phe but preserves the reading frame and downstream codon grouping."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Duplications, inversions, and larger chromosomal rearrangements are defined but not practiced in a checkpoint; add a concrete example if the lesson is intended to assess that entire Regional subtopic.",
+          "The lesson does not discuss stop-loss or start-loss outcomes, so its substitution consequence categories should be understood as limited to the supplied examples rather than exhaustive."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-transcription": {
+      "input_sha256": "2d4760d6c85ae09f3a9f0ae0c15dbc70834e0d13a55e97b26ec20d62c0fe6bea",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-transcription-check-1",
+            "index": 1,
+            "reason": "The RNA is complementary and antiparallel to the 3\u2032-TAC-GGA-5\u2032 template, giving 5\u2032-AUG-CCU-3\u2032."
+          },
+          {
+            "id": "heredity-core-2027-transcription-check-2",
+            "index": 2,
+            "reason": "The activator changes 8 to 40 units, a 5-fold increase; the repressor changes 8 to 4 units, one-half of baseline."
+          },
+          {
+            "id": "heredity-core-2027-transcription-check-3",
+            "index": 1,
+            "reason": "If an intron is not removed, the mature RNA retains it, which can alter codons or the reading frame."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-translation": {
+      "input_sha256": "72627f1bc5c246b51b3c2db79c9be781c120a7660f7a6fbaf053ec2b892d68c3",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-translation-check-1",
+            "index": 1,
+            "reason": "Translation starts at AUG and proceeds 5\u2032\u21923\u2032: AUG = Met, UUU = Phe, UUC = Phe, and UAA signals termination."
+          },
+          {
+            "id": "heredity-core-2027-translation-check-2",
+            "index": 1,
+            "reason": "The anticodon pairs antiparallel to 5\u2032-CCG-3\u2032, so it is written 3\u2032-GGC-5\u2032."
+          },
+          {
+            "id": "heredity-core-2027-translation-check-3",
+            "index": 3,
+            "reason": "UAG is a stop codon; a release factor binds in the A site and releases the completed polypeptide."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The statement that nuclear genes are transcribed and processed before export is appropriately scoped to nuclear-encoded mRNA, but could explicitly say \u201cmost\u201d to avoid implying that mitochondrial transcripts follow this pathway.",
+          "\u201cBegin at AUG\u201d is correct under the lesson\u2019s stated simplified assumptions; an optional note could clarify that non-AUG initiation and context-dependent initiation exist biologically, though they are outside this lesson\u2019s scope.",
+          "The written self-check is correctly identified as unsaved and unscored; it should not be interpreted as evidence of written mastery or empirical difficulty calibration."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-pcr": {
+      "input_sha256": "88f5b206d14bafc9137ef7b4b382fa2894976a9e0e8dfc13720a36dd8d7b753e",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-pcr-check-1",
+            "index": 3,
+            "reason": "Perfect doubling gives 3 \u00d7 2^5 = 96 target molecules."
+          },
+          {
+            "id": "heredity-core-2027-pcr-check-2",
+            "index": 1,
+            "reason": "Sample A matches the expected 240-bp target band, but blank sample B is inconclusive without an extraction or internal control."
+          },
+          {
+            "id": "heredity-core-2027-pcr-check-3",
+            "index": 3,
+            "reason": "DNA polymerase requires a primer-provided free 3\u2032 end to begin synthesis."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The cited MIT OCW extraction contains outdated or potentially misleading PCR details (for example, a generic 37\u00b0C synthesis step and an imprecise amplification statement). Keep the lesson\u2019s explicit 95\u00b0C \u2192 58\u00b0C \u2192 72\u00b0C assay conditions authoritative, or annotate/remove that citation if learners can access it.",
+          "For maximum precision, change \u201cA complete reaction needs template DNA\u201d to \u201cA sample amplification reaction needs template DNA; a no-template control intentionally omits it.\u201d"
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-population": {
+      "input_sha256": "40615f2cd5634c6ca789c24bab9ae1e3633e42cbdacc8975463035536ef5f9be",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-population-check-1",
+            "index": 3,
+            "reason": "p(A) = (2\u00d7490 + 420)/(2\u00d71000) = 1400/2000 = 0.70."
+          },
+          {
+            "id": "heredity-core-2027-population-check-2",
+            "index": 0,
+            "reason": "Post-migration p(A) = 0.90\u00d70.70 + 0.10\u00d70.20 = 0.65."
+          },
+          {
+            "id": "heredity-core-2027-population-check-3",
+            "index": 3,
+            "reason": "After selection, survivors are AA=490, Aa=420, aa=45. Thus p(A) = (2\u00d7490 + 420)/(2\u00d7955) = 1400/1910 \u2248 0.733."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson correctly teaches allele-frequency calculation, conditional Hardy\u2013Weinberg expectations, migration, drift, founder and bottleneck effects, and relative-fitness updates. All three MC keys and arithmetic are correct.",
+          "The gallery\u2019s replicate allele frequencies are labeled as observations, but it does not provide replicate population sizes, initial allele frequency, or sampling procedure. Therefore it cannot support a quantitative drift analysis; add those details if students are expected to draw evidence-based conclusions from the figure.",
+          "Hardy\u2013Weinberg comparison is demonstrated only with an exact-match example. Add one brief observed-versus-expected mismatch example, while retaining the caution that deviation alone does not identify a unique mechanism.",
+          "Mutation is listed as a Hardy\u2013Weinberg assumption but its consequence is not explained. If the lesson is intended to cover all assumption violations, add a concise statement that mutation can introduce or remove alleles and generally changes allele frequencies, usually slowly per generation."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-nonmendelian": {
+      "input_sha256": "ed59569e7c960a7d1ffb6d1cca5352f163f8ce6565750354afd1fb0564f709a7",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-nonmendelian-check-1",
+            "index": 3,
+            "reason": "Codominance is indicated because both red and white allele-specific traits are visibly expressed in separate patches."
+          },
+          {
+            "id": "heredity-core-2027-nonmendelian-check-2",
+            "index": 1,
+            "reason": "All ee offspring are white regardless of the C locus; EeCc \u00d7 EeCc produces ee in 1/4, or 4/16, of offspring."
+          },
+          {
+            "id": "heredity-core-2027-nonmendelian-check-3",
+            "index": 0,
+            "reason": "A normal hybrid from two recessive mutant strains indicates complementation, so the mutations likely affect different genes."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-linkage": {
+      "input_sha256": "7c087c412c09099b1ad36be58a9c4b6b7152fc5c3f7e223d0cffdbe430ccad33",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-linkage-check-1",
+            "index": 2,
+            "reason": "AB and ab are the most frequent, so they are parental haplotypes. Recombinants total 52 + 48 = 100 of 1000, giving RF = 10%, approximately 10 cM."
+          },
+          {
+            "id": "heredity-core-2027-linkage-check-2",
+            "index": 1,
+            "reason": "The recombinant fraction is 36/240 = 15%, which corresponds to approximately 15 cM for a short interval."
+          },
+          {
+            "id": "heredity-core-2027-linkage-check-3",
+            "index": 1,
+            "reason": "An RF of 50% cannot distinguish independent assortment from loci very far apart on the same chromosome, so both possibilities are defensible."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately limits map-distance estimation to short intervals and does not claim that an observed RF below 50% is conclusive without sampling and viability assumptions.",
+          "Written self-checks are unsaved and unscored; no written mastery or empirical difficulty calibration is claimed. The three MC checkpoint keys and arithmetic are correct.",
+          "The diagram is conceptually sufficient for the stated two-locus scope, but students should rely on its labels rather than its non-scale spacing."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-uv-repair": {
+      "input_sha256": "8392715ea966d0bbdfc848ec7986bf0275be9989a957407b11479d04ce3ab43c",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-uv-repair-check-1",
+            "index": 0,
+            "reason": "NER recognizes and locally unwinds the lesion, cuts the damaged strand on both sides, removes the fragment, fills the gap using the intact strand, and ligates the nick."
+          },
+          {
+            "id": "heredity-core-2027-uv-repair-check-2",
+            "index": 1,
+            "reason": "NER can remove bulky, helix-distorting photoproducts even when photolyase-mediated direct reversal is unavailable."
+          },
+          {
+            "id": "heredity-core-2027-uv-repair-check-3",
+            "index": 2,
+            "reason": "The released oligonucleotide is the lesion-containing segment excised from one DNA strand; the intact complementary strand serves as template for replacement."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written transfer prompt asks for relative photoproduct and replication-error amounts after one cell cycle, but does not specify how to normalize for cell death, cell-cycle arrest, or unequal numbers of surviving cells. Revise it to ask for predictions among equally viable cells or at a defined post-exposure time, and state the measurement basis.",
+          "The lesson is scientifically accurate but intentionally uses a high-level description of human NER recognition factors. For greater State/Nationals usability, optionally name XPC/RPA/XPA for recognition, TFIIH/XPB-XPD for unwinding, and XPF-ERCC1/XPG for dual incision while preserving the current conceptual sequence.",
+          "The diagram is adequate as a conceptual schematic, but it does not label the two incision sites as flanking cuts in the damaged strand or identify the polymerase and ligase. Adding those labels would make it more directly useful for diagram-based process questions."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-lac": {
+      "input_sha256": "49bdeafc331d60634ffe2047355b897b8dcfc078d25c7fb0fa701ab323547247",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-lac-check-1",
+            "index": 1,
+            "reason": "Lactose inactivates LacI, unblocking the operator, while no glucose increases cAMP-CAP activity; together these produce the highest transcription."
+          },
+          {
+            "id": "heredity-core-2027-lac-check-2",
+            "index": 1,
+            "reason": "Without functional LacI, the operator is unblocked. Scarce glucose promotes cAMP-CAP activity, which assists initiation, giving high transcription."
+          },
+          {
+            "id": "heredity-core-2027-lac-check-3",
+            "index": 1,
+            "reason": "The constitutive operator cannot bind LacI, relieving repression, but glucose limits cAMP-CAP activation, so transcription remains basal/low."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson explains cis versus trans behavior conceptually, but it does not provide a concrete merodiploid/complementation data table for students to diagnose from evidence. Adding one would better support the stated goal of diagnosing cis- versus trans-acting mutations.",
+          "The cAMP-CAP mechanism is scientifically appropriate and its assumptions are stated, but the supplied MIT excerpts do not directly document that full mechanism; retain the explicit source/assumption limitation when presenting it."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-polygenic": {
+      "input_sha256": "d6c971a3c083b3bb0a5bddb3c59ac39712f5fc7c0cb63e2b7cada4222999ddf2",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-polygenic-check-1",
+            "index": 3,
+            "reason": "The maximum phenotype frequency is (1/4)^n. Since (1/4)^n = 1/16, n = 2; equal-additive loci produce 2n + 1 = 5 phenotype classes."
+          },
+          {
+            "id": "heredity-core-2027-polygenic-check-2",
+            "index": 0,
+            "reason": "The maximum requires the high-effect homozygote at every locus, while intermediate scores can result from multiple genotype combinations."
+          },
+          {
+            "id": "heredity-core-2027-polygenic-check-3",
+            "index": 2,
+            "reason": "A smooth distribution can result from environmental effects, unequal locus contributions, measurement variation, or other departures from the idealized model."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The extreme-frequency calculation is valid only for the explicitly stated idealized F2 model; finite observed samples can produce sampling error, so n should be described as an estimate rather than an exact inference. The lesson generally communicates this limitation, but it could be stated directly in the worked example and first checkpoint.",
+          "For maximum precision, consistently label n as the number of independently assorting additive loci (or genes under the model), since real genes may have unequal effects, linkage, dominance, or environmental interactions.",
+          "A simple visual such as a binomial distribution for n = 3 or a two-locus additive-score table could improve usability, but no required diagram is referenced or left incomplete."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-trp": {
+      "input_sha256": "40559fd91b1627cb71b5f7c1aec5a8684de1cf69189b9f1d11c6b8ea934732bf",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-trp-check-1",
+            "index": 1,
+            "reason": "Uncharged tRNA-Trp causes the ribosome to stall at the leader Trp codons, allowing the 2:3 antiterminator to form and increasing read-through."
+          },
+          {
+            "id": "heredity-core-2027-trp-check-2",
+            "index": 0,
+            "reason": "A leader mutation that abolishes 3:4 termination while initiation frequency and promoter-operator binding remain unchanged directly isolates attenuation control."
+          },
+          {
+            "id": "heredity-core-2027-trp-check-3",
+            "index": 0,
+            "reason": "Regions 2 and 3 pairing prevents region 3 from pairing with region 4, so the 3:4 intrinsic terminator cannot form."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-core-2027-sanger": {
+      "input_sha256": "f37db9d9ce9a8487ba7b2b9a50f743980ebe7a194d9855584ddc61743bb0b3cb",
+      "blind": {
+        "answers": [
+          {
+            "id": "heredity-core-2027-sanger-check-1",
+            "index": 1,
+            "reason": "A ddTTP terminator indicates that the 14th newly incorporated base is T, where extension terminates."
+          },
+          {
+            "id": "heredity-core-2027-sanger-check-2",
+            "index": 0,
+            "reason": "Reading shortest to longest gives the newly synthesized strand 5\u2032\u21923\u2032 as GACT. Its complementary template, written 5\u2032\u21923\u2032, is AGTC."
+          },
+          {
+            "id": "heredity-core-2027-sanger-check-3",
+            "index": 3,
+            "reason": "PCR with flanking primers tests for the presence of a region by whether an amplicon of the expected size is produced."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written transfer prompt assumes a known reference sequence when asking whether a one-base substitution is present; consider stating that comparison to the reference or wild-type sequence is required. An appropriately sized PCR product supports target presence but is not by itself definitive without controls."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

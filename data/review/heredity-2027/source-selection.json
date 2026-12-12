@@ -1,0 +1,134 @@
+[
+  {
+    "lecture": "1",
+    "title": "Physical Structure of the Gene",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/ed85e9623238e779d5b3826ea1a7cb90_lecture1.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture1/"
+  },
+  {
+    "lecture": "2",
+    "title": "The Complementation Test and Gene Function",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/5c88f8d59e290130506a82ab5e03f008_lecture2.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture2/"
+  },
+  {
+    "lecture": "3",
+    "title": "Mendelian Genetics",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/c95540b17c440b443a541b434411b7fb_lecture3.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture3/"
+  },
+  {
+    "lecture": "4",
+    "title": "Probability and Pedigrees",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/ff8e66f0e447d836b399030c1cd5161e_lecture4.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture4/"
+  },
+  {
+    "lecture": "5",
+    "title": "Chromosomes and Sex Linkage",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/f21809c7c6f4da3e553f74c8fdd930d6_lecture5.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture5/"
+  },
+  {
+    "lecture": "6",
+    "title": "Recombination and Genetic Maps",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/8cd4e71657a03ebe732413628eb0e02a_lecture6.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture6/"
+  },
+  {
+    "lecture": "7",
+    "title": "Three-factor Crosses",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/582691e6cdd52354d8e420c583802265_lecture7.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture7/"
+  },
+  {
+    "lecture": "10",
+    "title": "Gene Structure and DNA Analysis",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/765234abe048db06e3f9caf1cf7825b1_lecture10.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture10/"
+  },
+  {
+    "lecture": "11",
+    "title": "Mutations and Suppressors",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/d0fbfd6303a0d750281e8602c1b4cfe7_lecture11.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture11/"
+  },
+  {
+    "lecture": "16",
+    "title": "Prokaryotic Regulation: Negative Control",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/8f3fae319f74e7e89ecbeeb71bb3930a_lecture16.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture16/"
+  },
+  {
+    "lecture": "17",
+    "title": "Prokaryotic Regulation: Positive Control",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/333009adfdd4daacbc6512f4a0659ec0_lecture17.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture17/"
+  },
+  {
+    "lecture": "18",
+    "title": "Prokaryotic Regulation: Regulatory Circuits",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/910cf139812717c8f84a0c6cb2e4e026_lecture18.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture18/"
+  },
+  {
+    "lecture": "19",
+    "title": "Eukaryotic Genes and Genomes I",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/6273d5357492a4dc4687474d15e446f4_lecture19.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture19/"
+  },
+  {
+    "lecture": "20",
+    "title": "Eukaryotic Genes and Genomes II",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/d7af860947e0928668da21468516322e_lecture20.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture20/"
+  },
+  {
+    "lecture": "21",
+    "title": "Eukaryotic Genes and Genomes III",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/02d7043b554ad493738ba3d10ae7d1cd_lecture21.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture21/"
+  },
+  {
+    "lecture": "22",
+    "title": "Eukaryotic Genes and Genomes IV",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/055c8051e9d75c0ab058840daf884b8d_lecture22.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture22/"
+  },
+  {
+    "lecture": "25",
+    "title": "Population Genetics: Hardy-Weinberg",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/9d44668992b7fea89710b8a8b75e89d3_lecture25.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture25/"
+  },
+  {
+    "lecture": "26",
+    "title": "Population Genetics: Mutation and Selection",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/c69b54ac1f7fc1ba7496cb2d1341621f_lecture26.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture26/"
+  },
+  {
+    "lecture": "31",
+    "title": "Complex Traits",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/06f4311f650d5664b9ddb919e321c32c_lecture31.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture31/"
+  },
+  {
+    "lecture": "32",
+    "title": "Chromosome Anomalies I",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/d4be9f56e73b505cea2089b05399c10e_lecture32.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/resources/lecture32/"
+  },
+  {
+    "lecture": "replication",
+    "title": "DNA replication lecture transcript",
+    "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/f61bc9e7c3da53f1fc674820470dee5a_DRBREvFL19g.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/f61bc9e7c3da53f1fc674820470dee5a_DRBREvFL19g.pdf"
+  },
+  {
+    "lecture": "expression",
+    "title": "Transcription and translation lecture transcript",
+    "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/14679bf05a90510324fe93fa278dd400_x_vlxGFrZLY.pdf",
+    "resource_page": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/transcription-and-translation/"
+  }
+]

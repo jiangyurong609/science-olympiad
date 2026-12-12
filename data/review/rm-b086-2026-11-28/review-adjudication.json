@@ -1,0 +1,55 @@
+{
+  "review_kind": "machine-assisted, unpublished; no human approval",
+  "current_spec_sha256": "7a48df7804b2af85b4fead1e05341ae79e6b90ce3448191c3bb11d4ad956a121",
+  "all_86_items_reviewed": true,
+  "initial_review_inputs_retained": true,
+  "subsequent_repairs": [
+    "Correct native page-183 image pairing after direct visual inspection: image 1 is the specimen grid; image 2 is the landscape.",
+    "Separate Q41 and Q64 key continuations from following-page question headers.",
+    "Keep Q68 free of the preceding thiosulfate answer continuation.",
+    "Expand proposed scientific corrections and withhold uncertain keys."
+  ],
+  "accepted_finding_handling": "Original question wording is retained, proposed scientific fixes are private metadata. Source omissions, clipped stems and uncertain keys block publication.",
+  "rejected_or_qualified_findings": [
+    {
+      "finding": "Q23 eggs must mean cave pearls",
+      "decision": "Not established: the source key refers to fried-egg stalagmite cross sections; accept justified local terminology, do not replace the original with a new cave-pearl-only task."
+    },
+    {
+      "finding": "56-65 review assigns depth-diversity explanation to item 64 and uses 69/70 for tarnish/Cu questions",
+      "decision": "Reviewer mixed wrapper labels and author numbers. Actual wrapper 59 is depth-diversity; 64 is tarnish and 65 is copper color. Retain raw review, apply corrections by source content."
+    },
+    {
+      "finding": "76-86 review uses author numbers 81-86 for several earlier wrapper questions",
+      "decision": "Use wrapper 76 for vague gem varieties, 77 for aquamarine, 78 for igneous host, 79 for cleaning, 80/81 for substitutes. Final wrapper 86 is the 25-photo plate."
+    }
+  ],
+  "release_decision": "Not published; source author/ungraded paper needed to restore missing figure, clipped text and incomplete keys.",
+  "held_items": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    14,
+    16,
+    21,
+    32,
+    37,
+    41,
+    42,
+    43,
+    44,
+    57,
+    58,
+    59,
+    66,
+    67,
+    68,
+    75,
+    82,
+    83,
+    84,
+    86
+  ]
+}

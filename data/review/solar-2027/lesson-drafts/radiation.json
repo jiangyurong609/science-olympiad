@@ -1,0 +1,127 @@
+{
+  "input_sha256": "97079eb76a01b3a7b83eb3eb979a57b7e5064a6fbddd8c77df888d7d2c6294a2",
+  "draft": {
+    "summary": "Use inverse-square flux, albedo, fourth-power emission, Wien shifts, and explicit equilibrium assumptions to interpret habitability data.",
+    "estimated_minutes": 30,
+    "cards": [
+      {
+        "title": "Flux and distance",
+        "body": "Flux is power received per unit area, in W\u00b7m\u207b\u00b2. For a point-like star, F \u221d 1/d\u00b2, so F\u2082/F\u2081 = (d\u2081/d\u2082)\u00b2. Doubling orbital distance gives one-fourth the stellar flux; halving distance gives four times the flux. This assumes the same stellar output, negligible absorption between star and planet, and distances measured from the star. Flux is not the same as total power emitted by the star."
+      },
+      {
+        "title": "Albedo and absorbed energy",
+        "body": "Bond albedo A is the fraction of incoming stellar energy reflected to space; the absorbed fraction is 1\u2212A. If S is stellar flux on an area perpendicular to the rays, a sphere intercepts power S\u03c0R\u00b2 but redistributes/radiates over 4\u03c0R\u00b2. Its globally averaged incoming flux is therefore S_global=S/4, and average absorbed flux is(1\u2212A)S/4. Higher Bond albedo reduces absorbed energy with other conditions fixed."
+      },
+      {
+        "title": "Stefan\u2013Boltzmann and equilibrium",
+        "body": "An ideal blackbody emits energy flux \u03c3T\u2074 per unit surface area. For a thermal emissivity \u03b5, emission is \u03b5\u03c3T\u2074, with T in kelvin. A spherical star with uniform modeled surface temperature has luminosity L=4\u03c0R_star\u00b2\u03b5\u03c3T\u2074. For a uniformly redistributing planet with negligible internal heating, radiative equilibrium gives T_eq=[(1\u2212A)S/(4\u03b5\u03c3)]^(1/4). Equal-emissivity temperature ratios obey T\u2082/T\u2081=(absorbed-flux\u2082/absorbed-flux\u2081)^(1/4). This equilibrium estimate does not by itself determine a greenhouse-warmed surface temperature."
+      },
+      {
+        "title": "Fourth powers and redistribution",
+        "body": "Fourth powers make temperature respond less dramatically than absorbed flux: if absorbed flux rises by 16, T_eq doubles; if it rises by 81, T_eq triples. The supplied synthetic table uses exactly these ratios for worlds A, B, and C, assuming equal emissivity, global redistribution, radiative equilibrium, and no greenhouse effect. Real planets can have day\u2013night or equator\u2013pole contrasts, clouds, seasons, atmospheric circulation, and internal heat."
+      },
+      {
+        "title": "Wien, spectra, and habitability",
+        "body": "Wien\u2019s law is \u03bb_peak = b/T, with b \u2248 3 \u00d7 10\u2076 nm\u00b7K in the supplied reference. Hotter objects peak at shorter wavelengths; cooler planets emit mainly infrared. A spectral peak can estimate a temperature under the blackbody assumption, while absorption features can indicate atmospheric materials only when calibration and uncertainty support that interpretation. A habitable zone is a model-based orbital range where surface liquid water could potentially exist\u2014not proof of water, life, or a suitable atmosphere. Equilibrium temperature is not necessarily surface temperature when greenhouse warming or poor heat redistribution matters."
+      }
+    ],
+    "worked_example": {
+      "prompt": "A synthetic planet moves from distance d to 2d around the same star. Its Bond albedo changes from 0 to 3/4, while the original planet has albedo 0. Compare absorbed stellar flux and equilibrium temperature.",
+      "steps": [
+        "Distance alone changes incident flux by (d/2d)\u00b2 = 1/4.",
+        "The original absorbed fraction is 1 \u2212 0 = 1.",
+        "The new absorbed fraction is 1 \u2212 3/4 = 1/4.",
+        "Therefore the new absorbed flux is (1/4)(1/4) = 1/16 of the original absorbed flux.",
+        "Because T_eq \u221d (absorbed flux)^(1/4), the new temperature ratio is (1/16)^(1/4) = 1/2, since 2\u2074 = 16.",
+        "This conclusion assumes equal emissivity, global redistribution, steady radiative equilibrium, and no greenhouse effect; it predicts effective equilibrium temperature, not necessarily surface temperature."
+      ]
+    },
+    "reading": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+        "what_to_read": "Radiation Laws, especially Wien\u2019s law and Stefan\u2013Boltzmann law.",
+        "what_to_extract": "Units, kelvin requirement, inverse temperature\u2013peak-wavelength relation, and fourth-power emission scaling."
+      },
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+        "what_to_read": "Incoming Sunlight and Earth\u2019s Energy Budget.",
+        "what_to_extract": "Why spherical geometry gives a factor of four, how albedo affects absorption, and why estimates carry uncertainty."
+      }
+    ],
+    "transfer": {
+      "prompt": "Two synthetic worlds orbit the same star. World X receives incident flux 9S and has albedo 8/9; World Y receives incident flux S and has albedo 0. With equal emissivity and global redistribution, determine which has the higher equilibrium temperature and by what factor.",
+      "criteria": [
+        "Compute absorbed global flux for X: (1 \u2212 8/9)(9S/4) = S/4.",
+        "Compute absorbed global flux for Y: (1 \u2212 0)(S/4) = S/4.",
+        "Conclude their equilibrium temperatures are equal because equal absorbed flux gives equal T_eq under the stated model.",
+        "Explain that the result does not establish equal surface temperatures if atmospheres, greenhouse effects, or heat redistribution differ."
+      ]
+    },
+    "checks": [
+      {
+        "question": "A planet\u2019s distance from its star increases from d to 3d, with stellar output and albedo unchanged. What happens to incident stellar flux?",
+        "choices": [
+          "It becomes 3 times larger",
+          "It becomes 1/3 as large",
+          "It becomes 1/9 as large",
+          "It becomes 1/27 as large"
+        ],
+        "correct_index": 2,
+        "explanation": "Inverse-square scaling gives F\u2082/F\u2081 = (d/3d)\u00b2 = 1/9.",
+        "image_kinds": []
+      },
+      {
+        "question": "A new synthetic world absorbs 256 times the reference flux. The worlds have equal emissivity and global redistribution, no internal heating, and radiative equilibrium without a greenhouse effect. Using T\u2074 proportional to absorbed flux, what is its temperature factor relative to the reference? Compare absolute temperatures.",
+        "choices": [
+          "2 times",
+          "4 times",
+          "8 times",
+          "16 times"
+        ],
+        "correct_index": 1,
+        "explanation": "The temperature factor is the fourth root of 256. Since 4\u2074=256, the new temperature is 4 times the reference. The fourth-power relation applies to absolute temperature, not degrees Celsius.",
+        "image_kinds": []
+      },
+      {
+        "question": "A thermal spectrum peaks at 600 nm for one object and 300 nm for another. Assuming blackbody-like thermal spectra and Wien\u2019s law, what is the best conclusion?",
+        "choices": [
+          "The 300 nm object has about twice the absolute temperature",
+          "The 600 nm object has about twice the absolute temperature",
+          "Both objects have the same temperature",
+          "Peak wavelength gives distance, not temperature"
+        ],
+        "correct_index": 0,
+        "explanation": "Since \u03bb_peak is inversely proportional to T, halving wavelength doubles temperature under the blackbody approximation.",
+        "image_kinds": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+        "title": "5.2 The Electromagnetic Spectrum - Astronomy 2e | OpenStax"
+      },
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+        "title": "Climate and Earth\u2019s Energy Budget - NASA Earth Observatory"
+      },
+      {
+        "url": "https://science.nasa.gov/exoplanets/habitable-zone/",
+        "title": "The Habitable Zone - NASA Science"
+      }
+    ],
+    "scope_coverage": [
+      "Flux and inverse-square reasoning",
+      "Bond albedo and absorbed fraction",
+      "Stefan\u2013Boltzmann law and emissivity",
+      "Wien displacement law",
+      "Equilibrium temperature, redistribution, greenhouse, and uncertainty assumptions",
+      "Fourth-power ratios and calculator-free interpretation"
+    ],
+    "limitations": [
+      "No mission-specific objective, instrument, or tradeoff is taught because the supplied substantive sources do not support reliable mission specifications for this lesson.",
+      "The figure_data chart is explicitly synthetic, not a real measurement or laboratory spectrum.",
+      "This lesson does not cover the full object list, exoplanet detection methods, gravity, chemistry, biology, or detailed mission engineering.",
+      "Equilibrium calculations omit greenhouse effects, internal heating, seasonal variation, clouds, and incomplete heat redistribution unless explicitly stated."
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "suite_sha256": "f6ecd97c4b2b0079db9f58aff0fe4aff6b405f1f11b8d17598143a033a8ccf87",
+  "all_passed": true,
+  "checks": [
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 3,
+      "topic": "cells-tissues",
+      "inputs": {
+        "scale_bar_pixels": 240,
+        "scale_bar_micrometres": 120,
+        "cell_pixels": 70,
+        "numeric_answer": 35,
+        "numeric_task": "Find the cell length in micrometres from its pixel length and the pixel/physical length of the scale bar. This is a synthetic measurement record, not a scale inferred from an attached micrograph."
+      },
+      "independently_derived": "35",
+      "authored_answer": "35.00",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 15,
+      "topic": "leaves-stomata",
+      "inputs": {
+        "start_g": 112.4,
+        "end_g": 110.6,
+        "control_evaporation_g": 0.3,
+        "minutes": 30,
+        "numeric_answer": 0.05,
+        "numeric_task": "Calculate mean plant water-loss rate in g/min after subtracting the matched nonplant evaporation control; water uptake/storage differences are stipulated negligible."
+      },
+      "independently_derived": "0.05",
+      "authored_answer": "0.05",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 19,
+      "topic": "transport-storage",
+      "inputs": {
+        "tracer_distance_cm": 24,
+        "minutes": 16,
+        "numeric_answer": 1.5,
+        "numeric_task": "Calculate average observed tracer-front speed in cm/min. This does not measure the speed of every individual molecule or prove a transport mechanism."
+      },
+      "independently_derived": "1.5",
+      "authored_answer": "1.5",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 27,
+      "topic": "photosynthesis-respiration",
+      "inputs": {
+        "net_CO2_uptake": 8,
+        "respiration_CO2_release": 3,
+        "numeric_answer": 11,
+        "units": "micromol CO2 m^-2 s^-1",
+        "assumption": "Respiration rate is unchanged between the measured dark and light conditions; gross photosynthesis equals net CO2 uptake plus respiration CO2 release.",
+        "numeric_task": "Calculate gross photosynthetic CO2 fixation using the stipulated rate balance."
+      },
+      "independently_derived": "11",
+      "authored_answer": "11",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 39,
+      "topic": "seeds-propagation",
+      "inputs": {
+        "tested": 90,
+        "germinated": 63,
+        "numeric_answer": 70,
+        "numeric_task": "Calculate germination percentage. Each seed counts once; observation period and germination criterion are identical."
+      },
+      "independently_derived": "70",
+      "authored_answer": "70",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 43,
+      "topic": "genetics-breeding",
+      "inputs": {
+        "cross": "Aa \u00d7 aa",
+        "total_offspring": 160,
+        "dominance": "A completely dominant to a; diploid parents, random fertilization, equal viability, no segregation distortion",
+        "numeric_answer": 80,
+        "numeric_task": "Find the expected number of offspring showing the dominant phenotype. Expected number is not a guarantee for an observed sample."
+      },
+      "independently_derived": "80",
+      "authored_answer": "80",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 47,
+      "topic": "global-cycles",
+      "inputs": {
+        "GPP": 480,
+        "autotrophic_respiration": 180,
+        "numeric_answer": 300,
+        "units": "g C m^-2 yr^-1",
+        "numeric_task": "Calculate net primary production from gross primary production minus plant autotrophic respiration. Do not subtract heterotrophic respiration again."
+      },
+      "independently_derived": "300",
+      "authored_answer": "300",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-1",
+      "position": 51,
+      "topic": "competition-communities",
+      "inputs": {
+        "single_species_mass_per_plant_g": 72,
+        "mixed_species_mass_per_focal_plant_g": 54,
+        "total_density_per_pot": 10,
+        "numeric_answer": 25,
+        "numeric_task": "Calculate percentage reduction in focal-plant mean dry mass relative to its single-species control. Both treatments have equal total plant density and environmental conditions. This contrast alone cannot separate resource competition from other interactions."
+      },
+      "independently_derived": "25",
+      "authored_answer": "25",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 3,
+      "topic": "cells-tissues",
+      "inputs": {
+        "eyepiece_factor": 10,
+        "objective_factor": 40,
+        "operation": "multiply"
+      },
+      "independently_derived": "400",
+      "authored_answer": "400",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 15,
+      "topic": "leaves-stomata",
+      "inputs": {
+        "A_loss_g": 1.2,
+        "A_minutes": 20,
+        "A_area_cm2": 100,
+        "B_loss_g": 0.9,
+        "B_minutes": 30,
+        "B_area_cm2": 150
+      },
+      "independently_derived": "3",
+      "authored_answer": "3",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 19,
+      "topic": "transport-storage",
+      "inputs": {
+        "concentration_g_per_mL": 0.12,
+        "flow_mL_per_minute": 0.05,
+        "minutes": 60
+      },
+      "independently_derived": "0.3600",
+      "authored_answer": "0.36",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 27,
+      "topic": "photosynthesis-respiration",
+      "inputs": {
+        "light_low": 40,
+        "net_low": -1,
+        "light_high": 80,
+        "net_high": 3,
+        "model": "linear interpolation"
+      },
+      "independently_derived": "50",
+      "authored_answer": "50",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 39,
+      "topic": "seeds-propagation",
+      "inputs": {
+        "haploid_n": 9,
+        "polar_nuclei": 2,
+        "sperm_nuclei": 1
+      },
+      "independently_derived": "27",
+      "authored_answer": "27",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 43,
+      "topic": "genetics-breeding",
+      "inputs": {
+        "diploid_chromosomes": 28,
+        "meiotic_reduction_factor": 2
+      },
+      "independently_derived": "14",
+      "authored_answer": "14",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 47,
+      "topic": "global-cycles",
+      "inputs": {
+        "initial_nitrate_N": 10,
+        "nitrification_addition": 7,
+        "uptake_removal": 8,
+        "leaching_removal": 3,
+        "denitrification_removal": 2
+      },
+      "independently_derived": "4",
+      "authored_answer": "4",
+      "passed": true
+    },
+    {
+      "test_id": "botany-2027-evidence-2",
+      "position": 51,
+      "topic": "competition-communities",
+      "inputs": {
+        "area_m2": 0.5,
+        "focal_count": 12,
+        "focal_mean_g": 6,
+        "neighbor_count": 8,
+        "neighbor_mean_g": 4
+      },
+      "independently_derived": "208",
+      "authored_answer": "208",
+      "passed": true
+    }
+  ]
+}

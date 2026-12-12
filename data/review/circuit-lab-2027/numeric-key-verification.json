@@ -1,0 +1,168 @@
+{
+  "suite_sha256": "06027d6409a32b3b11b6865ffd1c7fd15b5acc34575f32242bf95422f04dc920",
+  "all_passed": true,
+  "checks": [
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 3,
+      "topic": "charge-fields",
+      "visible_stem": "Point charges+2.0 nC and\u22125.0 nC at0.10 m in air, k=9.0e9 N m\u00b2/C\u00b2. Find force magnitude in micronewtons; sign interpreted separately. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "9.000000",
+      "authored_answer": "9.0",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 7,
+      "topic": "current-voltage",
+      "visible_stem": "0.018 C passes a point in3.0 s. Find average conventional current in mA. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "6.000",
+      "authored_answer": "6",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 11,
+      "topic": "resistors",
+      "visible_stem": "Supplied lookup: brown=1, black=0, orange multiplier=1000, gold tolerance=\u00b15%. A four-band brown-black-orange-gold resistor: calculate upper nominal-tolerance resistance bound in k\u03a9. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "10.50",
+      "authored_answer": "10.5",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 19,
+      "topic": "series-schematics",
+      "visible_stem": "Use actual figure:9 V source,150 \u03a9 and300 \u03a9 series. Find equivalent resistance in \u03a9. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "450",
+      "authored_answer": "450",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 23,
+      "topic": "parallel-networks",
+      "visible_stem": "Use actual mixed figure:9 V,150 \u03a9 in series with300 \u03a9 parallel450 \u03a9. Find source current in mA rounded to0.01 mA. All resistors fixed ohmic, ideal source/wires. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "27.27272727272727272727272727",
+      "authored_answer": "27.27",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 27,
+      "topic": "power-energy",
+      "visible_stem": "Nominal3.6 V1.5 Ah battery charges from5.0 V1.0 A constant maximum charger output at75% constant energy efficiency. Assume nominal battery voltage and no taper. Find modeled charging time in h, nearest0.01 h. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "1.44",
+      "authored_answer": "1.44",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 39,
+      "topic": "diodes-leds",
+      "visible_stem": "Ideal6.0 V DC source, one forward LED with specified fixed2.0 V drop at desired10 mA. Series resistance needed in \u03a9. Positive source\u2192anode\u2192LED cathode\u2192resistor\u2192source negative. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "4E+2",
+      "authored_answer": "400",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 51,
+      "topic": "combinational",
+      "visible_stem": "Add whole-number binary1101\u2082+0110\u2082. Enter the decimal value of their sum. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "19",
+      "authored_answer": "19",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-1",
+      "position": 55,
+      "topic": "meters-breadboards",
+      "visible_stem": "An ideal 12 V DC source feeds a fixed 4.00 k\u03a9 ohmic resistor and an unknown fixed ohmic resistor R_X in series, in that order from positive to negative. An ideal voltmeter across R_X reads 4.00 V and draws no current. Find R_X in k\u03a9. Enter the number only.",
+      "independently_derived": "2",
+      "authored_answer": "2",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 3,
+      "topic": "charge-fields",
+      "visible_stem": "Initial point-charge force magnitude18 \u03bcN. Double one charge, triple separation, other charge and medium unchanged. Find new magnitude in \u03bcN. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "4",
+      "authored_answer": "4",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 7,
+      "topic": "current-voltage",
+      "visible_stem": "An ideal12 V DC supply transfers2.4 J of electrical energy in40 s through a fixed ohmic load. Find average current in mA. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "5.000",
+      "authored_answer": "5",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 11,
+      "topic": "resistors",
+      "visible_stem": "A uniform wire at unchanged material and temperature initially has resistance 0.12 \u03a9. A replacement has three times the length and twice the cross-sectional area. Find its resistance in \u03a9. Enter the number only.",
+      "independently_derived": "0.18",
+      "authored_answer": "0.18",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 19,
+      "topic": "series-schematics",
+      "visible_stem": "Use actual figure:15 V source,200 \u03a9 and400 \u03a9 in series. Find current in mA. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "25.000",
+      "authored_answer": "25",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 23,
+      "topic": "parallel-networks",
+      "visible_stem": "Use the supplied ideal 15 V DC mixed circuit: R1 = 200 \u03a9 is in series with R2 = 400 \u03a9 parallel R3 = 600 \u03a9. The R3 branch becomes open; all other connections, fixed ohmic resistances and the ideal source voltage remain unchanged. Find the percent decrease in source current relative to the intact circuit, rounded to0.01%. Enter the number only.",
+      "independently_derived": "26.66666666666666666666666666",
+      "authored_answer": "26.67",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 27,
+      "topic": "power-energy",
+      "visible_stem": "A negotiated charger output mode is9.0 V2.0 A. It supplies that constant output for0.75 h; measured battery energy gain is12.0 Wh. Compute charging energy efficiency as percent, nearest0.01% (battery gain/output energy). Other advertised modes are not simultaneously active. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "88.88888888888888888888888889",
+      "authored_answer": "88.89",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 39,
+      "topic": "diodes-leds",
+      "visible_stem": "An ideal9.0 V source feeds two parallel identical branches. Each branch has one forward LED with stipulated3.0 V constant drop and its own300 \u03a9 series resistor. Calculate total source current in mA. Wires ideal; do not infer actual luminous intensity. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "40.00",
+      "authored_answer": "40",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 51,
+      "topic": "combinational",
+      "visible_stem": "For an ideal full adder with three independent input bits A,B,Cin, count how many of the8 input combinations give carry-out1. Enter the integer count. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "4",
+      "authored_answer": "4",
+      "passed": true
+    },
+    {
+      "test_id": "circuit-lab-2027-evidence-2",
+      "position": 55,
+      "topic": "meters-breadboards",
+      "visible_stem": "An ideal12 V source feeds a known100 k\u03a9 resistor then an unknown100 k\u03a9 resistor in series. A real voltmeter modeled as100 k\u03a9 is connected across the unknown, so it loads it in parallel. Calculate the displayed voltage in V. Other connections ideal. Enter the requested numerical result only, without a unit.",
+      "independently_derived": "4",
+      "authored_answer": "4",
+      "passed": true
+    }
+  ]
+}

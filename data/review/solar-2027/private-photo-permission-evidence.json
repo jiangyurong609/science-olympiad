@@ -1,0 +1,314 @@
+[
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00257.json",
+    "source_record_sha256": "82c37cac605650a7f2ea7ed1f7181dba902f726cdf71b24a67b9223921be05e8",
+    "image_sha256": "93ba4bcabe266daa6cd33dbffae01deaaa3dcf159cc86b5be4201290b9fabc81",
+    "source_url": "https://images.nasa.gov/details/PIA00257",
+    "attribution": "NASA/JPL",
+    "processing_caption": "Venus: radar mosaics mapped onto a simulated globe; artificial display color, not an optical photograph.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00478.json",
+    "source_record_sha256": "082b0bf5c0520b5fbf6ebbec49555d8819466ad144c57460ae66d76c419b2f54",
+    "image_sha256": "a1d15efee7e34d1b0aeeff612183c69b427adfc017d601ebf20809ce5feb866d",
+    "source_url": "https://images.nasa.gov/details/PIA00478",
+    "attribution": "NASA/JPL",
+    "processing_caption": "Venus: radar mosaics on a simulated globe with a coordinate grid; data gaps include other orbital data or a constant fill value.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA24802.json",
+    "source_record_sha256": "1e0ec8e7abe4ea9e9c306c4721ea0566f20818e34fe99024ee722b43e2ded2cd",
+    "image_sha256": "ed7f27de066a0e340d4a2c5462edc4189b2be6b15c111e99d80ebd51f66c9d78",
+    "source_url": "https://images.nasa.gov/details/PIA24802",
+    "attribution": "NASA/JPL-Caltech/ASU/MSSS",
+    "processing_caption": "Mars: enhanced-color Perseverance camera image of a layered outcrop. Color bands were processed to improve contrast.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA25325.json",
+    "source_record_sha256": "291a359496d35e1b7fb016bf709b21416bf0fdec1042753bef6548ed69a11532",
+    "image_sha256": "fc580f913b46cff3edba8b9c94fd6a3eab51835a8ed7ccfab766cfabf9e49367",
+    "source_url": "https://images.nasa.gov/details/PIA25325",
+    "attribution": "NASA/JPL-Caltech",
+    "processing_caption": "Mars: a Perseverance hazard-camera view of a banded rocky outcrop, with rover hardware and shadows in the frame. No physical scale is supplied.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00723.json",
+    "source_record_sha256": "6292d633a227385891175ab1490d6d0cf6264e67d1a2d425ea96016c80781cf6",
+    "image_sha256": "2b9aeb3ecb3ef7a31e4531910d0bb63c1201101788592d82bebaa45385fe1020",
+    "source_url": "https://images.nasa.gov/details/PIA00723",
+    "attribution": "NASA/JPL",
+    "processing_caption": "Europa: a higher-resolution Galileo mosaic inset into an earlier low-resolution global optical view; this is a composite with different image scales.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00502.json",
+    "source_record_sha256": "5b9d9ade2e5db2293b18850c267af26f6b8885ab4c87b625a4fc62051c44816d",
+    "image_sha256": "6977bae53c1fc484f00dc8ba1e2173650d179f7d44a3725868e584f0a3480b2d",
+    "source_url": "https://images.nasa.gov/details/PIA00502",
+    "attribution": "NASA/JPL/DLR",
+    "processing_caption": "Europa: approximate natural color at left and a false-color violet/green/infrared composite at right.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00278.json",
+    "source_record_sha256": "decc47c7796b35f8a85e43ec1f063884d31f9d1107a5bd3ecb6277438387979f",
+    "image_sha256": "da703567e35a2706d15986c7da708fc2cca3d385ce8f4ff04538a285545f2326",
+    "source_url": "https://images.nasa.gov/details/PIA00278",
+    "attribution": "NASA/JPL",
+    "processing_caption": "Ganymede: close spacecraft optical view of dark terrain in Galileo Regio.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00580.json",
+    "source_record_sha256": "691d9a58ff522c1ea2cbfb1f949ad20231b4b462eb0d9ab1c41d981d54ec9ed3",
+    "image_sha256": "06ed0ec4dc4193eaef2929c259b3156d8d835fe815fba5fb6e0c83df4dcdce7a",
+    "source_url": "https://images.nasa.gov/details/PIA00580",
+    "attribution": "NASA/JPL",
+    "processing_caption": "Ganymede: a high-resolution Galileo Regio optical mosaic shown within broader context.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA07758.json",
+    "source_record_sha256": "d3f4fd5b20dfd6dc8cbf414ca715314adee3597cd9f3ccc7ee9ca55f56c4b37a",
+    "image_sha256": "3420733e3de29dac4667b1d15935afa5ecfd7bd3f118952b27e19c9370ddfdfa",
+    "source_url": "https://images.nasa.gov/details/PIA07758",
+    "attribution": "NASA/JPL/Space Science Institute",
+    "processing_caption": "Enceladus: backlit Cassini optical image of material above the limb; brightness is scattered light.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA07759.json",
+    "source_record_sha256": "92ca6ec649da080fc68c55ad5a03c92772c5e550815d9b22b572289e9c8021d1",
+    "image_sha256": "88420462eb7307d40f019788bf7e356836f8db5a4fa73305a1156be0b785e321",
+    "source_url": "https://images.nasa.gov/details/PIA07759",
+    "attribution": "NASA/JPL/Space Science Institute",
+    "processing_caption": "Enceladus: strongly enhanced and artificially colorized backlit Cassini optical image; the colors are display values, not separate chemical measurements.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA08630.json",
+    "source_record_sha256": "a44a7c22e6fbe42e47f721c7e781dd96ff7c44f0a70096e158c413f960e1febd",
+    "image_sha256": "ee94f4bd4a9bcc84ecfd95fd1116d2d413802eb1ceac7ab061de1b64ec8c9fcd",
+    "source_url": "https://images.nasa.gov/details/PIA08630",
+    "attribution": "NASA/JPL-Caltech/ASI",
+    "processing_caption": "Titan: Cassini radar-return image of northern lake-like terrain; brightness is radar return, not natural color.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  },
+  {
+    "source_record": "data/review/solar-2027/photo-candidates/PIA12162.json",
+    "source_record_sha256": "a8b46b71be2050a1217c87a1ed9281d17dfdab2fe2f1118b2505b2563757cf15",
+    "image_sha256": "d3dac621eb16cfee592b2421cfbacf168e2c5589718a5c25b49204b6832bdd37",
+    "source_url": "https://images.nasa.gov/details/PIA12162",
+    "attribution": "NASA/JPL-Caltech/ASI",
+    "processing_caption": "Titan: Cassini synthetic-aperture radar mosaic of a dark region; low return alone does not determine its material or origin.",
+    "licence_basis": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "access_method": "Public web source reader, 2026-11-30; direct local HTTP returned403",
+      "summary": "JPL permits reuse unless an exception is stated. Preserve caption credit and imply no endorsement. Logos, identifiable persons and third-party ownership require separate attention. Caption notices control third-party restrictions. Selected educational spacecraft images contain no logos or persons; their retained metadata was inspected for ownership restrictions.",
+      "source_location": "JPL Image Use Policy, policy body and Special Cases, public reader lines7\u201318",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization"
+    },
+    "visual_inspection": "Agent inspected retained contact sheets and the replacement PIA25325 image itself. No people or institutional insignia visible. Agency-provided image bytes unchanged. This is not a human SME review, exclusive NASA ownership claim or individual permission letter.",
+    "visual_evidence": [
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-1.png",
+        "sha256": "2f6bc611d5f326bef5355cf0d88749659372ce54d9a61b80ca22541a03667e98"
+      },
+      {
+        "file": "data/review/solar-2027/photo-review/exam-photos-2.png",
+        "sha256": "277a314d86d94df699dbd120bf6bb07a26c1d88e935e8c8b92efdb14e0d75e2f"
+      }
+    ]
+  }
+]

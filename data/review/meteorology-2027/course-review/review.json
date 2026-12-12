@@ -1,0 +1,399 @@
+{
+  "checks": {
+    "met-core-2027-radar-satellite": {
+      "input_sha256": "57bc8511f2b55c88e1ccf03f3375d6de979f710cdc6d0b6544a909e6e87d9134",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-radar-satellite-check-1",
+            "index": 0,
+            "reason": "Region R combines strong reflectivity, a tight inbound/outbound radial-velocity couplet (-80 and +85 kt), and reduced correlation coefficients (0.72\u20130.75), supporting a debris signature. Region S has low reflectivity and no velocity couplet; its low correlation alone is insufficient."
+          },
+          {
+            "id": "met-core-2027-radar-satellite-check-2",
+            "index": 1,
+            "reason": "Thermal IR detects emitted radiation and provides cloud-top brightness temperature, including at night. Visible-channel reflected sunlight is unavailable at local midnight."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The image alt text is generic and does not convey the key evidence needed for independent access: Region R contains the strong reflectivity, opposite-signed velocity couplet, and low CC, while Region S has weak reflectivity, uniform velocity, and low CC. Consider adding a concise data summary or an accessible table.",
+          "The satellite figure labels the visible panel as unavailable at local midnight, which is appropriate, but the lesson could explicitly distinguish brightness temperature from actual physical cloud-top temperature because atmospheric absorption and emissivity introduce interpretation caveats.",
+          "The lesson appropriately labels the gallery as synthetic training data and the written task as unscored. The MC checkpoints assess only the stated concepts; they do not establish written mastery or empirical difficulty calibration."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-profiles": {
+      "input_sha256": "759209ca5a6cbffe157b44547a909d237905ca03eeb97080cb81a7a2a8e12fd7",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-profiles-check-1",
+            "index": 3,
+            "reason": "An inversion is where temperature increases with height; temperature rises from 27\u00b0C at 900 hPa to 29\u00b0C at 850 hPa."
+          },
+          {
+            "id": "met-core-2027-profiles-check-2",
+            "index": 2,
+            "reason": "A hodograph connects the tips of wind vectors at successive heights."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically consistent with the provided synthetic figure: the 900\u2013850 hPa layer is an inversion, the 700\u2013600 hPa temperature\u2013dew-point spreads are small, and the 0\u20136 km shear is sqrt(21\u00b2+28\u00b2) = 35 kt.",
+          "The lesson appropriately limits claims about cloud formation, storm initiation, and tornadogenesis; it does not present self-check writing as scored mastery or empirical difficulty calibration.",
+          "The figure and checkpoint keys are unambiguous, and the two scored multiple-choice checkpoints have sufficient stimulus or definitions."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-observations": {
+      "input_sha256": "3c431ba0917be93bbdf9e5bedcbed42959373e552a0634ded1513faf1d32e163",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-observations-check-1",
+            "index": 3,
+            "reason": "In METAR wind coding, 25025G40KT means wind from 250\u00b0 at 25 kt, gusting to 40 kt."
+          },
+          {
+            "id": "met-core-2027-observations-check-2",
+            "index": 1,
+            "reason": "The three-digit sea-level pressure code 765 represents 976.5 hPa; the leading 9 is inferred for the typical sea-level pressure range and the final digit is tenths."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-environment": {
+      "input_sha256": "1eb878a682c6672b088b53223357bc989a1529226f0708cbc4f2492a0a9b8cb4",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-environment-check-1",
+            "index": 2,
+            "reason": "A dryline is primarily defined by a sharp contrast in moisture, especially low-level dew point."
+          },
+          {
+            "id": "met-core-2027-environment-check-2",
+            "index": 2,
+            "reason": "A stalled atmospheric river can keep transporting moisture and forcing ascent over the same region, sustaining heavy rainfall and increasing flood risk."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written task is appropriately labeled as an unscored self-check; its criteria address the requested physical controls and verification observation. The lesson does not claim written mastery or empirical difficulty calibration.",
+          "No diagrams or arithmetic items are included, so those audit dimensions are not applicable here."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-winds-tornadoes": {
+      "input_sha256": "602e155edcb5d16c795f65237e1f8171e09f3fe7d6d96779a5ebd3eccbde2c60",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-winds-tornadoes-check-1",
+            "index": 2,
+            "reason": "An EF rating is based on surveyed damage indicators and the degrees of damage observed, not radar appearance or social-media reports."
+          },
+          {
+            "id": "met-core-2027-winds-tornadoes-check-2",
+            "index": 1,
+            "reason": "A downburst produces surface outflow that spreads divergently away from the impact area."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and its two scored multiple-choice checkpoints have clear, unambiguous keys.",
+          "The written damage-pattern task is appropriately treated as an unscored self-check; it does not claim written mastery or empirical difficulty calibration.",
+          "For stronger sourcing, consider adding a direct NOAA/NWS or SPC reference for the Enhanced Fujita Scale and damage indicators."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-thunderstorms": {
+      "input_sha256": "fb59335365c8aab6b9ad95108d0906e2ab4aa666fa9cbc94928fed7e06742092",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-thunderstorms-check-1",
+            "index": 1,
+            "reason": "A supercell is distinguished by a persistent deep rotating updraft."
+          },
+          {
+            "id": "met-core-2027-thunderstorms-check-2",
+            "index": 2,
+            "reason": "A measured gust of 63 mph exceeds the severe thunderstorm wind threshold of 58 mph."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and the scored multiple-choice keys are unambiguous. The written task is a self-check only, so it does not establish written mastery or empirical difficulty calibration.",
+          "The lesson uses text-only synthetic evidence; adding a simple cell-life-cycle or training/backbuilding diagram could better reflect the event\u2019s emphasis on interpreting images and data, but this is an enhancement rather than a substantive defect.",
+          "The MCC criteria are correctly presented as a traditional satellite-definition convention; students should use the specified convention rather than assume all sources use identical thresholds."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-precipitation": {
+      "input_sha256": "12a74e08665b31a5d7601806fd7c787345c2cb1332066ca108c8aacb8a7e0a10",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-precipitation-check-1",
+            "index": 0,
+            "reason": "Profile B has a deep warm layer that melts snow, followed by a deep subfreezing layer that allows the drops to refreeze into sleet."
+          },
+          {
+            "id": "met-core-2027-precipitation-check-2",
+            "index": 1,
+            "reason": "Riming is the collection and freezing of supercooled droplets onto an ice particle."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound under its explicitly stated idealized profile assumptions. In an operational setting, precipitation type also depends on hydrometeor size, fall speed, humidity, melting/refreezing rates, and particle history; the lesson appropriately notes this limitation.",
+          "The synthetic graph\u2019s dashed 0 \u00b0C line is inferable from the x-axis but could be labeled directly to improve accessibility and reduce ambiguity.",
+          "The lesson covers a focused subset of the 2027 precipitation topic rather than the full scope, including IDF curves, return periods, precipitation impacts, and detailed hail analysis."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-tropical": {
+      "input_sha256": "20a316fc893cc9a15f23e8e5b00f6c12ab32e2f8bdf655bfbd25de5a2e82ac64",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-tropical-check-1",
+            "index": 0,
+            "reason": "The Saffir\u2013Simpson Hurricane Wind Scale classifies hurricanes by maximum 1-minute sustained wind speed."
+          },
+          {
+            "id": "met-core-2027-tropical-check-2",
+            "index": 0,
+            "reason": "At T+12 h, storm tide equals tide plus surge: 1.1 m + 1.4 m = 2.5 m."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-rain-impacts": {
+      "input_sha256": "61616cb0bf3cad38c34b8e3168eb69fc9856c741d6c2c72f281e3184db446e50",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-rain-impacts-check-1",
+            "index": 1,
+            "reason": "18 mm in 30 minutes (0.5 hour) gives 18 \u00f7 0.5 = 36 mm/hour."
+          },
+          {
+            "id": "met-core-2027-rain-impacts-check-2",
+            "index": 2,
+            "reason": "Impervious surfaces reduce infiltration, while drainage systems speed water routing."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The figure includes gust and hail data that are not used in the written task; label them as intentionally unused or add a brief interpretation question to reduce distraction.",
+          "For stronger event alignment, consider adding a data-interpretation item requiring students to distinguish gauge rainfall from catchment-average or radar-estimated rainfall, since the essentials introduce spatial support differences."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-heat-drought": {
+      "input_sha256": "5325446b7716cefc34a91233a288263820ae5a3f443636942e4d558b54807253",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-heat-drought-check-1",
+            "index": 2,
+            "reason": "Dry soil provides less moisture for evaporation, reducing evaporative cooling and allowing more available energy to become sensible heating."
+          },
+          {
+            "id": "met-core-2027-heat-drought-check-2",
+            "index": 3,
+            "reason": "Meteorological drought is identified by comparing conditions with an appropriate local climatological baseline over a relevant timescale."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and appropriately scoped to drought and heat-wave concepts. It does not include a graph, map, or other data-display interpretation task; this is acceptable for this focused lesson, but additional lessons or assessments should provide the data interpretation required by the event rules.",
+          "The written task is explicitly a self-check and is not scored, so it should not be used to infer written mastery or empirical difficulty."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-lightning-safety": {
+      "input_sha256": "f05154d050a3c16dbcb772511eab99806e8009954333dd5144b9f2a8fbba6f49",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-lightning-safety-check-1",
+            "index": 3,
+            "reason": "A warning indicates that the hazard is occurring, imminent, or radar-indicated."
+          },
+          {
+            "id": "met-core-2027-lightning-safety-check-2",
+            "index": 2,
+            "reason": "A substantial building or enclosed hard-topped vehicle provides suitable lightning shelter; isolated trees, exposed areas, and open-sided shelters do not."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound but covers only a narrow portion of the lightning and warning topics in the 2027 Meteorology B scope; it does not address lightning direction-finding systems, lightning types in detail, or the physical polarity mechanism of charge separation.",
+          "The phrase \"radar-indicated\" in the first checkpoint is understandable but could be phrased more precisely as \"occurring, imminent, or indicated by reliable observations such as radar or trained spotter reports.\"",
+          "The written task is explicitly an unscored self-check, so it cannot provide evidence of written mastery. The two multiple-choice checkpoints assess warning terminology and lightning shelter selection only, not the full written reasoning task."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-winter": {
+      "input_sha256": "cc2a12b20121abfef0e8982661db4ff5598f074e75a64542380002272592ac59",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-winter-check-1",
+            "index": 3,
+            "reason": "With wind from the west, fetch is the unobstructed distance across the lake in the eastward direction: 170 km."
+          },
+          {
+            "id": "met-core-2027-winter-check-2",
+            "index": 1,
+            "reason": "Blizzard conditions require strong wind, low visibility from falling or blowing snow, and sufficient duration; a specified extremely low temperature is not required."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound for its narrow focus on blizzards, lake-effect snow, and basic nor\u2019easter evidence, but it does not cover all severe-winter-storm content in the 2027 scope, such as nor\u2019easter development, ice-storm criteria, nor\u2019easters versus other cyclones, or winter-storm hazards and safety.",
+          "The written self-check states that visibility and falling/blowing snow persist throughout the entire three-hour interval. That is sufficient for this synthetic record, but the general blizzard criterion is visibility frequently below one-quarter mile for at least three consecutive hours, not necessarily continuously; consider making that distinction explicit.",
+          "The written criteria imply that the record qualifies as a blizzard but do not explicitly require the student to state the final conclusion. Adding \u201cTherefore, the record does/does not meet the blizzard definition\u201d would make the written rubric more directly assess the prompt.",
+          "The ice-storm card uses \u201csignificant ice accretion\u201d without a quantitative threshold or a clear definition. If ice storms remain in the lesson, add the intended operational definition or label this as a qualitative description."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-cases": {
+      "input_sha256": "a71f544f49dbe39aef74ff3176e2f1fb7b4002af7670bb7e1d417fd11b94dc50",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-cases-check-1",
+            "index": 3,
+            "reason": "A lifetime maximum wind and a landfall wind describe winds measured or estimated at different stages and times, so they are not directly equivalent."
+          },
+          {
+            "id": "met-core-2027-cases-check-2",
+            "index": 0,
+            "reason": "Ensemble spread represents conditional uncertainty among the different modeled outcomes."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound but narrow: it provides only a synthetic two-row wind table and does not practice maps, graphs, radar, precipitation, flooding, or other case-data formats emphasized by the event.",
+          "The lesson mentions recent 2022\u20132027 storm data, but the included evidence is synthetic rather than an actual recent case; this is appropriately labeled and should not be treated as event-specific empirical analysis.",
+          "The written self-check is useful for practice but is explicitly unscored, so it does not demonstrate written mastery or assess the quality of a student's causal reasoning."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "met-core-2027-advanced": {
+      "input_sha256": "60f0213722ee497b5f0d903a6b3a09facd6ccf74dc3e5bdf5cbe088769a1fb32",
+      "blind": {
+        "answers": [
+          {
+            "id": "met-core-2027-advanced-check-1",
+            "index": 1,
+            "reason": "The parcel LCL is the pressure where the supplied parcel first reaches saturation: 850 hPa."
+          },
+          {
+            "id": "met-core-2027-advanced-check-2",
+            "index": 0,
+            "reason": "A nominal 20-year return period corresponds to an annual exceedance probability of 1/20, or 5%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The Skew-T figure cannot independently establish the parcel LCL from plotted thermodynamic information because parcel moisture/dewpoint data and reference adiabats are omitted; the 850 hPa LCL is supplied explicitly in the annotation and text. This is sufficient for the stated training question, but it functions more as guided recognition than independent diagram interpretation.",
+          "The lesson appropriately frames return period as nominal and model-dependent. For maximum precision, state that the reciprocal relationship between return period and annual exceedance probability applies under the conventional stationary fitted-frequency model."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

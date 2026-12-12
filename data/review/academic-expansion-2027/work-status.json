@@ -1,0 +1,389 @@
+{
+  "objective": "Complete the remaining 11 subject updates and redesign public landing/course entry pages. User explicitly requested both.",
+  "subjects": {
+    "anatomy-and-physiology-b-2027": {
+      "status": "completed_live_regional_release",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "draft_lessons": 15,
+      "draft_checkpoints": 45,
+      "course_review": "data/review/anatomy-2027/course-review/review.json",
+      "retained_rejections": "data/review/anatomy-2027/course-repair",
+      "publication": "15 core/extension lessons live; Regional Paper 1 exam511 and Paper 2 exam509 live. Nineteen incomplete/prior-rotation papers retired reversibly. Runtime revision212.",
+      "course_review_passed": true,
+      "course_rollback_and_saved_work_verified": true,
+      "real_micrographs_added": true,
+      "grading_smoke": "output/academic-expansion-2026-11-29/anatomy/grading-smoke.json",
+      "browser_checks": [
+        "Student concise course map",
+        "Desktop and mobile figure load",
+        "Wrong-answer feedback then correct retry",
+        "Teacher course pagination, student breadcrumbs and topic coverage",
+        "Lesson resume position fixed and browser reload verified",
+        "Both real production student submissions and rubric partial credit",
+        "Teacher select-all across pages, private assignment preview/start/submit",
+        "Actual private tissue images and blank fresh exams/assignments",
+        "Production student denied staff insights and another student\u2019s answers",
+        "Assignment caption numbering confirmed against live server subset order"
+      ],
+      "runtime_release": "soplat-web-00212-np6; full backend preflight passed; 65 frontend checks passed for preceding UI changes; final assignment-numbering and current item-servability checks passed.",
+      "live_exam_ids": [
+        511,
+        509
+      ],
+      "production_evidence": "output/academic-expansion-2026-11-29/anatomy/prod-final-verification.json",
+      "synthetic_qa_cleanup": "output/academic-expansion-2026-11-29/anatomy/prod-qa-cleanup.json",
+      "remaining_limitations": [
+        "Two Regional papers; State/Nationals extensions have course checkpoint sampling, not a full advanced paper.",
+        "No human SME approval or empirical difficulty calibration is claimed."
+      ]
+    },
+    "heredity-b-2027": {
+      "status": "completed_live_regional_release",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "draft_lessons": 17,
+      "draft_checkpoints": 51,
+      "course_review": "data/review/heredity-2027/course-review/review.json",
+      "publication": "Course16/version2:17 lessons,51 checks; papers513 and514 each80questions/92points/strict50min live. Twelve older flagged papers retired reversibly; saved work retained.",
+      "scope": "10 Regional lessons, 6 State/Nationals extensions, 1 Nationals-only trp lesson. Official manual controls over initial audit grouping.",
+      "exam_experience_review": "data/review/heredity-2027/experience-review",
+      "production_revision": "soplat-web-00215-fxl",
+      "course_verification": "output/academic-expansion-2026-11-29/heredity/prod-course-verification.json",
+      "live_exam_ids": [
+        513,
+        514
+      ],
+      "production_evidence": "output/academic-expansion-2026-11-29/heredity/prod-final-verification.json",
+      "remaining_limitations": [
+        "Regional papers; advanced course extensions have checkpoint sampling, not a full advanced exam.",
+        "No human SME approval or empirical difficulty calibration claimed."
+      ]
+    },
+    "disease-detectives-b-2027": {
+      "status": "complete_live_verified",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "draft_lessons": 16,
+      "draft_checkpoints": 48,
+      "publication": "Live course15/version2:16lessons,48checks,14Regional+2advanced. Two66question/78point strict50minute papers515/516; actual production grading, all18privatefigures, student and teacher browsers verified.12historicalpapers archived from concrete exact-stem scope findings; saved work retained. Runtime217with closed-paper group collapsed.",
+      "course_review": "data/review/disease-2027/course-review/review.json",
+      "source_format_evidence": "output/academic-expansion-2026-11-29/disease-detectives/format-audit.json",
+      "draft_exam_questions": 66,
+      "draft_exam_points": 78,
+      "exam_ids": [
+        515,
+        516
+      ],
+      "course_verification": "output/academic-expansion-2026-11-29/disease-detectives/prod-course-verification.json",
+      "production_evidence": "output/academic-expansion-2026-11-29/disease-detectives/prod-final-verification.json",
+      "local_assignment_verification": "output/academic-expansion-2026-11-29/disease-detectives/local-assignment-verification.json",
+      "revision": "soplat-web-00217-jqc",
+      "synthetic_qa_cleanup": "output/academic-expansion-2026-11-29/disease-detectives/prod-qa-cleanup.json",
+      "student_access": "output/academic-expansion-2026-11-29/disease-detectives/prod-student-access.json",
+      "historical_scope": "data/review/disease-2027/historical-confirmed"
+    },
+    "solar-system-b-2027": {
+      "status": "course_and_two_exams_live_browser_verification_pending",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "course_outline": "data/review/solar-2027/course-outline.json",
+      "baseline": "output/academic-expansion-2026-11-29/solar-system/before.json",
+      "format_audit": "output/academic-expansion-2026-11-29/solar-system/format-audit.json",
+      "draft_lessons": 14,
+      "draft_checkpoints": 42,
+      "course_review": "data/review/solar-2027/course-review/review.json",
+      "browser_status": "BrowserSkill still has no connected browser; owner informed and reconnection question pending. Authenticated production student API and read-only teacher service checks passed; browser check is not claimed.",
+      "course_review_passed": true,
+      "local_course_rollback": "output/academic-expansion-2026-11-29/solar-system/local-course-rollback.json",
+      "local_course_api": "output/academic-expansion-2026-11-29/solar-system/local-course-api-verification.json",
+      "local_checks": "42checkpoints,15images with bytes/dimensions,student403staffinsights,old/newprogressretained; browser not used.",
+      "course_id": 10,
+      "course_version": 2,
+      "live_lessons": 14,
+      "live_checkpoints": 42,
+      "runtime_revision": "soplat-web-00218-n58",
+      "course_verification": "output/academic-expansion-2026-11-29/solar-system/prod-course-api-verification.json",
+      "course_render_audit": "output/academic-expansion-2026-11-29/solar-system/prod-rendered-audit.json",
+      "live_exams": [
+        517,
+        518
+      ],
+      "live_exam_format": "Paper1:60questions/78points; Paper2:60questions/80points; strict50minutes/no calculators.20math tasks and13visual tasks each.",
+      "production_verification": "output/academic-expansion-2026-11-29/solar-system/production-verification.json",
+      "exams_review": "data/review/solar-2027/exam-review/review.json",
+      "local_assignment": "output/academic-expansion-2026-11-29/solar-system/local-assignment-verification.json",
+      "historical_archived": 9,
+      "old_short_mocks_replaced": 2
+    },
+    "water-quality-b-2027": {
+      "status": "completed_live_regional_release_browser_pending",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "exact_scope_note": "2027marine/estuary, not freshwater. Official30/30/30/10weights;23listedreef-organismgroups; device testing10%requires actual built instrument, cannot be certified by an online written answer. Written practice must state its practical limitation.",
+      "course_outline": "data/review/water-quality-2027/course-outline.json",
+      "rule_overlay": "docs/season_2027/manual_scope/water-quality-corrections-2026-11-06.md",
+      "source_cautions": "data/review/water-quality-2027/source-cautions.json",
+      "next": "Finish organism scientific sources and open-licensed photos, author condensed course and two90point written papers; review/grade/timer/private assignments/rollback/deploy/publish individually. Physical salinometer credit remains separate.",
+      "effective_rules": "docs/season_2027/manual_scope/water-quality-2027-effective.md",
+      "course_target": {
+        "lessons": 16,
+        "checkpoints": 48
+      },
+      "exam_target": {
+        "papers": 2,
+        "questions_each": 60,
+        "points_each": 90,
+        "strict_minutes": 50,
+        "physical_device_points_awarded_online": 0
+      },
+      "current_evidence": "data/review/water-quality-2027",
+      "remaining": [
+        "Resolve exact course and paper review findings",
+        "Verify all selected source images and independent photo keys",
+        "Validate actual semantic grading and private teacher assignment flow",
+        "Test rollback and preserve all prior work",
+        "Deploy required runtime/media and publish papers individually",
+        "Browser verification when BrowserSkill reconnects"
+      ],
+      "course_review_passed": true,
+      "course_rollback_and_saved_work_verified": true,
+      "lessons": 16,
+      "checkpoints": 48,
+      "exams": [
+        519,
+        520
+      ],
+      "publication": "16 condensed marine/estuary lessons and two original 60-question/90-point strict 50-minute papers live. Official November 6 correction applied. Eleven superseded older papers archived and two mocks replaced; all historical work retained. Runtime revision219.",
+      "production_verification": "output/academic-expansion-2026-11-29/water-quality/production-verification.json",
+      "browser_pending": "BrowserSkill reports no connected browser. API and service checks completed; student/teacher visual walkthrough pending.",
+      "human_sme_approved": false,
+      "empirically_calibrated": false
+    },
+    "remote-sensing-b-2027": {
+      "status": "completed_live_regional_release_browser_pending",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "exact_scope_note": "2027ObservableEarth:25\u201335%concepts,65\u201375%imageryanalysis. OnlyWien,waveequation,radaraltimetryrange quantitative among named physics equations; other listed laws qualitative only. Exact restricted satellite/sensor set controls.",
+      "draft_lessons": 16,
+      "draft_checkpoints": 48,
+      "official_scope": "docs/season_2027/manual_scope/remote-sensing.md",
+      "course_review": "data/review/remote-sensing-2027/course-review/review.json",
+      "retained_rejections": "data/review/remote-sensing-2027/course-repair",
+      "publication": "Course21v2and exams521/522live:16lessons48checks;two65-question100-point strict50-minute original papers. Five older imports retired reversibly. Runtime220; production controlled submissions121/122graded8/100, 17/15privateimagesverified. Retake123startsblank; previousfeedbackretained. QA27disabled and excluded.",
+      "browser_pending": "BrowserSkill disconnected. No browser session can be driven until reconnected.",
+      "course_review_passed": true,
+      "course_rollback_and_saved_work_verified": true,
+      "browser_check_pending": true,
+      "course_api_verification": "output/academic-expansion-2026-11-29/remote-sensing/prod-course-api-verification.json",
+      "course_preservation": "output/academic-expansion-2026-11-29/remote-sensing/prod-course-verification.json",
+      "production_verification": "output/academic-expansion-2026-11-29/remote-sensing/production-verification.json"
+    },
+    "botany-b-2027": {
+      "status": "completed_live",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "exact_scope_note": "2027DivisionBmanual read: anatomy,transport,growth,majorplantgroups,history,genetics,reproduction,photosynthesis,evolution,globalcycles,uses,competition,GMOs,production,diseaseanddeficiency. Include actual readable plant specimens/images/data; no invented lab performance.",
+      "draft_lessons": 16,
+      "draft_checkpoints": 48,
+      "draft_papers": 2,
+      "draft_paper_entries": 64,
+      "draft_paper_points": 80,
+      "source_book": "George M. Briggs, Inanimate Life2022; Zenodo13913107; publisher-deposited PDF checksum verified",
+      "source_review": "data/review/botany-2027/course-review/review.json",
+      "exam_review": "data/review/botany-2027/exam-review/review.json",
+      "publication": "Course13 and original exams523/524 live. Actual production full/partial/wrong grading,48checkpoints7images,blankstrict retake and private60question assignment verified. Insights225 browser verified original exam60eligible and bulk selection60over6pages, preview50min75pts. Six historical exams reversibly retired; saved work preserved. SyntheticQA identities27/28 remain enabled solely for ongoingCircuitverification; disable/restoreafteruse.",
+      "draft_exams": 2,
+      "draft_exam_entries_each": 64,
+      "draft_exam_points_each": 80,
+      "strict_timer_minutes": 50,
+      "numeric_keys_independently_verified": 16,
+      "review_evidence": "data/review/botany-2027",
+      "next_required": [
+        "Finish fresh per-question source/rubric reviews after substantive corrections",
+        "Recheck whole-paper review hashes",
+        "Isolated student API, semantic grading and teacher assignment checks",
+        "Test rollback and saved-work fingerprints",
+        "Publish and verify one paper per invocation",
+        "Retire six old papers reversibly only after both replacements verified"
+      ],
+      "browser_constraint": "No BrowserSkill browser connected at last check; no browser walkthrough claimed.",
+      "runtime_release": "soplat-web-00224-t8q; all11 QA tags and deadline worker aligned; full backend preflight passed.",
+      "local_grading_verified": [
+        "Paper1 expected6/80 including full/partial/wrong prose and all private images",
+        "Paper2 expected6/80 including full/partial/wrong prose and all private images",
+        "Student browser submission1/80; paginated missed-question feedback",
+        "Teacher assignment from all60missedquestions; strict3000s; private target access; idempotent creation"
+      ],
+      "remaining": [
+        "Final exact-content visual/reproductive wording review refresh",
+        "Fresh local final imports/rollback/teacher-browser checks",
+        "Publish two exams individually and verify production grading/retakes/teacher feedback",
+        "Retire six superseded historical papers reversibly",
+        "Disable syntheticQA identity and remove temporary release tag"
+      ],
+      "live_exam_ids": [
+        523,
+        524
+      ],
+      "deployment_revision": "soplat-web-00225-bxf",
+      "qa_cleanup": "Synthetic27/28 disabled in Firebase andDB;28role restoredstudent;525retired preservingattempt128."
+    },
+    "circuit-lab-b-2027": {
+      "status": "completed_live",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "publication": "Course18version2 and original Regional written-practice exams526/527live. Each60questions75pointsstrict50minutes. Exact30unitreviewsand2wholepaperreviews pass,18numeric keys independentlyderived; localrollbackretainsgradedattempts. Bothproductionpapersverified2/1/0prosegrading,blankretakesand3privatefigureseach. Allpriorcourseversionsandstudentworkretained.",
+      "draft_lessons": 16,
+      "draft_checkpoints": 48,
+      "remaining": [
+        "Finish course scientific/figure/key reviews and exact rule-source coverage",
+        "Author two distinct current-scope written practice papers and independently verify calculations",
+        "Teacher coaching/grading integration and source/experience reviews",
+        "Reversible publication, full deployment and student/teacher live QA"
+      ],
+      "course_verification": "output/academic-expansion-2026-11-29/circuit-lab/prod-course-content-proof.json",
+      "production_verification": "output/academic-expansion-2026-11-29/circuit-lab/prod-final-verification.json",
+      "browser_verification": "output/academic-expansion-2026-11-29/circuit-lab/prod-browser-verification.json",
+      "qa_cleanup": "Synthetic27disabled;staff28remaineddisabled;temporarybotanychecktagandownedbrowsersessionremoved. AllQAattemptsretained.",
+      "limitations": "Written-only rehearsal,notphysicalpracticalorcombinedeventscore. Automatedsourceandkeyreviews,nothumanSMEapprovalorempiricaltimingcalibration."
+    },
+    "crime-busters-b-2027": {
+      "status": "official_scope_and_past_papers_preparation",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "publication": "Not yet updated or published; remains in the five-subject task."
+    },
+    "food-science-b-2027": {
+      "status": "official_scope_and_past_papers_preparation",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "publication": "Not yet updated or published; remains in the five-subject task."
+    },
+    "codebusters-b-2027": {
+      "status": "official_scope_and_past_papers_preparation",
+      "required": [
+        "official_scope",
+        "scientific_review",
+        "condensed_course",
+        "assessments",
+        "grading",
+        "teacher_guidance",
+        "student_and_teacher_browser",
+        "reversible_release"
+      ],
+      "publication": "Not yet updated or published; remains in the five-subject task."
+    }
+  },
+  "landing": {
+    "status": "completed_live",
+    "required": [
+      "homepage",
+      "public_course_entry",
+      "student_and_teacher_paths",
+      "mobile_keyboard_checks",
+      "auth_regression",
+      "deploy_and_live_browser"
+    ],
+    "verification": "output/academic-expansion-2026-11-29/landing/production-verification.json",
+    "revision": "soplat-web-00209-4p9"
+  },
+  "publication_policy": "One exam at a time. No unverified drafts described as complete. Preserve student work.",
+  "exact_scope_constraints": "docs/season_2027/academic-expansion-scope-checks-2026-11-30.md",
+  "active_interruption": {
+    "task": "Finish five remaining subjects",
+    "reported": "2026-11-30",
+    "order": [
+      "botany-b-2027",
+      "circuit-lab-b-2027",
+      "crime-busters-b-2027",
+      "food-science-b-2027",
+      "codebusters-b-2027"
+    ],
+    "current": "Botany and Circuit Lab completed live. Crime Busters,FoodScienceandCodebustersremainpaused; no additional AI-reviewwork running.",
+    "remaining": "All five must pass exact scientific/key/image/experience checks, local and production grading/assignment/access tests, saved-work/rollback checks and individual exam publication. No humanSME/empiricaldifficulty claims. NativeCodebustersgrading/timing required.",
+    "budget_note": "Circuit-only shipping resumed at owner request and is complete. Remainingthree subjects retain the prior budget pause. No backgroundAIreviewcallsremain."
+  },
+  "current_task": "Finish all five remaining academic subjects, with Botany first, then Circuit Lab, Crime Busters, Food Science and Codebusters. Preserve unfinished work and never label drafts live.",
+  "updated_at": "2026-12-01T06:38:36.845942+00:00"
+}

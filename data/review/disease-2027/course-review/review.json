@@ -1,0 +1,538 @@
+{
+  "checks": {
+    "disease-core-2027-natural-history": {
+      "input_sha256": "ebbb06ad3de67b9ec4b994ee411b5ee9e94a9772e7a4d2af82247e70be48bbdc",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-natural-history-check-1",
+            "index": 3,
+            "reason": "Infected people include both those with clinical disease and those who are asymptomatic: (30 + 50) / 200 = 40%."
+          },
+          {
+            "id": "disease-core-2027-natural-history-check-2",
+            "index": 0,
+            "reason": "Reducing mosquitoes or preventing mosquito bites directly interrupts the link in which the mosquito carries the agent and transmits it to a person."
+          },
+          {
+            "id": "disease-core-2027-natural-history-check-3",
+            "index": 1,
+            "reason": "Both sufficient pathways include prolonged chemical exposure, so it is necessary within this stipulated model. However, each pathway also requires another factor, so chemical exposure alone is not sufficient."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The synthetic Agent R scenario treats stagnant water as a reservoir and contaminated water as a vehicle; these can overlap conceptually, so explicitly state that the same environmental medium may function as both reservoir and vehicle in this stipulated example.",
+          "The lesson lists the five infectious-agent classes but does not provide a scored check on them. This is acceptable for a three-check sampling lesson, but broad class recognition is only lightly assessed.",
+          "No figures or diagrams are used, so there are no figure mappings to audit."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-foundations": {
+      "input_sha256": "df5cd6e7d8487def8e0993b3997847f6238c4ad389af2485111c06e9ec2f4986",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-foundations-check-1",
+            "index": 3,
+            "reason": "844 \u00f7 167654 \u00d7 1000 \u2248 5.0 per 1000, while 18 \u00f7 19133 \u00d7 1000 \u2248 0.9 per 1000; the first rate is about 5.4 times higher."
+          },
+          {
+            "id": "disease-core-2027-foundations-check-2",
+            "index": 0,
+            "reason": "A change from 60 to 61 cases is consistent with normal endemic variation; by itself, it does not establish an epidemic."
+          },
+          {
+            "id": "disease-core-2027-foundations-check-3",
+            "index": 1,
+            "reason": "The sequence moves from treating an individual patient to investigating disease distribution and determinants, comparing exposed with unexposed groups, and applying findings to remove the suspected food."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 2's answer is the best available choice, but 'consistent with the usual endemic level' could be phrased more precisely as 'does not establish an epidemic; the observation is compatible with the reported baseline,' since one week's observation alone cannot characterize endemicity.",
+          "The worked example labels deaths divided by population as a 'mortality rate'; this is scientifically acceptable, but 'cholera mortality rate/death rate during the stated period' would make the time interval and measure clearer.",
+          "The lesson intentionally covers only a Regional slice; surveillance types and attributes, natural history/spectrum, and other manual topics are not assessed here and should remain clearly separated in navigation or lesson metadata."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-surveillance-process": {
+      "input_sha256": "1c33c691c78ec030b3bd9e210dedef1a97dcd1ee516e8ce430538a9486d74eed",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-surveillance-process-check-1",
+            "index": 1,
+            "reason": "Reports per clinic increased from 12/8 = 1.50 to 18/8 = 2.25, but without a population denominator, catchment sizes, or case linkage, population incidence cannot be calculated."
+          },
+          {
+            "id": "disease-core-2027-surveillance-process-check-2",
+            "index": 1,
+            "reason": "In the CDC Public Health 101 process, data interpretation follows data analysis before findings are disseminated and linked to action."
+          },
+          {
+            "id": "disease-core-2027-surveillance-process-check-3",
+            "index": 0,
+            "reason": "Week-5 reports increased while participating clinics doubled from 4 to 8, so reports should be compared per clinic before interpreting the signal. The qualified finding should be communicated, followed by seeking population-denominator or case-level information; the data do not establish exact population incidence."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is accurate and well-scoped for the Regional surveillance-process slice. The synthetic arithmetic, denominator cautions, checkpoint keys, explanation text, and figure mapping are consistent. Written activities are appropriately identified as unsaved and unscored; no claim of written mastery or empirical difficulty calibration is made."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-study-design": {
+      "input_sha256": "75f00edba70b74e703edf37e86c388f1c5ef74a7ca1077d7deade16c94568745",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-study-design-check-1",
+            "index": 1,
+            "reason": "Investigators randomly assign villages to the intervention or usual practice and then follow illness outcomes, making this a randomized community trial."
+          },
+          {
+            "id": "disease-core-2027-study-design-check-2",
+            "index": 1,
+            "reason": "Relative risk = (18/60) \u00f7 (6/90) = 0.30 \u00f7 0.0667 = 4.50."
+          },
+          {
+            "id": "disease-core-2027-study-design-check-3",
+            "index": 0,
+            "reason": "The researchers selected participants based on outcome status (24 cases and 48 controls) and then assessed earlier exposure, so this is a case-control study. The odds ratio is (18 \u00d7 36)/(12 \u00d7 6) = 9.0."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No teaching figures or learning-record datasets were supplied; figure mappings and image provenance were therefore not applicable.",
+          "The experimental-study card gives fewer explicit advantages and disadvantages than the observational designs. Consider adding a sourced note on strengths and practical limitations of randomized trials if fuller design comparison is desired."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-outbreak": {
+      "input_sha256": "6b87e2b8cf0feee3535313ad7afaa666187c504bce8d91d31edfec0df30597cc",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-outbreak-check-1",
+            "index": 1,
+            "reason": "P8 meets all definition criteria: Group A, onset day 4, fever yes, cough yes, and laboratory status negative."
+          },
+          {
+            "id": "disease-core-2027-outbreak-check-2",
+            "index": 2,
+            "reason": "Relative risk = (24/40) / (6/30) = 0.60 / 0.20 = 3.0."
+          },
+          {
+            "id": "disease-core-2027-outbreak-check-3",
+            "index": 0,
+            "reason": "Preliminary control should begin when the source, transmission route, and intervention are plausible, while testing and surveillance continue so measures can be updated as evidence develops."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The worked example uses \u201claboratory-confirmed\u201d as equivalent to a laboratory-positive record. For scientific precision, label these as \u201clab-positive under the synthetic record\u201d unless the lesson defines the test and confirmation criteria.",
+          "The lesson names the agent-host-environment triad, chain of transmission, PFGE, and SNP mapping but does not explain or visually teach them. This is acceptable for the stated narrow lesson, but the scope-coverage statement should clarify that these are only brief conceptual references, not assessable instruction.",
+          "The lesson covers selected Regional outbreak-investigation skills rather than the full Division B scope. Its opening should continue to make clear that formal five-step surveillance details, surveillance attributes, bias/confounding, herd immunity, vaccine calculations, and several frequency measures are outside this lesson."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-surveillance-quality": {
+      "input_sha256": "3f0ed89d18af20b9c0ca5a3855801f12c942af554df9f2b6f0eea2c01e875879",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-surveillance-quality-check-1",
+            "index": 0,
+            "reason": "The health department actively solicits reports every Monday, and the selected subset of clinics functions as sentinel sites. Required laboratory confirmation makes this case-based rather than syndromic surveillance."
+          },
+          {
+            "id": "disease-core-2027-surveillance-quality-check-2",
+            "index": 0,
+            "reason": "Weeks 1\u20134: (4+5+3+4)/(4\u00d74) = 16/16 = 1.00 reports per clinic-week. Weeks 5\u20136: (12+18)/(8\u00d72) = 30/16 = 1.875, so the adjusted reporting rate increased."
+          },
+          {
+            "id": "disease-core-2027-surveillance-quality-check-3",
+            "index": 1,
+            "reason": "Sensitivity = 60 detected true cases \u00f7 80 total true cases = 75%; PPV = 60 true reports \u00f7 100 total reports = 60%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson intentionally omits the event manual's five-step surveillance process; this is disclosed in author_limitations and should remain clearly labeled as a focused subsection rather than complete surveillance coverage.",
+          "The figure's y-axis begins above zero, which can visually exaggerate changes in reports; the caption, alt text, and arithmetic provide the needed values, but a zero baseline or explicit truncated-axis label would improve interpretation.",
+          "The single figure is adjacent to the relevant records and has usable alt text, but no explicit block-to-figure mapping is provided. Add a figure identifier in the gallery and reference it directly from the calculation checkpoint if the platform requires machine-readable mappings."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-curves": {
+      "input_sha256": "13f9f2052f67874b6569984ab83dfb0e4a56772d3073250b5ae881e73ed6f0ce",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-curves-check-1",
+            "index": 3,
+            "reason": "Using [L\u2212M, E\u2212m] gives [8\u22126, 5\u22122] = [2, 3], so the compatible interval is Hours 2 through 3."
+          },
+          {
+            "id": "disease-core-2027-curves-check-2",
+            "index": 1,
+            "reason": "The counts form one broad main peak after the shared meal, which best supports a brief common exposure pattern; however, the curve shape alone does not prove the source or transmission mechanism."
+          },
+          {
+            "id": "disease-core-2027-curves-check-3",
+            "index": 2,
+            "reason": "An epidemic curve should use illness onset time on the x-axis and new-case counts on the y-axis, grouped into equal-width touching time bins. Diagnosis delays would distort the timing."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically and arithmetically consistent. The CDC sources support the outbreak-investigation sequence and general epidemic-curve patterns; some statements about reporting delays, unusual incubation, and outliers are presented as cautious teaching guidance rather than directly documented claims in the cited excerpts."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-descriptive": {
+      "input_sha256": "27c15f136230fb2d030dd64d99f1d4dda43007a7b11bf4a077786fb2365f126e",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-descriptive-check-1",
+            "index": 1,
+            "reason": "East has the greatest incidence proportion: 8/200 = 0.04, or 40 per 1,000 people."
+          },
+          {
+            "id": "disease-core-2027-descriptive-check-2",
+            "index": 2,
+            "reason": "The case definition requires fever=yes and cough=yes, regardless of laboratory status. P1 and P2 in group A meet both criteria; P4 does not because cough=no."
+          },
+          {
+            "id": "disease-core-2027-descriptive-check-3",
+            "index": 2,
+            "reason": "West has 8 cases among 400 people (8/400 = 2%), while East has 4 cases among 200 people (4/200 = 2%). Thus West has more cases, but both neighborhoods have an incidence proportion of 2%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Time-series interpretation is mentioned in the summary, scope coverage, and display-selection card, but no dedicated time-series/epi-curve figure or scored check is provided. Add a small synthetic onset-by-day display or narrow the stated coverage.",
+          "The subdivided exposure data are supplied in prose rather than as an actual table, which may make cell/denominator reading less practical for students. A labeled 3-variable table would improve usability.",
+          "For outbreak onset counts, clarify when an epidemiologic curve/histogram is preferred over a general line graph; the current wording that a line graph is used for ordered time is broadly acceptable but underspecified."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-cohort": {
+      "input_sha256": "48b4bd189189d9129110c1be32679f7ee5fd7eb4f958f9d646c2137a75b19531",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-cohort-check-1",
+            "index": 0,
+            "reason": "Attack rate among exposed = 18/30 = 60%; among unexposed = 4/20 = 20%; RR = 0.60/0.20 = 3.0."
+          },
+          {
+            "id": "disease-core-2027-cohort-check-2",
+            "index": 2,
+            "reason": "Risk among exposed = 5/50 = 0.10; risk among unexposed = 10/50 = 0.20. RR = 0.10/0.20 = 0.50, so exposed people had half the observed risk."
+          },
+          {
+            "id": "disease-core-2027-cohort-check-3",
+            "index": 0,
+            "reason": "Using the stated numbers, the exposed attack rate is 8/40 = 20% and the unexposed risk is 0/20 = 0%. Relative risk requires division by the unexposed risk, so it is undefined rather than 0 or 20. The supplied image shows different counts (24/40 and 6/60), creating a figure-text mismatch; the answer follows the explicit question text."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The school cohort prompt should explicitly state that follow-up was complete and that all 80 exposed and 40 unexposed students remained at risk for the full interval; this is implied by the wording and self-check denominators but could be made unambiguous."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-case-control": {
+      "input_sha256": "57936e86c9696fde755abdd29265bfd3ae68761d5c96b48a209a0cf2b27f7118",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-case-control-check-1",
+            "index": 0,
+            "reason": "The odds ratio is (36\u00d736)/(12\u00d718) = 6.00. Thus, exposure odds are six times as high among cases as among controls; this is an odds comparison, not a probability ratio."
+          },
+          {
+            "id": "disease-core-2027-case-control-check-2",
+            "index": 0,
+            "reason": "Attack rate among exposed is invalid in a case-control design because participants are selected by disease status, so the sample does not provide a valid exposed-population denominator. Odds and the odds ratio are valid calculations."
+          },
+          {
+            "id": "disease-core-2027-case-control-check-3",
+            "index": 3,
+            "reason": "Using the question's stated counts, OR = (8\u00d724)/(32\u00d716) = 0.375, indicating lower exposure odds among cases. The supplied image shows different counts (36/12 cases and 18/36 controls), creating a data mismatch; the answer follows the explicit question text."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-causality": {
+      "input_sha256": "daf5be63abe1e78c94f2ffdf2b7ad61ba664b74cf15a4e3b56d617c7ab1a3742",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-causality-check-1",
+            "index": 1,
+            "reason": "Temporality requires the suspected exposure to precede symptom onset; because exposure occurred after symptoms began in 30% of cases, this causal criterion is weakened."
+          },
+          {
+            "id": "disease-core-2027-causality-check-2",
+            "index": 3,
+            "reason": "P appears in both complete pathways, so it is necessary within the displayed model; however, P alone does not constitute a complete pathway and is therefore not sufficient."
+          },
+          {
+            "id": "disease-core-2027-causality-check-3",
+            "index": 2,
+            "reason": "GRADE certainty of evidence is distinct from recommendation strength. Even with low-certainty evidence, rapidly fatal untreated illness and small intervention harms can support a strong recommendation."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied Evans source excerpt supports the broader causal criteria and their limitations, but it does not visibly contain the full four-part classical Koch sequence or the specific unculturable-agent claim. Add a directly supporting source passage if source traceability for those statements is required.",
+          "The written DAG activity appropriately labels confounding as a State/Nationals extension; keep that labeling prominent because detailed confounding and adjustment are outside Regional scope.",
+          "The three MC checkpoints sample temporality, sufficient-component causes, and GRADE; they do not by themselves assess complete mastery of all causal frameworks, consistent with the stated lesson limitations."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-molecular": {
+      "input_sha256": "d401f977a07e6ac57a7d8146b27b06b797e6f732511a6d3a9c984133ea764adb",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-molecular-check-1",
+            "index": 0,
+            "reason": "X and Y have identical displayed PFGE band positions, supporting comparison as potentially matching fingerprints. The data do not establish a source or direction of transmission, and Z differs at one band."
+          },
+          {
+            "id": "disease-core-2027-molecular-check-2",
+            "index": 3,
+            "reason": "The ratio is 15 \u00f7 3 = 5. Because the smaller SNP distance indicates greater genetic similarity, P is more genetically similar to Q than to R."
+          },
+          {
+            "id": "disease-core-2027-molecular-check-3",
+            "index": 2,
+            "reason": "Matching molecular fingerprints can identify related isolates across jurisdictions, but they do not establish an outbreak source or exposure by themselves. The best next step is laboratory-network comparison combined with time, place, exposure, and source evidence."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The statement that the SNP matrix is symmetric 'because each pair has one difference count' is imprecise. Symmetry results because the pairwise difference between A and B is the same whether reported as A\u2013B or B\u2013A. Consider revising for clarity.",
+          "The phrase 'PFGE remains important for understanding historical fingerprint records' is reasonable but is not stated directly in the cited current PulseNet source. Add an explicit historical-PFGE source or phrase it as a lesson-specific context statement.",
+          "The written scenario and self-check adequately model the intended reasoning, but they are unsaved and unscored as stated. The three MC checkpoints sample understanding only and should not be interpreted as evidence of written mastery or calibrated difficulty.",
+          "The figure mapping is present and sufficient: the sole gallery image is identified in figure_order, and its alt text matches the synthetic PFGE and SNP values. No absent mappings or unsupported answer keys were found."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-frequency": {
+      "input_sha256": "d84770e3e65de6f708b046683dc83f3065010f5223029f3a0c2d5561fe42e22a",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-frequency-check-1",
+            "index": 3,
+            "reason": "Incidence proportion uses new cases divided by the population disease-free and at risk at the start: 24/960 = 2.5%."
+          },
+          {
+            "id": "disease-core-2027-frequency-check-2",
+            "index": 1,
+            "reason": "The exposed group risk is 12/100 = 0.12, and the unexposed group risk is 4/100 = 0.04. The frequency ratio is 0.12/0.04 = 3.0, so exposed risk is three times as large."
+          },
+          {
+            "id": "disease-core-2027-frequency-check-3",
+            "index": 1,
+            "reason": "Cause-specific mortality is 6 disease deaths / 1,000 population = 6 per 1,000. Proportionate mortality is 6 / 20 all deaths = 30%. Case-fatality cannot be calculated because no defined case cohort is provided."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately limits claims to three sampled MC checkpoints; written self-checks are explicitly unsaved and unscored.",
+          "The synthetic mortality denominator differs from the conventional mid-interval denominator, but the exception is explicitly stipulated and repeated clearly.",
+          "The lesson covers the supplied frequency-measure slice rather than the full Disease Detectives event; this limitation is stated."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-bias": {
+      "input_sha256": "1b838ac68cdeff307f78e04fa7c3acf1b0492815119023b93915138a85af4337",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-bias-check-1",
+            "index": 0,
+            "reason": "Risk among exposed = 12/40 = 0.30; risk among unexposed = 6/60 = 0.10. RR = 0.30/0.10 = 3.00."
+          },
+          {
+            "id": "disease-core-2027-bias-check-2",
+            "index": 2,
+            "reason": "Cases received repeated probing while controls received only one standardized question, creating differential information (interviewer) bias."
+          },
+          {
+            "id": "disease-core-2027-bias-check-3",
+            "index": 3,
+            "reason": "Randomization reduces systematic baseline differences but does not guarantee balance in a small sample; blinding addresses assessment or performance bias, not baseline age imbalance."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately labels written tasks as unsaved and unscored; no written mastery or difficulty calibration is claimed.",
+          "The discussion of differing stratum-specific estimates says they 'suggest effect modification,' but students should also be reminded that observed differences may result from random error and should be judged for meaningful or statistical heterogeneity before concluding effect modification.",
+          "No written-response rubric is provided. This is acceptable because the written self-checks are explicitly unscored, but any future scored written task would need criteria for correct calculations, interpretation, and causal caution."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-prevention": {
+      "input_sha256": "52fa292a493759831bf73c8b949395d2405e273f7ae2c6568269d28a79ece890",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-prevention-check-1",
+            "index": 2,
+            "reason": "People with positive test results are isolated, while exposed roommates without positive results are quarantined during monitoring."
+          },
+          {
+            "id": "disease-core-2027-prevention-check-2",
+            "index": 1,
+            "reason": "Incidence proportion is new cases divided by the population at risk: 18/240 = 7.5% in week 1 and 9/300 = 3.0% in week 2, a decrease of 4.5 percentage points."
+          },
+          {
+            "id": "disease-core-2027-prevention-check-3",
+            "index": 1,
+            "reason": "Replacing the leaking pipe and enclosing the solvent process removes or contains a noninfectious exposure source before illness occurs, which is primary prevention."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically and arithmetically consistent, and all three MC keys are unambiguous and sufficiently supported by their stimuli.",
+          "The phrase \u201creservoir or source\u201d is usable for this regional scope, but instructors may wish to remind students that a reservoir and the immediate source are not always identical.",
+          "The lesson appropriately labels synthetic scenarios and written activities as unscored; no written mastery or empirical difficulty calibration is claimed.",
+          "No figures or diagrams are included, so there are no missing figure mappings to report."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "disease-core-2027-vaccines": {
+      "input_sha256": "457bf040634d282b6f61200791a675036a4a8a4f16c68d44b9d24eef32005656",
+      "blind": {
+        "answers": [
+          {
+            "id": "disease-core-2027-vaccines-check-1",
+            "index": 2,
+            "reason": "VE = 1 \u2212 (24/800)/(30/500) = 1 \u2212 0.5 = 50%."
+          },
+          {
+            "id": "disease-core-2027-vaccines-check-2",
+            "index": 0,
+            "reason": "In a case-control study, the odds ratio is (36\u00d796)/(24\u00d724)=6. Because the outcome is uncommon, this OR may approximate the relative risk."
+          },
+          {
+            "id": "disease-core-2027-vaccines-check-3",
+            "index": 2,
+            "reason": "The ideal threshold is coverage = (1 \u2212 1/R\u2080)/VE = (1 \u2212 1/4)/0.75 = 1, or 100%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "This is explicitly a State/Nationals-only extension; Regional learners should be prevented from being assigned this lesson because it covers vaccine efficacy/effectiveness calculations and herd-threshold computations.",
+          "The numerical examples are synthetic and appropriately labeled; their results should not be presented as clinical estimates or empirical difficulty calibration."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

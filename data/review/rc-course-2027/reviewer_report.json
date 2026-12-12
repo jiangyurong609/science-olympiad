@@ -1,0 +1,1479 @@
+{
+ "rules_sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+ "rounds": [
+  [
+   {
+    "lesson": "rc-event-overview",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson accurately introduces the Roller Coaster B event, required equipment and safety practices, event-day sequence, Target Time, Run Score components, and an example calculation. All checkpoints are answerable directly from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Check the rule",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Possible Target Times",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Parts of the Run Score",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "A ball that never finishes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-score-run-score",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly explains the four Run Score components, median timing, unfinished-run scoring, and selecting the higher of two runs. All checkpoints are answerable from the lesson, and the calculated answers match the listed choices.",
+    "checkpoint_answers": [
+     {
+      "heading": "Score a run with no extras",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Score a run with an Elevator and a Loop",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Score a run that did not finish",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Median first",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Final Score from two runs",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which run counts?",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-score-time",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly explains the Time Score formula, full-second counting, the maximum-score interval, and the events that stop timing. All checkpoints are answerable from the lesson, and their correct choices follow directly from the worked examples and stated rules.",
+    "checkpoint_answers": [
+     {
+      "heading": "Early run",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Late run",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Early or late?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "The ceiling",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "What ends the run?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "What ends the run?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "What ends the run?",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-score-size",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly explains the Size Score formula, its relationship to the dimensional limits, measurement precision, and the value of reducing any dimension. All checkpoints are answerable from the lesson, and the calculations and choices are correct.",
+    "checkpoint_answers": [
+     {
+      "heading": "Compute a Size Score",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Compute a Size Score to 0.1 cm",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "A near-envelope device",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which design scores higher?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Trim the long side",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "The zero point",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "What one centimeter is worth",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-score-elevator-loop",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly explains Elevator and Loop scoring, the conditions for earning points, repeated-type limits, enclosed-loop restrictions, and timing-stop partial credit. Every checkpoint is answerable directly from the lesson, with correct calculations and choices.",
+    "checkpoint_answers": [
+     {
+      "heading": "Score a Loop",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "A Loop just under a whole number",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "One type fails",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "The same type twice",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Why no Loop points?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Why no Elevator points?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Partial credit",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-score-tradeoffs-tiebreaks",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides enough information to answer every checkpoint. The exchange-rate calculations, tie-break ordering, and tier classifications are consistently explained and applied.",
+    "checkpoint_answers": [
+     {
+      "heading": "Net points of a Loop",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Net points of an Elevator",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which change is worth most?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Break the tie (Loop first)",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Break the tie (Size second)",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Classify a run (violation)",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Classify a run (not impounded)",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-build-envelope-and-ball",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 8,
+     "mismatched": 0,
+     "keys": 8
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, internally coherent, and provides enough rule text and worked calculations to answer every checkpoint. It correctly covers the size envelope, ball requirements, pencil release, and fixed Start and Finish Lines.",
+    "checkpoint_answers": [
+     {
+      "heading": "The box",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "The ball",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Audit: the long device",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Audit: the lines",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Audit: after impound",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Audit: the small ball",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Tightest margin",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "The pencil",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-build-gravity-only-banned",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant rules and energy equation, and gives enough information to answer every checkpoint. The numerical answers and rule-based choices are consistent with the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Gravity only",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Banned parts",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Counterweights",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which feature is allowed?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which rule?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Energy budget",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Matching energy",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-build-safety-inspection",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 8,
+     "mismatched": 0,
+     "keys": 8
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly presents the safety, inspection, impound, tier, and margin-check material. All checkpoints are answerable from the lesson, and the stated classifications and calculations are consistent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Eye protection",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Questions",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Tier: a clean run",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Tier: a violation",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Tier: not impounded",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which rule?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which rule?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Margin check",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-energy",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches gravitational potential energy, kinetic energy, conservation of energy, ideal speed from a height drop, and why path length affects time. All checkpoints are answerable from the lesson, and the calculations and selected answers are correct.",
+    "checkpoint_answers": [
+     {
+      "heading": "Stored energy",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Speed from a drop",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Height for a speed",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Energy split",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Two tracks, one drop",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Speed the Target Time asks for",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-rolling-ball",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches rotational kinetic energy, the k factor, rolling speed, slope acceleration, and comparisons between solid and hollow balls. All checkpoints are answerable from the lesson, and the numerical answers are correct.",
+    "checkpoint_answers": [
+     {
+      "heading": "Speed of a solid ball",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rolling compared with sliding",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Acceleration on a slope",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "How much slower is the hollow ball?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Big ball, small ball",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Time to roll one meter",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-friction-losses",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is coherent, on topic, and provides the necessary models and examples. All six checkpoints are answerable from the lesson, with choices matching the calculations.",
+    "checkpoint_answers": [
+     {
+      "heading": "Speed with a loss",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Share of energy lost",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Stopping on level track",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Smallest slope that keeps it moving",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Efficiency from a measurement",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Measuring Crr",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-slopes-time",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides the formulas and worked reasoning needed for every checkpoint. The numerical answers are consistent with the stated rolling-ball model, including multi-segment speed carryover and target-time calculations.",
+    "checkpoint_answers": [
+     {
+      "heading": "Acceleration on a gentle ramp",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Time down a ramp",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Three-piece track",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rise for a target time",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which track is slower?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Path length for a speed",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-track-geometry",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides the formulas and worked examples needed to answer every checkpoint. The numerical answers are consistent with the stated models, and no outside knowledge is required.",
+    "checkpoint_answers": [
+     {
+      "heading": "Effective radius",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Acceleration on rails",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which spacing is slower?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Centripetal acceleration",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Banking angle",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "A step at a joint",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-loop-min-height",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly develops the minimum-height condition, derives the rolling-ball formula, explains the role of center-path radius and spin, and provides enough information to answer every checkpoint correctly.",
+    "checkpoint_answers": [
+     {
+      "heading": "Least release drop",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Does it get round?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Speed at the top",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "A bigger loop",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which needs the higher release?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "What the rule demands at the top",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-forces-g",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson presents the centripetal-acceleration and normal-force equations, derives the force at every loop position, gives a consistent worked example, and provides enough information to answer all checkpoints. The numerical results and contact-height condition are consistent with the stated rolling model.",
+    "checkpoint_answers": [
+     {
+      "heading": "Inward acceleration",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "G-load at the bottom",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Force in millinewtons",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Where is the push largest?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Contact just lost at the top",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Release twice as high",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-physics-simple-machines",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant lever, wheel-and-axle, pulley, IMA, combination, and work concepts in a coherent order, and provides enough information to answer every checkpoint. The numerical examples and checkpoint answers are internally consistent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Name the lever",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "IMA of a lever",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "IMA of a combination",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Effort travel for a 10 cm lift",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Balance with a counterweight",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Real work in",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "What Type 2 is made of",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-elevator-design",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, internally coherent, and provides enough information to answer every checkpoint. The correct answers follow directly from the stated rules, formulas, and worked examples.",
+    "checkpoint_answers": [
+     {
+      "heading": "Least work of the lift",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Effort travel",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Does it score? (short lift)",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Does it score? (ball stops)",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Net points",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Total run time",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Elevator Score",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-tune-target-and-path-length",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant rules and time-versus-path-length reasoning in a logical order, and provides enough information to solve every checkpoint. The worked examples and checkpoint calculations are consistent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Average speed needed",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Path length of switchbacks",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Composite design time",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rise of a slow straight slope",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which target can it reach?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Count the legal targets",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "What extra length costs",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-tune-adjustable-parameters",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson consistently explains coarse and fine adjustment using a stated rolling model, worked examples, graphs, and relevant rule context. All checkpoints are answerable from the lesson, and the calculated choices are supported by the presented data.",
+    "checkpoint_answers": [
+     {
+      "heading": "One leveling step",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "The finest knob",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Count the reachable targets",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Swap the ball",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which swap lengthens the run?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Time on rails",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-tune-calibration-table",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches calibration tables, interpolation, checking monotonicity and range, correction using local sensitivity, and the risks of extrapolation. All checkpoints are answerable from the lesson, and the calculations and ordering are coherent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Interpolate a setting",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Predict a time",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which log can you use?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Correct after a confirm run",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Inside the table?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Extending the line past the table",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-tune-repeatability",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, explains repeatability, sample standard deviation, the median Run Time, staircase scoring, and aiming strategy in a coherent order. All checkpoints are answerable from the lesson, and the calculations and selected choices are consistent with the presented rules.",
+    "checkpoint_answers": [
+     {
+      "heading": "Mean of five runs",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Sample SD",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "The Run Time from three timers",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Average Time Score",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Where to aim",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Runs in the best second",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "What spread costs",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-design-process",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson consistently explains the scoring exchange rates, expected net points, break-even probability, decision matrices, testing plans, and risk-aware build order. All checkpoints are answerable from the lesson, and their correct choices follow directly from the provided formulas and examples.",
+    "checkpoint_answers": [
+     {
+      "heading": "Expected net value",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which feature first",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Decision matrix",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Break-even chance",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which change helps most",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Size of a test plan",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "What a centimeter is worth",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-build-materials-techniques",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 8,
+     "mismatched": 0,
+     "keys": 8
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is coherent, on topic, and provides enough information to answer every checkpoint. Its slope, angle, rolling-time, and step-angle calculations are consistent, and the rule-based material questions are directly supported by the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Slope from a ruler",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Angle of a steeper section",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Time error",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which error matters more",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "A step at a joint",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which choice breaks a rule",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which choice breaks a rule",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which rule",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-build-stop-and-finish",
+    "verdict": "revise",
+    "checks": {
+     "agreed": 6,
+     "mismatched": 0,
+     "keys": 6
+    },
+    "factual_errors": [
+     "The worked example says that 0.53 s at 5 points per second is about 2 points of error, but it is approximately 2.65 points, which rounds to about 3 points."
+    ],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides enough information to answer every checkpoint. The finish-line timing, ramp-height, friction-distance, cost comparison, and safety-rule answers are all supported by the lesson. Revise the minor arithmetic characterization of the 0.53-second timing error.",
+    "checkpoint_answers": [
+     {
+      "heading": "Clearing the line",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Ramp height",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Friction stop",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which stop costs fewer points",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Does it stop in time?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-troubleshooting",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 8,
+     "mismatched": 0,
+     "keys": 8
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents a coherent measurement-based troubleshooting sequence, and provides enough formulas, examples, and rule references to answer every checkpoint. The calculations and stated physical models are internally consistent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Stall or roll",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Acceleration with resistance",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Speed the target needs",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Curve speed limit",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "How much higher",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which symptom",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Noise against the scoring step",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Why no Elevator points",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-comp-day-timeline",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 8,
+     "mismatched": 0,
+     "keys": 8
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides enough information to answer every checkpoint. The competition procedures, timing rules, scorable-run requirements, tier consequence, and time-budget calculation are clearly presented.",
+    "checkpoint_answers": [
+     {
+      "heading": "Order of the day",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Order of the day",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Late start",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which tier?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Time budget",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-comp-run-strategy",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents a coherent strategy, and supplies enough information to answer every checkpoint. The answers are 5 practice runs, 5.5 mm, 371 points, 8.25 points, 131 points, the higher Run Score, and zero Time Score while retaining applicable Elevator and Loop points.",
+    "checkpoint_answers": [
+     {
+      "heading": "Practice runs",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Adjusting",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Final Score",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Second run",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "A failed run",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Check the rule",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-lab-build-log-analysis",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson presents a coherent build-log analysis workflow with correct worked calculations and enough information to answer every checkpoint. It stays on topic and covers means, sample standard deviation, least-squares fitting, prediction, residuals, outlier testing, and repeatability.",
+    "checkpoint_answers": [
+     {
+      "heading": "Mean",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Spread",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Slope",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Prediction",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Biggest miss",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "The outlier",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which change helped?",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "rc-capstone-design-review",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 7,
+     "mismatched": 0,
+     "keys": 7
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, internally coherent, and provides the formulas, data, and worked examples needed to answer every checkpoint. The calculations for size, loop feasibility, interpolation, scoring, optimization, and legality are consistent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Size Score",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Loop minimum",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Will the loop complete?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Setting for the target",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Improved plan",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "The best single change",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Legal?",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   }
+  ]
+ ]
+}

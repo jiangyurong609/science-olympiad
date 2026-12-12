@@ -1,0 +1,134 @@
+{
+  "input_sha256": "5ccc68623f731d0f7ed7c655b0cad32e7d2be6df63765073a7265b276b2f953c",
+  "draft": {
+    "summary": "Predict atmospheric retention by comparing gravity, molecular motion, pressure, and greenhouse energy balance.",
+    "estimated_minutes": 30,
+    "cards": [
+      {
+        "title": "1. Gravity sets the escape barrier",
+        "body": "For a body of mass M and radius R, escape speed is v_esc = √(2GM/R), assuming no drag and a launch from the surface. Surface gravity scales as g ∝ M/R². Thus doubling M raises v_esc by √2, while doubling R lowers it by √2. In the spherical, nonrotating approximation, surface escape speed scales as √(M/R). Retention also depends on molecular mass, temperature, upper-atmosphere heating, replenishment and escape pathways, so gravity alone is not decisive. Escape speed is a threshold, not the speed of every molecule."
+      },
+      {
+        "title": "2. Thermal motion and loss pathways",
+        "body": "Molecular kinetic energy is E = ½mv². At the same temperature, lighter molecules have higher characteristic speeds. The characteristic speed scales as √(T/m), with absolute temperature T and molecular mass m. A hot, weak-gravity world preferentially loses light gases. Molecules have a distribution of speeds, so only a high-speed tail may escape; collisions dominate below the exobase, while sufficiently energetic particles can escape above it. Other pathways include UV-driven photochemical escape, solar-wind sputtering, charge exchange, polar-wind loss, and impact erosion. Diagnose a pathway from its energy source: thermal motion, radiation, charged particles, magnetic-field channels, or impacts."
+      },
+      {
+        "title": "3. Pressure is amount, volume, and temperature",
+        "body": "The ideal-gas model is PV = nRT, where P is pressure (Pa), V volume (m³), n amount (mol), R is constant, and T is kelvin. At fixed n and V, P ∝ T; at fixed n and T, P ∝ 1/V; at fixed P and T, V ∝ n. Higher pressure can result from more molecules in the same volume, smaller volume at fixed amount and temperature, or higher temperature at fixed amount and volume. Mass density also depends on molecular mass; higher temperature is not by itself higher density. Real atmospheres depart from the ideal model at very high pressure or low temperature, so treat it as an approximation. For an atmosphere in hydrostatic balance with nearly constant g and negligible top pressure, surface pressure is approximately g times atmospheric column mass per area. The ideal-gas law relates local pressure, density, composition and temperature; the fixed-variable examples above describe a specified parcel or container."
+      },
+      {
+        "title": "4. Greenhouse warming is not equilibrium temperature",
+        "body": "A simple equilibrium-temperature estimate describes the temperature needed for absorbed sunlight to equal outgoing radiation, often using albedo and distance. Greenhouse gases absorb outgoing infrared radiation, so the surface can be much warmer than the effective radiating temperature while total energy balance is still achieved. Venus illustrates this: its thick CO₂ atmosphere and clouds produce a surface above 700 K, and a runaway greenhouse is an evolving feedback involving heating, evaporation, and added greenhouse gases. A warm surface alone does not prove habitability or life."
+      },
+      {
+        "title": "5. Measurement and mission tradeoffs",
+        "body": "MAVEN studied Mars’s upper atmosphere and its evolution. Its IUVS is an ultraviolet imaging spectrograph: remote spectra can trace atmospheric constituents and variability without landing, but remote sensing trades direct local sampling for broader coverage and interpretation through models. Radiation can drive upper-atmosphere chemistry and loss, so observing the upper atmosphere connects retention physics to habitability."
+      }
+    ],
+    "worked_example": {
+      "prompt": "World A has mass 4M and radius 2R; World B has mass M and radius R. Their upper atmospheres have the same temperature. Which world more readily retains a heavy gas, and by what factor do their escape speeds differ?",
+      "steps": [
+        "Use v_esc ∝ √(M/R). For A, M/R = 4M/(2R) = 2(M/R) of B.",
+        "Therefore v_esc,A = √2 v_esc,B. A has the larger escape barrier.",
+        "At the same temperature, a heavy molecule has the same mass on both worlds, so its characteristic thermal-speed scale is comparable.",
+        "Because A has the greater escape speed, its molecules are less likely to reach the escaping high-speed tail; A more readily retains the heavy gas.",
+        "This conclusion assumes comparable atmospheric composition and upper-atmosphere heating, and ignores drag, magnetic effects, and replenishment."
+      ]
+    },
+    "reading": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+        "what_to_read": "Escape velocity and gravitationally bound objects",
+        "what_to_extract": "Derive v_esc from energy conservation; note assumptions and the meaning of negative total energy."
+      },
+      {
+        "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+        "what_to_read": "Pressure-temperature, pressure-volume, and ideal-gas relationships",
+        "what_to_extract": "Which quantities must remain fixed, why temperatures use kelvin, and where the ideal approximation becomes limited."
+      }
+    ],
+    "transfer": {
+      "prompt": "A small world has a cool atmosphere but weak gravity. A larger world has a hotter atmosphere and stronger gravity. Both contain molecular hydrogen(H₂) and molecular nitrogen(N₂). Predict which gas each world is more likely to lose first, and explain why a measured high surface temperature does not by itself identify the cause.",
+      "criteria": [
+        "H₂ is more vulnerable on both worlds because its lower molecular mass gives higher speeds at comparable kinetic energy.",
+        "The small world’s weak gravity favors loss; the larger world’s strong gravity favors retention, while hotter conditions on the larger world increase thermal speeds and the fraction of particles exceeding the escape threshold.",
+        "The final outcome requires comparing temperature, M/R, upper-atmosphere radiation, replenishment, and non-thermal processes rather than using one factor alone.",
+        "High surface temperature could result from greenhouse warming, absorbed sunlight, or other energy balance effects; compare it with composition, pressure, spectra, and an equilibrium-temperature model before inferring cause."
+      ]
+    },
+    "checks": [
+      {
+        "question": "World X has three times the mass and three times the radius of World Y. Ignoring atmosphere and rotation, how does surface gravity on X compare with Y?",
+        "choices": [
+          "It is three times larger",
+          "It is unchanged",
+          "It is one-third as large",
+          "It is nine times larger"
+        ],
+        "correct_index": 2,
+        "explanation": "Surface gravity is GM/R². Relative to Y, X has gX/gY = 3/(3²) = 1/3, so its surface gravity is one-third as large. This differs from escape speed, which scales as the square root of M/R.",
+        "image_kinds": []
+      },
+      {
+        "question": "A sealed rigid container holds the same amount of gas. Its temperature changes from 300 K to 600 K. What happens to its pressure under the ideal-gas approximation?",
+        "choices": [
+          "It halves",
+          "It stays constant",
+          "It doubles",
+          "It quadruples"
+        ],
+        "correct_index": 2,
+        "explanation": "With n and V fixed, PV = nRT gives P ∝ T. Doubling kelvin temperature doubles pressure.",
+        "image_kinds": []
+      },
+      {
+        "question": "Two planets receive comparable absorbed sunlight. Planet A has a thick infrared-absorbing atmosphere; Planet B has little infrared absorption. Which interpretation is best?",
+        "choices": [
+          "A must have a lower surface temperature because its atmosphere blocks sunlight",
+          "A can have a hotter surface while both planets still balance incoming and outgoing energy",
+          "B must have a stronger greenhouse effect because it radiates more directly",
+          "A’s surface temperature alone proves that its atmosphere contains life"
+        ],
+        "correct_index": 1,
+        "explanation": "Greenhouse gases hinder infrared escape, allowing A’s surface to become hotter before outgoing radiation balances absorbed sunlight. Temperature alone does not establish composition or life.",
+        "image_kinds": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+        "title": "Newton’s Universal Law of Gravitation - Astronomy 2e"
+      },
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+        "title": "Gravitational Potential Energy and Total Energy - University Physics Volume 1"
+      },
+      {
+        "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+        "title": "Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+        "title": "The Massive Atmosphere of Venus - Astronomy 2e"
+      },
+      {
+        "url": "https://science.nasa.gov/mission/maven/",
+        "title": "MAVEN - NASA Science"
+      }
+    ],
+    "scope_coverage": [
+      "Escape velocity and mass-radius scaling",
+      "Thermal motion versus escape and molecular-mass effects",
+      "Radiative, charged-particle, magnetic, and impact loss pathways",
+      "Ideal gas law and fixed-variable reasoning",
+      "Greenhouse effect versus equilibrium temperature",
+      "MAVEN objective, ultraviolet spectrograph class, and remote-sensing tradeoff"
+    ],
+    "limitations": [
+      "The supplied sources do not support detailed instrument specifications or science-objective links for the other fifteen permitted missions.",
+      "No quantitative atmospheric-loss rates, exoplanet atmospheric claims, or resolved Makemake surface evidence are used.",
+      "The worked example and checks use synthetic or hypothetical data, not real measurements.",
+      "The ideal-gas and escape models omit composition changes, replenishment, rotation, magnetic geometry, collisions, and detailed radiative-transfer effects unless explicitly stated."
+    ]
+  }
+}

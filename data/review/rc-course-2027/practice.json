@@ -1,0 +1,1313 @@
+{
+ "version": "rc-practice-v1",
+ "sets": [
+  {
+   "slug": "rc-practice-scoring",
+   "title": "Roller Coaster scoring drill",
+   "summary": "Compute Size, Time, Elevator, Loop, Run and Final Scores, break ties and compare designs.",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-scoring-1",
+     "prompt": "A Roller Coaster measures 26 cm high, 23.8 cm wide and 45.5 cm long when it sits flat. Using rule 5.d, what is its Size Score?",
+     "choices": [
+      "74.7 points",
+      "95.3 points",
+      "37.4 points",
+      "40.2 points"
+     ],
+     "correct_index": 0,
+     "explanation": "74.7 points. (60 - 26) + (30 - 23.8) + (80 - 45.5) = 74.7.",
+     "misconception_by_choice": {
+      "1": "dimensions added instead of subtracted from the limits",
+      "2": "scaled",
+      "3": "length term left out"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-2",
+     "prompt": "At a National tournament the Target Time is 60 s. A scorable run finishes (the ball crosses the Finish Line) with a Run Time of 61.2 s. Using rule 5.e, what is the Time Score?",
+     "choices": [
+      "300 points",
+      "295 points",
+      "148 points",
+      "305 points"
+     ],
+     "correct_index": 1,
+     "explanation": "295 points. Run Time 61.2 s completes 61 full seconds (rounded down). Bonus 5 x 60 = 300; penalty 5 x 1 = 5; Time Score 295.",
+     "misconception_by_choice": {
+      "0": "penalty ignored",
+      "2": "scaled",
+      "3": "every full second counted as bonus, even those past the target"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-3",
+     "prompt": "In a scorable run its Type 1 Elevator met every requirement of rule 3.j, lifted the ball at least 10 cm and the ball kept travelling and its Type 2 Elevator met every requirement of rule 3.j, lifted the ball at least 10 cm and the ball kept travelling. The ball completed its Loop (it met every requirement of rule 3.k), whose height from the POI to the highest inside point is labeled 8.2 cm. Using rules 5.f and 5.g, what are the Elevator Score and Loop Score together?",
+     "choices": [
+      "124.0 points",
+      "74.0 points",
+      "127.0 points",
+      "62.0 points"
+     ],
+     "correct_index": 0,
+     "explanation": "124.0 points. Elevator 100 + Loop 3 x 8 whole cm = 124.",
+     "misconception_by_choice": {
+      "1": "only one Elevator counted",
+      "2": "loop height rounded up",
+      "3": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-4",
+     "prompt": "The Target Time is 58 s. One scorable run was recorded: Run: 49.4 cm high, 11.4 cm wide, 76.4 cm long; Run Time 56.3 s; Elevator types 1 and 2 succeeded; no Loop. Using rule 5.c, what is its Run Score?",
+     "choices": [
+      "380.0 points",
+      "512.8 points",
+      "132.8 points",
+      "412.8 points"
+     ],
+     "correct_index": 3,
+     "explanation": "412.8 points. Size 32.8 + Time 280 + Elevators 100 + Loop 0.",
+     "misconception_by_choice": {
+      "0": "Size Score left out",
+      "1": "components double-counted",
+      "2": "Time Score left out"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-5",
+     "prompt": "The Target Time is 55 s. A team made two scorable runs. Run 1: 28.9 cm high, 22.4 cm wide, 43.3 cm long; Run Time 54.1 s; Elevator types 1 and 2 succeeded; no Loop. Run 2: 44.1 cm high, 18.9 cm wide, 69.8 cm long; Run Time 48.2 s; Elevator types 1 and 2 succeeded; a completed Loop of height 12.7 cm. Using rules 5.b and 5.c, what is the team's Final Score?",
+     "choices": [
+      "413.2 points",
+      "858.6 points",
+      "429.3 points",
+      "445.4 points"
+     ],
+     "correct_index": 3,
+     "explanation": "445.4 points. Run scores 445.4 and 413.2; the higher counts.",
+     "misconception_by_choice": {
+      "0": "the lower Run Score taken",
+      "1": "the two Run Scores added",
+      "2": "the two Run Scores averaged"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-6",
+     "prompt": "The Target Time is 52 s. In a scorable run the Type 1 Elevator lifted the ball at least 10 cm and the ball kept travelling, the ball then completed a Loop meeting every requirement of rule 3.k, of height 12.2 cm, and the ball stopped on a flat section and never crossed the Finish Line. The device measured 29.6 cm high, 14.3 cm wide and 43.1 cm long. Using rules 4.k and 5.c, what is the Run Score?",
+     "choices": [
+      "169.0 points",
+      "83.0 points",
+      "429.0 points",
+      "119.0 points"
+     ],
+     "correct_index": 0,
+     "explanation": "169.0 points. No finish gives a Time Score of zero (4.k); Size, Elevator and Loop still count.",
+     "misconception_by_choice": {
+      "1": "everything except the Size Score dropped",
+      "2": "a Time Score added although the ball never finished",
+      "3": "Elevator points dropped"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-7",
+     "prompt": "The Target Time is 36 s. Each design below completed one finishing scorable run. Design A: 23.1 x 11.3 x 70.8 cm (high x wide x long), Run Time 29.3 s, a successful Type 2 Elevator, no Loop. Design B: 46.1 x 17.3 x 50.2 cm (high x wide x long), Run Time 29.1 s, a successful Type 1 Elevator, a completed Loop 11.1 cm high. Design C: 44 x 27.7 x 38.7 cm (high x wide x long), Run Time 28.2 s, a successful Type 1 Elevator, a completed Loop 6.7 cm high. Design D: 49.2 x 20.4 x 71.5 cm (high x wide x long), Run Time 39.2 s, a successful Type 2 Elevator, no Loop. Which design has the highest Run Score?",
+     "choices": [
+      "Design C",
+      "Design D",
+      "Design A",
+      "Design B"
+     ],
+     "correct_index": 3,
+     "explanation": "Design B. Run Scores: Design A = 259.8, Design B = 284.4, Design C = 267.6, Design D = 243.9.",
+     "misconception_by_choice": {
+      "0": "Design C scores 267.6, below the best.",
+      "1": "Design D scores 243.9, below the best.",
+      "2": "Design A scores 259.8, below the best."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-8",
+     "prompt": "A team has one more hour of work and can do exactly one of these, using the exchange rates of rules 5.d to 5.g (1 point per centimeter of device size, 5 points per full second of Time Score, 50 points per Elevator type, 3 points per whole centimeter of Loop). Assume each change works as described and nothing else changes. Which gives the largest gain in Run Score? (a) add a Type 1 Elevator that raises the device height by 25 cm and its length by 13 cm; (b) add a Loop 14 cm high that raises the device height by 22 cm; (c) trim 10 cm off the length of the device with no other change; (d) move the Run Time 3 full seconds closer to the Target Time (still on the same side);",
+     "choices": [
+      "(a) add a Type 1 Elevator",
+      "(d) move the Run Time 3 full seconds closer to the Target Time (still on the same side)",
+      "(c) trim 10 cm off the length of the device with no other change",
+      "(b) add a Loop 14 cm high"
+     ],
+     "correct_index": 3,
+     "explanation": "(b) add a Loop 14 cm high. Net gains in points: (a) 12; (b) 20; (c) 10; (d) 15.",
+     "misconception_by_choice": {
+      "0": "That option nets 12 points, less than the best.",
+      "1": "That option nets 15 points, less than the best.",
+      "2": "That option nets 10 points, less than the best."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-9",
+     "prompt": "Two teams finish with the same Final Score. Team A's counted run has Loop Score 24, Size Score 72 and Time Score 180. Team B's counted run has Loop Score 24, Size Score 63 and Time Score 189. Using the order of rule 5.i, which team ranks higher, and why?",
+     "choices": [
+      "Team A, because of the higher Time Score",
+      "Team A, because of the higher Size Score",
+      "Team A, because of the higher Loop Score",
+      "Team B, because of the higher Size Score"
+     ],
+     "correct_index": 1,
+     "explanation": "Team A, because of the higher Size Score. Rule 5.i order: Loop Score, Size Score, Time Score. The teams first differ in the Size Score; Team A is higher there.",
+     "misconception_by_choice": {
+      "0": "The first criterion in the order of rule 5.i on which the teams differ decides.",
+      "2": "The first criterion in the order of rule 5.i on which the teams differ decides.",
+      "3": "The first criterion in the order of rule 5.i on which the teams differ decides."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-scoring-10",
+     "prompt": "The team brought its Roller Coaster and ball to the event area after the impound period had ended. Using rule 5.h, which tier does this run fall in?",
+     "choices": [
+      "The run scores zero points",
+      "Tier 3",
+      "Tier 1",
+      "Tier 2"
+     ],
+     "correct_index": 1,
+     "explanation": "Tier 3. Rule 5.h: Tier 1 is a run with no violations; Tier 2 is a run with any construction or competition violations (5.h.ii); Tier 3 is a Roller Coaster or ball not impounded during the impound period (5.h.iii).",
+     "misconception_by_choice": {
+      "0": "Rule 5.h defines tiers; it does not zero the score.",
+      "2": "Check rule 5.h.i-iii for what each tier describes.",
+      "3": "Check rule 5.h.i-iii for what each tier describes."
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  },
+  {
+   "slug": "rc-practice-rules",
+   "title": "Roller Coaster rules and legality drill",
+   "summary": "Which rule does a device break, and what does each rule say?",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-rules-1",
+     "prompt": "A team is checked before a scorable run, and this is the only thing wrong. A stretched rubber band near the Start Line gives the ball a push when the pencil comes out. Which rule is broken?",
+     "choices": [
+      "Rule 3.e: no stored energy such as rubber bands",
+      "Rule 3.d: the pencil release",
+      "Rule 3.j: at most two types of Elevator",
+      "Rule 3.b: the size envelope"
+     ],
+     "correct_index": 0,
+     "explanation": "Rule 3.e: no stored energy such as rubber bands. This is a violation of rule 3.e; no other rule is broken.",
+     "misconception_by_choice": {
+      "1": "That rule is about something else.",
+      "2": "That rule is about something else.",
+      "3": "That rule is about something else."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-2",
+     "prompt": "A team is checked before a scorable run, and this is the only thing wrong. The team's ball is 0.9 cm in diameter. Which rule is broken?",
+     "choices": [
+      "Rule 3.c: the ball diameter and visibility",
+      "Rule 2.c: eye protection at all times",
+      "Rule 3.b: the size envelope",
+      "Rule 3.f: exactly one Start Line and one Finish Line"
+     ],
+     "correct_index": 0,
+     "explanation": "Rule 3.c: the ball diameter and visibility. This is a violation of rule 3.c; no other rule is broken.",
+     "misconception_by_choice": {
+      "1": "That rule is about something else.",
+      "2": "That rule is about something else.",
+      "3": "That rule is about something else."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-3",
+     "prompt": "A team is checked before a scorable run, and this is the only thing wrong. Both participants take their eye protection off during the scorable run (the participants, not the device, break the rule). Which rule is broken?",
+     "choices": [
+      "Rule 3.f: exactly one Start Line and one Finish Line",
+      "Rule 2.c: eye protection at all times",
+      "Rule 3.b: the size envelope",
+      "Rule 3.h: a mechanism that stops the ball after the Finish Line"
+     ],
+     "correct_index": 1,
+     "explanation": "Rule 2.c: eye protection at all times. This is a violation of rule 2.c; no other rule is broken.",
+     "misconception_by_choice": {
+      "0": "That rule is about something else.",
+      "2": "That rule is about something else.",
+      "3": "That rule is about something else."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-4",
+     "prompt": "The Roller Coaster and ball were impounded on time and the run broke no construction or competition rule. Using rule 5.h, which tier does this run fall in?",
+     "choices": [
+      "Tier 3",
+      "The run scores zero points",
+      "Tier 2",
+      "Tier 1"
+     ],
+     "correct_index": 3,
+     "explanation": "Tier 1. Rule 5.h: Tier 1 is a run with no violations; Tier 2 is a run with any construction or competition violations (5.h.ii); Tier 3 is a Roller Coaster or ball not impounded during the impound period (5.h.iii).",
+     "misconception_by_choice": {
+      "0": "Check rule 5.h.i-iii for what each tier describes.",
+      "1": "Rule 5.h defines tiers; it does not zero the score.",
+      "2": "Check rule 5.h.i-iii for what each tier describes."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-5",
+     "prompt": "Which statement about adjusting the device matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Participants may not adjust the device after impound; they may only run it.",
+      "Participants may adjust their Roller Coaster before each run, for example by modifying or swapping track parts, swapping the ball or leveling, but may not change the Start and Finish Lines.",
+      "Participants may adjust the device only before the first run.",
+      "Participants may adjust anything before each run, including the Start and Finish Lines."
+     ],
+     "correct_index": 1,
+     "explanation": "Participants may adjust their Roller Coaster before each run, for example by modifying or swapping track parts, swapping the ball or leveling, but may not change the Start and Finish Lines.. Rule 4.e: Adjustments before each run are allowed; the lines cannot change.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-6",
+     "prompt": "Which statement about the first tie-breaker matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Ties are broken first by the highest Loop Score, then by the highest Size Score, then by the highest Time Score.",
+      "Ties are broken first by the highest Time Score, then by the highest Size Score.",
+      "Ties are broken first by the highest Size Score, then by the highest Loop Score.",
+      "Ties are broken by flipping a coin."
+     ],
+     "correct_index": 0,
+     "explanation": "Ties are broken first by the highest Loop Score, then by the highest Size Score, then by the highest Time Score.. Rule 5.i.i: First tie-break: Loop Score.",
+     "misconception_by_choice": {
+      "1": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-7",
+     "prompt": "Which statement about the Start Line and Finish Line matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "The lines are labeled by the Event Supervisor on the day and may run in any direction.",
+      "There must be at least two labeled Start Lines so the team can move the start between runs.",
+      "There must be one Start Line and two Finish Lines so the Event Supervisor can pick the nearer one.",
+      "There must be exactly one clearly labeled Start Line and exactly one clearly labeled Finish Line, each running perpendicular to the direction of ball travel."
+     ],
+     "correct_index": 3,
+     "explanation": "There must be exactly one clearly labeled Start Line and exactly one clearly labeled Finish Line, each running perpendicular to the direction of ball travel.. Rule 3.f: Exactly one labelled Start Line and one labelled Finish Line, set before the Target Time is released.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "1": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-8",
+     "prompt": "Which statement about who measures the Run Time matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Three timekeepers are suggested, and the median of their times is recorded as the Run Time.",
+      "The team times its own run and reports the Run Time to the Event Supervisor.",
+      "Three timekeepers are suggested, and the average of their times is recorded as the Run Time.",
+      "Three timekeepers are suggested, and the fastest of their times is recorded as the Run Time."
+     ],
+     "correct_index": 0,
+     "explanation": "Three timekeepers are suggested, and the median of their times is recorded as the Run Time.. Rule 4.i: Three timekeepers suggested; the median is the Run Time.",
+     "misconception_by_choice": {
+      "1": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-9",
+     "prompt": "Which statement about how the ball is held and released matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "The pencil may be taped to the track so that it falls away when released.",
+      "The ball is held by a team-made latch that the participant trips by hand.",
+      "The Event Supervisor's #2 pencil holds the ball at the start, and it is released when the participant removes the pencil from the track.",
+      "The ball is released by the Event Supervisor on the word Go."
+     ],
+     "correct_index": 2,
+     "explanation": "The Event Supervisor's #2 pencil holds the ball at the start, and it is released when the participant removes the pencil from the track.. Rule 3.d: The supervisor's pencil holds the ball; it is held only in the participant's hand.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "1": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-rules-10",
+     "prompt": "Which statement about the Size Score matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Size Score = (30 - height) + (60 - width) + (80 - length).",
+      "Size Score = (60 - height) + (30 - width) + (80 - length), with each measurement in cm to the nearest 0.1 cm.",
+      "Size Score = height + width + length, so a larger device scores more.",
+      "Size Score = (60 - height) x (30 - width) x (80 - length)."
+     ],
+     "correct_index": 1,
+     "explanation": "Size Score = (60 - height) + (30 - width) + (80 - length), with each measurement in cm to the nearest 0.1 cm.. Rule 5.d: Size Score: 60 - height, plus 30 - width, plus 80 - length (cm).",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  },
+  {
+   "slug": "rc-practice-energy-slopes",
+   "title": "Roller Coaster energy and slopes drill",
+   "summary": "Speed from height, rolling versus sliding, losses, slope times and rails.",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-energy-slopes-1",
+     "prompt": "A thin hollow shell starts from rest and rolls without slipping down a track until its center has dropped 22 cm. Ignore all losses and use g = 9.8 m/s^2 (for a solid sphere I = 2/5 m r^2; for a thin hollow shell I = 2/3 m r^2). What is its speed at the bottom?",
+     "choices": [
+      "1.75 m/s",
+      "1.61 m/s",
+      "1.47 m/s",
+      "2.08 m/s"
+     ],
+     "correct_index": 1,
+     "explanation": "1.61 m/s. v = sqrt(2 g h / (1 + k)) with k = 0.667.",
+     "misconception_by_choice": {
+      "0": "the other ball's moment of inertia",
+      "2": "KE written as m v^2 instead of 1/2 m v^2",
+      "3": "no spin energy (the sliding formula)"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-2",
+     "prompt": "A thin hollow shell starts from rest and rolls without slipping down a track until its center has dropped 34 cm. Ignore all losses and use g = 9.8 m/s^2 (for a solid sphere I = 2/5 m r^2; for a thin hollow shell I = 2/3 m r^2). What is its speed at the bottom?",
+     "choices": [
+      "2.58 m/s",
+      "2.00 m/s",
+      "2.18 m/s",
+      "1.83 m/s"
+     ],
+     "correct_index": 1,
+     "explanation": "2.00 m/s. v = sqrt(2 g h / (1 + k)) with k = 0.667.",
+     "misconception_by_choice": {
+      "0": "no spin energy (the sliding formula)",
+      "2": "the other ball's moment of inertia",
+      "3": "KE written as m v^2 instead of 1/2 m v^2"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-3",
+     "prompt": "A solid steel sphere rolls without slipping down a straight slope that falls 4 cm over a slope length of 60 cm. Use g = 9.8 m/s^2 and I = 2/5 m r^2. What is its acceleration along the slope?",
+     "choices": [
+      "65.3 cm/s^2",
+      "93.4 cm/s^2",
+      "23.4 cm/s^2",
+      "46.7 cm/s^2"
+     ],
+     "correct_index": 3,
+     "explanation": "46.7 cm/s^2. a = g x (drop/length) / (1 + 2/5) = 46.7 cm/s^2.",
+     "misconception_by_choice": {
+      "0": "spin ignored (sliding)",
+      "1": "scaled",
+      "2": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-4",
+     "prompt": "A solid sphere starts from rest at the top of a straight slope that falls 2 cm over a slope length of 60 cm and rolls without slipping the whole way. Use g = 9.8 m/s^2 and I = 2/5 m r^2. How long does it take to roll the 60 cm?",
+     "choices": [
+      "1.60 s",
+      "2.57 s",
+      "2.27 s",
+      "1.92 s"
+     ],
+     "correct_index": 2,
+     "explanation": "2.27 s. a = g (drop/length)/(1+k) = 0.2333 m/s^2; t = sqrt(2 s / a) = 2.27 s.",
+     "misconception_by_choice": {
+      "0": "t = sqrt(s / a)",
+      "1": "distance divided by acceleration",
+      "3": "spin ignored"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-5",
+     "prompt": "A team wants a solid sphere to roll without slipping down a total path of 240 cm of uniform, nearly level slope in 60 s, starting from rest at the high end. Use g = 9.8 m/s^2, I = 2/5 m r^2 and constant acceleration. How far must the path drop, in total, from start to end?",
+     "choices": [
+      "80.00 mm",
+      "0.33 mm",
+      "27.43 mm",
+      "0.46 mm"
+     ],
+     "correct_index": 3,
+     "explanation": "0.46 mm. a = 2 s / T^2 = 1.333 mm/s^2, then drop = a (1+k) s / g = 0.46 mm.",
+     "misconception_by_choice": {
+      "0": "speed instead of rise",
+      "1": "spin ignored",
+      "2": "multiplied by the time"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-6",
+     "prompt": "A solid sphere (I = 2/5 m r^2) rolls without slipping on a level track at 0.2 m/s. Suppose the rolling resistance acts as a force of 0.015 times the ball's weight, I = 2/5 m r^2, g = 9.8 m/s^2. How far does it roll before it stops?",
+     "choices": [
+      "38.1 cm",
+      "19.0 cm",
+      "13.6 cm",
+      "136.1 cm"
+     ],
+     "correct_index": 1,
+     "explanation": "19.0 cm. Energy lost Crr m g d equals total kinetic energy 1/2 m v^2 (1+k): d = 19.0 cm.",
+     "misconception_by_choice": {
+      "0": "the factor of 2 left out",
+      "2": "spin energy ignored",
+      "3": "v / a instead of v^2 / 2a"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-7",
+     "prompt": "A solid sphere is released from rest and its center drops 30 cm. A speed gate at the bottom measures 1.74 m/s. The ball rolls without slipping; take the ideal rolling speed from energy conservation with no losses (g = 9.8 m/s^2, I = 2/5 m r^2). What percent of the original potential energy was lost to resistance?",
+     "choices": [
+      "15 %",
+      "72 %",
+      "49 %",
+      "28 %"
+     ],
+     "correct_index": 3,
+     "explanation": "28 %. v_ideal = sqrt(2 g h / 1.4) = 2.049 m/s; lost fraction = 1 - (v_measured / v_ideal)^2 = 27.9 percent.",
+     "misconception_by_choice": {
+      "0": "speeds compared instead of energies",
+      "1": "the energy kept, not the energy lost",
+      "2": "ideal speed taken without spin"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-8",
+     "prompt": "A solid steel sphere of radius 0.95 cm rolls on two parallel rails 0.95 cm apart. The rails fall 3 cm for every 100 cm of rail length (use sin(theta) = 0.03). Model: the ball rolls on an effective radius rho = sqrt(r^2 - (d/2)^2), so its effective k = 0.4 (r/rho)^2. Use g = 9.8 m/s^2. What is its acceleration along the rails?",
+     "choices": [
+      "21.0 cm/s^2",
+      "19.2 cm/s^2",
+      "11.3 cm/s^2",
+      "29.4 cm/s^2"
+     ],
+     "correct_index": 1,
+     "explanation": "19.2 cm/s^2. rho = sqrt(r^2 - (d/2)^2) = 0.823 cm; k_eff = 0.4 (r/rho)^2 = 0.533; a = g sin(theta) / (1 + k_eff) = 19.2 cm/s^2.",
+     "misconception_by_choice": {
+      "0": "the rails' wider spacing ignored (k = 0.4)",
+      "2": "rho taken as half the spacing",
+      "3": "spin ignored"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-9",
+     "prompt": "The same solid sphere (radius 1.25 cm) can be run on rails set 0.88 cm apart or 1.25 cm apart on the same slope. Using the effective-radius model rho = sqrt(r^2 - (d/2)^2), which setting makes the run take longer?",
+     "choices": [
+      "The 0.88 cm spacing, because the ball is held more tightly",
+      "The 0.88 cm spacing, because the ball sits lower",
+      "The 1.25 cm spacing, because the ball rolls on a smaller effective radius and more of its energy goes into spin",
+      "Neither: spacing does not change the time"
+     ],
+     "correct_index": 2,
+     "explanation": "The 1.25 cm spacing, because the ball rolls on a smaller effective radius and more of its energy goes into spin. Wider rails shrink rho, raise k_eff and lower the acceleration.",
+     "misconception_by_choice": {
+      "0": "A wider spacing lowers the contact radius and raises the spin energy.",
+      "1": "Sitting lower does not change the slope.",
+      "3": "Spacing changes the effective rolling radius and so the acceleration."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-energy-slopes-10",
+     "prompt": "A track's total path is 420 cm long and the Target Time is 55 s. What average speed along the path gives a Run Time equal to the Target Time? (to one decimal place)",
+     "choices": [
+      "0.1 cm/s",
+      "15.3 cm/s",
+      "23100.0 cm/s",
+      "7.6 cm/s"
+     ],
+     "correct_index": 3,
+     "explanation": "7.6 cm/s. speed = length / time = 420 / 55 = 7.636 cm/s.",
+     "misconception_by_choice": {
+      "0": "time / length",
+      "1": "twice the path",
+      "2": "length x time"
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  },
+  {
+   "slug": "rc-practice-loops-machines",
+   "title": "Roller Coaster loops, forces and Elevators drill",
+   "summary": "Minimum loop height, g-loads, levers and the work an Elevator does.",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-loops-machines-1",
+     "prompt": "The inside radius of a circular Loop is 9 cm and the ball has a radius of 0.8 cm, so its center follows a circle of radius 8.20 cm. The ball is a solid sphere (I = 2/5 m r^2), released from rest and rolling without slipping (no slipping, no losses); k = I/(m r^2) is the ratio of its spin energy to its translational kinetic energy. To just stay in contact at the top, the ball needs v^2 = g x (center-path radius) there. what is the least starting height of the ball's center above its own position at the bottom of the Loop that lets it stay on the track?",
+     "choices": [
+      "24.3 cm",
+      "22.5 cm",
+      "18.0 cm",
+      "22.1 cm"
+     ],
+     "correct_index": 3,
+     "explanation": "22.1 cm. Starting center height H above its bottom position: g H = 2 g Rc + (1+k) g Rc / 2 with Rc = 8.20 cm and k = 0.4: H = 22.1 cm.",
+     "misconception_by_choice": {
+      "0": "ball radius ignored",
+      "1": "sliding formula with the wrong radius",
+      "2": "just the loop height 2R"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-2",
+     "prompt": "A solid sphere (radius 1.0 cm, I = 2/5 m r^2) is released from rest and rolls without slipping, with no losses. Its center starts 17.6 cm above its own position at the bottom of a circular Loop of inside radius 6 cm (so its center follows a circle of radius 5.00 cm). Does it stay in contact with the track over the top?",
+     "choices": [
+      "No, the drop is less than the minimum needed",
+      "Yes, the drop is at least the minimum needed",
+      "No, a ball can never stay on the inside of a Loop at the top",
+      "Yes, any ball that reaches the Loop completes it"
+     ],
+     "correct_index": 1,
+     "explanation": "Yes, the drop is at least the minimum needed. Minimum starting center height above the bottom position 13.5 cm; available 17.6 cm.",
+     "misconception_by_choice": {
+      "0": "Compare the drop with 2.7 times the center-path radius.",
+      "2": "It can, provided its speed at the top is at least sqrt(g Rc).",
+      "3": "The ball must keep enough speed at the top."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-3",
+     "prompt": "A solid sphere (I = 2/5 m r^2) is released from rest and rolls without slipping, with no losses; its center starts 22 cm above its position at the bottom of a circular Loop whose center path has radius 5 cm. At the bottom the track pushes with a force N, where N = m g + m v^2 / (center-path radius). Ignoring losses, what is N in units of the ball's weight m g?",
+     "choices": [
+      "7.29 x m g",
+      "9.80 x m g",
+      "4.14 x m g",
+      "6.29 x m g"
+     ],
+     "correct_index": 0,
+     "explanation": "7.29 x m g. v^2 = 2 g H / (1 + k) = 3.080 m^2/s^2; N/(m g) = 1 + v^2/(g Rc) = 7.29.",
+     "misconception_by_choice": {
+      "1": "spin energy ignored",
+      "2": "the 2 left out of v^2 = 2 g H / (1+k)",
+      "3": "the 1 g of weight left out"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-4",
+     "prompt": "A ball moves at a steady 0.6 m/s around a curve of radius 5 cm. What is its centripetal acceleration?",
+     "choices": [
+      "14.4 m/s^2",
+      "0.0 m/s^2",
+      "7.2 m/s^2",
+      "12.0 m/s^2"
+     ],
+     "correct_index": 2,
+     "explanation": "7.2 m/s^2. a = v^2 / r.",
+     "misconception_by_choice": {
+      "0": "an extra factor of 2",
+      "1": "v^2 x r",
+      "3": "v/r"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-5",
+     "prompt": "A lever has an effort arm of 10 cm and a load arm of 15 cm. What is its ideal mechanical advantage (IMA = effort distance / load distance)?",
+     "choices": [
+      "25.00",
+      "0.67",
+      "5.37",
+      "1.50"
+     ],
+     "correct_index": 1,
+     "explanation": "0.67. 10/15.",
+     "misconception_by_choice": {
+      "0": "arms added",
+      "2": "arms subtracted",
+      "3": "inverted"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-6",
+     "prompt": "Along a bar marked in centimeters from one end, the fulcrum is at 9 cm, the load is at 20 cm and the effort is applied at 14 cm. Which class of lever is it?",
+     "choices": [
+      "Third-class (effort between fulcrum and load)",
+      "First-class (fulcrum between effort and load)",
+      "It is not a lever, because the points are not evenly spaced",
+      "Second-class (load between fulcrum and effort)"
+     ],
+     "correct_index": 0,
+     "explanation": "Third-class (effort between fulcrum and load). The middle point names the class.",
+     "misconception_by_choice": {
+      "1": "Look at which of the three points lies in the middle.",
+      "2": "A lever needs only a fulcrum, a load and an effort.",
+      "3": "Look at which of the three points lies in the middle."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-7",
+     "prompt": "A lever with an effort arm of 4 cm and a load arm of 10 cm is combined with a wheel and axle whose effort radius is 2.0 cm and load radius is 5.0 cm. The IMA of a wheel and axle is effort radius / load radius, and the IMA of a combination is the product of the IMAs of its parts. What is the IMA of the combination?",
+     "choices": [
+      "1.000",
+      "0.400",
+      "0.160",
+      "0.800"
+     ],
+     "correct_index": 2,
+     "explanation": "0.160. Lever IMA 4/10 = 0.400; wheel and axle IMA 2.0/5.0 = 0.400; product 0.160.",
+     "misconception_by_choice": {
+      "0": "one IMA inverted",
+      "1": "wheel and axle ignored",
+      "3": "IMAs added"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-8",
+     "prompt": "An Elevator has a combined IMA of 0.5 (IMA = effort distance / load distance). To lift the ball vertically 12 cm, how far must the effort point move in an ideal, friction-free machine?",
+     "choices": [
+      "12.50 cm",
+      "24.00 cm",
+      "6.00 cm",
+      "3.00 cm"
+     ],
+     "correct_index": 2,
+     "explanation": "6.00 cm. effort distance = IMA x load distance.",
+     "misconception_by_choice": {
+      "0": "added",
+      "1": "load travel divided by the IMA",
+      "3": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-9",
+     "prompt": "A ball of mass 5 g is raised 12 cm. Using g = 9.8 m/s^2, what is the least work an ideal Elevator must do on it?",
+     "choices": [
+      "588.00 mJ",
+      "6.00 mJ",
+      "0.01 mJ",
+      "5.88 mJ"
+     ],
+     "correct_index": 3,
+     "explanation": "5.88 mJ. W = m g h.",
+     "misconception_by_choice": {
+      "0": "centimeters used as meters",
+      "1": "g left out",
+      "2": "joules read as millijoules"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-loops-machines-10",
+     "prompt": "A solid sphere (radius 1.0 cm, I = 2/5 m r^2) is released from rest and rolls without slipping, with no losses. Its center starts 12.2 cm above its own position at the bottom of a circular Loop of inside radius 6 cm (so its center follows a circle of radius 5.00 cm). Does it stay in contact with the track over the top?",
+     "choices": [
+      "No, the drop is less than the minimum needed",
+      "No, a ball can never stay on the inside of a Loop at the top",
+      "Yes, any ball that reaches the Loop completes it",
+      "Yes, the drop is at least the minimum needed"
+     ],
+     "correct_index": 0,
+     "explanation": "No, the drop is less than the minimum needed. Minimum starting center height above the bottom position 13.5 cm; available 12.2 cm.",
+     "misconception_by_choice": {
+      "1": "It can, provided its speed at the top is at least sqrt(g Rc).",
+      "2": "The ball must keep enough speed at the top.",
+      "3": "Compare the drop with 2.7 times the center-path radius."
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  },
+  {
+   "slug": "rc-practice-tuning",
+   "title": "Roller Coaster tuning and data drill",
+   "summary": "Interpolate a setting, adjust after a practice run and read run statistics.",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-tuning-1",
+     "prompt": "A team's calibration runs gave these Run Times: setting 7 mm: 35.0 s; setting 8 mm: 36.2 s; setting 10 mm: 38.4 s; setting 15 mm: 43.9 s. The Target Time is 41 s. Assuming the time changes steadily between neighboring measured settings, which setting should it try?",
+     "choices": [
+      "12.4 mm",
+      "13.9 mm",
+      "6.2 mm",
+      "10.0 mm"
+     ],
+     "correct_index": 0,
+     "explanation": "12.4 mm. Linear interpolation between the two runs that bracket the target.",
+     "misconception_by_choice": {
+      "1": "interpolated between the wrong pair",
+      "2": "scaled",
+      "3": "nearest measured setting used"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-2",
+     "prompt": "On the day a team's tunable device is set to 6 mm and a practice run takes 44.5 s. Calibration showed the Run Time changes by -2.0 s for each +1 mm of setting, and the Target Time is 40 s. Assuming a steady change, what setting should the team try next?",
+     "choices": [
+      "1.50 mm",
+      "15.00 mm",
+      "8.25 mm",
+      "3.75 mm"
+     ],
+     "correct_index": 2,
+     "explanation": "8.25 mm. new setting = setting + (target - measured) / sensitivity.",
+     "misconception_by_choice": {
+      "0": "error added to the setting with no sensitivity",
+      "1": "error multiplied by the sensitivity",
+      "3": "adjusted the wrong way"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-3",
+     "prompt": "A team's 6 runs at one setting took 42.0, 43.0, 41.5, 43.0, 42.7, 41.5 s. What is the median Run Time?",
+     "choices": [
+      "43.00 s",
+      "84.70 s",
+      "21.18 s",
+      "42.35 s"
+     ],
+     "correct_index": 3,
+     "explanation": "42.35 s. median of [42.0, 43.0, 41.5, 43.0, 42.7, 41.5] = 42.3500.",
+     "misconception_by_choice": {
+      "0": "the middle run in time order, not in size order",
+      "1": "scaled",
+      "2": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-4",
+     "prompt": "A team's 6 runs at one setting took 49.2, 50.0, 49.4, 50.0, 48.5, 48.2 s. What is the sample standard deviation of the Run Times (divide by n - 1)?",
+     "choices": [
+      "0.75 s",
+      "1.80 s",
+      "0.58 s",
+      "0.68 s"
+     ],
+     "correct_index": 0,
+     "explanation": "0.75 s. sd of [49.2, 50.0, 49.4, 50.0, 48.5, 48.2] = 0.7494.",
+     "misconception_by_choice": {
+      "1": "the range",
+      "2": "mean absolute deviation",
+      "3": "divided by n instead of n - 1"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-5",
+     "prompt": "Three timekeepers record 47.8 s, 47.7 s and 40.6 s for one scorable run. Rule 4.i records the median of the three times as the Run Time. What Run Time is recorded?",
+     "choices": [
+      "23.9 s",
+      "47.7 s",
+      "40.6 s",
+      "45.4 s"
+     ],
+     "correct_index": 1,
+     "explanation": "47.7 s. Sorted, the middle of the three times is the Run Time (rule 4.i: the median).",
+     "misconception_by_choice": {
+      "0": "scaled",
+      "2": "the fastest",
+      "3": "the mean"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-6",
+     "prompt": "The Target Time is 40 s. Suppose five timed runs at one setting, each finishing at the Finish Line, took 42.2, 43.3, 40.6, 40.3, 39.6 s. Count only whole seconds completed (round each Run Time DOWN to whole seconds), then apply rule 5.e to each run as if it were scored. What is the average of the five Time Scores?",
+     "choices": [
+      "194.0 points",
+      "970.0 points",
+      "200.0 points",
+      "97.0 points"
+     ],
+     "correct_index": 0,
+     "explanation": "194.0 points. Time Scores [190, 185, 200, 200, 195]; their mean is 194.0.",
+     "misconception_by_choice": {
+      "1": "the scores added, not averaged",
+      "2": "the maximum score assumed for every run",
+      "3": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-7",
+     "prompt": "A track's total path is 420 cm long and the Target Time is 60 s. What average speed along the path gives a Run Time equal to the Target Time? (to one decimal place)",
+     "choices": [
+      "25200.0 cm/s",
+      "0.1 cm/s",
+      "7.0 cm/s",
+      "14.0 cm/s"
+     ],
+     "correct_index": 2,
+     "explanation": "7.0 cm/s. speed = length / time = 420 / 60 = 7.000 cm/s.",
+     "misconception_by_choice": {
+      "0": "length x time",
+      "1": "time / length",
+      "3": "twice the path"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-8",
+     "prompt": "A team's calibration runs gave these Run Times: setting 4 mm: 39.1 s; setting 5 mm: 38.0 s; setting 11 mm: 32.7 s; setting 16 mm: 28.1 s. The Target Time is 30 s. Assuming the time changes steadily between neighboring measured settings, which setting should it try?",
+     "choices": [
+      "16.0 mm",
+      "15.4 mm",
+      "9.0 mm",
+      "13.9 mm"
+     ],
+     "correct_index": 3,
+     "explanation": "13.9 mm. Linear interpolation between the two runs that bracket the target.",
+     "misconception_by_choice": {
+      "0": "nearest measured setting used",
+      "1": "interpolated between the wrong pair",
+      "2": "average of all settings"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-9",
+     "prompt": "On the day a team's tunable device is set to 10 mm and a practice run takes 43.5 s. Calibration showed the Run Time changes by -1.2 s for each +1 mm of setting, and the Target Time is 40 s. Assuming a steady change, what setting should the team try next?",
+     "choices": [
+      "7.08 mm",
+      "6.50 mm",
+      "12.92 mm",
+      "14.20 mm"
+     ],
+     "correct_index": 2,
+     "explanation": "12.92 mm. new setting = setting + (target - measured) / sensitivity.",
+     "misconception_by_choice": {
+      "0": "adjusted the wrong way",
+      "1": "error added to the setting with no sensitivity",
+      "3": "error multiplied by the sensitivity"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-tuning-10",
+     "prompt": "A team's 6 runs at one setting took 41.4, 41.2, 41.0, 41.0, 41.4, 42.0 s. What is the mean Run Time?",
+     "choices": [
+      "20.66 s",
+      "49.60 s",
+      "42.00 s",
+      "41.33 s"
+     ],
+     "correct_index": 3,
+     "explanation": "41.33 s. mean of [41.4, 41.2, 41.0, 41.0, 41.4, 42.0] = 41.3333.",
+     "misconception_by_choice": {
+      "0": "scaled",
+      "1": "divided by n - 1",
+      "2": "the largest"
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  },
+  {
+   "slug": "rc-practice-day",
+   "title": "Roller Coaster competition-day drill",
+   "summary": "The eight minutes, the median Run Time, tiers and the rules of the run.",
+   "practice_type": "data_interpretation",
+   "items": [
+    {
+     "id": "rc-practice-day-1",
+     "prompt": "The Target Time is 60 s. A team has 8 minutes (480 s) under rule 4.d. It spends 90 s setting up, then makes P practice runs, then makes both of its two scorable runs. Each run, practice or scorable, takes exactly 60 s plus 30 s to reset the ball. Plan so that set-up and all runs are finished by the end of the 480 s (a planning convention, stricter than rule 4.f). What is the largest whole number P?",
+     "choices": [
+      "4 runs",
+      "3 runs",
+      "1 runs",
+      "2 runs"
+     ],
+     "correct_index": 3,
+     "explanation": "2 runs. (480 - 90 - 2 x (60 + 30)) // (60 + 30).",
+     "misconception_by_choice": {
+      "0": "the two scorable runs not reserved",
+      "1": "set-up time not subtracted",
+      "2": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-2",
+     "prompt": "The Target Time is 40 s. A team has 8 minutes (480 s) under rule 4.d. It spends 120 s setting up, then makes P practice runs, then makes both of its two scorable runs. Each run, practice or scorable, takes exactly 40 s plus 25 s to reset the ball. Plan so that set-up and all runs are finished by the end of the 480 s (a planning convention, stricter than rule 4.f). What is the largest whole number P?",
+     "choices": [
+      "3 runs",
+      "5 runs",
+      "4 runs",
+      "6 runs"
+     ],
+     "correct_index": 0,
+     "explanation": "3 runs. (480 - 120 - 2 x (40 + 25)) // (40 + 25).",
+     "misconception_by_choice": {
+      "1": "the two scorable runs not reserved",
+      "2": "reset time left out of the scorable runs",
+      "3": "scaled"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-3",
+     "prompt": "Three timekeepers record 49.7 s, 42.0 s and 39.7 s for one scorable run. Rule 4.i records the median of the three times as the Run Time. What Run Time is recorded?",
+     "choices": [
+      "49.7 s",
+      "42.0 s",
+      "39.7 s",
+      "43.8 s"
+     ],
+     "correct_index": 1,
+     "explanation": "42.0 s. Sorted, the middle of the three times is the Run Time (rule 4.i: the median).",
+     "misconception_by_choice": {
+      "0": "the slowest",
+      "2": "the fastest",
+      "3": "the mean"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-4",
+     "prompt": "The Roller Coaster and ball were impounded on time, but the device has no mechanism to stop the ball after the Finish Line. Using rule 5.h, which tier does this run fall in?",
+     "choices": [
+      "Tier 2",
+      "Tier 3",
+      "Tier 1",
+      "The run scores zero points"
+     ],
+     "correct_index": 0,
+     "explanation": "Tier 2. Rule 5.h: Tier 1 is a run with no violations; Tier 2 is a run with any construction or competition violations (5.h.ii); Tier 3 is a Roller Coaster or ball not impounded during the impound period (5.h.iii).",
+     "misconception_by_choice": {
+      "1": "Check rule 5.h.i-iii for what each tier describes.",
+      "2": "Check rule 5.h.i-iii for what each tier describes.",
+      "3": "Rule 5.h defines tiers; it does not zero the score."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-5",
+     "prompt": "Which statement about the time allowed at the event matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Teams get 8 minutes, and the first run they make is always the scorable run.",
+      "Teams get 12 minutes to set up and may make as many scorable runs as they want.",
+      "Teams get 8 minutes and may make at most two practice runs and two scorable runs.",
+      "Teams get 8 minutes to set up and complete up to two scorable runs, with as many practice runs as they want in that time."
+     ],
+     "correct_index": 3,
+     "explanation": "Teams get 8 minutes to set up and complete up to two scorable runs, with as many practice runs as they want in that time.. Rule 4.d: 8 minutes: set-up, any number of practice runs, up to two scorable runs.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "1": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-6",
+     "prompt": "Which statement about the Type 2 Elevator matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "Type 2 is a first-class lever combined with a wheel and axle that raises the ball vertically at least 10 cm.",
+      "Type 2 is a second-class lever combined with a pulley, with an IMA of less than 1, that raises the ball vertically at least 10 cm.",
+      "Type 2 is a second-class lever combined with a pulley that raises the ball vertically at least 20 cm.",
+      "Type 2 is a second-class lever combined with a screw that raises the ball vertically at least 10 cm."
+     ],
+     "correct_index": 1,
+     "explanation": "Type 2 is a second-class lever combined with a pulley, with an IMA of less than 1, that raises the ball vertically at least 10 cm.. Rule 3.j.i (2): Type 2 Elevator: second-class lever + pulley, IMA less than 1, lifts the ball at least 10 cm vertically.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule.",
+      "3": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-7",
+     "prompt": "Which statement about scoring the same Elevator type twice matches the 2027 Roller Coaster B rules?",
+     "choices": [
+      "A Type 1 Elevator earns points twice if it lifts the ball twice.",
+      "Each Elevator earns points every time it lifts the ball.",
+      "Elevators earn points for every 10 cm of height gained.",
+      "Each type of Elevator may earn points only once."
+     ],
+     "correct_index": 3,
+     "explanation": "Each type of Elevator may earn points only once.. Rule 3.j.v: Each Elevator type scores once.",
+     "misconception_by_choice": {
+      "0": "This contradicts the wording of the rule.",
+      "1": "This contradicts the wording of the rule.",
+      "2": "This contradicts the wording of the rule."
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-8",
+     "prompt": "At a National tournament the Target Time is 48 s. A scorable run finishes (the ball crosses the Finish Line) with a Run Time of 54.2 s. Using rule 5.e, what is the Time Score?",
+     "choices": [
+      "105 points",
+      "270 points",
+      "240 points",
+      "210 points"
+     ],
+     "correct_index": 3,
+     "explanation": "210 points. Run Time 54.2 s completes 54 full seconds (rounded down). Bonus 5 x 48 = 240; penalty 5 x 6 = 30; Time Score 210.",
+     "misconception_by_choice": {
+      "0": "scaled",
+      "1": "every full second counted as bonus, even those past the target",
+      "2": "penalty ignored"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-9",
+     "prompt": "The Target Time is 60 s. A team made two scorable runs. Run 1: 46.6 cm high, 19.6 cm wide, 57.7 cm long; Run Time 59.2 s; Elevator type 1 succeeded; no Loop. Run 2: 29 cm high, 25.1 cm wide, 35.8 cm long; Run Time 58.3 s; no Elevator succeeded; a completed Loop of height 14.8 cm. Using rules 5.b and 5.c, what is the team's Final Score?",
+     "choices": [
+      "391.1 points",
+      "803.2 points",
+      "401.6 points",
+      "412.1 points"
+     ],
+     "correct_index": 3,
+     "explanation": "412.1 points. Run scores 391.1 and 412.1; the higher counts.",
+     "misconception_by_choice": {
+      "0": "the lower Run Score taken",
+      "1": "the two Run Scores added",
+      "2": "the two Run Scores averaged"
+     },
+     "figures": [],
+     "property_profile": []
+    },
+    {
+     "id": "rc-practice-day-10",
+     "prompt": "Two teams finish with the same Final Score. Team A's counted run has Loop Score 36, Size Score 88 and Time Score 190. Team B's counted run has Loop Score 36, Size Score 76 and Time Score 202. Using the order of rule 5.i, which team ranks higher, and why?",
+     "choices": [
+      "Team A, because of the higher Time Score",
+      "Team A, because of the higher Size Score",
+      "Team B, because of the higher Size Score",
+      "Team B, because of the higher Loop Score"
+     ],
+     "correct_index": 1,
+     "explanation": "Team A, because of the higher Size Score. Rule 5.i order: Loop Score, Size Score, Time Score. The teams first differ in the Size Score; Team A is higher there.",
+     "misconception_by_choice": {
+      "0": "The first criterion in the order of rule 5.i on which the teams differ decides.",
+      "2": "The first criterion in the order of rule 5.i on which the teams differ decides.",
+      "3": "The first criterion in the order of rule 5.i on which the teams differ decides."
+     },
+     "figures": [],
+     "property_profile": []
+    }
+   ],
+   "citations": [
+    {
+     "title": "Science Olympiad 2027 Division B Rules Manual, Roller Coaster B (event section)",
+     "publisher": "Science Olympiad, Inc.",
+     "url": "https://www.soinc.org/roller-coaster-b",
+     "kind": "official_rules",
+     "path": "docs/season_2027/manual_scope/roller-coaster.md",
+     "sha256": "a50f5a5e6004e89f6f7bfcd91ec927916a3ec865d26a9acacca86918a7d20355",
+     "source_passage_id": null
+    },
+    {
+     "title": "Standard introductory mechanics (energy, rolling motion, circular motion, simple machines), computed by code",
+     "publisher": "Science Olympiad platform; machine-authored, not yet read by a physics or engineering expert",
+     "url": "",
+     "kind": "standard_physics",
+     "path": "app/services/rc_course/derive.py",
+     "sha256": "5700cccb7409bc8b6b8ac46f4bf8a08ec36866d52971345be6be579a79a86309",
+     "source_passage_id": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1092 @@
+{
+ "rejections": [
+  {
+   "lesson": "fw-hydrologic-cycle-fluxes",
+   "checkpoint": "fw-hydrologic-cycle-fluxes-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "Over many years a basin shows no net change in storage. It receives 760 mm of precipitation per year and its streamflow is 210 mm per year. What is its evapotranspiration?",
+   "choices": [
+    "210 mm per year",
+    "970 mm per year",
+    "760 mm per year",
+    "550 mm per year"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 2: solver_agrees; The stem does not specify that the 210 mm/year streamflow is basin outflow. If it is inflow, ET = P + Q = 970 mm/year, making a second choice defensible; state that streamflow leaves the basin."
+   ],
+   "solver_choice": 3,
+   "digest": "5ece43e295d06a5d",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-watersheds-divides-basins",
+   "checkpoint": "fw-watersheds-divides-basins-calc-1",
+   "origin": "fw_course_computed_v1",
+   "stem": "A surveyor lists spot elevations for one watershed: Outlet 420 m; Hill north of outlet 760 m; Ridge on east divide 905 m; Saddle on west divide 640 m; Peak on south divide 835 m. The outlet is the lowest point and the listed ridge and peak points are on the drainage divide. Basin relief is the highe",
+   "choices": [
+    "905 m",
+    "292 m",
+    "485 m",
+    "415 m"
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The stem does not establish that 905 m is the highest point in the basin; it only says these spot elevations are listed. An unlisted point could be higher, so the keyed answer is not logically guaranteed by the supplied information."
+   ],
+   "solver_choice": 2,
+   "digest": "2f94fded54cc276d",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-watersheds-divides-basins",
+   "checkpoint": "fw-watersheds-divides-basins-check-3",
+   "origin": "llm_pipeline",
+   "stem": "Two basins have similar areas. Basin X is long and thin, while Basin Y is circular. Which conclusion is supported by the evidence?",
+   "choices": [
+    "Basin X will take longer to drain than Basin Y.",
+    "Basin Y must have a higher drainage divide.",
+    "Basin X cannot contain tributaries.",
+    "Basin Y must have less relief."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The keyed conclusion is too absolute: basin shape alone does not establish that Basin X will take longer to drain; slope, channel characteristics, soil, and precipitation also affect drainage time. The explanation repeats this unsupported c"
+   ],
+   "solver_choice": 0,
+   "digest": "e8a88b99223bb165",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-watersheds-divides-basins",
+   "checkpoint": "fw-watersheds-divides-basins-calc-6",
+   "origin": "fw_course_computed_v1",
+   "stem": "A long north-south ridge is the drainage divide between the Alder Creek watershed on its west side and the Birch River watershed on its east side. A raindrop lands on the ground 100 m EAST of the ridge crest and runs downhill without soaking in. Which stream does it reach?",
+   "choices": [
+    "Either one with equal chance, because the drop is very near the divide.",
+    "Birch River, because ground east of the divide slopes down into the Birch River watershed.",
+    "Alder Creek, because the ridge crest is closer to Alder Creek than to the Birch River.",
+    "Neither, because water on a ridge must stay on the ridge."
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 2: solver_agrees; The explanation overstates that everything east of the crest 'drains east'; a watershed boundary determines the receiving watershed, not necessarily the compass direction of local flow."
+   ],
+   "solver_choice": 1,
+   "digest": "57000944dfd3d7f9",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-watersheds-divides-basins",
+   "checkpoint": "fw-watersheds-divides-basins-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Two watersheds have the same area, the same soils and the same land cover. Watershed R is roughly round with its outlet at one edge. Watershed L is long and narrow with its outlet at one end. The same storm rains evenly on both. Which watershed is expected to send water to its outlet with a taller, ",
+   "choices": [
+    "Neither, because only area controls the flood peak.",
+    "L, because the water has farther to travel and so arrives all at once.",
+    "R, because water from all parts of a round basin reaches the outlet at about the same time.",
+    "L, because the narrow basin squeezes the water into a smaller area."
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The explanation and keyed answer overstate synchronization: with the outlet at the edge, a round basin still has widely varying flow-path lengths, so water from all parts does not generally arrive at about the same time."
+   ],
+   "solver_choice": 2,
+   "digest": "5a0f95ca53a920b8",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-stream-order-networks",
+   "checkpoint": "fw-stream-order-networks-check-4",
+   "origin": "llm_pipeline",
+   "stem": "Network A has a bifurcation ratio of 2, while Network B has a high bifurcation ratio. Based on the supplied relationships, which statement best fits Network B?",
+   "choices": [
+    "It has a higher chance of flooding and a lower time of concentration.",
+    "It must contain only first-order streams.",
+    "Its stream orders are assigned by adding the numbers at every confluence.",
+    "It has no branching because its ratio is high."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_agrees; The stem refers to “supplied relationships,” but no such relationships are provided to the student; the keyed association is therefore dependent on material not visible in the item."
+   ],
+   "solver_choice": 0,
+   "digest": "68cde1a975cb4ec5",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-drainage-patterns-density",
+   "checkpoint": "fw-drainage-patterns-density-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "Basin X has 150 km of channels in a 60 km² area. Basin Y has 96 km of channels in a 32 km² area. Drainage density = total channel length / basin area. Which basin has the higher drainage density, and what is it?",
+   "choices": [
+    "Basin X, 0.40 km per km².",
+    "Basin Y, 2.67 km per km².",
+    "Basin X, 2.50 km per km².",
+    "Basin Y, 3.00 km per km²."
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 1: solver_disagrees_with_key"
+   ],
+   "solver_choice": 2,
+   "digest": "ff6a0cdb80eb2dca",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-open-channel-flow",
+   "checkpoint": "fw-open-channel-flow-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "A wide, shallow rectangular channel and a semicircular channel have the same cross-sectional area, the same roughness n and the same slope. The semicircle carries more discharge. What is the reason?",
+   "choices": [
+    "The wide channel has a larger hydraulic radius, so the water loses more energy to friction",
+    "The wide channel has a smaller cross-sectional area, so less water fits through it",
+    "The wide channel must have a gentler slope, because wide channels are always flatter",
+    "The wide channel has a longer wetted perimeter, so its hydraulic radius is smaller"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 1: solver_disagrees_with_key; The explanation introduces specific rectangle dimensions (12 m by 1.5 m) that are not provided in the stem; therefore its numerical perimeter comparison is unsupported for the stated item. The qualitative key is correct, but the item must s"
+   ],
+   "solver_choice": 4,
+   "digest": "0528417b17bf0bb9",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-stream-gauging-rating-curves",
+   "checkpoint": "fw-stream-gauging-rating-curves-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "The same gauge uses Q = 4 x (G - 0.5)^2 (Q in m3/s, G in m). A flood forecast says the discharge will reach 100 m3/s. At what stage will the gauge read?",
+   "choices": [
+    "5.0 m",
+    "5.5 m",
+    "25.5 m",
+    "3.0 m"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_agrees; The squared equation also has the mathematical solution G = -4.5 m. The stem does not state that the rating applies only for G >= 0.5 m (or that the physically relevant positive branch must be used), so the explanation's unqualified choice "
+   ],
+   "solver_choice": 1,
+   "digest": "7b87c65900b5cf67",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-sediment-transport",
+   "checkpoint": "fw-sediment-transport-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Simplified erosion/deposition table (grain size: speed above which a resting grain is ERODED / speed below which a moving grain is DEPOSITED): 0.002 mm: 100 / 0.1 cm/s; 0.01 mm: 50 / 0.5 cm/s; 0.1 mm: 20 / 3 cm/s; 1 mm: 30 / 10 cm/s; 10 mm: 100 / 60 cm/s; 100 mm: 300 / 200 cm/s. Rule: faster than th",
+   "choices": [
+    "100 mm only",
+    "All six listed sizes",
+    "0.002 mm, 0.01 mm, 0.1 mm only",
+    "1 mm, 10 mm, 100 mm only"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 1: solver_disagrees_with_key"
+   ],
+   "solver_choice": 2,
+   "digest": "ebd71dca47b7edc7",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-longitudinal-profile-base-level",
+   "checkpoint": "fw-longitudinal-profile-base-level-check-2",
+   "origin": "llm_pipeline",
+   "stem": "A stream reaches a relatively low base level. Which response is most consistent with the evidence?",
+   "choices": [
+    "The stream rapidly cuts through underlying strata and develops or maintains a steep gradient.",
+    "The stream immediately forms a broad flood plain because the base level is low.",
+    "The stream's gradient becomes unrelated to its base level.",
+    "The stream stops adjusting its bed because erosion is limited to the source."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The explanation falsely states that the source describes rapid cutting through strata and a steep gradient; the stem provides no such evidence. Low base level alone supports a tendency toward increased incision or steep gradient, but does n"
+   ],
+   "solver_choice": 0,
+   "digest": "d6f6ba4d4f759b5f",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-longitudinal-profile-base-level",
+   "checkpoint": "fw-longitudinal-profile-base-level-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "A river has long been in balance. Its discharge stays the same, but landslides after a wildfire double the amount of sediment delivered to one reach. Its transport capacity is unchanged. What is the most likely response in that reach?",
+   "choices": [
+    "Degradation: the extra sediment erodes the bed faster and lowers it.",
+    "No response, because a river in balance is unaffected by changes in load.",
+    "The base level rises, because sediment is added to the stream.",
+    "Aggradation: sediment is deposited and the bed builds up until the slope can carry the larger load."
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 2: solver_agrees; The explanation says the bed steepens until transport capacity again matches the larger load, but the stem explicitly states that transport capacity is unchanged. With capacity fixed, aggradation occurs, but it cannot restore balance by inc"
+   ],
+   "solver_choice": 3,
+   "digest": "4ecef896ce14ebb3",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-hydraulic-head-darcy",
+   "checkpoint": "fw-hydraulic-head-darcy-check-2",
+   "origin": "llm_pipeline",
+   "stem": "Point 1 has a higher hydraulic head than point 2. Which conclusion follows?",
+   "choices": [
+    "Water flows from point 1 toward point 2.",
+    "Water flows from point 2 toward point 1.",
+    "There is no flow because the heads are different.",
+    "Flow direction depends only on elevation head, not total hydraulic head."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 2: solver_agrees; A higher hydraulic head at point 1 does not by itself guarantee flow toward point 2; the points must be hydraulically connected with a flow path. The stem omits this necessary condition, so the keyed answer is not strictly entailed."
+   ],
+   "solver_choice": 0,
+   "digest": "ac1f8c36f081191e",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-hydraulic-head-darcy",
+   "checkpoint": "fw-hydraulic-head-darcy-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "Groundwater flows through sand with a hydraulic conductivity K of 12 m/day. The head falls 1.5 m over every 100 m of flow path. What is the specific discharge q = K x i, where i is the hydraulic gradient (in m/day)?",
+   "choices": [
+    "18",
+    "800",
+    "0.18",
+    "0.00125"
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The stem incorrectly states that the hydraulic gradient i is in m/day; hydraulic gradient is dimensionless (m/m). The resulting specific discharge q is in m/day."
+   ],
+   "solver_choice": 2,
+   "digest": "f810115263f3b108",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-recharge-discharge-surface-interaction",
+   "checkpoint": "fw-recharge-discharge-surface-interaction-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Two piezometers are installed side by side in a valley bottom. The shallow one is open at 4 m depth and its water stands 312 m above sea level. The deep one is open at 45 m depth and its water stands 316 m above sea level. Which statement describes the site?",
+   "choices": [
+    "Groundwater moves downward here, so the site is a discharge area.",
+    "Groundwater moves upward here, so the site is a recharge area.",
+    "Groundwater moves upward here, so the site is a discharge area.",
+    "Groundwater moves downward here, so the site is a recharge area."
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The relative heads establish an upward vertical hydraulic gradient, but not necessarily a discharge area. The ground-surface elevation (or evidence that groundwater actually exits at the surface) is not provided; both piezometric levels cou"
+   ],
+   "solver_choice": 2,
+   "digest": "0c505c61067bca22",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-karst-dissolution-landforms",
+   "checkpoint": "fw-karst-dissolution-landforms-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "Which term matches this description? A large depression formed where several sinkholes merge together.",
+   "choices": [
+    "Stalactite",
+    "Solution valley",
+    "Stalagmite",
+    "Polje"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_disagrees_with_key"
+   ],
+   "solver_choice": 3,
+   "digest": "8f5f2c3f9e0eff18",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-karst-dissolution-landforms",
+   "checkpoint": "fw-karst-dissolution-landforms-check-3",
+   "origin": "llm_pipeline",
+   "stem": "A broad surface feature is identified in a karst landscape, while no underground opening or cave deposit is mentioned. Which category best fits it?",
+   "choices": [
+    "Karst valley",
+    "Stalagmite",
+    "Stalactite",
+    "Sinkhole"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The stem does not uniquely distinguish a karst valley from a sinkhole: both are surface features, and a sinkhole can be broad. No shape, scale, or drainage information establishes that the feature is a valley, so Sinkhole is also defensible"
+   ],
+   "solver_choice": 0,
+   "digest": "c6ebad36158d02a6",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-karst-hydrology",
+   "checkpoint": "fw-karst-hydrology-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "A chemical spill enters a sinking stream 6.0 km (straight line) from a town spring. Earlier dye tests on this route showed the main body of dye moves at 300 m per hour. If the spill travels at the same speed, how many hours until it reaches the spring?",
+   "choices": [
+    "1,800,000 hours",
+    "0.02 hours",
+    "20 hours",
+    "480 hours"
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The 6.0 km distance is specified as straight-line distance, but the spill travels along the stream route, which may be longer and is not provided. The 20-hour calculation is valid only if 6.0 km is the actual travel distance; therefore the "
+   ],
+   "solver_choice": 2,
+   "digest": "8db6b1bef958de53",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-lake-budgets-stratification",
+   "checkpoint": "fw-lake-budgets-stratification-calc-5",
+   "origin": "fw_course_computed_v1",
+   "stem": "Four samples of pure fresh water at the same pressure are at 1 °C, 4 °C, 9 °C and 18 °C. Which sample has the greatest density (the most mass in each litre)?",
+   "choices": [
+    "The 18 °C sample",
+    "The 4 °C sample",
+    "The 9 °C sample",
+    "The 1 °C sample"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_agrees; The stated density for water at 9 °C (999.78 kg/m³) is inaccurate; it is approximately 999.81 kg/m³. The keyed answer remains correct."
+   ],
+   "solver_choice": 1,
+   "digest": "8cbc043788f0d077",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-sedimentary-structures-flow",
+   "checkpoint": "fw-sedimentary-structures-flow-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "One sand-and-silt bed has these typical grain diameters in millimetres from its base to its top: 4.0, 1.0, 0.25, 0.06. What does this change tell you about the moving water while the bed was deposited?",
+   "choices": [
+    "The flow strengthened, so finer grains were swept in later.",
+    "The flow weakened, so the coarsest grains settled first.",
+    "The flow reversed direction, so the bed was deposited by waves.",
+    "The flow stayed constant, so the bed shows steady conditions."
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 2: solver_agrees; A 4.0 mm grain is granule-sized (not sand), so calling the bed a \"sand-and-silt bed\" is technically inaccurate. The sequence includes granule-, sand-, and near-silt-sized material."
+   ],
+   "solver_choice": 1,
+   "digest": "3990b78f157c06db",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-topographic-maps-freshwater",
+   "checkpoint": "fw-topographic-maps-freshwater-check-3",
+   "origin": "llm_pipeline",
+   "stem": "Two stream segments cross the same number of contours on maps with the same contour interval. Segment X has closely spaced contours, while Segment Y has widely spaced contours. Which statement is best supported?",
+   "choices": [
+    "Segment X lies on the steeper slope.",
+    "Segment Y lies on the steeper slope.",
+    "The contour interval must be different for the two segments.",
+    "Neither segment has a gradient because streams cross contours."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 2: solver_agrees; The key is not uniquely supported because the maps' scales are not stated to be the same. Contour spacing on maps with different scales cannot reliably compare actual horizontal distances; Segment Y could be steeper despite appearing more w"
+   ],
+   "solver_choice": 0,
+   "digest": "7011e8d1797ef2a8",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-topographic-maps-freshwater",
+   "checkpoint": "fw-topographic-maps-freshwater-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Along one part of a map the contour lines bend into rounded U shapes. The elevation of the contour lines goes DOWN toward the rounded tips of the U shapes. Which landform is shown, and which way does water run off it?",
+   "choices": [
+    "A ridge or spur, and the water runs off down both sides.",
+    "A stream valley, and the water collects along the middle of the U.",
+    "A depression, and the water collects in the middle of the U.",
+    "A cliff, and the water falls straight down the middle of the U."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_disagrees_with_key"
+   ],
+   "solver_choice": 1,
+   "digest": "f1531acf01e4a35f",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-water-table-maps-monitoring",
+   "checkpoint": "fw-water-table-maps-monitoring-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "Four wells are the same distance from a point: one to the north, one south, one east and one west. Their water-table elevations are north 84 m, south 80 m, east 80 m and west 84 m. Groundwater flows from high head to low head, at right angles to the water-table contours. Toward which compass directi",
+   "choices": [
+    "South-west",
+    "North-east",
+    "North-west",
+    "South-east"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 3: solver_disagrees_with_key"
+   ],
+   "solver_choice": 0,
+   "digest": "fa987b0896de0dc3",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-water-table-maps-monitoring",
+   "checkpoint": "fw-water-table-maps-monitoring-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "A town wants to know whether a leak from a landfill could reach its water-supply well 800 m away, and roughly how long the water would take to travel there. Which method is the best fit for this local question?",
+   "choices": [
+    "A topographic map of the town, because it shows the land surface.",
+    "A dye tracer test, with dye released near the landfill and timed at the town well.",
+    "GRACE satellite data, because satellites can measure groundwater anywhere.",
+    "A single observation well at the landfill, because it measures water levels over time."
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_agrees; The GRACE choice contains a false factual claim: GRACE does not measure groundwater “anywhere”; it provides coarse, regional estimates of terrestrial water-storage changes and is not suitable for this local site."
+   ],
+   "solver_choice": 1,
+   "digest": "9368a848b997ec54",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-data-displays-practice",
+   "checkpoint": "fw-data-displays-practice-check-2",
+   "origin": "llm_pipeline",
+   "stem": "Which statement best uses the evidence in the worked example?",
+   "choices": [
+    "Stage is water height, while streamflow is the amount of water moving past the site.",
+    "Stage and streamflow are two names for exactly the same measurement.",
+    "Streamflow is the elevation of the land shown by contour lines.",
+    "Stage measures sediment sorting in phi units."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The stem refers to a 'worked example' and a 'reported flood,' but that material is not provided, so the item cannot be answered using the requested evidence."
+   ],
+   "solver_choice": 0,
+   "digest": "52772b1fdf9c22d9",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-watersheds-divides-basins",
+   "checkpoint": "fw-watersheds-divides-basins-check-4",
+   "origin": "llm_pipeline",
+   "stem": "Which description best combines the required basin characteristics?",
+   "choices": [
+    "The basin is the land inside a ridge-and-hill divide that drains to the selected outlet; its relief is shown by elevation differences in the contours, and its outline is long and thin.",
+    "The basin is the area with the most precipitation, regardless of where its water flows; its shape is irrelevant.",
+    "The basin is only the stream channel; its relief is the channel's width, and its shape is circular.",
+    "The basin is every nearby low point, even when the points drain to different outlets."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The stem provides no map, selected outlet, or basin data from which a long-and-thin outline can be determined; drainage basins are not inherently long and thin. Thus the keyed choice contains an unsupported generalization and the item is no"
+   ],
+   "solver_choice": 0,
+   "digest": "0c32dc6f8452676c",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-open-channel-flow",
+   "checkpoint": "fw-open-channel-flow-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "A wide, shallow rectangular channel and a semicircular channel have the same cross-sectional area, the same roughness n and the same slope. The semicircle carries more discharge. What is the reason?",
+   "choices": [
+    "The wide channel has a larger hydraulic radius, so the water loses more energy to friction",
+    "The wide channel has a smaller cross-sectional area, so less water fits through it",
+    "The wide channel must have a gentler slope, because wide channels are always flatter",
+    "The wide channel has a longer wetted perimeter, so its hydraulic radius is smaller"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 1: solver_disagrees_with_key"
+   ],
+   "solver_choice": 4,
+   "digest": "c4310e5348481563",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-sediment-properties",
+   "checkpoint": "fw-sediment-properties-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "Grain size is often given in phi units, where phi = -log2(D / 1 mm), so D = 2 raised to the power of minus phi, in mm. A sediment has a mean grain size of 3 phi. What is its mean diameter?",
+   "choices": [
+    "0.333 mm",
+    "0.001 mm",
+    "0.125 mm",
+    "8 mm"
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 1: solver_agrees; The explanation incorrectly labels 0.125 mm as spanning the entire sand range (0.0625–2 mm); that interval is sand overall, while fine sand is a narrower subdivision (commonly 0.125–0.25 mm)."
+   ],
+   "solver_choice": 2,
+   "digest": "8478ea87999724af",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-sediment-properties",
+   "checkpoint": "fw-sediment-properties-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "A river-bar sand has phi5 = 1.2, phi16 = 1.5, phi84 = 2.3 and phi95 = 2.9. Sorting is measured by sigma = (phi84 - phi16) / 4 + (phi95 - phi5) / 6.6, where phiN is the grain size in phi units at which N% of the sample mass is coarser (phi = -log2 of the diameter in mm; bigger phi means a finer grain",
+   "choices": [
+    "Poorly sorted",
+    "Well sorted",
+    "Moderately sorted",
+    "Very well sorted"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_agrees; The definition of phiN is inconsistent with the supplied values: if phiN is the grain-size threshold with N% of the mass coarser, phiN must decrease as N increases, but 1.2 < 1.5 < 2.3 < 2.9. The listed percentiles instead follow the usual "
+   ],
+   "solver_choice": 1,
+   "digest": "0841ec783bb9ce6a",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-sediment-transport",
+   "checkpoint": "fw-sediment-transport-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Simplified erosion/deposition table (grain size: speed above which a resting grain is ERODED / speed below which a moving grain is DEPOSITED): 0.002 mm: 100 / 0.1 cm/s; 0.01 mm: 50 / 0.5 cm/s; 0.1 mm: 20 / 3 cm/s; 1 mm: 30 / 10 cm/s; 10 mm: 100 / 60 cm/s; 100 mm: 300 / 200 cm/s. Rule: faster than th",
+   "choices": [
+    "100 mm only",
+    "All six listed sizes",
+    "0.002 mm, 0.01 mm, 0.1 mm only",
+    "1 mm, 10 mm, 100 mm only"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 1: solver_disagrees_with_key"
+   ],
+   "solver_choice": 4,
+   "digest": "9154c4b7869166fe",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-stream-order-networks",
+   "checkpoint": "fw-stream-order-networks-check-4",
+   "origin": "llm_pipeline",
+   "stem": "Two drainage networks have the same outlet order. Network A has a higher bifurcation ratio than Network B. Which interpretation fits the evidence?",
+   "choices": [
+    "Network A has a higher chance of flooding and a lower time of concentration.",
+    "Network A must have fewer order-1 streams than Network B.",
+    "Network B must be a complete binary tree.",
+    "The outlet order of Network A must be one order higher."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_agrees; A higher bifurcation ratio alone does not establish a higher flood probability or a lower time of concentration; those depend on additional basin properties such as drainage density, basin shape, slope, channel lengths, and infiltration. Th"
+   ],
+   "solver_choice": 0,
+   "digest": "1a8ec544024a7174",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-sediment-properties",
+   "checkpoint": "fw-sediment-properties-calc-4",
+   "origin": "fw_course_computed_v1",
+   "stem": "A river-bar sand has phi5 = 1.2, phi16 = 1.5, phi84 = 2.3 and phi95 = 2.9. Sorting is measured by sigma = (phi84 - phi16) / 4 + (phi95 - phi5) / 6.6, where phiN is the grain size in phi units at which N% of the sample mass is coarser (phi = -log2 of the diameter in mm; bigger phi means a finer grain",
+   "choices": [
+    "Poorly sorted",
+    "Well sorted",
+    "Moderately sorted",
+    "Very well sorted"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 2: solver_agrees; The percentile definition is internally reversed: if phiN is the grain size at which N% of the sample is coarser, phi5 should be finer than phi95, not coarser, and the values should decrease rather than rise from phi5 to phi95. The stated o"
+   ],
+   "solver_choice": 1,
+   "digest": "01bb3f8dd0e42b06",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-erosional-features-processes",
+   "checkpoint": "fw-erosional-features-processes-check-2",
+   "origin": "llm_pipeline",
+   "stem": "Which sequence best explains how bubbles contribute to river-bank breakdown?",
+   "choices": [
+    "Bubbles enter the banks, expand, and collapse the banks",
+    "Bubbles leave the banks, freeze, and form a V-shaped valley",
+    "Bubbles carry large rocks in suspension and deposit them on the valley floor",
+    "Bubbles create a knickpoint by making the stream flow uphill"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_agrees; Hydraulic action is primarily water pressure and compressed air forced into cracks; bubbles do not generally enter banks, expand, and directly collapse them as stated. The explanation should describe pressure weakening and fracturing the ba"
+   ],
+   "solver_choice": 0,
+   "digest": "e8252ea983e57765",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-porosity-permeability",
+   "checkpoint": "fw-porosity-permeability-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Jar 1 is filled to the 1 L mark with marbles that are all the same size. Jar 2 is filled to the 1 L mark with the same kind of marbles plus fine sand that fills the gaps between them. Which statement is correct?",
+   "choices": [
+    "Jar 2 has the higher porosity, because it contains more material.",
+    "The two jars have equal porosity, because the marbles are identical in both.",
+    "Jar 1 has the higher porosity, because in Jar 2 sand fills space that would otherwise be pores.",
+    "Jar 2 has the higher permeability because it has smaller pores."
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 2: solver_agrees; The stem does not state that Jar 2 contains the same amount or packing of marbles as Jar 1. Since both are only specified to be filled to 1 L, Jar 2 could contain a different marble volume, so its porosity cannot be determined uniquely from"
+   ],
+   "solver_choice": 2,
+   "digest": "9f93d1c8ae6bfbbe",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-recharge-discharge-surface-interaction",
+   "checkpoint": "fw-recharge-discharge-surface-interaction-calc-7",
+   "origin": "fw_course_computed_v1",
+   "stem": "Two piezometers are installed side by side in a valley bottom where the ground surface is 313 m above sea level. The shallow one is open at 4 m depth and its water stands 312 m above sea level. The deep one is open at 45 m depth and its water stands 316 m above sea level. Which statement describes t",
+   "choices": [
+    "Groundwater moves downward here, so the site is a discharge area.",
+    "Groundwater moves upward here, so the site is a recharge area.",
+    "Groundwater moves upward here, so the site is a discharge area.",
+    "Groundwater moves downward here, so the site is a recharge area."
+   ],
+   "keyed": 2,
+   "reasons": [
+    "round 3: solver_agrees; The key is not uniquely justified by the measurements: the higher deep head establishes upward flow from the deep interval toward the shallow interval, but the shallow head (312 m) is below the ground surface (313 m), so the data do not est"
+   ],
+   "solver_choice": 2,
+   "digest": "ad32680a53afbbfa",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-topographic-maps-freshwater",
+   "checkpoint": "fw-topographic-maps-freshwater-check-2",
+   "origin": "llm_pipeline",
+   "stem": "A stream passes through several sharp-pointed contour V-shapes. The points of the V-shapes point toward the north. In which direction does the stream flow?",
+   "choices": [
+    "North, because the V points upstream",
+    "South, because the V points downstream",
+    "East, because contour lines are perpendicular to the gradient",
+    "West, because the V marks equal elevation"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_agrees; The keyed answer incorrectly states that contour V-shapes point downstream; they point upstream. Although South is the correct direction, the keyed rationale contradicts the explanation and is factually false."
+   ],
+   "solver_choice": 1,
+   "digest": "3370377864f67ec3",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-recharge-discharge-surface-interaction",
+   "checkpoint": "fw-recharge-discharge-surface-interaction-check-5",
+   "origin": "llm_pipeline",
+   "stem": "Why can heavy pumping from a coastal freshwater well increase saltwater intrusion?",
+   "choices": [
+    "Pumping lowers the freshwater table and reduces freshwater pressure, allowing denser saltwater to move inland.",
+    "Pumping raises the freshwater table and pushes saltwater farther inland.",
+    "Pumping changes saltwater into freshwater beneath the well.",
+    "Pumping prevents all groundwater movement between the aquifer and the ocean."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 2: solver_agrees; The explanation incorrectly states that saltwater generally has 'higher pressure.' Pressure depends on hydraulic head, depth, and location; saltwater's greater density—not an inherently higher pressure—contributes to intrusion and upconing."
+   ],
+   "solver_choice": 0,
+   "digest": "ca5ddb64901a0aea",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-land-use-change",
+   "checkpoint": "fw-land-use-change-check-2",
+   "origin": "llm_pipeline",
+   "stem": "A typical woodland produces 12 runoff units during a comparable storm. Using the stated city-to-woodland relationship, how much runoff would a typical city produce?",
+   "choices": [
+    "17 runoff units",
+    "60 runoff units",
+    "12 runoff units",
+    "2.4 runoff units"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 1: solver_insufficient_information; The stem does not state the city-to-woodland relationship (five times), so the student cannot determine that 60 runoff units is the answer from the visible material."
+   ],
+   "solver_choice": 1,
+   "digest": "296a8d03ea1dcb80",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-land-use-change",
+   "checkpoint": "fw-land-use-change-calc-6",
+   "origin": "fw_course_computed_v1",
+   "stem": "A hillside forest draining to a stream is cleared for cropland, and the fields are drained with ditches that empty straight into the stream. Compared with before the clearing, which set of changes is expected in the stream?",
+   "choices": [
+    "No change in flood timing, because the same rain still falls on the basin.",
+    "More sediment and nutrients, a higher flood peak and a shorter lag time.",
+    "Less sediment, a lower flood peak and a longer lag time.",
+    "More sediment, but a lower flood peak because crops hold water like trees do."
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 2: solver_agrees; The key and explanation assert increased nutrients, but the stem does not state that fertilizer or another nutrient source is used; cropland alone does not guarantee nutrient loading. Thus the keyed choice is not fully justified from the vi"
+   ],
+   "solver_choice": 1,
+   "digest": "6082bf64c2d2369f",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-erosional-features-processes",
+   "checkpoint": "fw-erosional-features-processes-check-2",
+   "origin": "llm_pipeline",
+   "stem": "Which explanation best distinguishes abrasion from hydraulic action in a river?",
+   "choices": [
+    "Abrasion is scouring by sediment, while hydraulic action is the loosening and transport of particles by moving water.",
+    "Abrasion is the capture of a neighboring watershed, while hydraulic action creates a V-shaped valley.",
+    "Abrasion is the sudden drop of a stream, while hydraulic action is the dry valley left after capture.",
+    "Abrasion and hydraulic action are two names for stream capture."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The key and explanation incorrectly include particle transport as part of hydraulic action. Hydraulic action is erosion/loosening caused by the force or pressure of moving water; transport is a separate fluvial process. Replace that wording"
+   ],
+   "solver_choice": 0,
+   "digest": "480f848f7d26893f",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-hydrologic-cycle-fluxes",
+   "checkpoint": "fw-hydrologic-cycle-fluxes-calc-5",
+   "origin": "fw_course_computed_v1",
+   "stem": "Which term matches this description? Water soaking down through the soil surface into the ground.",
+   "choices": [
+    "Infiltration",
+    "Surface runoff",
+    "Precipitation",
+    "Percolation"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 2: solver_agrees; The description can also defensibly match \"Percolation,\" which is the downward movement of water through soil. The wording does not clearly distinguish infiltration (entry at the soil surface) from percolation (movement through the soil), s"
+   ],
+   "solver_choice": 0,
+   "digest": "352abd668d4c5fed",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-zones-water-table-aquifers",
+   "checkpoint": "fw-zones-water-table-aquifers-check-2",
+   "origin": "llm_pipeline",
+   "stem": "Which statement best distinguishes an aquitard from an aquiclude or aquifuge?",
+   "choices": [
+    "An aquitard has low hydraulic conductivity and restricts flow; an aquiclude or aquifuge is completely impermeable.",
+    "An aquitard is always an open gravel layer; an aquiclude is always a flowing well.",
+    "An aquitard is the water table; an aquiclude is the capillary fringe.",
+    "An aquitard is fully saturated; an aquiclude contains only air."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The key and explanation overstate that an aquiclude is \"completely impermeable.\" An aquiclude generally transmits negligible or no appreciable water but may have some hydraulic conductivity; an aquifuge is the stricter nontransmitting term."
+   ],
+   "solver_choice": 0,
+   "digest": "39c9f203324309b8",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-lake-budgets-stratification",
+   "checkpoint": "fw-lake-budgets-stratification-calc-5",
+   "origin": "fw_course_computed_v1",
+   "stem": "Four samples of pure fresh water at the same pressure are at 1 °C, 4 °C, 9 °C and 18 °C. Which sample has the greatest density (the most mass in each litre)?",
+   "choices": [
+    "The 18 °C sample",
+    "The 4 °C sample",
+    "The 9 °C sample",
+    "The 1 °C sample"
+   ],
+   "keyed": 1,
+   "reasons": [
+    "round 3: solver_agrees; The pressure is not specified. Water's temperature of maximum density and the listed density values depend on pressure; the key and explanation are valid approximately at atmospheric pressure, but are not guaranteed for an arbitrary common "
+   ],
+   "solver_choice": 1,
+   "digest": "36ad6c58accca70b",
+   "errored": false,
+   "action": "kept_flagged"
+  },
+  {
+   "lesson": "fw-paleochannels-preserved-deposits",
+   "checkpoint": "fw-paleochannels-preserved-deposits-check-3",
+   "origin": "llm_pipeline",
+   "stem": "A preserved lake-bed sequence contains repeated light-dark couplets. Which interpretation best fits the evidence?",
+   "choices": [
+    "The couplets can record seasonal changes, with a warm-season light layer and a spring-snowmelt dark layer.",
+    "The couplets show that all sediment was deposited by a fast-flowing river.",
+    "The couplets prove that the deposit formed in a paleochannel after a full avulsion.",
+    "The couplets show that the basin received no organic matter."
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_agrees; The seasonal attribution is questionable: in the standard varve model, the light layer is typically the warm-season/coarser or meltwater layer and the dark layer is typically fine winter sediment with organic matter; spring snowmelt commonl"
+   ],
+   "solver_choice": 0,
+   "digest": "5feb582865e58dac",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-data-displays-practice",
+   "checkpoint": "fw-data-displays-practice-check-7",
+   "origin": "llm_pipeline",
+   "stem": "Two watersheds receive storms. One is small and the other is large. Which response is supported by the freshwater data description?",
+   "choices": [
+    "The small watershed may rise and fall in minutes or hours, while the large river may take days",
+    "Both watersheds must rise and fall at exactly the same rate",
+    "The large river must always reach its peak before the small river",
+    "The small watershed cannot respond to rainfall occurring upstream"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The stem refers to a “freshwater data description,” but no such description is provided, so the student cannot determine which response is supported from the visible material."
+   ],
+   "solver_choice": 0,
+   "digest": "6a1f7e6ce8aa47df",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-zones-water-table-aquifers",
+   "checkpoint": "fw-zones-water-table-aquifers-check-3",
+   "origin": "llm_pipeline",
+   "stem": "A small, local body of groundwater rests above a clay layer and lies higher than a regionally extensive aquifer below. Which classification best fits?",
+   "choices": [
+    "Perched aquifer",
+    "Unconfined aquifer",
+    "Artesian aquifer",
+    "Vadose zone"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 3: solver_agrees; “Unconfined aquifer” is technically also defensible because a perched aquifer is a localized type of unconfined aquifer; the choices are not mutually exclusive."
+   ],
+   "solver_choice": 0,
+   "digest": "07147e213be7e179",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-data-displays-practice",
+   "checkpoint": "fw-data-displays-practice-check-5",
+   "origin": "llm_pipeline",
+   "stem": "A sediment sample has an Inclusive Graphic Standard Deviation of 1.50. Which category fits the stated ranges?",
+   "choices": [
+    "Poorly sorted",
+    "Very well sorted",
+    "Well sorted",
+    "Extremely poorly sorted"
+   ],
+   "keyed": 0,
+   "reasons": [
+    "round 1: solver_agrees; The stem does not state the classification ranges, so the student cannot determine why an inclusive graphic standard deviation of 1.50 corresponds to “Poorly sorted” without relying on unseen material."
+   ],
+   "solver_choice": 0,
+   "digest": "69f3f6e60eef5998",
+   "errored": false,
+   "action": "removed"
+  },
+  {
+   "lesson": "fw-stream-gauging-rating-curves",
+   "checkpoint": "fw-stream-gauging-rating-curves-calc-2",
+   "origin": "fw_course_computed_v1",
+   "stem": "A stream channel runs from the left bank at 0 m to the right bank at 12 m (both banks have zero depth). Measurements were made at three verticals:\nstation 2 m: depth 0.6 m, velocity 0.20 m/s\nstation 5 m: depth 1.5 m, velocity 0.60 m/s\nstation 9 m: depth 1 m, velocity 0.40 m/s\nUse the mid-section met",
+   "choices": [
+    "1.42 m3/s",
+    "10.80 m3/s",
+    "4.54 m3/s",
+    "4.85 m3/s"
+   ],
+   "keyed": 3,
+   "reasons": [
+    "round 2: solver_agrees; The stated panel widths are not those of the standard mid-section method. With bank boundaries at 0 and 12 m, the widths are 3.5 m, 3.5 m, and 5.0 m, giving discharges 0.42, 3.15, and 2.00 m³/s, for a total of 5.57 m³/s. This value is not a"
+   ],
+   "solver_choice": 3,
+   "digest": "b2ede76e70a71ed5",
+   "errored": false,
+   "action": "kept_flagged"
+  }
+ ],
+ "runs": [
+  {
+   "at": "2026-10-18T03:12:00+00:00",
+   "rounds": 3,
+   "gated": 315,
+   "passed": 290,
+   "rejected_llm_removed": 7,
+   "rejected_computed": 18,
+   "skipped_already_passed": 0
+  },
+  {
+   "at": "2026-10-18T03:20:30+00:00",
+   "rounds": 3,
+   "gated": 33,
+   "passed": 28,
+   "rejected_llm_removed": 1,
+   "rejected_computed": 4,
+   "skipped_already_passed": 282
+  },
+  {
+   "at": "2026-10-18T03:25:29+00:00",
+   "rounds": 3,
+   "gated": 27,
+   "passed": 27,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 0
+  },
+  {
+   "at": "2026-10-18T03:41:00+00:00",
+   "rounds": 3,
+   "gated": 127,
+   "passed": 121,
+   "rejected_llm_removed": 3,
+   "rejected_computed": 3,
+   "skipped_already_passed": 188
+  },
+  {
+   "at": "2026-10-18T03:42:14+00:00",
+   "rounds": 3,
+   "gated": 3,
+   "passed": 3,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 309
+  },
+  {
+   "at": "2026-10-18T03:49:53+00:00",
+   "rounds": 3,
+   "gated": 82,
+   "passed": 79,
+   "rejected_llm_removed": 2,
+   "rejected_computed": 1,
+   "skipped_already_passed": 233
+  },
+  {
+   "at": "2026-10-18T03:54:18+00:00",
+   "rounds": 3,
+   "gated": 47,
+   "passed": 46,
+   "rejected_llm_removed": 1,
+   "rejected_computed": 0,
+   "skipped_already_passed": 268
+  },
+  {
+   "at": "2026-10-18T03:57:50+00:00",
+   "rounds": 3,
+   "gated": 28,
+   "passed": 28,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 287
+  },
+  {
+   "at": "2026-10-18T04:09:04+00:00",
+   "rounds": 3,
+   "gated": 72,
+   "passed": 67,
+   "rejected_llm_removed": 3,
+   "rejected_computed": 2,
+   "skipped_already_passed": 243
+  },
+  {
+   "at": "2026-10-18T04:11:53+00:00",
+   "rounds": 3,
+   "gated": 8,
+   "passed": 6,
+   "rejected_llm_removed": 2,
+   "rejected_computed": 0,
+   "skipped_already_passed": 307
+  },
+  {
+   "at": "2026-10-18T04:23:43+00:00",
+   "rounds": 3,
+   "gated": 109,
+   "passed": 108,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 1,
+   "skipped_already_passed": 206
+  },
+  {
+   "at": "2026-10-18T04:34:57+00:00",
+   "rounds": 3,
+   "gated": 1,
+   "passed": 1,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 314
+  },
+  {
+   "at": "2026-10-18T04:45:51+00:00",
+   "rounds": 3,
+   "gated": 1,
+   "passed": 1,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 314
+  },
+  {
+   "at": "2026-10-18T04:48:04+00:00",
+   "rounds": 3,
+   "gated": 1,
+   "passed": 1,
+   "rejected_llm_removed": 0,
+   "rejected_computed": 0,
+   "skipped_already_passed": 314
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "rejected_review_suggestion": "The whole-paper critique of the prior two-SPDT fault incorrectly required current to pass through switch1 even when the source lead was directly on its travelerT1, which remains wired to switch2 travelerT1. The original stated observation followed the fixed-wire graph. Do not adopt that suggested incorrect truth table.",
+  "replacement_reason": "Replaced the long fault narrative with a clearer, distinct SPDT terminal-inference task using measured continuity states and one control prediction. The new exact question still requires fresh independent review.",
+  "no_human_sme_approval": true
+}

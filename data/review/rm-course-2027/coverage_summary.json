@@ -1,0 +1,3325 @@
+{
+ "event": "rocks-and-minerals-b-2027",
+ "summary_before": {
+  "named in a lesson": 145,
+  "photo shown in a lesson": 0,
+  "named in any exam item (published or not)": 123,
+  "named in a PUBLISHED exam item": 115,
+  "in a PUBLISHED exam item with a photo": 88,
+  "in a practice item": 0,
+  "photo drilled in practice": 0,
+  "any photo a student can open (lesson, published exam item, practice)": 88
+ },
+ "summary_after": {
+  "named in a lesson": 150,
+  "photo shown in a lesson": 150,
+  "named in any exam item (published or not)": 123,
+  "named in a PUBLISHED exam item": 115,
+  "in a PUBLISHED exam item with a photo": 88,
+  "in a practice item": 141,
+  "photo drilled in practice": 130,
+  "any photo a student can open (lesson, published exam item, practice)": 150
+ },
+ "per_specimen": {
+  "ulexite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "aragonite": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 16,
+    "Pp": 5
+   }
+  },
+  "azurite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 21,
+    "Pp": 10
+   }
+  },
+  "calcite": {
+   "before": {
+    "L": 7,
+    "Lp": 0,
+    "X": 21,
+    "Xp": 6,
+    "Xlive": 18,
+    "Xplive": 5,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 12,
+    "Lp": 1,
+    "X": 21,
+    "Xp": 6,
+    "Xlive": 18,
+    "Xplive": 5,
+    "P": 21,
+    "Pp": 11
+   }
+  },
+  "dolomite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 2,
+    "Xlive": 7,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 2,
+    "Xlive": 7,
+    "Xplive": 2,
+    "P": 7,
+    "Pp": 6
+   }
+  },
+  "malachite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 14,
+    "Pp": 11
+   }
+  },
+  "magnesite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "rhodochrosite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 6
+   }
+  },
+  "siderite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "copper": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 5,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 21,
+    "Lp": 1,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 5,
+    "Xplive": 0,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "diamond": {
+   "before": {
+    "L": 5,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 6,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 6,
+    "Xplive": 2,
+    "P": 21,
+    "Pp": 16
+   }
+  },
+  "gold": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 0,
+    "Xlive": 4,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 0,
+    "Xlive": 4,
+    "Xplive": 0,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "graphite": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 0,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 0,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 9,
+    "Pp": 6
+   }
+  },
+  "silver": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 2,
+    "Pp": 1
+   }
+  },
+  "sulfur": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "fluorite": {
+   "before": {
+    "L": 9,
+    "Lp": 0,
+    "X": 9,
+    "Xp": 5,
+    "Xlive": 7,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 13,
+    "Lp": 1,
+    "X": 9,
+    "Xp": 5,
+    "Xlive": 7,
+    "Xplive": 3,
+    "P": 15,
+    "Pp": 11
+   }
+  },
+  "halite": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 11,
+    "Xp": 2,
+    "Xlive": 11,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 11,
+    "Xp": 2,
+    "Xlive": 11,
+    "Xplive": 2,
+    "P": 11,
+    "Pp": 12
+   }
+  },
+  "corundum": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 3,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 3,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 17,
+    "Pp": 10
+   }
+  },
+  "goethite-limonite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 9,
+    "Pp": 4
+   }
+  },
+  "hematite": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 8,
+    "Xp": 5,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 11,
+    "Lp": 1,
+    "X": 8,
+    "Xp": 5,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 5,
+    "Pp": 1
+   }
+  },
+  "magnetite": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 8,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 8,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 13,
+    "Pp": 11
+   }
+  },
+  "pyrolusite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "rutile": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "zincite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "turquoise": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "apatite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 6
+   }
+  },
+  "fluorapatite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 4,
+    "Pp": 0
+   }
+  },
+  "pyromorphite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "vanadinite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "barite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 11,
+    "Pp": 7
+   }
+  },
+  "celestite-celestine": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 11,
+    "Pp": 5
+   }
+  },
+  "gypsum": {
+   "before": {
+    "L": 7,
+    "Lp": 0,
+    "X": 12,
+    "Xp": 4,
+    "Xlive": 12,
+    "Xplive": 4,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 16,
+    "Lp": 1,
+    "X": 12,
+    "Xp": 4,
+    "Xlive": 12,
+    "Xplive": 4,
+    "P": 13,
+    "Pp": 12
+   }
+  },
+  "alabaster-massive-gypsum": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "satin-spar-fibrous-gypsum": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 2,
+    "Pp": 1
+   }
+  },
+  "selenite-crystalline-gypsum": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "bornite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 12,
+    "Pp": 6
+   }
+  },
+  "chalcopyrite": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 12,
+    "Pp": 6
+   }
+  },
+  "galena": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 8,
+    "Xp": 2,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 8,
+    "Xp": 2,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 12,
+    "Pp": 7
+   }
+  },
+  "pyrite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 7,
+    "Pp": 6
+   }
+  },
+  "sphalerite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 4
+   }
+  },
+  "stibnite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 13,
+    "Pp": 12
+   }
+  },
+  "amphibole-group": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 9,
+    "Xp": 4,
+    "Xlive": 6,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 9,
+    "Xp": 4,
+    "Xlive": 6,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "actinolite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 5,
+    "Pp": 1
+   }
+  },
+  "hornblende": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 14,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "tremolite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 8,
+    "Pp": 5
+   }
+  },
+  "pyroxene-group": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 14,
+    "Xp": 3,
+    "Xlive": 12,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 11,
+    "Lp": 1,
+    "X": 14,
+    "Xp": 3,
+    "Xlive": 12,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "augite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 8,
+    "Pp": 4
+   }
+  },
+  "olivine": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 25,
+    "Xp": 8,
+    "Xlive": 20,
+    "Xplive": 8,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 25,
+    "Xp": 8,
+    "Xlive": 20,
+    "Xplive": 8,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "peridot-olivine": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "epidote": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 10,
+    "Pp": 5
+   }
+  },
+  "feldspar-group": {
+   "before": {
+    "L": 7,
+    "Lp": 0,
+    "X": 20,
+    "Xp": 7,
+    "Xlive": 16,
+    "Xplive": 6,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 17,
+    "Lp": 1,
+    "X": 20,
+    "Xp": 7,
+    "Xlive": 16,
+    "Xplive": 6,
+    "P": 4,
+    "Pp": 0
+   }
+  },
+  "plagioclase-feldspars": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "albite": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "labradorite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 5
+   }
+  },
+  "amazonite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 4,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 4,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "potassium-feldspars": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "orthoclase-feldspar": {
+   "before": {
+    "L": 5,
+    "Lp": 0,
+    "X": 18,
+    "Xp": 8,
+    "Xlive": 14,
+    "Xplive": 6,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 18,
+    "Xp": 8,
+    "Xlive": 14,
+    "Xplive": 6,
+    "P": 14,
+    "Pp": 11
+   }
+  },
+  "garnet": {
+   "before": {
+    "L": 7,
+    "Lp": 0,
+    "X": 8,
+    "Xp": 2,
+    "Xlive": 8,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 15,
+    "Lp": 1,
+    "X": 8,
+    "Xp": 2,
+    "Xlive": 8,
+    "Xplive": 2,
+    "P": 2,
+    "Pp": 0
+   }
+  },
+  "almandine-garnet": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 8,
+    "Pp": 1
+   }
+  },
+  "grossular": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "kyanite": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 13,
+    "Xp": 1,
+    "Xlive": 11,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 13,
+    "Xp": 1,
+    "Xlive": 11,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "staurolite": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 0,
+    "Xlive": 5,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 0,
+    "Xlive": 5,
+    "Xplive": 0,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "topaz": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 16,
+    "Pp": 11
+   }
+  },
+  "tourmaline": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "zircon": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 11,
+    "Pp": 8
+   }
+  },
+  "beryl": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 9,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 11,
+    "Lp": 1,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 9,
+    "Xplive": 3,
+    "P": 16,
+    "Pp": 3
+   }
+  },
+  "emerald-beryl": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "aquamarine-beryl": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 1,
+    "Xlive": 4,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 1,
+    "Xlive": 4,
+    "Xplive": 1,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "morganite-beryl": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "mica-group": {
+   "before": {
+    "L": 11,
+    "Lp": 0,
+    "X": 12,
+    "Xp": 3,
+    "Xlive": 11,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 24,
+    "Lp": 1,
+    "X": 12,
+    "Xp": 3,
+    "Xlive": 11,
+    "Xplive": 3,
+    "P": 5,
+    "Pp": 0
+   }
+  },
+  "biotite": {
+   "before": {
+    "L": 5,
+    "Lp": 0,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 8,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 13,
+    "Lp": 1,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 8,
+    "Xplive": 3,
+    "P": 12,
+    "Pp": 6
+   }
+  },
+  "muscovite-mica": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 14,
+    "Xp": 4,
+    "Xlive": 13,
+    "Xplive": 4,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 14,
+    "Xp": 4,
+    "Xlive": 13,
+    "Xplive": 4,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "lepidolite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 8,
+    "Pp": 7
+   }
+  },
+  "talc": {
+   "before": {
+    "L": 8,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 4,
+    "Xlive": 4,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 12,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 4,
+    "Xlive": 4,
+    "Xplive": 3,
+    "P": 10,
+    "Pp": 5
+   }
+  },
+  "kaolinite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 11,
+    "Pp": 3
+   }
+  },
+  "apophyllite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "prehnite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 11,
+    "Pp": 6
+   }
+  },
+  "stilbite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 2,
+    "Pp": 1
+   }
+  },
+  "sodalite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "rhodonite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "spodumene": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 4,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 4,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 19,
+    "Pp": 10
+   }
+  },
+  "kunzite-spodumene": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 10,
+    "Pp": 6
+   }
+  },
+  "hiddenite-spodumene": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 10,
+    "Pp": 7
+   }
+  },
+  "wollastonite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "willemite": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 11,
+    "Pp": 8
+   }
+  },
+  "dioptase": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 8,
+    "Pp": 1
+   }
+  },
+  "chrysocolla": {
+   "before": {
+    "L": 0,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "quartz": {
+   "before": {
+    "L": 13,
+    "Lp": 0,
+    "X": 40,
+    "Xp": 14,
+    "Xlive": 33,
+    "Xplive": 12,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 34,
+    "Lp": 1,
+    "X": 40,
+    "Xp": 14,
+    "Xlive": 33,
+    "Xplive": 12,
+    "P": 27,
+    "Pp": 5
+   }
+  },
+  "rock-crystal": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 5,
+    "Pp": 1
+   }
+  },
+  "milky-quartz": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "rose-quartz": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 6
+   }
+  },
+  "smoky-quartz": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "amethyst": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 9,
+    "Pp": 1
+   }
+  },
+  "citrine": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "aventurine": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "agate-chalcedony": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "jasper": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "tiger-s-eye": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 10,
+    "Pp": 5
+   }
+  },
+  "opal": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 4
+   }
+  },
+  "ruby-corundum": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 6
+   }
+  },
+  "sapphire-corundum": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "pearl": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "amber": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 6,
+    "Pp": 1
+   }
+  },
+  "granite-igneous": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 13,
+    "Xp": 6,
+    "Xlive": 10,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 13,
+    "Xp": 6,
+    "Xlive": 10,
+    "Xplive": 3,
+    "P": 10,
+    "Pp": 3
+   }
+  },
+  "rhyolite-igneous": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 6,
+    "Xlive": 4,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 6,
+    "Xlive": 4,
+    "Xplive": 3,
+    "P": 1,
+    "Pp": 0
+   }
+  },
+  "obsidian-igneous": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 10,
+    "Pp": 5
+   }
+  },
+  "pumice-igneous": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 9,
+    "Pp": 4
+   }
+  },
+  "pegmatite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 10,
+    "Xp": 3,
+    "Xlive": 8,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 10,
+    "Xp": 3,
+    "Xlive": 8,
+    "Xplive": 1,
+    "P": 12,
+    "Pp": 6
+   }
+  },
+  "syenite": {
+   "before": {
+    "L": 0,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 1,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 1,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "diorite-igneous": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 3,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 10,
+    "Pp": 4
+   }
+  },
+  "andesite-igneous": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 7,
+    "Xlive": 4,
+    "Xplive": 4,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 7,
+    "Xlive": 4,
+    "Xplive": 4,
+    "P": 11,
+    "Pp": 3
+   }
+  },
+  "gabbro-igneous": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 9,
+    "Xp": 3,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 9,
+    "Xp": 3,
+    "Xlive": 4,
+    "Xplive": 2,
+    "P": 11,
+    "Pp": 4
+   }
+  },
+  "basalt-igneous": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 19,
+    "Xp": 6,
+    "Xlive": 16,
+    "Xplive": 5,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 11,
+    "Lp": 1,
+    "X": 19,
+    "Xp": 6,
+    "Xlive": 16,
+    "Xplive": 5,
+    "P": 11,
+    "Pp": 5
+   }
+  },
+  "scoria": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "peridotite": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 4,
+    "Xlive": 6,
+    "Xplive": 4,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 7,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 4,
+    "Xlive": 6,
+    "Xplive": 4,
+    "P": 9,
+    "Pp": 3
+   }
+  },
+  "tuff": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 3
+   }
+  },
+  "tuff-breccia": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "conglomerate-sedimentary": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 8,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 8,
+    "Xplive": 2,
+    "P": 10,
+    "Pp": 4
+   }
+  },
+  "breccia-sedimentary": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 5,
+    "Xlive": 5,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 5,
+    "Xlive": 5,
+    "Xplive": 3,
+    "P": 13,
+    "Pp": 5
+   }
+  },
+  "sandstone-sedimentary": {
+   "before": {
+    "L": 6,
+    "Lp": 0,
+    "X": 18,
+    "Xp": 6,
+    "Xlive": 15,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 18,
+    "Xp": 6,
+    "Xlive": 15,
+    "Xplive": 3,
+    "P": 5,
+    "Pp": 1
+   }
+  },
+  "quartz-sandstone": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 7,
+    "Pp": 4
+   }
+  },
+  "arkose": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 2,
+    "Xlive": 5,
+    "Xplive": 2,
+    "P": 12,
+    "Pp": 4
+   }
+  },
+  "greywacke": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 2,
+    "P": 9,
+    "Pp": 4
+   }
+  },
+  "shale-sedimentary": {
+   "before": {
+    "L": 4,
+    "Lp": 0,
+    "X": 22,
+    "Xp": 4,
+    "Xlive": 20,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 22,
+    "Xp": 4,
+    "Xlive": 20,
+    "Xplive": 3,
+    "P": 1,
+    "Pp": 0
+   }
+  },
+  "limestone-sedimentary": {
+   "before": {
+    "L": 7,
+    "Lp": 0,
+    "X": 15,
+    "Xp": 4,
+    "Xlive": 12,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 11,
+    "Lp": 1,
+    "X": 15,
+    "Xp": 4,
+    "Xlive": 12,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "fossil-limestone": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 6
+   }
+  },
+  "coquina": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 7,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 7,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "chalk": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 1,
+    "Pp": 0
+   }
+  },
+  "oolitic-limestone": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 2,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "travertine": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 2,
+    "Xlive": 3,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   }
+  },
+  "dolostone": {
+   "before": {
+    "L": 0,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 1,
+    "Pp": 0
+   }
+  },
+  "rock-salt-halite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 1,
+    "Pp": 1
+   }
+  },
+  "rock-gypsum-sedimentary": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 1,
+    "Xp": 0,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 8,
+    "Pp": 5
+   }
+  },
+  "chert-sedimentary": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 2,
+    "Xlive": 1,
+    "Xplive": 1,
+    "P": 9,
+    "Pp": 4
+   }
+  },
+  "diatomite": {
+   "before": {
+    "L": 0,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 9,
+    "Pp": 5
+   }
+  },
+  "banded-iron-formation": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 1,
+    "Xlive": 1,
+    "Xplive": 0,
+    "P": 5,
+    "Pp": 0
+   }
+  },
+  "bauxite": {
+   "before": {
+    "L": 0,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 4,
+    "Pp": 1
+   }
+  },
+  "lignite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 5,
+    "Xp": 1,
+    "Xlive": 4,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 5,
+    "Xp": 1,
+    "Xlive": 4,
+    "Xplive": 0,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "bituminous-coal": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 2,
+    "Xp": 0,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 7,
+    "Pp": 5
+   }
+  },
+  "anthracite": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 2,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 3,
+    "Pp": 1
+   }
+  },
+  "slate-metamorphic": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 10,
+    "Xplive": 4,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 10,
+    "Xp": 4,
+    "Xlive": 10,
+    "Xplive": 4,
+    "P": 4,
+    "Pp": 0
+   }
+  },
+  "phyllite-metamorphic": {
+   "before": {
+    "L": 1,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 3,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 2,
+    "Xlive": 2,
+    "Xplive": 1,
+    "P": 10,
+    "Pp": 5
+   }
+  },
+  "mica-schist": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 6,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 5,
+    "Pp": 1
+   }
+  },
+  "garnet-schist": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 6,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 10,
+    "Lp": 1,
+    "X": 6,
+    "Xp": 1,
+    "Xlive": 6,
+    "Xplive": 1,
+    "P": 12,
+    "Pp": 4
+   }
+  },
+  "gneiss-metamorphic": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 9,
+    "Xp": 5,
+    "Xlive": 6,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 8,
+    "Lp": 1,
+    "X": 9,
+    "Xp": 5,
+    "Xlive": 6,
+    "Xplive": 2,
+    "P": 11,
+    "Pp": 4
+   }
+  },
+  "marble-metamorphic": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 11,
+    "Xp": 3,
+    "Xlive": 10,
+    "Xplive": 2,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 11,
+    "Xp": 3,
+    "Xlive": 10,
+    "Xplive": 2,
+    "P": 3,
+    "Pp": 0
+   }
+  },
+  "quartzite-metamorphic": {
+   "before": {
+    "L": 3,
+    "Lp": 0,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 9,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 5,
+    "Lp": 1,
+    "X": 11,
+    "Xp": 4,
+    "Xlive": 9,
+    "Xplive": 3,
+    "P": 7,
+    "Pp": 3
+   }
+  },
+  "amphibolite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 9,
+    "Lp": 1,
+    "X": 3,
+    "Xp": 1,
+    "Xlive": 2,
+    "Xplive": 0,
+    "P": 8,
+    "Pp": 0
+   }
+  },
+  "serpentinite": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 4,
+    "Xp": 4,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 4,
+    "Xp": 4,
+    "Xlive": 3,
+    "Xplive": 3,
+    "P": 7,
+    "Pp": 3
+   }
+  },
+  "talc-schist-soapstone": {
+   "before": {
+    "L": 2,
+    "Lp": 0,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 0,
+    "Pp": 0
+   },
+   "after": {
+    "L": 4,
+    "Lp": 1,
+    "X": 0,
+    "Xp": 0,
+    "Xlive": 0,
+    "Xplive": 0,
+    "P": 2,
+    "Pp": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,3715 @@
+{
+ "table_sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+ "judge": "blind solver (zero-based note added) + independent verifier",
+ "rounds": 3,
+ "checked": 109,
+ "unanimous": 109,
+ "results": [
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "8495587832e19ed9",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "2f4a5f56442c7ea3",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-3",
+   "gen": "application",
+   "fingerprint": "60e545762ed97c15",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "4be969fda945ed2c",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "9d718f5ad8d16fb8",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "c9fb6d266d0cd939",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "007e198f0f80fd54",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "c2161a57ba432c00",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-4",
+   "gen": "application",
+   "fingerprint": "bf324046da62ab25",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "6ec508ed438d3c58",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "abf6cf68fc4da282",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "08fab1c7932ea382",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "89898a695cef519c",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "7b7cd48df28d30f3",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "517a7cfde90a5754",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "f24a4319b760746a",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "562dd8e5574d13d9",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "4b70855f6bc3e317",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "fb891457505f5181",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "84db6537f3bde3bb",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "911274858b1608ac",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "aca24e6331b31114",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "8063aa2062bc2de4",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-4",
+   "gen": "application",
+   "fingerprint": "8444e3dcae21b0d4",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "b79ad2b7d8d56216",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "f15b760ca9c14e2a",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "efe108caa1517580",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "84adcc720f7f69fc",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-4",
+   "gen": "application",
+   "fingerprint": "67d14931031bdaaa",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "6d8b487742c47ca0",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "b8479cc8393287c4",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "9adee39cbd13ebba",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "8b320fc5bf3118dd",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "684be6ddd0f487ed",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "28d9af80aed0377b",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "493e776205c74585",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "196c9bfc63fe2c66",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "6cf7cf02573cdef3",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-4",
+   "gen": "unique_value",
+   "fingerprint": "55a31611e62b9ca9",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-5",
+   "gen": "two_clue",
+   "fingerprint": "af2b15703f71ed58",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "57c246a0f0caadaf",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "ac58d273b141fa46",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "90f49de319c968eb",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "4be7acc9a02555d1",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "8c332617fbae305f",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "a5685cd1747b539f",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "b02188e7fbec5478",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "eb6a06bfac79333a",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "76b6e4ad9825dc32",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "1a1fb364c2381101",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "fedea348bff3eff9",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-2",
+   "gen": "ore",
+   "fingerprint": "066a8f5b05a1b2e1",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-3",
+   "gen": "application",
+   "fingerprint": "ced48a0fafe4d01a",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "d7e7894af746b8db",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "032b0d53b83f8151",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "f9b5abc4f5c69414",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "f245b4969e98329c",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "17df772f754cef04",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-4",
+   "gen": "application",
+   "fingerprint": "0cbc683b20740375",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "b3c7dfce36c8b914",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "aba3be16fba5d2e0",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "c5d631d3a27a1547",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "a9b08af1cc13da00",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "ec506feb40084c5e",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "2873dd3314723add",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "3b0db50a02b7b107",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "2f28b3b87c45ba49",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-3",
+   "gen": "application",
+   "fingerprint": "8cea07390f013323",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "9cc0aa95fe8afc8a",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "a3436ae205e0ff82",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "f264b13d38c230a4",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "fae060b2d66fe769",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-3",
+   "gen": "ore",
+   "fingerprint": "0dc2de2fa14c69c3",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "cb4e5dacfd6dbe6d",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "dd20b66dfc7ccc01",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "074d08338f7d1447",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "c18ecf230a8bf6dc",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "11cbcee1eb215887",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "6fd71d7980653a61",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "3c7d71f2b57400eb",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "95137ba261cdc528",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-2",
+   "gen": "rank",
+   "fingerprint": "5ecfb8896a950fdc",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-3",
+   "gen": "unique_value",
+   "fingerprint": "2a3403cce2277f06",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-4",
+   "gen": "two_clue",
+   "fingerprint": "c41b7a36d857da1e",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "ee49ac7216b3c2f3",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "ced9c2dab0d925a7",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "1f2cf78a64c0cf81",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-3",
+   "gen": "next_grade",
+   "fingerprint": "7fae4daaea13033c",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-4",
+   "gen": "application",
+   "fingerprint": "fd2aba743c40bf12",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "e445edac68584e34",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonate-rocks",
+   "id": "carbonate-rocks-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "c5a331a00cf26e7c",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonate-rocks",
+   "id": "carbonate-rocks-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "5e1f848346068729",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonate-rocks",
+   "id": "carbonate-rocks-photo-lab-check-3",
+   "gen": "next_grade",
+   "fingerprint": "e0a3b2582684c0df",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-evaporite-silica-iron",
+   "id": "evaporite-silica-iron-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "90c836035dcacbe8",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-evaporite-silica-iron",
+   "id": "evaporite-silica-iron-photo-lab-check-2",
+   "gen": "application",
+   "fingerprint": "77f99e4ef878c207",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-evaporite-silica-iron",
+   "id": "evaporite-silica-iron-photo-lab-check-3",
+   "gen": "lookalike",
+   "fingerprint": "f75d28546341f5e1",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "b1ba674c17813513",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "cfc57a3c50c2f489",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-3",
+   "gen": "application",
+   "fingerprint": "be061ccfc7084701",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-4",
+   "gen": "lookalike",
+   "fingerprint": "184411e61e8b6094",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-1",
+   "gen": "rank",
+   "fingerprint": "84d8f012abdf962f",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "44607b9a8b11c93f",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-3",
+   "gen": "next_grade",
+   "fingerprint": "e2e97ca1995e0d93",
+   "key": 2,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 2,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-4",
+   "gen": "parent_rock",
+   "fingerprint": "2d67828dec481ff7",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-5",
+   "gen": "lookalike",
+   "fingerprint": "e446abb872d80e03",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-1",
+   "gen": "unique_value",
+   "fingerprint": "225ff7851e52e973",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-2",
+   "gen": "unique_value",
+   "fingerprint": "fa4ba3eb4b5c4848",
+   "key": 0,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 0,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-3",
+   "gen": "parent_rock",
+   "fingerprint": "1f9056c8a6ce63ec",
+   "key": 3,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 3,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-4",
+   "gen": "parent_rock",
+   "fingerprint": "1f14c8719374138a",
+   "key": 1,
+   "unanimous": true,
+   "rounds": [
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    },
+    {
+     "agreed": true,
+     "verdict": "solver_agrees",
+     "solver_choice": 1,
+     "ambiguous": false,
+     "verifier_passed": true,
+     "verifier_errors": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+  "rules": "2027 Division B B35\u2013B36",
+  "groups": [
+    {
+      "rule": "3.c.i",
+      "topic": "Observation technologies",
+      "core_lessons": [
+        "met-core-2027-observations",
+        "met-core-2027-radar-satellite"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          33,
+          34,
+          35,
+          36
+        ],
+        "met-2027-regional-evidence-2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.ii",
+      "topic": "Forecast and monitoring data",
+      "core_lessons": [
+        "met-core-2027-observations",
+        "met-core-2027-radar-satellite",
+        "met-core-2027-profiles",
+        "met-core-2027-cases",
+        "met-core-2027-advanced"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "met-2027-regional-evidence-2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.iii",
+      "topic": "Environmental conditions and storm influences",
+      "core_lessons": [
+        "met-core-2027-environment",
+        "met-core-2027-tropical",
+        "met-core-2027-winter"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          38,
+          39
+        ],
+        "met-2027-regional-evidence-2": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          38,
+          39
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.iv",
+      "topic": "Severe-weather clouds",
+      "core_lessons": [
+        "met-core-2027-precipitation"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          13,
+          14,
+          15,
+          16,
+          37
+        ],
+        "met-2027-regional-evidence-2": [
+          13,
+          14,
+          15,
+          16,
+          37
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.v",
+      "topic": "Drought and heat waves",
+      "core_lessons": [
+        "met-core-2027-heat-drought"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          46,
+          47
+        ],
+        "met-2027-regional-evidence-2": [
+          46,
+          47
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.vi",
+      "topic": "Precipitation and impacts",
+      "core_lessons": [
+        "met-core-2027-precipitation",
+        "met-core-2027-rain-impacts",
+        "met-core-2027-advanced"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          37,
+          44,
+          45
+        ],
+        "met-2027-regional-evidence-2": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          37,
+          44,
+          45
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.vii",
+      "topic": "Lightning",
+      "core_lessons": [
+        "met-core-2027-lightning-safety"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          48,
+          49,
+          50
+        ],
+        "met-2027-regional-evidence-2": [
+          48,
+          49,
+          50
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.viii",
+      "topic": "Severe thunderstorms",
+      "core_lessons": [
+        "met-core-2027-thunderstorms"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          17,
+          40,
+          41
+        ],
+        "met-2027-regional-evidence-2": [
+          17,
+          40,
+          41
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.ix",
+      "topic": "Damaging winds",
+      "core_lessons": [
+        "met-core-2027-winds-tornadoes",
+        "met-core-2027-radar-satellite"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          5,
+          6,
+          7,
+          8,
+          33,
+          34,
+          35,
+          36,
+          42,
+          43
+        ],
+        "met-2027-regional-evidence-2": [
+          5,
+          6,
+          7,
+          8,
+          33,
+          34,
+          35,
+          36,
+          42,
+          43
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.x",
+      "topic": "Tornadoes and waterspouts",
+      "core_lessons": [
+        "met-core-2027-winds-tornadoes",
+        "met-core-2027-radar-satellite"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          5,
+          6,
+          7,
+          8,
+          33,
+          34,
+          35,
+          36,
+          42,
+          43
+        ],
+        "met-2027-regional-evidence-2": [
+          5,
+          6,
+          7,
+          8,
+          33,
+          34,
+          35,
+          36,
+          42,
+          43
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.xi",
+      "topic": "Tropical cyclones",
+      "core_lessons": [
+        "met-core-2027-tropical",
+        "met-core-2027-cases"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          21,
+          22,
+          23,
+          24,
+          29,
+          30,
+          31,
+          32
+        ],
+        "met-2027-regional-evidence-2": [
+          21,
+          22,
+          23,
+          24,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.xii",
+      "topic": "Severe winter storms",
+      "core_lessons": [
+        "met-core-2027-winter"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "met-2027-regional-evidence-2": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.xiii",
+      "topic": "Hazards",
+      "core_lessons": [
+        "met-core-2027-rain-impacts",
+        "met-core-2027-winds-tornadoes",
+        "met-core-2027-tropical",
+        "met-core-2027-winter",
+        "met-core-2027-heat-drought",
+        "met-core-2027-lightning-safety"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          8,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "met-2027-regional-evidence-2": [
+          8,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.xiv",
+      "topic": "Reliable warnings and protective action",
+      "core_lessons": [
+        "met-core-2027-lightning-safety"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          48,
+          49,
+          50
+        ],
+        "met-2027-regional-evidence-2": [
+          48,
+          49,
+          50
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    },
+    {
+      "rule": "3.c.xv",
+      "topic": "Supplied historic case analysis",
+      "core_lessons": [
+        "met-core-2027-cases"
+      ],
+      "paper_questions": {
+        "met-2027-regional-evidence-1": [
+          29,
+          30,
+          31,
+          32
+        ],
+        "met-2027-regional-evidence-2": [
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "limitation": "Broad topic-group map, not proof that every named subskill or historic case is assessed in each paper."
+    }
+  ],
+  "level_restrictions": {
+    "regional": "No Skew-T, LCL, CAPE or IDF/return-period questions.",
+    "state_nationals": "Introduced in the labelled advanced lesson; no advanced paper released in this rollout."
+  },
+  "assessment_limits": [
+    "These two regional papers sample the syllabus; they are not an exhaustive bank for every subskill.",
+    "Historical measurements are supplied; no memorized case trivia.",
+    "Model/forecast uncertainty is introduced in the course; future papers should expand dedicated model-comparison tasks.",
+    "Natural-image identification uses a limited initial set; additional cloud families and radar sequences remain useful future assessment work."
+  ]
+}

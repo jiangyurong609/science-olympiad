@@ -1,14 +1,20 @@
 from __future__ import annotations
 from datetime import datetime, timedelta, timezone
+import uuid
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 from app.core.config import get_settings
-from app.models.entities import BackgroundJob, RemediationCase, Source
+from app.core.database import SessionLocal
+from app.models.entities import BackgroundJob, RemediationCase, Source, SourceSnapshot
 from app.services.claim_extraction import extract_claims
 from app.services.crawler import check_source_metadata, crawl_source
 from app.services.discovery import discover_sitemap
 from app.services.crawl_schedule import mark_crawl_failure, schedule_due_sources
 from app.services.notifications import deliver_notification_outbox
+from app.services.content_ingestion import process_ingestion_run
+from app.services.source_passages import ensure_source_passages
+from app.services.video_transcripts import ingest_youtube_source, youtube_video_id
+from app.services.lesson_generation import generate_lessons_for_event
 
 
 def enqueue_job(db: Session, job_type: str, payload: dict, actor_user_id: int | None = None, scheduled_at=None) -> BackgroundJob:
@@ -24,8 +30,24 @@ def enqueue_job(db: Session, job_type: str, payload: dict, actor_user_id: int | 
     return job
 
 
+def _heartbeat_factory(job: BackgroundJob):
+    """Return a session-isolated heartbeat callback safe for concurrent model calls."""
+    token = job.lease_token
+    job_id = job.id
+
+    def heartbeat() -> None:
+        with SessionLocal() as heartbeat_db:
+            current = heartbeat_db.get(BackgroundJob, job_id)
+            if current and current.status == "running" and current.lease_token == token:
+                current.heartbeat_at = datetime.now(timezone.utc)
+                heartbeat_db.commit()
+
+    return heartbeat
+
+
 def run_next_job(db: Session) -> BackgroundJob | None:
     now = datetime.now(timezone.utc)
+    stale_before = now - timedelta(minutes=15)
     job = db.scalar(
         select(BackgroundJob)
         .where(BackgroundJob.status == "queued", BackgroundJob.scheduled_at <= now)
@@ -33,9 +55,31 @@ def run_next_job(db: Session) -> BackgroundJob | None:
         .with_for_update(skip_locked=True)
     )
     if not job:
+        # Recover a worker that died after claiming a job. A new worker may
+        # safely retry because ingestion and authoring operations are idempotent.
+        job = db.scalar(
+            select(BackgroundJob)
+            .where(
+                BackgroundJob.status == "running",
+                ((BackgroundJob.heartbeat_at.is_(None) & (BackgroundJob.started_at < stale_before))
+                 | (BackgroundJob.heartbeat_at < stale_before)),
+            )
+            .order_by(BackgroundJob.started_at, BackgroundJob.id)
+            .with_for_update(skip_locked=True)
+        )
+        if job:
+            job.status = "queued"
+            job.lease_token = None
+            job.leased_at = None
+            job.heartbeat_at = None
+            db.commit()
+    if not job:
         return None
     job.status = "running"
     job.started_at = now
+    job.leased_at = now
+    job.heartbeat_at = now
+    job.lease_token = uuid.uuid4().hex
     job.attempts += 1
     db.commit()
     source = None
@@ -101,10 +145,41 @@ def run_next_job(db: Session) -> BackgroundJob | None:
             }
         elif job.job_type == "deliver_notification_outbox":
             job.result = deliver_notification_outbox(db, limit=int(job.payload.get("limit", 50)))
+        elif job.job_type == "ingest_upload":
+            run = process_ingestion_run(db, int(job.payload["ingestion_run_id"]))
+            job.result = {"ingestion_run_id": run.id, "source_id": run.source_id, "status": run.status}
+        elif job.job_type == "ingest_source":
+            source = db.get(Source, int(job.payload["source_id"]))
+            if not source:
+                raise ValueError("Source not found")
+            if youtube_video_id(source.url):
+                result = ingest_youtube_source(db, source)
+                snapshot = db.scalar(select(SourceSnapshot).where(
+                    SourceSnapshot.source_id == source.id,
+                ).order_by(SourceSnapshot.id.desc()))
+                if snapshot:
+                    ensure_source_passages(db, snapshot)
+            else:
+                source = crawl_source(db, source, allow_unapproved=True)
+                snapshot = db.scalar(select(SourceSnapshot).where(
+                    SourceSnapshot.source_id == source.id,
+                ).order_by(SourceSnapshot.id.desc()))
+                if snapshot:
+                    ensure_source_passages(db, snapshot)
+                result = {"source_id": source.id, "status": "extracted", "text_chars": len(source.extracted_text or "")}
+            job.result = result
+        elif job.job_type == "author_event_lessons":
+            from app.models.entities import Event
+            event = db.get(Event, int(job.payload["event_id"]))
+            if not event:
+                raise ValueError("Event not found")
+            lessons = generate_lessons_for_event(db, event, publish=False, heartbeat=_heartbeat_factory(job))
+            job.result = {"event_id": event.id, "lesson_ids": [lesson.id for lesson in lessons], "status": "draft"}
         else:
             raise ValueError(f"Unsupported job type: {job.job_type}")
         job.status = "completed"
         job.completed_at = datetime.now(timezone.utc)
+        job.heartbeat_at = job.completed_at
         job.error = ""
     except Exception as exc:
         job.error = str(exc)
@@ -121,6 +196,9 @@ def run_next_job(db: Session) -> BackgroundJob | None:
             job.scheduled_at = datetime.now(timezone.utc) + timedelta(seconds=delay_seconds)
         else:
             job.completed_at = datetime.now(timezone.utc)
+        job.lease_token = None
+        job.leased_at = None
+        job.heartbeat_at = datetime.now(timezone.utc)
     db.add(job)
     db.commit()
     db.refresh(job)

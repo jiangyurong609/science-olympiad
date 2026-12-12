@@ -1,0 +1,66 @@
+[
+  {
+    "paper": 481,
+    "input_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "correct_labels": 0,
+    "points": 0.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 481,
+    "input_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "correct_labels": 1,
+    "points": 2.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 481,
+    "input_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "correct_labels": 12,
+    "points": 24.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 481,
+    "input_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "correct_labels": 25,
+    "points": 50.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 482,
+    "input_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "correct_labels": 0,
+    "points": 0.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 482,
+    "input_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "correct_labels": 1,
+    "points": 2.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 482,
+    "input_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "correct_labels": 12,
+    "points": 24.0,
+    "max_points": 50,
+    "passed": true
+  },
+  {
+    "paper": 482,
+    "input_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "correct_labels": 25,
+    "points": 50.0,
+    "max_points": 50,
+    "passed": true
+  }
+]

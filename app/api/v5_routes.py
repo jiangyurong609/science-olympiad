@@ -23,7 +23,7 @@ from app.services.discovery import DiscoveryError, record_discovered_resource
 from app.services.crawl_schedule import schedule_due_sources
 from app.services.source_changes import quarantine_source_dependents
 from app.services.rights import can_fetch_full_text
-from app.services.source_coverage import event_source_coverage
+from app.services.source_coverage import events_source_coverage
 from app.services.notifications import create_notification
 
 router = APIRouter(prefix="/api")
@@ -41,7 +41,7 @@ def source_coverage_scorecards(
     events = db.scalars(query.order_by(Event.name)).all()
     if event_id is not None and not events:
         raise HTTPException(status_code=404, detail="Event not found")
-    return {"scorecards": [event_source_coverage(db, event) for event in events]}
+    return {"scorecards": events_source_coverage(db, events)}
 
 
 @router.post("/discovery/domain-policies")
@@ -393,7 +393,10 @@ def run_job_now(db: Session = Depends(get_db), actor: User = Depends(require_adm
     job = run_next_job(db)
     if not job:
         return {"ran": False}
-    return {"ran": True, "id": job.id, "status": job.status, "result": job.result, "error": job.error}
+    # which job ran matters to the caller: the intake flow queues several and needs to know
+    # when the authoring pass has actually happened
+    return {"ran": True, "id": job.id, "job_type": job.job_type, "status": job.status,
+            "result": job.result, "error": job.error}
 
 
 @router.post("/questions/generate-model")
@@ -436,6 +439,8 @@ def create_assignment(
         raise HTTPException(status_code=404, detail="Team not found")
     if not exam or (exam.organization_id not in {None, actor.organization_id}):
         raise HTTPException(status_code=404, detail="Exam not found")
+    if (exam.blueprint or {}).get('target_student_id'):
+        raise HTTPException(status_code=409, detail="Individual review exams cannot be assigned to a team")
     if not exam.published:
         raise HTTPException(status_code=409, detail="Publish the reviewed exam before assigning it to students")
     assignment = Assignment(
@@ -484,7 +489,7 @@ def list_assignments(db: Session = Depends(get_db), user: User = Depends(current
         "id": row.id, "title": row.title, "instructions": row.instructions,
         "team_id": row.team_id, "exam_id": row.exam_id, "due_at": row.due_at,
         "exam_release_class": row.exam.release_class if row.exam else "reviewed_practice",
-    } for row in rows]
+    } for row in rows if not row.exam or (row.exam.blueprint or {}).get('target_student_id') in {None, user.id} or user.role in {'admin', 'editor'}]
 
 
 @router.get("/coach/dashboard")

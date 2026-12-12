@@ -1,0 +1,126 @@
+{
+  "checks": {
+    "rm-2027-b-mock-11/station-2": {
+      "input_sha256": "c7a4bfcc71ca71c6b8debf5095be632f22f612495e0d008b9ae35769684c2405",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:04.413184+00:00"
+    },
+    "rm-2027-b-mock-11/station-3": {
+      "input_sha256": "57a1f1b657567f560c3922b8cab46ff890189dcdd06914354e32b221afeceea2",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:04.412235+00:00"
+    },
+    "rm-2027-b-mock-11/station-1": {
+      "input_sha256": "2c06ef83e47305b77f54a44c0bb6f6cda0bdb5f2c4f0f9e68e34e66f1b8e89ca",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:19:59.382706+00:00"
+    },
+    "rm-2027-b-mock-11/station-4": {
+      "input_sha256": "946774673a4b33e0a33f9f79a696f5ade8a726424b50e4f819e1706ed28965b4",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:12.449042+00:00"
+    },
+    "rm-2027-b-mock-11/station-5": {
+      "input_sha256": "502e4ef3fe312ded3a1ff8cb2212f9d4c2a89c1db17dbeba27821f8d8dbf3ad5",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:14.693451+00:00"
+    },
+    "rm-2027-b-mock-12/station-1": {
+      "input_sha256": "d0c2133892719a2a0e286b1a6e8fdf3d29ddf63a65c58873250d5f9d62293754",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:19:55.410661+00:00"
+    },
+    "rm-2027-b-mock-11/station-6": {
+      "input_sha256": "6293b49cdad9b5a284f241697e3248baca96360f0888c28449b5760e4813296e",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The Y diagnostic repeats the specific gravity range twice; remove the duplicate phrase for clarity. The provided observations and images otherwise sufficiently distinguish the keyed specimens, and the state/national-only specimens are permissible because this is not identified as a regional paper."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:22.542620+00:00"
+    },
+    "rm-2027-b-mock-12/station-3": {
+      "input_sha256": "7929bf11523047a3406030578df92f97aa1ef4216d0e65ab2e177f7104ca9b34",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:35.422183+00:00"
+    },
+    "rm-2027-b-mock-12/station-2": {
+      "input_sha256": "58e95a16f24a9bea05598b75be48b9c7c5d79e74c58b26dbf10dd628a5d056ba",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:22.101482+00:00"
+    },
+    "rm-2027-b-mock-12/station-4": {
+      "input_sha256": "6fdde6d1fe7f51c3f7d79035935c198d90e5b2fe084902c972f8013010e52f90",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:29.006090+00:00"
+    },
+    "rm-2027-b-mock-12/station-5": {
+      "input_sha256": "ae2cbabd3e2de50cba403d184f3eff0995d1652898fa6ea4570f1fb2bbecc378",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:30.005863+00:00"
+    },
+    "rm-2027-b-mock-12/station-6": {
+      "input_sha256": "635b60276e09d14b88e13194d4b9ac4e80d9003d71616b840f2bc667d58d5ba8",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T06:17:44.082185+00:00"
+    }
+  }
+}

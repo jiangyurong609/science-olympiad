@@ -1,0 +1,948 @@
+{
+ "event_slug": "dynamic-planet-b-2027",
+ "season": 2027,
+ "title": "Dynamic Planet: Earth's Fresh Waters (comprehensive)",
+ "summary": "Follow water from rainfall through a drainage basin to the sea and into the ground, and read a river's history from the landforms, sediments and data it leaves. Covers every sub-item of the 2027 Division B event section.",
+ "objectives": [
+  "Account for water quantitatively through the cycle, a budget and a residence time.",
+  "Read a drainage basin from a map: divides, stream order, drainage pattern and density.",
+  "Explain a channel's form and landforms from the sediment and discharge that made them.",
+  "Interpret hydrographs, rating curves, longitudinal profiles, flood-frequency plots, grain-size and water-table maps.",
+  "Trace groundwater through aquifers and karst and predict how pumping, dams and land use change a basin.",
+  "Read the paleohydrologic record in sedimentary structures and deposits, and classify wetlands, lakes and pollution."
+ ],
+ "units": [
+  {
+   "slug": "fw-water-budget",
+   "title": "Accounting for Water",
+   "summary": "Every question about fresh water is finally a bookkeeping question: what comes in, what leaves, and what is stored in between.",
+   "objectives": [
+    "Name the fluxes of the hydrologic cycle and say which way each moves water.",
+    "Compute a water budget, a change in storage and a reservoir residence time."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-hydrologic-cycle-fluxes",
+     "title": "The Hydrologic Cycle and Its Fluxes",
+     "objective": "Trace water through precipitation, evaporation, transpiration, evapotranspiration, infiltration, runoff and condensation, and place the critical zone.",
+     "keywords": [
+      "hydrologic cycle",
+      "water cycle",
+      "precipitation",
+      "evaporation",
+      "transpiration",
+      "evapotranspiration",
+      "infiltration",
+      "surface runoff",
+      "condensation",
+      "critical zone",
+      "soil moisture",
+      "interflow",
+      "sublimation",
+      "snowmelt"
+     ],
+     "covers": [
+      "a1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-reservoirs-residence-time-budgets",
+     "title": "Reservoirs, Residence Time, and Water Budgets",
+     "objective": "Compute a residence time from storage and flux and balance a water budget for a basin.",
+     "keywords": [
+      "residence time",
+      "storage reservoir",
+      "water budget",
+      "water balance",
+      "groundwater storage",
+      "change in storage",
+      "inflow",
+      "outflow",
+      "turnover time",
+      "freshwater lakes and rivers",
+      "ice caps",
+      "atmosphere"
+     ],
+     "covers": [
+      "a2"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-where-water-falls",
+   "title": "Where Fresh Water Falls",
+   "summary": "Climate decides how much water a landscape gets, and topography decides where it lands.",
+   "objectives": [
+    "Predict rainfall, snowfall and seasonality from topography and position on a continent.",
+    "Place a landscape on the arid-semiarid-humid spectrum from its streams and deposits."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-precipitation-climatic-controls",
+     "title": "Precipitation and Its Climatic and Topographic Controls",
+     "objective": "Explain orographic lift, rain shadow, continentality, lake effect and elevation, and use them to predict which side of a range or lake is wet.",
+     "keywords": [
+      "orographic lift",
+      "rain shadow",
+      "continental climate",
+      "lake-effect snow",
+      "rainfall",
+      "snowfall",
+      "snowpack",
+      "seasonality",
+      "monsoon",
+      "windward",
+      "leeward",
+      "elevation",
+      "precipitation intensity",
+      "rain gauge"
+     ],
+     "covers": [
+      "b1",
+      "b2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-arid-semiarid-humid-landscapes",
+     "title": "The Arid, Semiarid, and Humid Spectrum",
+     "objective": "Read a climate regime from perennial versus ephemeral streams, playas, evaporites and alluvial fans.",
+     "keywords": [
+      "aridity index",
+      "arid",
+      "semiarid",
+      "humid",
+      "perennial stream",
+      "ephemeral stream",
+      "intermittent stream",
+      "playa",
+      "evaporite",
+      "salt flat",
+      "alluvial fan",
+      "bajada",
+      "endorheic basin",
+      "desert"
+     ],
+     "covers": [
+      "b3",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fw-drainage-basins",
+   "title": "Reading a Drainage Basin",
+   "summary": "A watershed is the unit of this event: learn to see one on a map and most map questions become answerable.",
+   "objectives": [
+    "Trace a divide and delineate a basin.",
+    "Assign stream order and name a drainage pattern from network geometry; compute drainage density."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-watersheds-divides-basins",
+     "title": "Watersheds, Divides, and Basin Characteristics",
+     "objective": "Delineate a drainage basin from contours and describe its area, relief and shape.",
+     "keywords": [
+      "watershed",
+      "drainage basin",
+      "drainage divide",
+      "catchment",
+      "basin area",
+      "relief",
+      "outlet",
+      "topographic map",
+      "contour",
+      "basin shape"
+     ],
+     "covers": [
+      "c1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-stream-order-networks",
+     "title": "Stream Order and Stream Networks",
+     "objective": "Assign Strahler stream order and use the bifurcation of a network to reason about its structure.",
+     "keywords": [
+      "stream order",
+      "Strahler",
+      "Strahler number",
+      "tributary",
+      "confluence",
+      "bifurcation ratio",
+      "headwater",
+      "first-order stream",
+      "Shreve",
+      "channel network",
+      "mainstem"
+     ],
+     "covers": [
+      "c2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-drainage-patterns-density",
+     "title": "Drainage Patterns, Density, and Texture",
+     "objective": "Infer bedrock and structure from dendritic, trellis, radial, rectangular and parallel patterns and compute drainage density.",
+     "keywords": [
+      "drainage pattern",
+      "dendritic",
+      "trellis",
+      "radial",
+      "rectangular",
+      "parallel",
+      "annular",
+      "drainage density",
+      "texture",
+      "bedrock",
+      "fault",
+      "joint"
+     ],
+     "covers": [
+      "c3"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-streamflow-floods",
+   "title": "Streamflow and Floods",
+   "summary": "Discharge is the number that drives a river, and the hydrograph is how it is read.",
+   "objectives": [
+    "Compute discharge and relate velocity, area, depth and roughness.",
+    "Read a hydrograph, a rating curve and a flood-frequency plot honestly."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-discharge-velocity-regimes",
+     "title": "Discharge, Velocity, and Flow Regimes",
+     "objective": "Compute discharge from cross-sectional area and velocity and classify perennial, intermittent and ephemeral flow.",
+     "keywords": [
+      "discharge",
+      "streamflow",
+      "velocity",
+      "cross-sectional area",
+      "cubic feet per second",
+      "flow regime",
+      "perennial",
+      "intermittent",
+      "ephemeral",
+      "baseflow",
+      "sediment load"
+     ],
+     "covers": [
+      "f1",
+      "f2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-open-channel-flow",
+     "title": "Open-Channel Flow: Manning and Continuity",
+     "objective": "Use hydraulic radius, wetted perimeter, roughness and the Manning relationship to compare channels.",
+     "keywords": [
+      "open-channel flow",
+      "Manning",
+      "hydraulic radius",
+      "wetted perimeter",
+      "roughness",
+      "Chezy",
+      "continuity",
+      "channel slope",
+      "flow depth",
+      "velocity"
+     ],
+     "covers": [
+      "f3"
+     ]
+    },
+    {
+     "slug": "fw-hydrographs-stormflow",
+     "title": "Hydrographs, Stormflow, and Baseflow",
+     "objective": "Read rising limb, peak, lag time, recession and baseflow from a hydrograph and explain how urbanization changes it.",
+     "keywords": [
+      "hydrograph",
+      "stormflow",
+      "baseflow",
+      "peak discharge",
+      "lag time",
+      "rising limb",
+      "recession",
+      "runoff",
+      "impervious surface",
+      "urbanization",
+      "flashy",
+      "hyetograph"
+     ],
+     "covers": [
+      "k3",
+      "f1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-stream-gauging-rating-curves",
+     "title": "Stream Gauging and Rating Curves",
+     "objective": "Measure discharge by the area-velocity method and convert stage to discharge with a rating curve.",
+     "keywords": [
+      "stream gauge",
+      "stage",
+      "rating curve",
+      "discharge measurement",
+      "current meter",
+      "Acoustic Doppler",
+      "cross-section",
+      "gage height",
+      "streamgage",
+      "velocity"
+     ],
+     "covers": [
+      "k3"
+     ]
+    },
+    {
+     "slug": "fw-floods-recurrence-intervals",
+     "title": "Floods, Frequency, and Recurrence Intervals",
+     "objective": "Interpret a recurrence interval as a probability and rank annual peaks.",
+     "keywords": [
+      "flood",
+      "recurrence interval",
+      "return period",
+      "exceedance probability",
+      "flood stage",
+      "flash flood",
+      "annual peak",
+      "100-year flood",
+      "flood frequency",
+      "floodplain",
+      "flood control"
+     ],
+     "covers": [
+      "f4"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-sediment-channel-form",
+   "title": "Sediment and Channel Form",
+   "summary": "A channel's shape is the visible result of the sediment and water moving through it.",
+   "objectives": [
+    "Classify sediment by size, sorting and rounding and infer its transport history.",
+    "Explain channel planform and bedforms from slope, discharge and sediment supply."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-sediment-properties",
+     "title": "Sediment Properties: Size, Shape, and Sorting",
+     "objective": "Classify grains by size and describe sorting, rounding and sphericity.",
+     "keywords": [
+      "grain size",
+      "clay",
+      "silt",
+      "sand",
+      "gravel",
+      "cobble",
+      "boulder",
+      "sorting",
+      "rounding",
+      "roundness",
+      "sphericity",
+      "well-sorted",
+      "Wentworth"
+     ],
+     "covers": [
+      "d2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-sediment-transport",
+     "title": "Sediment Transport, Competence, and Capacity",
+     "objective": "Separate bed, suspended and dissolved load and use the Hjulstrom relationship to decide whether a flow erodes, transports or deposits a grain.",
+     "keywords": [
+      "bed load",
+      "suspended load",
+      "dissolved load",
+      "competence",
+      "capacity",
+      "saltation",
+      "Hjulstrom",
+      "entrainment",
+      "sediment transport",
+      "deposition",
+      "sediment supply",
+      "critical velocity"
+     ],
+     "covers": [
+      "d3"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-channel-planform-bedforms",
+     "title": "Channel Planform, Sinuosity, and Bedforms",
+     "objective": "Classify braided, meandering, straight and anastomosing channels, compute sinuosity and identify ripples, dunes, antidunes and bars.",
+     "keywords": [
+      "braided river",
+      "meandering river",
+      "anastomosing",
+      "straight channel",
+      "sinuosity",
+      "thalweg",
+      "ripple",
+      "dune",
+      "antidune",
+      "bedform",
+      "bar",
+      "sand wave"
+     ],
+     "covers": [
+      "d1",
+      "d4"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-river-landforms",
+   "title": "Rivers as Sculptors",
+   "summary": "Given a landform, name the process that made it: this is where most points in a fluvial event live.",
+   "objectives": [
+    "Relate the longitudinal profile to base level and dynamic equilibrium.",
+    "Identify erosional and depositional landforms and the process behind each."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-longitudinal-profile-base-level",
+     "title": "Longitudinal Profile, Base Level, and Graded Streams",
+     "objective": "Explain gradient and base level and predict a stream's response to a change using dynamic equilibrium.",
+     "keywords": [
+      "longitudinal profile",
+      "gradient",
+      "base level",
+      "graded stream",
+      "dynamic equilibrium",
+      "aggradation",
+      "degradation",
+      "downcutting",
+      "incision",
+      "concave",
+      "knickpoint",
+      "equilibrium profile"
+     ],
+     "covers": [
+      "e1",
+      "e2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-erosional-features-processes",
+     "title": "Erosional Features and Processes",
+     "objective": "Link knickpoints, waterfalls, V-shaped valleys and gorges to downcutting, abrasion, hydraulic action and stream capture.",
+     "keywords": [
+      "knickpoint",
+      "waterfall",
+      "V-shaped valley",
+      "gorge",
+      "canyon",
+      "downcutting",
+      "abrasion",
+      "hydraulic action",
+      "headward erosion",
+      "stream capture",
+      "stream piracy",
+      "stream power"
+     ],
+     "covers": [
+      "e3",
+      "e4"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-channel-floodplain-landforms",
+     "title": "Channel and Floodplain Landforms",
+     "objective": "Identify point bars, cut banks, oxbow lakes, natural levees, deltas, alluvial fans and terraces and state the process behind each.",
+     "keywords": [
+      "point bar",
+      "cut bank",
+      "oxbow lake",
+      "meander cutoff",
+      "natural levee",
+      "crevasse splay",
+      "backswamp",
+      "floodplain",
+      "delta",
+      "distributary",
+      "alluvial fan",
+      "river terrace",
+      "alluvial plain"
+     ],
+     "covers": [
+      "e5"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-groundwater-karst",
+   "title": "Water Underground",
+   "summary": "Most liquid fresh water is below the surface, and it obeys rules a surface-water intuition gets wrong.",
+   "objectives": [
+    "Locate the water table and classify an aquifer.",
+    "Predict groundwater flow, pumping effects and karst behaviour."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-zones-water-table-aquifers",
+     "title": "Subsurface Zones, the Water Table, and Aquifer Types",
+     "objective": "Distinguish the zones of aeration and saturation and classify confined, unconfined, perched and artesian aquifers.",
+     "keywords": [
+      "zone of aeration",
+      "zone of saturation",
+      "water table",
+      "vadose zone",
+      "phreatic zone",
+      "capillary fringe",
+      "aquifer",
+      "aquitard",
+      "confined aquifer",
+      "unconfined aquifer",
+      "artesian",
+      "perched"
+     ],
+     "covers": [
+      "g1",
+      "g2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-porosity-permeability",
+     "title": "Porosity, Permeability, and Hydraulic Conductivity",
+     "objective": "Compute porosity and compare materials by porosity and permeability.",
+     "keywords": [
+      "porosity",
+      "permeability",
+      "hydraulic conductivity",
+      "specific yield",
+      "pore space",
+      "sand",
+      "clay",
+      "gravel",
+      "sorting",
+      "fractured rock"
+     ],
+     "covers": [
+      "g2"
+     ]
+    },
+    {
+     "slug": "fw-hydraulic-head-darcy",
+     "title": "Hydraulic Head, Gradient, and Darcy's Law",
+     "objective": "Compute hydraulic gradient from head, find flow direction and apply Darcy's law.",
+     "keywords": [
+      "hydraulic head",
+      "hydraulic gradient",
+      "Darcy's law",
+      "hydraulic conductivity",
+      "potentiometric surface",
+      "flow direction",
+      "groundwater flow",
+      "elevation head",
+      "pressure head"
+     ],
+     "covers": [
+      "g3",
+      "k2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-recharge-discharge-surface-interaction",
+     "title": "Recharge, Discharge, and Surface-Water Interaction",
+     "objective": "Explain recharge and discharge areas, springs, gaining and losing streams, cones of depression and saltwater intrusion.",
+     "keywords": [
+      "recharge",
+      "discharge area",
+      "spring",
+      "gaining stream",
+      "losing stream",
+      "hyporheic zone",
+      "capillary action",
+      "well",
+      "cone of depression",
+      "drawdown",
+      "saltwater intrusion",
+      "groundwater depletion"
+     ],
+     "covers": [
+      "g4",
+      "g5"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-karst-dissolution-landforms",
+     "title": "Karst: Dissolution and Landforms",
+     "objective": "Explain carbonate dissolution and identify sinkholes, caves, speleothems and solution valleys.",
+     "keywords": [
+      "karst",
+      "dissolution",
+      "carbonic acid",
+      "limestone",
+      "sinkhole",
+      "cave",
+      "stalactite",
+      "stalagmite",
+      "speleothem",
+      "solution valley",
+      "polje",
+      "cenote"
+     ],
+     "covers": [
+      "g6"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-karst-hydrology",
+     "title": "Karst Hydrology: Conduits, Springs, and Disappearing Streams",
+     "objective": "Trace water through a karst system from swallow hole to spring and explain why karst aquifers are vulnerable.",
+     "keywords": [
+      "losing stream",
+      "disappearing stream",
+      "swallow hole",
+      "karst spring",
+      "conduit flow",
+      "dye tracing",
+      "karst aquifer",
+      "sinking stream",
+      "underground stream"
+     ],
+     "covers": [
+      "g6",
+      "k4"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fw-lakes-wetlands",
+   "title": "Lakes and Wetlands",
+   "summary": "Standing water stratifies, turns over, and fills in on a schedule.",
+   "objectives": [
+    "Explain lake origin, budgets and seasonal turnover.",
+    "Distinguish wetland types by hydrology and soil."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-lake-formation-shorelines",
+     "title": "Lake Formation, Types, and Shoreline Processes",
+     "objective": "Classify lakes by origin and describe waves, beaches, spits and wave-cut features.",
+     "keywords": [
+      "lake",
+      "rift lake",
+      "tectonic",
+      "volcanic",
+      "crater lake",
+      "caldera",
+      "glacial lake",
+      "kettle",
+      "oxbow lake",
+      "landslide dam",
+      "shoreline",
+      "wave",
+      "beach",
+      "longshore drift",
+      "spit",
+      "wave-cut platform"
+     ],
+     "covers": [
+      "h1",
+      "h4"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-lake-budgets-stratification",
+     "title": "Lake Water Budgets and Thermal Stratification",
+     "objective": "Balance a lake budget and explain stratification, the thermocline and spring and fall turnover.",
+     "keywords": [
+      "lake water budget",
+      "inflow",
+      "outflow",
+      "evaporation",
+      "closed basin",
+      "terminal lake",
+      "stratification",
+      "epilimnion",
+      "thermocline",
+      "hypolimnion",
+      "turnover",
+      "dimictic",
+      "water density",
+      "dissolved oxygen"
+     ],
+     "covers": [
+      "h2",
+      "h3"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-wetlands-types-hydrology",
+     "title": "Wetlands: Types, Formation, and Hydrology",
+     "objective": "Distinguish bogs, marshes, swamps and fens by water source, vegetation and soil.",
+     "keywords": [
+      "wetland",
+      "bog",
+      "marsh",
+      "swamp",
+      "fen",
+      "peat",
+      "hydric soil",
+      "hydrophyte",
+      "water table",
+      "riparian",
+      "wetland hydrology"
+     ],
+     "covers": [
+      "h5"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-geologic-record",
+   "title": "The Paleohydrologic Record",
+   "summary": "Old rocks keep the evidence of the water that made them.",
+   "objectives": [
+    "Read flow conditions from sedimentary structures.",
+    "Recognize preserved channels and lake deposits."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-sedimentary-structures-flow",
+     "title": "Sedimentary Structures as Flow Indicators",
+     "objective": "Infer flow direction, energy and exposure from ripple marks, cross-bedding, graded bedding, mud cracks and raindrop imprints.",
+     "keywords": [
+      "ripple marks",
+      "cross-bedding",
+      "graded bedding",
+      "mud cracks",
+      "desiccation crack",
+      "raindrop",
+      "bedding",
+      "paleocurrent",
+      "sedimentary structures",
+      "way up",
+      "current ripples",
+      "symmetric"
+     ],
+     "covers": [
+      "i1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-paleochannels-preserved-deposits",
+     "title": "Paleochannels and Preserved Fluvial and Lacustrine Deposits",
+     "objective": "Recognize ancient channels and lake beds and say what they record about past water.",
+     "keywords": [
+      "paleochannel",
+      "paleohydrology",
+      "fluvial deposit",
+      "lacustrine deposit",
+      "varve",
+      "alluvium",
+      "buried",
+      "fossil",
+      "terrace",
+      "ancient river",
+      "inverted"
+     ],
+     "covers": [
+      "i2"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fw-human-impacts",
+   "title": "Human Impacts and Water Quality",
+   "summary": "Almost every basin now has people in it.",
+   "objectives": [
+    "Predict the downstream and subsurface effects of land use, dams, levees and pumping.",
+    "Classify pollution by source and trace its transport and treatment."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-land-use-change",
+     "title": "Land-Use Change and Fresh Water",
+     "objective": "Predict altered runoff, sedimentation and ecological change from urbanization, agriculture and deforestation.",
+     "keywords": [
+      "land use",
+      "urbanization",
+      "impervious surface",
+      "deforestation",
+      "agriculture",
+      "sedimentation",
+      "runoff",
+      "urban runoff",
+      "stormwater",
+      "riparian buffer",
+      "green infrastructure"
+     ],
+     "covers": [
+      "j1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-dams-levees-pumping",
+     "title": "Dams, Levees, Channelization, Diversion, and Pumping",
+     "objective": "Explain how engineering structures and water extraction change flow, sediment and aquifers, including subsidence.",
+     "keywords": [
+      "dam",
+      "reservoir",
+      "levee",
+      "channelization",
+      "diversion",
+      "interbasin transfer",
+      "sediment starvation",
+      "downcutting",
+      "groundwater pumping",
+      "depletion",
+      "land subsidence",
+      "Aral Sea",
+      "Ogallala"
+     ],
+     "covers": [
+      "j2"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-water-pollution-quality-treatment",
+     "title": "Water Pollution, Quality Indicators, and Treatment",
+     "objective": "Classify point and nonpoint sources, read quality indicators and outline treatment steps.",
+     "keywords": [
+      "water pollution",
+      "point source",
+      "nonpoint source pollution",
+      "nutrient",
+      "eutrophication",
+      "algal bloom",
+      "dissolved oxygen",
+      "turbidity",
+      "pH",
+      "contaminant",
+      "pathogen",
+      "coagulation",
+      "water treatment",
+      "groundwater pollution",
+      "acid mine drainage"
+     ],
+     "covers": [
+      "j3"
+     ],
+     "high_weight": true
+    }
+   ]
+  },
+  {
+   "slug": "fw-measuring-monitoring",
+   "title": "Measuring and Monitoring Fresh Water",
+   "summary": "The event is half data interpretation.",
+   "objectives": [
+    "Read freshwater features on topographic maps and map the water table from wells.",
+    "Interpret mixed data displays and describe monitoring networks."
+   ],
+   "lessons": [
+    {
+     "slug": "fw-topographic-maps-freshwater",
+     "title": "Freshwater Features on Topographic Maps",
+     "objective": "Use contour lines, V-shapes and map scale to find flow direction, divides, gradient and stream length.",
+     "keywords": [
+      "topographic map",
+      "contour line",
+      "contour interval",
+      "V-shape",
+      "upstream",
+      "map scale",
+      "relief",
+      "gradient",
+      "bench",
+      "depression contour",
+      "stream"
+     ],
+     "covers": [
+      "k1",
+      "c1"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-water-table-maps-monitoring",
+     "title": "Mapping the Water Table and Monitoring Networks",
+     "objective": "Draw water-table contours and flow lines from well data and describe observation wells, tracers and remote sensing.",
+     "keywords": [
+      "water table",
+      "flow line",
+      "observation well",
+      "tracer",
+      "dye tracing",
+      "remote sensing",
+      "satellite",
+      "GRACE",
+      "monitoring",
+      "potentiometric surface",
+      "well",
+      "isotope"
+     ],
+     "covers": [
+      "k2",
+      "k4"
+     ],
+     "high_weight": true
+    },
+    {
+     "slug": "fw-data-displays-practice",
+     "title": "Reading Freshwater Data Displays",
+     "objective": "Work a mixed set of freshwater displays and justify each answer from the evidence shown.",
+     "keywords": [
+      "hydrograph",
+      "rating curve",
+      "flood frequency",
+      "longitudinal profile",
+      "grain-size",
+      "topographic map",
+      "water table",
+      "cross-section",
+      "stage",
+      "data interpretation"
+     ],
+     "covers": [
+      "k1",
+      "k2",
+      "k3"
+     ],
+     "high_weight": true
+    }
+   ]
+  }
+ ]
+}

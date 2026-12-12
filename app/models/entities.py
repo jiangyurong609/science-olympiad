@@ -1,7 +1,7 @@
 from __future__ import annotations
 from datetime import datetime, timezone
 from enum import Enum
-from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, JSON, String, Text, UniqueConstraint
+from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, JSON, String, Text, UniqueConstraint, event
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.core.database import Base
 
@@ -17,6 +17,7 @@ class Role(str, Enum):
     EDITOR = "editor"
     SME = "sme"
     CALIBRATOR = "calibrator"
+    PARENT = "parent"
 
 
 class RightsStatus(str, Enum):
@@ -153,6 +154,64 @@ class Concept(Base):
     event: Mapped[Event] = relationship()
 
 
+class Course(Base):
+    __tablename__ = "courses"
+    __table_args__ = (UniqueConstraint("event_id", name="uq_course_event"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    event_id: Mapped[int] = mapped_column(ForeignKey("events.id", ondelete="CASCADE"), index=True)
+    slug: Mapped[str] = mapped_column(String(140), unique=True, index=True)
+    title: Mapped[str] = mapped_column(String(255))
+    summary: Mapped[str] = mapped_column(Text, default="")
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    current_version: Mapped[int] = mapped_column(Integer, default=1)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+    event: Mapped[Event] = relationship()
+
+
+class CourseVersion(Base):
+    __tablename__ = "course_versions"
+    __table_args__ = (UniqueConstraint("course_id", "version", name="uq_course_version"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"), index=True)
+    version: Mapped[int] = mapped_column(Integer)
+    objectives: Mapped[list] = mapped_column(JSON, default=list)
+    release_notes: Mapped[str] = mapped_column(Text, default="")
+    review_status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class CourseUnit(Base):
+    __tablename__ = "course_units"
+    __table_args__ = (UniqueConstraint("course_id", "slug", name="uq_course_unit_slug"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"), index=True)
+    slug: Mapped[str] = mapped_column(String(140))
+    title: Mapped[str] = mapped_column(String(255))
+    summary: Mapped[str] = mapped_column(Text, default="")
+    sequence: Mapped[int] = mapped_column(Integer, default=0)
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    objectives: Mapped[list] = mapped_column(JSON, default=list)
+    prerequisites: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class Skill(Base):
+    __tablename__ = "skills"
+    __table_args__ = (UniqueConstraint("course_id", "slug", name="uq_skill_course_slug"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"), index=True)
+    unit_id: Mapped[int] = mapped_column(ForeignKey("course_units.id", ondelete="CASCADE"), index=True)
+    concept_id: Mapped[int | None] = mapped_column(ForeignKey("concepts.id"), nullable=True, index=True)
+    slug: Mapped[str] = mapped_column(String(140))
+    name: Mapped[str] = mapped_column(String(255))
+    description: Mapped[str] = mapped_column(Text, default="")
+    sequence: Mapped[int] = mapped_column(Integer, default=0)
+    weight: Mapped[float] = mapped_column(Float, default=1.0)
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    prerequisites: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
 class Lesson(Base):
     __tablename__ = "lessons"
     __table_args__ = (UniqueConstraint("event_id", "slug", name="uq_lesson_event_slug"),)
@@ -163,12 +222,32 @@ class Lesson(Base):
     title: Mapped[str] = mapped_column(String(255))
     summary: Mapped[str] = mapped_column(Text, default="")
     status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    # Explicit student-exposure decision, mirroring Exam.disposition. Legacy lessons are
+    # grandfathered as unreviewed_practice; anything undecided is hidden from students.
+    disposition: Mapped[str] = mapped_column(String(32), default="pending_disposition", index=True)
+    # The version the disposition was granted for. A decision to expose *this* content is not
+    # a decision to expose whatever the lesson later becomes: eight pilot lessons kept their
+    # `unreviewed_practice` grandfather through a split that cut them to "Part 1 of N" and
+    # left 3-4 model-written blocks in each, so students were served rewritten content under
+    # an exemption granted for the original.
+    disposition_version: Mapped[int | None] = mapped_column(Integer, nullable=True)
     current_version: Mapped[int] = mapped_column(Integer, default=1)
     sequence: Mapped[int] = mapped_column(Integer, default=0)
     estimated_minutes: Mapped[int] = mapped_column(Integer, default=10)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
     event: Mapped[Event] = relationship()
     concept: Mapped[Concept | None] = relationship()
+
+
+class LessonSkill(Base):
+    __tablename__ = "lesson_skills"
+    __table_args__ = (UniqueConstraint("lesson_id", "skill_id", name="uq_lesson_skill"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    lesson_id: Mapped[int] = mapped_column(ForeignKey("lessons.id", ondelete="CASCADE"), index=True)
+    skill_id: Mapped[int] = mapped_column(ForeignKey("skills.id", ondelete="CASCADE"), index=True)
+    is_primary: Mapped[bool] = mapped_column(Boolean, default=False)
+    weight: Mapped[float] = mapped_column(Float, default=1.0)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
 
 
 class LessonVersion(Base):
@@ -298,6 +377,26 @@ class SourceSnapshot(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
 
 
+class SourcePassage(Base):
+    __tablename__ = "source_passages"
+    __table_args__ = (
+        UniqueConstraint("source_snapshot_id", "locator", "content_hash", name="uq_source_passage_locator"),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    source_id: Mapped[int] = mapped_column(ForeignKey("sources.id", ondelete="CASCADE"), index=True)
+    source_snapshot_id: Mapped[int] = mapped_column(
+        ForeignKey("source_snapshots.id", ondelete="CASCADE"), index=True
+    )
+    sequence: Mapped[int] = mapped_column(Integer, default=0)
+    locator: Mapped[str] = mapped_column(String(255))
+    heading: Mapped[str] = mapped_column(String(500), default="")
+    passage_type: Mapped[str] = mapped_column(String(64), default="text", index=True)
+    text: Mapped[str] = mapped_column(Text)
+    content_hash: Mapped[str] = mapped_column(String(64), index=True)
+    metadata_json: Mapped[dict] = mapped_column(JSON, default=dict)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
 class SourceMetadataCheck(Base):
     __tablename__ = "source_metadata_checks"
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -389,6 +488,95 @@ class RawArtifact(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
 
 
+class ExtractionAsset(Base):
+    """Machine-readable extraction diagnostics for reviewer tooling."""
+    __tablename__ = "extraction_assets"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    upload_id: Mapped[int] = mapped_column(ForeignKey("upload_submissions.id", ondelete="CASCADE"), unique=True, index=True)
+    page_count: Mapped[int] = mapped_column(Integer, default=0)
+    text_chars: Mapped[int] = mapped_column(Integer, default=0)
+    ocr_confidence: Mapped[float | None] = mapped_column(Float, nullable=True)
+    extraction_version: Mapped[str] = mapped_column(String(80), default="v1")
+    artifact_key: Mapped[str] = mapped_column(String(500), default="")
+    status: Mapped[str] = mapped_column(String(40), default="completed", index=True)
+    diagnostics_json: Mapped[dict] = mapped_column(JSON, default=dict)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class UploadSubmission(Base):
+    """A user-submitted artifact before it becomes an approved source."""
+    __tablename__ = "upload_submissions"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    uploader_user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    event_id: Mapped[int | None] = mapped_column(ForeignKey("events.id", ondelete="SET NULL"), nullable=True, index=True)
+    filename: Mapped[str] = mapped_column(String(500))
+    declared_media_type: Mapped[str] = mapped_column(String(160), default="application/octet-stream")
+    artifact_key: Mapped[str] = mapped_column(String(500))
+    sha256: Mapped[str] = mapped_column(String(64), index=True)
+    byte_count: Mapped[int] = mapped_column(Integer, default=0)
+    rights_attestation: Mapped[str] = mapped_column(Text, default="")
+    status: Mapped[str] = mapped_column(String(40), default="received", index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc, onupdate=now_utc)
+
+
+class UploadChunk(Base):
+    """Durable, checksum-addressed pieces for resumable staff uploads."""
+    __tablename__ = "upload_chunks"
+    __table_args__ = (UniqueConstraint("upload_id", "chunk_index", name="uq_upload_chunk_index"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    upload_id: Mapped[int] = mapped_column(ForeignKey("upload_submissions.id", ondelete="CASCADE"), index=True)
+    chunk_index: Mapped[int] = mapped_column(Integer)
+    artifact_key: Mapped[str] = mapped_column(String(500))
+    content_hash: Mapped[str] = mapped_column(String(64))
+    byte_count: Mapped[int] = mapped_column(Integer, default=0)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class ParentMaterialShare(Base):
+    """Private parent contribution scope; never grants staff/student access."""
+    __tablename__ = "parent_material_shares"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    upload_id: Mapped[int] = mapped_column(ForeignKey("upload_submissions.id", ondelete="CASCADE"), unique=True, index=True)
+    parent_user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    student_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"), nullable=True, index=True)
+    team_id: Mapped[int | None] = mapped_column(ForeignKey("teams.id", ondelete="SET NULL"), nullable=True, index=True)
+    consent_scope: Mapped[str] = mapped_column(String(80), default="intake_only")
+    expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class ParentStudentLink(Base):
+    """Explicit, auditable parent/guardian relationship approval."""
+    __tablename__ = "parent_student_links"
+    __table_args__ = (UniqueConstraint("parent_user_id", "student_user_id", name="uq_parent_student_link"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    parent_user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    student_user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    team_id: Mapped[int | None] = mapped_column(ForeignKey("teams.id", ondelete="SET NULL"), nullable=True, index=True)
+    status: Mapped[str] = mapped_column(String(32), default="pending", index=True)
+    consent_scope: Mapped[str] = mapped_column(String(80), default="materials_intake")
+    approved_by_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"), nullable=True)
+    approved_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    notes: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class IngestionRun(Base):
+    """Auditable, retryable state for extraction and source creation."""
+    __tablename__ = "ingestion_runs"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    upload_id: Mapped[int] = mapped_column(ForeignKey("upload_submissions.id", ondelete="CASCADE"), index=True)
+    stage: Mapped[str] = mapped_column(String(40), default="received", index=True)
+    status: Mapped[str] = mapped_column(String(32), default="queued", index=True)
+    worker_version: Mapped[str] = mapped_column(String(80), default="v1")
+    diagnostics_json: Mapped[dict] = mapped_column(JSON, default=dict)
+    source_id: Mapped[int | None] = mapped_column(ForeignKey("sources.id", ondelete="SET NULL"), nullable=True, index=True)
+    started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
 class SourceChange(Base):
     __tablename__ = "source_changes"
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -467,6 +655,12 @@ class ScientificClaim(Base):
     source_snapshot_id: Mapped[int | None] = mapped_column(
         ForeignKey("source_snapshots.id", ondelete="RESTRICT"), nullable=True, index=True
     )
+    source_passage_id: Mapped[int | None] = mapped_column(
+        ForeignKey("source_passages.id", ondelete="RESTRICT"), nullable=True, index=True
+    )
+    skill_id: Mapped[int | None] = mapped_column(
+        ForeignKey("skills.id", ondelete="SET NULL"), nullable=True, index=True
+    )
     concept_id: Mapped[int | None] = mapped_column(ForeignKey("concepts.id"), nullable=True, index=True)
     claim_text: Mapped[str] = mapped_column(Text)
     evidence_excerpt: Mapped[str] = mapped_column(Text, default="")
@@ -541,6 +735,9 @@ class Exam(Base):
     duration_minutes: Mapped[int] = mapped_column(Integer, default=50)
     question_ids: Mapped[list] = mapped_column(JSON, default=list)
     published: Mapped[bool] = mapped_column(Boolean, default=False)
+    # Explicit decision about student exposure. No exam may sit in an implicit state; see
+    # app/services/student_visibility.py.
+    disposition: Mapped[str] = mapped_column(String(32), default="pending_disposition", index=True)
     release_class: Mapped[str] = mapped_column(String(40), default="reviewed_practice", index=True)
     coverage_snapshot: Mapped[dict] = mapped_column(JSON, default=dict)
     published_by_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"), nullable=True)
@@ -548,6 +745,11 @@ class Exam(Base):
     blueprint: Mapped[dict] = mapped_column(JSON, default=dict)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
     event: Mapped[Event] = relationship()
+
+
+@event.listens_for(Exam, "before_insert")
+def _strict_timer_for_every_new_exam(mapper, connection, exam):
+    exam.blueprint = {**(exam.blueprint or {}), "strict_timer": True}
 
 
 class ExamItem(Base):
@@ -559,6 +761,161 @@ class ExamItem(Base):
     question_version: Mapped[int] = mapped_column(Integer, default=1)
     position: Mapped[int] = mapped_column(Integer)
     snapshot: Mapped[dict] = mapped_column(JSON, default=dict)
+
+
+class AssessmentBlueprint(Base):
+    __tablename__ = "assessment_blueprints"
+    __table_args__ = (
+        UniqueConstraint(
+            "course_id", "unit_id", "assessment_type", "version",
+            name="uq_assessment_blueprint_version",
+        ),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"), index=True)
+    unit_id: Mapped[int | None] = mapped_column(
+        ForeignKey("course_units.id", ondelete="CASCADE"), nullable=True, index=True
+    )
+    assessment_type: Mapped[str] = mapped_column(String(64), index=True)
+    version: Mapped[int] = mapped_column(Integer, default=1)
+    title: Mapped[str] = mapped_column(String(255))
+    specification: Mapped[dict] = mapped_column(JSON, default=dict)
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class ContentRelease(Base):
+    __tablename__ = "content_releases"
+    __table_args__ = (UniqueConstraint("course_id", "version", name="uq_content_release_version"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"), index=True)
+    version: Mapped[int] = mapped_column(Integer)
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    manifest: Mapped[dict] = mapped_column(JSON, default=dict)
+    release_notes: Mapped[str] = mapped_column(Text, default="")
+    published_by_user_id: Mapped[int | None] = mapped_column(
+        ForeignKey("users.id"), nullable=True, index=True
+    )
+    published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class StudentContentFeedback(Base):
+    __tablename__ = "student_content_feedback"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    event_id: Mapped[int] = mapped_column(ForeignKey("events.id", ondelete="CASCADE"), index=True)
+    course_id: Mapped[int | None] = mapped_column(ForeignKey("courses.id", ondelete="SET NULL"), nullable=True, index=True)
+    entity_type: Mapped[str] = mapped_column(String(32), index=True)
+    entity_id: Mapped[int] = mapped_column(Integer, index=True)
+    content_version: Mapped[int] = mapped_column(Integer, default=1)
+    rating: Mapped[int] = mapped_column(Integer)
+    category: Mapped[str] = mapped_column(String(32), default="general")
+    feedback: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc, index=True)
+
+
+class ReviewDecision(Base):
+    __tablename__ = "review_decisions"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    entity_type: Mapped[str] = mapped_column(String(64), index=True)
+    entity_id: Mapped[int] = mapped_column(Integer, index=True)
+    entity_version: Mapped[int] = mapped_column(Integer, default=1)
+    stage: Mapped[str] = mapped_column(String(32), index=True)
+    decision: Mapped[str] = mapped_column(String(32), index=True)
+    reviewer_user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
+    checklist: Mapped[dict] = mapped_column(JSON, default=dict)
+    notes: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class ContentMigrationMap(Base):
+    __tablename__ = "content_migration_maps"
+    __table_args__ = (
+        UniqueConstraint("legacy_type", "legacy_id", name="uq_content_migration_legacy"),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    legacy_type: Mapped[str] = mapped_column(String(64), index=True)
+    legacy_id: Mapped[int] = mapped_column(Integer, index=True)
+    target_type: Mapped[str] = mapped_column(String(64), default="")
+    target_id: Mapped[int | None] = mapped_column(Integer, nullable=True, index=True)
+    migration_state: Mapped[str] = mapped_column(String(64), index=True)
+    redirect_path: Mapped[str] = mapped_column(String(1024), default="")
+    owner: Mapped[str] = mapped_column(String(160), default="content operations")
+    notes: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=now_utc, onupdate=now_utc
+    )
+
+
+class CourseSourceCoverage(Base):
+    """One auditable instructional disposition per source within a course."""
+    __tablename__ = "course_source_coverage"
+    __table_args__ = (
+        UniqueConstraint("course_id", "source_id", name="uq_course_source_coverage"),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(
+        ForeignKey("courses.id", ondelete="CASCADE"), index=True
+    )
+    source_id: Mapped[int] = mapped_column(
+        ForeignKey("sources.id", ondelete="CASCADE"), index=True
+    )
+    source_snapshot_id: Mapped[int | None] = mapped_column(
+        ForeignKey("source_snapshots.id", ondelete="RESTRICT"), nullable=True, index=True
+    )
+    sheet_row: Mapped[str] = mapped_column(String(64), default="")
+    source_type: Mapped[str] = mapped_column(String(64), default="")
+    authority_tier: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    instructional_role: Mapped[str] = mapped_column(String(64), index=True)
+    extraction_status: Mapped[str] = mapped_column(String(32), index=True)
+    rights_status: Mapped[str] = mapped_column(String(32), index=True)
+    passage_count: Mapped[int] = mapped_column(Integer, default=0)
+    claim_count: Mapped[int] = mapped_column(Integer, default=0)
+    mapped_unit_ids: Mapped[list] = mapped_column(JSON, default=list)
+    mapped_skill_ids: Mapped[list] = mapped_column(JSON, default=list)
+    lesson_ids: Mapped[list] = mapped_column(JSON, default=list)
+    practice_set_ids: Mapped[list] = mapped_column(JSON, default=list)
+    question_ids: Mapped[list] = mapped_column(JSON, default=list)
+    review_status: Mapped[str] = mapped_column(String(32), default="unreviewed", index=True)
+    student_destination: Mapped[str] = mapped_column(String(1024), default="")
+    decision_reason: Mapped[str] = mapped_column(Text, default="")
+    withdrawal_reason: Mapped[str] = mapped_column(Text, default="")
+    last_verified_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=now_utc, onupdate=now_utc
+    )
+
+
+class ContentGap(Base):
+    """Explicitly records why a skill cannot yet support a learning promise."""
+    __tablename__ = "content_gaps"
+    __table_args__ = (
+        UniqueConstraint("skill_id", "gap_type", name="uq_skill_content_gap"),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    course_id: Mapped[int] = mapped_column(
+        ForeignKey("courses.id", ondelete="CASCADE"), index=True
+    )
+    unit_id: Mapped[int | None] = mapped_column(
+        ForeignKey("course_units.id", ondelete="CASCADE"), nullable=True, index=True
+    )
+    skill_id: Mapped[int] = mapped_column(
+        ForeignKey("skills.id", ondelete="CASCADE"), index=True
+    )
+    gap_type: Mapped[str] = mapped_column(String(64), index=True)
+    description: Mapped[str] = mapped_column(Text)
+    status: Mapped[str] = mapped_column(String(32), default="open", index=True)
+    owner: Mapped[str] = mapped_column(String(160), default="content operations")
+    resolution_notes: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+    resolved_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
 
 
 class Attempt(Base):
@@ -576,6 +933,9 @@ class Attempt(Base):
     time_spent_seconds: Mapped[int] = mapped_column(Integer, default=0)
     active_client_session_id: Mapped[str | None] = mapped_column(String(80), nullable=True)
     client_lease_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Set while the student has paused the clock (Save & Exit). `deadline_at` is frozen as of
+    # this moment and is moved forward by the paused time when the attempt is resumed.
+    paused_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     exam: Mapped[Exam] = relationship()
 
 
@@ -846,6 +1206,9 @@ class BackgroundJob(Base):
     scheduled_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc, index=True)
     started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    lease_token: Mapped[str | None] = mapped_column(String(80), nullable=True, index=True)
+    leased_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    heartbeat_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     created_by_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
 
@@ -862,3 +1225,65 @@ class Assignment(Base):
     created_by_user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
     exam: Mapped[Exam] = relationship()
+
+
+class VideoStoryboard(Base):
+    """Phase V — the approved plan for a generated video lesson.
+
+    Slides and their narration are authored together: each scene pairs what is on screen with
+    the beat of narration that explains it. Nothing is synthesized or rendered until a human
+    approves this, because storyboard edits are cheap and renders are not.
+    """
+    __tablename__ = "video_storyboards"
+    __table_args__ = (UniqueConstraint("lesson_id", "version", name="uq_video_storyboard_version"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    lesson_id: Mapped[int] = mapped_column(ForeignKey("lessons.id", ondelete="CASCADE"), index=True)
+    lesson_version: Mapped[int] = mapped_column(Integer, default=1)
+    event_id: Mapped[int] = mapped_column(ForeignKey("events.id"), index=True)
+    version: Mapped[int] = mapped_column(Integer, default=1)
+    title: Mapped[str] = mapped_column(String(255), default="")
+    scenes: Mapped[list] = mapped_column(JSON, default=list)
+    status: Mapped[str] = mapped_column(String(32), default="draft", index=True)
+    review_notes: Mapped[str] = mapped_column(Text, default="")
+    approved_by_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"), nullable=True)
+    approved_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class VideoRender(Base):
+    """Phase V — one render attempt for a storyboard, with full provenance.
+
+    Renders are versioned rather than overwritten: fixing a video means editing the storyboard
+    and rendering again, leaving the prior render recoverable.
+    """
+    __tablename__ = "video_renders"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    storyboard_id: Mapped[int] = mapped_column(ForeignKey("video_storyboards.id", ondelete="CASCADE"), index=True)
+    version: Mapped[int] = mapped_column(Integer, default=1)
+    chapter: Mapped[str] = mapped_column(String(120), default="", index=True)
+    status: Mapped[str] = mapped_column(String(32), default="queued", index=True)
+    spec_hash: Mapped[str] = mapped_column(String(64), default="", index=True)
+    duration_seconds: Mapped[float] = mapped_column(Float, default=0.0)
+    audio_keys: Mapped[list] = mapped_column(JSON, default=list)
+    slide_keys: Mapped[list] = mapped_column(JSON, default=list)
+    video_key: Mapped[str] = mapped_column(String(512), default="")
+    worker_job_id: Mapped[str] = mapped_column(String(120), default="")
+    provenance: Mapped[dict] = mapped_column(JSON, default=dict)
+    error: Mapped[str] = mapped_column(Text, default="")
+    qa_status: Mapped[str] = mapped_column(String(32), default="pending", index=True)
+    qa_notes: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class StudentAssignment(Base):
+    """Private, individual practice. The source exam and its submissions stay immutable."""
+    __tablename__ = "student_assignments"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    student_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
+    exam_id: Mapped[int] = mapped_column(ForeignKey("exams.id"), unique=True)
+    event_id: Mapped[int] = mapped_column(ForeignKey("events.id"), index=True)
+    created_by_user_id: Mapped[int] = mapped_column(ForeignKey("users.id"))
+    request_key: Mapped[str] = mapped_column(String(80), unique=True)
+    instructions: Mapped[str] = mapped_column(Text, default="")
+    due_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)

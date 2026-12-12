@@ -1,0 +1,486 @@
+{
+ "model": "gpt-5.6-luna",
+ "pairs": [
+  {
+   "test": "rm-orig-b-1",
+   "label": "1.2",
+   "a": "Arkose",
+   "b": "Quartz Sandstone",
+   "statements": [
+    "grain roundedness: Arkose has angular clasts; Quartz Sandstone has rounded clasts",
+    "grain composition: Arkose is made of feldspar and quartz; Quartz Sandstone is made of quartz"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Arkose is commonly angular to subangular; quartz sandstone is typically more rounded from greater transport and abrasion."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Arkose is feldspar-rich with abundant quartz; quartz sandstone is predominantly quartz, though minor grains may occur."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "2.3",
+   "a": "Andesite",
+   "b": "Granite",
+   "statements": [
+    "crystal size: Granite has larger crystals (coarse) than Andesite (fine)",
+    "composition: Andesite is intermediate; Granite is felsic"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Granite is typically coarse-grained, while andesite is typically fine-grained."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Andesite has intermediate composition; granite is felsic."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "3.2",
+   "a": "Fossil Limestone",
+   "b": "Bauxite",
+   "statements": [
+    "reaction to dilute hydrochloric acid: Fossil Limestone fizzes vigorously in cold dilute HCl; Bauxite does not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Fossil limestone effervesces strongly with cold dilute HCl; bauxite typically shows no reaction."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "4.3",
+   "a": "Gneiss",
+   "b": "Quartzite",
+   "statements": [
+    "foliation: Gneiss is foliated; Quartzite is not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Gneiss is typically foliated, while quartzite is typically nonfoliated."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "5.3",
+   "a": "Chalcopyrite",
+   "b": "Bornite",
+   "statements": [
+    "specific gravity: Bornite is denser (SG 5.06-5.08) than Chalcopyrite (SG 4.1-4.3)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Bornite typically has higher specific gravity than chalcopyrite, making it noticeably denser in comparable hand specimens."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "6.3",
+   "a": "Calcite",
+   "b": "Aragonite",
+   "statements": [
+    "specific gravity: Aragonite is denser (SG 2.93-2.95) than Calcite (SG 2.71)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Aragonite typically has higher specific gravity (about 2.93\u20132.95) than calcite (about 2.71)."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "7.3",
+   "a": "Albite",
+   "b": "Zircon",
+   "statements": [
+    "specific gravity: Zircon is denser (SG 4.6-4.7) than Albite (SG 2.6-2.64)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Zircon has substantially higher specific gravity than albite, consistent with typical hand specimens."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-1",
+   "label": "8.3",
+   "a": "Diamond",
+   "b": "Ruby (corundum)",
+   "statements": [
+    "hardness: Diamond is harder (Mohs 10) than Ruby (corundum) (Mohs 9)",
+    "cleavage: Diamond has 4 cleavage direction(s); Ruby (corundum) has 0",
+    "specific gravity: Ruby (corundum) is denser (SG 3.9-4.1) than Diamond (SG 3.5-3.53)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Diamond is Mohs 10; corundum is Mohs 9."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Diamond has four octahedral cleavage directions; corundum lacks true cleavage."
+    },
+    {
+     "index": 2,
+     "holds": true,
+     "note": "Corundum's SG is about 4.0, exceeding diamond's approximately 3.52."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "1.3",
+   "a": "Syenite",
+   "b": "Pegmatite",
+   "statements": [
+    "crystal size: Pegmatite has larger crystals (very coarse) than Syenite (coarse)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Pegmatite typically has exceptionally large crystals, whereas syenite is generally coarse-grained."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "2.2",
+   "a": "Anthracite",
+   "b": "Oolitic Limestone",
+   "statements": [
+    "reaction to dilute hydrochloric acid: Oolitic Limestone fizzes vigorously in cold dilute HCl; Anthracite does not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Calcitic oolitic limestone effervesces vigorously in cold dilute HCl; anthracite typically shows no reaction."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "3.3",
+   "a": "Serpentinite",
+   "b": "Garnet Schist",
+   "statements": [
+    "foliation: Garnet Schist is foliated; Serpentinite is not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Garnet schist is foliated; typical serpentinite is massive or nonfoliated."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "4.3",
+   "a": "Halite",
+   "b": "Apatite Group",
+   "statements": [
+    "hardness: Apatite Group is harder (Mohs 5) than Halite (Mohs 2.5)",
+    "specific gravity: Apatite Group is denser (SG 3.1-3.2) than Halite (SG 2.17)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Apatite is Mohs 5; halite is approximately Mohs 2\u20132.5."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Apatite has SG about 3.1\u20133.2, exceeding halite\u2019s approximately 2.17."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "5.3",
+   "a": "Selenite (crystalline gypsum)",
+   "b": "Barite",
+   "statements": [
+    "hardness: Barite is harder (Mohs 3-3.5) than Selenite (crystalline gypsum) (Mohs 2)",
+    "specific gravity: Barite is denser (SG 4.3-4.6) than Selenite (crystalline gypsum) (SG 2.3)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Barite is harder than selenite: approximately Mohs 3\u20133.5 versus 2."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Barite is substantially denser, with SG about 4.3\u20134.6 versus gypsum's approximately 2.3."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "6.3",
+   "a": "Willemite",
+   "b": "Kaolinite",
+   "statements": [
+    "hardness: Willemite is harder (Mohs 5.5) than Kaolinite (Mohs 2-2.5)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Willemite is typically Mohs 5.5, harder than kaolinite at approximately Mohs 2\u20132.5."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "7.3",
+   "a": "Spodumene",
+   "b": "Hematite",
+   "statements": [
+    "cleavage: Spodumene has 2 cleavage direction(s); Hematite has 0",
+    "streak: Spodumene leaves a white streak; Hematite leaves a red streak",
+    "luster: Spodumene has a non-metallic luster; Hematite has a metallic luster",
+    "specific gravity: Hematite is denser (SG 5.25-5.3) than Spodumene (SG 3.1-3.2)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Spodumene has two cleavage directions; hematite generally lacks cleavage."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Spodumene has a white streak; hematite typically produces a red to reddish-brown streak."
+    },
+    {
+     "index": 2,
+     "holds": true,
+     "note": "Spodumene is nonmetallic and typically vitreous; hematite commonly has metallic luster."
+    },
+    {
+     "index": 3,
+     "holds": true,
+     "note": "Hematite's specific gravity is about 5.25\u20135.3, exceeding spodumene's approximately 3.1\u20133.2."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-2",
+   "label": "8.3",
+   "a": "Rhodochrosite",
+   "b": "Sodalite",
+   "statements": [
+    "hardness: Sodalite is harder (Mohs 5.5-6) than Rhodochrosite (Mohs 3.5-4)",
+    "specific gravity: Rhodochrosite is denser (SG 3.4-3.7) than Sodalite (SG 2.27-2.33)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Sodalite is distinctly harder than rhodochrosite on the Mohs scale."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Rhodochrosite has substantially higher specific gravity than sodalite."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "1.2",
+   "a": "Greywacke",
+   "b": "Arkose",
+   "statements": [
+    "grain composition: Greywacke is made of rock fragments in clay matrix; Arkose is made of feldspar and quartz"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Both descriptions are broadly correct for typical specimens, though greywacke may also contain abundant feldspar and quartz."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "2.3",
+   "a": "Pegmatite",
+   "b": "Gabbro",
+   "statements": [
+    "crystal size: Pegmatite has larger crystals (very coarse) than Gabbro (coarse)",
+    "composition: Pegmatite is felsic; Gabbro is mafic"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Pegmatite is extremely coarse-grained, with crystals typically larger than those in coarse-grained gabbro."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Typical pegmatites are felsic, whereas gabbro is a mafic intrusive igneous rock."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "3.3",
+   "a": "Magnetite",
+   "b": "Galena",
+   "statements": [
+    "hardness: Magnetite is harder (Mohs 5.5-6.5) than Galena (Mohs 2.5-2.75)",
+    "cleavage: Magnetite has 0 cleavage direction(s); Galena has 3",
+    "streak: Magnetite leaves a black streak; Galena leaves a gray streak",
+    "specific gravity: Galena is denser (SG 7.4-7.6) than Magnetite (SG 5.17-5.18)",
+    "magnetism: Magnetite is strongly magnetic; Galena is not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Magnetite is substantially harder than galena."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Magnetite lacks cleavage; galena has three mutually perpendicular cleavage directions."
+    },
+    {
+     "index": 2,
+     "holds": true,
+     "note": "Magnetite produces a black streak, while galena produces a lead-gray streak."
+    },
+    {
+     "index": 3,
+     "holds": true,
+     "note": "Galena\u2019s specific gravity is substantially higher than magnetite\u2019s."
+    },
+    {
+     "index": 4,
+     "holds": true,
+     "note": "Magnetite is strongly magnetic; typical galena is nonmagnetic."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "4.3",
+   "a": "Ulexite",
+   "b": "Vanadinite",
+   "statements": [
+    "cleavage: Ulexite has 1 cleavage direction(s); Vanadinite has 0",
+    "specific gravity: Vanadinite is denser (SG 6.7-7.1) than Ulexite (SG 1.95-1.96)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Ulexite has one perfect cleavage direction; vanadinite is generally described as lacking cleavage."
+    },
+    {
+     "index": 1,
+     "holds": true,
+     "note": "Vanadinite is substantially denser, with SG 6.7\u20137.1 versus ulexite at about 1.95\u20131.96."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "5.3",
+   "a": "Beryl",
+   "b": "Almandine",
+   "statements": [
+    "specific gravity: Almandine is denser (SG 4.05-4.3) than Beryl (SG 2.6-2.9)"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Almandine has substantially higher specific gravity than beryl, matching typical hand-specimen ranges."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "6.3",
+   "a": "Pearl",
+   "b": "Rose Quartz",
+   "statements": [
+    "reaction to dilute hydrochloric acid: Pearl fizzes vigorously in cold dilute HCl; Rose Quartz does not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Pearl, composed mainly of calcium carbonate, effervesces in dilute HCl; quartz shows no visible reaction."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "7.3",
+   "a": "Stibnite",
+   "b": "Pyrolusite",
+   "statements": [
+    "streak: Stibnite leaves a gray streak; Pyrolusite leaves a black streak"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Stibnite typically gives a gray-to-black streak; pyrolusite gives a black streak."
+    }
+   ]
+  },
+  {
+   "test": "rm-orig-b-3",
+   "label": "8.2",
+   "a": "Quartzite",
+   "b": "Phyllite",
+   "statements": [
+    "foliation: Phyllite is foliated; Quartzite is not"
+   ],
+   "verdicts": [
+    {
+     "index": 0,
+     "holds": true,
+     "note": "Phyllite has foliation; typical quartzite is nonfoliated."
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

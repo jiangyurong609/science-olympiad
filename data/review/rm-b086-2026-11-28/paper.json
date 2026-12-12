@@ -1,0 +1,3023 @@
+{
+  "import_id": "rm-b086-eb9b49817789baa9",
+  "title": "Rocks and Minerals B — B086 source paper (draft; key review required)",
+  "source_sha256": "eb9b49817789baa9ed95e42ce0373bfe99d4b001b138a5ac2b86e6083f1a0d68",
+  "source_filename": "Graded test_B086_Black.pdf",
+  "source_pdf_pages": [
+    183,
+    204
+  ],
+  "division": "B",
+  "season_of_original": null,
+  "target_event_id": 61,
+  "total_points": 375,
+  "duration_minutes": 50,
+  "duration_note": "Practice default; original duration not stated in this export.",
+  "review_label": "Machine-assisted source/key review; not human-approved or tournament-verified.",
+  "scope_note": "Past paper with advanced/extended-scope material; not certified 2027 B rules alignment.",
+  "section_headings_preserved": [
+    "Section 1: Magma, Mountains, & Mayhem [65]",
+    "Section 2: Back in Home Country [60]",
+    "Section 3: Grace (and Transformation) Under Pressure [72]",
+    "Section 4: Colorful Correlation is Not Always Causation [79]",
+    "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+    "Section 6: It’s a Race Against Time [50]"
+  ],
+  "source_defects": [
+    "Clipped question/context text",
+    "Image 4.1 absent",
+    "Unrelated Q41 key",
+    "Only 24 answers for final 25 photographs",
+    "Section heading totals 434, actual item total 375",
+    "Printed Q5 and Q8 rubric subtotals disagree with wrapper points"
+  ],
+  "publication_blocked": true,
+  "shared_contexts": {
+    "mountains": "You’re a hiker, and you’ve just walked into Rocky Mountain National Park to start your voyage with a long, long hike, but you want to know where to go first! After pulling out youyou find the Never Summer Range, pictured below. Since you’re such a geology enthusiast, you decide to answer these questions to get to know it a little better.",
+    "cave": "After having your fill of mountainous areas, you decide to venture underground to explore the formations occurring there! You wind up in the Inner Space Cavern (in GeorgetownTX!), excited for a change of geological scenery, when you find a set of questions to answer while you venture throughout the cave!",
+    "river": "Venturing outside to a local river (maybe at the Barton Creek Greenbelt), you see even more sedimentary rocks that catch your eye! Questions 31-33 are based off of Image 2.1",
+    "limpopo": "Since you spent a restful amount of time in the caverns of Texas, you decide to strike out and head out to somewhere far away: Zimbabwe! You’ve heard of a massive metamorbelt there, which stretches all the way down to South Africa! Indeed, you are confronted with the Limpopo Belt, with towering massifs formed over billions and billions of years.",
+    "museum": "Now for some more general metamorphism questions! At a nearby museum of the Limpopo belt, you are faced by a large array of various metamorphic rocks, all with a myriad information missing from each one! Can you match all of the rocks?",
+    "tsumeb": "You decide to extend your stay in Africa, but this time start hunting for minerals! In Namibia, you find the Tsumeb mine, famous for containing over 350 minerals from variouspolymetallic ores, being either primary or secondary minerals! There’s a scavenger hunt of the different kinds of minerals awaiting you.",
+    "quartz": "After visiting the Tsumeb mine, you fly back to the Field Museum in the mineral exhibit, when you’re confronted by a bevy of various quartz specimens! They’re all of slightly diffevarieties, so you need to differentiate them from one another – also, what causes their color!",
+    "gems": "To round off your experience, you visit a gemology lab! Unfortunately, they’ve just been struck by a tornado, so their specimens, formerly organized by color and mineral order, aentirely mixed up! They turn to you to see if you can help them recategorize their gems."
+  },
+  "figures": {
+    "p183-image-1.png": {
+      "file": "figures/p183-image-1.png",
+      "sha256": "aa71d0e7e3507a90975597695d2b2e70b7394763ba59dfe31a8a8f901c7daeb3",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 155,
+      "page": 183,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p183-image-2.png": {
+      "file": "figures/p183-image-2.png",
+      "sha256": "c4daedc955be0bc7af7c05d8b6eae9ab51b69a922b32f8df5fced265b99ee66c",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 200,
+      "page": 183,
+      "native_index": 2,
+      "native_embedded_bytes": true
+    },
+    "p184-image-1.png": {
+      "file": "figures/p184-image-1.png",
+      "sha256": "7e8ad18c777fbd8d5208a587671f8eb1db782d6d9858489da3a2d1cc9bf09f91",
+      "content_type": "image/png",
+      "width": 516,
+      "height": 328,
+      "page": 184,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p185-image-1.png": {
+      "file": "figures/p185-image-1.png",
+      "sha256": "b5fdbf527ab16efc56fd4c85a0e46cad05059651ace05d30ef4acbf1be7fb258",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 311,
+      "page": 185,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p186-image-1.png": {
+      "file": "figures/p186-image-1.png",
+      "sha256": "49bbe5e380e5a1c43e767b54cae21af2e1d1c93db7d286232ad31d53feb0970c",
+      "content_type": "image/png",
+      "width": 592,
+      "height": 398,
+      "page": 186,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p186-image-2.png": {
+      "file": "figures/p186-image-2.png",
+      "sha256": "842558f1010b7c8640aa654e15be471cb1ea9f538386432b7ca26699226766b9",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 142,
+      "page": 186,
+      "native_index": 2,
+      "native_embedded_bytes": true
+    },
+    "p187-image-1.png": {
+      "file": "figures/p187-image-1.png",
+      "sha256": "3f34904ff15fc80cdcf882e5973ba058da3a8e44264c4b4a160ea5e5a9b4f913",
+      "content_type": "image/png",
+      "width": 512,
+      "height": 594,
+      "page": 187,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p188-image-1.png": {
+      "file": "figures/p188-image-1.png",
+      "sha256": "808543b78c275ea4063df6383453f443bc28ad49db85489cebbd170e927a2680",
+      "content_type": "image/png",
+      "width": 376,
+      "height": 278,
+      "page": 188,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p189-image-1.png": {
+      "file": "figures/p189-image-1.png",
+      "sha256": "8d8fd68138bdf51c7d75e77792d95ed8f040d72f1503392cf1908ef77b25f1e7",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 143,
+      "page": 189,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p190-image-1.png": {
+      "file": "figures/p190-image-1.png",
+      "sha256": "6ee336a95c417f2be18a069afcd5509cd197725aebdd0ed57a85c99dd9930608",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 406,
+      "page": 190,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p191-image-1.png": {
+      "file": "figures/p191-image-1.png",
+      "sha256": "3936945a4c7e1fe4c96febf3e7158b5d2c98c383b3d1fe8a815fbb031ed3dfd7",
+      "content_type": "image/png",
+      "width": 466,
+      "height": 426,
+      "page": 191,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p192-image-1.png": {
+      "file": "figures/p192-image-1.png",
+      "sha256": "6d70faf9a44ef500e2d6523e9c62a07d51792bb2dc13314acd1721cc3cf4b7b7",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 278,
+      "page": 192,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p192-image-2.png": {
+      "file": "figures/p192-image-2.png",
+      "sha256": "39f12afa300ea8b0689e42a34a192df2a40e5ee5f3ec482de13e9fa0579eeaa9",
+      "content_type": "image/png",
+      "width": 584,
+      "height": 486,
+      "page": 192,
+      "native_index": 2,
+      "native_embedded_bytes": true
+    },
+    "p192-image-3.png": {
+      "file": "figures/p192-image-3.png",
+      "sha256": "f4d3dab5f94a336dbb0ea5401856bb26e72d209b0a6ecb67d990267d763162bb",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 142,
+      "page": 192,
+      "native_index": 3,
+      "native_embedded_bytes": true
+    },
+    "p193-image-1.png": {
+      "file": "figures/p193-image-1.png",
+      "sha256": "cba9c1861e58216d4b0bdadda5603b5e66af2de08ee2dc31642d76cf93aaa32d",
+      "content_type": "image/png",
+      "width": 426,
+      "height": 230,
+      "page": 193,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p194-image-1.png": {
+      "file": "figures/p194-image-1.png",
+      "sha256": "23a0eabe567f468c7371365a081b67ed84c3859740bcd2c9f6abb78e51835a7b",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 449,
+      "page": 194,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p195-image-1.png": {
+      "file": "figures/p195-image-1.png",
+      "sha256": "9f8751c0bdfda9ef6f77fd1a983e4fed921cdcc31f0af64b7048c4d822cd45d9",
+      "content_type": "image/png",
+      "width": 244,
+      "height": 328,
+      "page": 195,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p195-image-2.png": {
+      "file": "figures/p195-image-2.png",
+      "sha256": "aebf1923bff4c76ddcb93447f293ca9718f0405c60d70a316b69c97187cfc80a",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 309,
+      "page": 195,
+      "native_index": 2,
+      "native_embedded_bytes": true
+    },
+    "p197-image-1.png": {
+      "file": "figures/p197-image-1.png",
+      "sha256": "acfbfdfc53d8dd88210f802c8420c5d0cf2d3205d3a4c5f86d566c4b71ec560f",
+      "content_type": "image/png",
+      "width": 494,
+      "height": 244,
+      "page": 197,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p198-image-1.png": {
+      "file": "figures/p198-image-1.png",
+      "sha256": "6278b243305801073803750bb0edc2587c75d42f68abf3a0a6d18731650256c7",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 268,
+      "page": 198,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p199-image-1.png": {
+      "file": "figures/p199-image-1.png",
+      "sha256": "21e55aa010f54f0707d6a7079e4ca540b8ead2aa7986a281acea603928f3a260",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 288,
+      "page": 199,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p200-image-1.png": {
+      "file": "figures/p200-image-1.png",
+      "sha256": "99e5592bb4e25c93075f38306f2d2aa3a54230e9186a5698be1294dabe15340c",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 297,
+      "page": 200,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p202-image-1.png": {
+      "file": "figures/p202-image-1.png",
+      "sha256": "974753292f12da6cb74f5c332d545d0dccfc58a39ea1abacace2a52ee8a6086d",
+      "content_type": "image/png",
+      "width": 600,
+      "height": 210,
+      "page": 202,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    },
+    "p203-image-1.png": {
+      "file": "figures/p203-image-1.png",
+      "sha256": "a9f71b79c4e19bd97aa4d420dc5c26301d5192b4b64b9e79dd25f21f418e18cc",
+      "content_type": "image/png",
+      "width": 522,
+      "height": 600,
+      "page": 203,
+      "native_index": 1,
+      "native_embedded_bytes": true
+    }
+  },
+  "items": [
+    {
+      "label": "1",
+      "position": 1,
+      "page": 183,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "1",
+      "stem": "1. Based on this image, what broad types of rock might you find in the Never Summer Range? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "igneous, metamorphic [1 each]",
+      "proposed_reference_answer": "igneous, metamorphic [1 each]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Landscape photo alone cannot establish the printed igneous+metamorphic pair; conflicts with Q4."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p183-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "2",
+      "position": 2,
+      "page": 183,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "2",
+      "stem": "2. How does this differ from the greater geologic landscape of the national park as a whole? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Compared to the rest of the park, the Never Summer Formation is exclusively igneous rocks [1], while the national park has a mix of all three rock types [1].",
+      "proposed_reference_answer": "The Never Summer igneous complex supplies the park's young volcanic rocks; most park bedrock is much older granite and gneiss. Do not require a claim that all three rock types are equally represented or that the whole geographic range is exclusively igneous.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Geographic scope/printed key contradiction needs source-author clarification."
+      ],
+      "key_review": "held",
+      "correction_reason": "The printed answer conflicts with Q1 and overstates the geography.",
+      "scientific_sources": [
+        "https://www.nps.gov/articles/the-formation-of-the-never-summer-range.htm"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. The printed answer conflicts with Q1 and overstates the geography.",
+      "figure_files": [
+        "p183-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "3",
+      "position": 3,
+      "page": 183,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "3",
+      "stem": "3. You find these four specimens on your way towards the mountain ranges. Identify them! [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A = andesite; B = tuff; C = gneiss; D = rhyolite [1 each]",
+      "proposed_reference_answer": "A = andesite; B = tuff; C = gneiss; D = rhyolite [1 each]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Intended A-D rock names need confirmation, especially the banded specimen D; source photos lack diagnostic properties."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p183-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "4",
+      "position": 4,
+      "page": 184,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "4",
+      "stem": "4. Which would you NOT find at all in the Never Summer Range? Why is that? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Specimen C/Gneiss [1], since there were no conditions in the NSR that would result in metamorphic rock formation [2]",
+      "proposed_reference_answer": "C is gneiss, a metamorphic rock, unlike the volcanic A/B/D specimens. It is not a product of the Never Summer volcanic eruptions. Do not claim that gneiss is impossible anywhere in the geographic range or its basement.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Absolute geographic absence premise unsupported."
+      ],
+      "key_review": "held",
+      "correction_reason": "The categorical NOT find at all premise is stronger than the evidence supports.",
+      "scientific_sources": [
+        "https://www.nps.gov/articles/the-formation-of-the-never-summer-range.htm"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. The categorical NOT find at all premise is stronger than the evidence supports.",
+      "figure_files": [
+        "p183-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "5",
+      "position": 5,
+      "page": 184,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "5",
+      "stem": "5. The Never Summer Range was formed during the “ignimbrite flare-up” roughly 29-27mya. \n    a) What is ignimbrite, and which specimen above commonly composes most of it? [2]\n    b) If most of the eruptions were intermediate to silicic, describe the traits of the eruptions and the resulting lava flow. [3]\n    c) How would “slab rollback” cause several million years of explosive eruptions? [3]",
+      "points": 7.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "a) volcanic rock forming from deposits of pyroclastic flows [1]; Specimen B/Tuff [1] b) eruptions would be explosive rather than effusive [1], resulting lava flow is rapid due to lowviscosity [1] and contains silica/aluminum [1] c) Slab rollback is when a sinking tectonic plate steepens/retreats into the mantle at a subduction zone [1]. It causes explosive erupby opening the mantle wedge when subduction zones stop moving [1], which therefore causes significant eruptions by allowing for volcanic flow outward [1].",
+      "proposed_reference_answer": "Ignimbrite is a pyroclastic density-current deposit, commonly tuff (B). Intermediate/silicic magmas are relatively viscous and gas-rich eruptions may be explosive; pyroclastic currents can move rapidly, which is distinct from low-viscosity lava. Rollback is retreat of a subducting slab/trench, allowing extension, mantle upwelling and melt generation; eruptive explosivity also depends on composition and volatiles.",
+      "reference_answer": "Ignimbrite is a pyroclastic density-current deposit, commonly tuff (B). Intermediate/silicic magmas are relatively viscous and gas-rich eruptions may be explosive; pyroclastic currents can move rapidly, which is distinct from low-viscosity lava. Rollback is retreat of a subducting slab/trench, allowing extension, mantle upwelling and melt generation; eruptive explosivity also depends on composition and volatiles.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed key incorrectly calls silicic lava low viscosity and conflates lava with pyroclastic flows; inner subtotals total 8 but wrapper awards 7.",
+      "scientific_sources": [
+        "https://www.nps.gov/subjects/geology/igneous.htm"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 7.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed key incorrectly calls silicic lava low viscosity and conflates lava with pyroclastic flows; inner subtotals total 8 but wrapper awards 7.",
+      "figure_files": [
+        "p183-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "6",
+      "position": 6,
+      "page": 184,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "6",
+      "stem": "6. In Image 1.1, there are three labels associated with different rock layers. Which labels (A,B,C) correspond to rocks presented in the systems above, and to which rocks? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A = tuff; B = basaltic andesite; C = rhyolite [1 each]; assigns to specimens B, A, D respectively [1]",
+      "proposed_reference_answer": "A = tuff; B = basaltic andesite; C = rhyolite [1 each]; assigns to specimens B, A, D respectively [1]",
+      "reference_answer": "A = tuff; B = basaltic andesite; C = rhyolite [1 each]; assigns to specimens B, A, D respectively [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p183-image-1.png",
+        "p184-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "7",
+      "position": 7,
+      "page": 184,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "7",
+      "stem": "7. Identify several differences between mafic and felsic magmas. [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Mafic magmas have a higher concentration of heavy elements like Mg/Fe, while felsic have higher concentrations of K/Na/Al (and obviously, silica) [1]. Felsic magma is verysticky/viscous, whereas mafic magmas are less viscous [1]. In addition, felsic magmas erupt more explosively and at a lower temperature than mafic magmas [1].",
+      "proposed_reference_answer": "Mafic magmas have a higher concentration of heavy elements like Mg/Fe, while felsic have higher concentrations of K/Na/Al (and obviously, silica) [1]. Felsic magma is verysticky/viscous, whereas mafic magmas are less viscous [1]. In addition, felsic magmas erupt more explosively and at a lower temperature than mafic magmas [1].",
+      "reference_answer": "Mafic magmas have a higher concentration of heavy elements like Mg/Fe, while felsic have higher concentrations of K/Na/Al (and obviously, silica) [1]. Felsic magma is verysticky/viscous, whereas mafic magmas are less viscous [1]. In addition, felsic magmas erupt more explosively and at a lower temperature than mafic magmas [1].",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "8",
+      "position": 8,
+      "page": 185,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "8",
+      "stem": "8. You know it, you love it – it’s Bowen’s Reaction series! Fill in the blanks of the following diagram (Image 1.2). [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Discontinuous Series: Olivine, Pyroxene, Amphibole, Biotite; [2] Continuous Series: Anorthite, Oligoclase; [1] Residual Phases: K-Spar, Muscovite, Quartz; [1.5] Arrows: Up is MFe, Down is K, Na, Al [0.5]",
+      "proposed_reference_answer": "Discontinuous, high to low T: olivine, pyroxene, amphibole, biotite. Continuous: calcium-rich anorthite toward sodium-rich albite. Residual low-T phases: K-feldspar, muscovite, quartz. Upward enrichment Mg/Fe; downward Na/K/Si (Al varies by phase).",
+      "reference_answer": "Discontinuous, high to low T: olivine, pyroxene, amphibole, biotite. Continuous: calcium-rich anorthite toward sodium-rich albite. Residual low-T phases: K-feldspar, muscovite, quartz. Upward enrichment Mg/Fe; downward Na/K/Si (Al varies by phase).",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Oligoclase is not the sodic endmember. Printed rubric totals 5, but question is worth 4.",
+      "scientific_sources": [
+        "https://railsback.org/Fundamentals/BowensRxnSeriesSketch07P.pdf"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Oligoclase is not the sodic endmember. Printed rubric totals 5, but question is worth 4.",
+      "figure_files": [
+        "p185-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "9",
+      "position": 9,
+      "page": 185,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "9",
+      "stem": "9. How is the reaction series related to the resistance of rocks to weathering? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "inversely related [1]; minerals that crystallize at lower temperatures require little chemical arrangement and are thus more stable and resistant to weathering [1]",
+      "proposed_reference_answer": "In the broad Goldich weathering-stability trend, high-temperature early-crystallizing silicates tend to weather faster at Earth's surface; quartz is comparatively resistant. Surface chemistry, climate, mineral structure and exposure matter, so this is not an exact universal inverse law.",
+      "reference_answer": "In the broad Goldich weathering-stability trend, high-temperature early-crystallizing silicates tend to weather faster at Earth's surface; quartz is comparatively resistant. Surface chemistry, climate, mineral structure and exposure matter, so this is not an exact universal inverse law.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Replace the misleading little chemical arrangement rationale.",
+      "scientific_sources": [
+        "https://railsback.org/Fundamentals/BowensRxnSeriesSketch07P.pdf"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Replace the misleading little chemical arrangement rationale.",
+      "figure_files": [
+        "p185-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "10",
+      "position": 10,
+      "page": 185,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "10",
+      "stem": "10. What occurs in the discontinuous series that causes the jumps between minerals? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Chemical reaction with melt [1] and abrupt changes in crystal system of tetrahedra [1]",
+      "proposed_reference_answer": "As melt cools, an earlier mineral reacts with melt to produce a different stable mineral, with a different silicate structure; olivine to pyroxene to amphibole to biotite. This is a discontinuous change in mineral phase, unlike continuous plagioclase solid solution.",
+      "reference_answer": "As melt cools, an earlier mineral reacts with melt to produce a different stable mineral, with a different silicate structure; olivine to pyroxene to amphibole to biotite. This is a discontinuous change in mineral phase, unlike continuous plagioclase solid solution.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Clarify mineral structure rather than a supposed universal crystal-system jump.",
+      "scientific_sources": [
+        "https://railsback.org/Fundamentals/BowensRxnSeriesSketch07P.pdf"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Clarify mineral structure rather than a supposed universal crystal-system jump.",
+      "figure_files": [
+        "p185-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "11",
+      "position": 11,
+      "page": 185,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": null,
+      "stem": "At night, you dream of journeying in the mountains the following day, when suddenly you find yourself in the midst of the ignimbrite flareup that formed the Never Summer Rang\n11. Lava flows that would go on to cool into Specimen A are split into which three types? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "a'a, pahoehoe, blocky [1 each]",
+      "proposed_reference_answer": "a'a, pahoehoe, blocky [1 each]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Context sentence is clipped in supplied PDF."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p183-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "12",
+      "position": 12,
+      "page": 186,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "12",
+      "stem": "12. If the flow was more mafic, which category would it likely be placed into and why? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "a'a [1], since it is less viscous and therefore flows faster [1]; thus, the rapid flow will cause breakage on the outer edges to form clinker-like blocks [1]",
+      "proposed_reference_answer": "Basaltic/mafic lava can form pahoehoe or aa. Smooth hot low-strain pahoehoe may become clinkery aa with increasing effective viscosity, cooling/crystallization and shear rate. Composition alone does not uniquely choose aa. Credit a justified conditional answer, not an unsupported one-word forced choice.",
+      "reference_answer": "Basaltic/mafic lava can form pahoehoe or aa. Smooth hot low-strain pahoehoe may become clinkery aa with increasing effective viscosity, cooling/crystallization and shear rate. Composition alone does not uniquely choose aa. Credit a justified conditional answer, not an unsupported one-word forced choice.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed less-viscous/faster therefore aa reasoning is misleading.",
+      "scientific_sources": [
+        "https://www.usgs.gov/publications/transition-basaltic-lava-pahoehoe-aa-kilauea-volcano-hawaii-field-observations-and-key"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed less-viscous/faster therefore aa reasoning is misleading.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "13",
+      "position": 13,
+      "page": 186,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "13",
+      "stem": "13. Suddenly, you stumble back as lava erupts from a fountain! As magma droplets begin to cool, you see these structures begin to form, as shown in Image 1.3. What are theynamed? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Pele's Hair [1]",
+      "proposed_reference_answer": "Pele's Hair [1]",
+      "reference_answer": "Pele's Hair [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p186-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "14",
+      "position": 14,
+      "page": 186,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "14",
+      "stem": "14. Match the phenocryst to the specimen! For each of the specimens listed above, identify the phenocryst by its mineral, and which one it would be found in (if any). [8]",
+      "points": 8.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A = quartz, rhyolite/D [2]; B = biotite, andesite/A [2]; C = plagioclase, basalt [2]; D = olivine, basalt [2]",
+      "proposed_reference_answer": "A = quartz, rhyolite/D [2]; B = biotite, andesite/A [2]; C = plagioclase, basalt [2]; D = olivine, basalt [2]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Close-up mineral/host matches, particularly B, require confirmed source specimen identities."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 8.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p183-image-1.png",
+        "p186-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "15",
+      "position": 15,
+      "page": 186,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "15",
+      "stem": "15. These often originate through the process of Ostwald ripening. How does that occur? [3]\n    a) Would that occur in extrusive rocks? Why or why not? [1]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "18. Ostwald ripening is the process by which larger crystals increase in size at the expense of smaller crystals [1]. This occurs because larger crystals have lower surface energand thus are more stable – than smaller crystals [1]. Thus, slow cooling can create larger crystals due to this process [1]. a) No [0.5], since slow enough cooling does not occur facilitate this process [0.5]",
+      "proposed_reference_answer": "Larger crystals grow at the expense of dissolution of smaller high-curvature crystals, reducing interfacial free energy through transport in melt. Yes: phenocrysts in subsequently erupted rocks can ripen in a reservoir before eruption; rapid final quenching limits further growth, not prior ripening.",
+      "reference_answer": "Larger crystals grow at the expense of dissolution of smaller high-curvature crystals, reducing interfacial free energy through transport in melt. Yes: phenocrysts in subsequently erupted rocks can ripen in a reservoir before eruption; rapid final quenching limits further growth, not prior ripening.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed categorical No for extrusive rocks is false.",
+      "scientific_sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0921818126000901"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed categorical No for extrusive rocks is false.",
+      "figure_files": [
+        "p183-image-1.png",
+        "p186-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "16",
+      "position": 16,
+      "page": 187,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "16",
+      "stem": "16. On the QAPF Diagram (Image 1.4), where would you see Specimen A lie? What about Specimen C? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Near the middle of the diagram on the side closest to plagioclase [1], nowhere [1]",
+      "proposed_reference_answer": "A is andesite: use the volcanic QAPF counterpart in the plagioclase-dominated andesite/basalt field if modal data permit. The supplied figure is labeled plutonic, so andesite is not a literal rock-name field on it. C gneiss is metamorphic and is not classified by igneous QAPF. A precise modal point cannot be obtained from this photo alone.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Plutonic QAPF figure for volcanic specimen; missing modal measurements."
+      ],
+      "key_review": "held",
+      "correction_reason": "Plutonic figure supplied for a volcanic specimen; no measured modal proportions.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Plutonic figure supplied for a volcanic specimen; no measured modal proportions.",
+      "figure_files": [
+        "p183-image-1.png",
+        "p187-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "17",
+      "position": 17,
+      "page": 187,
+      "section": "Section 1: Magma, Mountains, & Mayhem [65]",
+      "printed_number": "17",
+      "stem": "17. Finally, how would you classify a rock primarily composed of Phenocryst D? What system would you use? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "mountains",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "The ultramafic side of the diagram separate from QAPF [2]",
+      "proposed_reference_answer": "If the bulk rock is dominated by olivine with more than 90% mafic minerals, classify it in the ultramafic olivine-orthopyroxene-clinopyroxene system; very olivine-rich material may be dunite. Merely containing olivine phenocrysts does not make a basalt ultramafic; groundmass and bulk modal proportions matter.",
+      "reference_answer": "If the bulk rock is dominated by olivine with more than 90% mafic minerals, classify it in the ultramafic olivine-orthopyroxene-clinopyroxene system; very olivine-rich material may be dunite. Merely containing olivine phenocrysts does not make a basalt ultramafic; groundmass and bulk modal proportions matter.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "State the whole-rock assumption and identify the actual classification system.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. State the whole-rock assumption and identify the actual classification system.",
+      "figure_files": [
+        "p186-image-2.png",
+        "p187-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "igneous"
+      ]
+    },
+    {
+      "label": "18",
+      "position": 18,
+      "page": 188,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "18",
+      "stem": "18. Although perhaps delicious-looking, the Ice Cream Parlor is not edible! What kinds of rocks are found there instead? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "limestone [1] and dolostone [1]",
+      "proposed_reference_answer": "limestone [1] and dolostone [1]",
+      "reference_answer": "limestone [1] and dolostone [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "19",
+      "position": 19,
+      "page": 188,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "19",
+      "stem": "19. You realize that these rocks are closely related, and in fact one of them can originate from the other! Detail this process. [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Dolomitization [1] occurs when Mg-rich water [1] flows over the limestone, replacing the Ca [1] with some Mg to change the chemical composition.",
+      "proposed_reference_answer": "Dolomitization [1] occurs when Mg-rich water [1] flows over the limestone, replacing the Ca [1] with some Mg to change the chemical composition.",
+      "reference_answer": "Dolomitization [1] occurs when Mg-rich water [1] flows over the limestone, replacing the Ca [1] with some Mg to change the chemical composition.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "20",
+      "position": 20,
+      "page": 188,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "20",
+      "stem": "20. Caves like these are formed over millions of years, starting initially as fully-filled stone in the ground. How is water able to slowly erode these rocks? [2]\n    a) What about the rocks make this particularly possible? [1]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "20. rainwater absorbs carbon dioxide, forming carbonic acid [1]. This, by dissociating into H+ and HCO3-, is able to slowly erode the rocks [1]. a) limestone readily reacts with aespecially HCl, so it dissolves much faster than other rocks might. [1]",
+      "proposed_reference_answer": "Rain/soil water absorbs CO2 to form carbonic acid; acid dissolves carbonate, enlarging fractures into cavities. Limestone/calcite is susceptible to carbonate dissolution. HCl is a laboratory diagnostic acid, not the principal natural reagent in this cave process.",
+      "reference_answer": "Rain/soil water absorbs CO2 to form carbonic acid; acid dissolves carbonate, enlarging fractures into cavities. Limestone/calcite is susceptible to carbonate dissolution. HCl is a laboratory diagnostic acid, not the principal natural reagent in this cave process.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Distinguish natural carbonic-acid dissolution from an HCl field test.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Distinguish natural carbonic-acid dissolution from an HCl field test.",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "21",
+      "position": 21,
+      "page": 188,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "21",
+      "stem": "21. This cave is known as a karst cave. Using that information, what changes can you infer occur on the surface as a result of speleogenesis (the process of cave formation)? [2\nThe “Ice Cream Parlor”, wikipedia.org",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Sinkholes will open on the surface, creating the characteristic dimpled karst topography as caves form from the newfound cavities. [2]",
+      "proposed_reference_answer": "Sinkholes will open on the surface, creating the characteristic dimpled karst topography as caves form from the newfound cavities. [2]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "End of prompt clipped in supplied PDF."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "22",
+      "position": 22,
+      "page": 189,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "22",
+      "stem": "22. When you look up, you feel a drop of water on your head. It’s from a stalagmite! Name how these (along with stalactites) form. [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Stalactites increase in length/decrease in diameter as Ca-rich water flows down the sides and drips off the end [1], stalagmites grow upward via dripping water [1]",
+      "proposed_reference_answer": "Calcite precipitates as carbonate-bearing dripwater loses CO2: stalactites hang from the ceiling, stalagmites grow from the floor beneath drips. The overhead feature in the stem would be a stalactite. Accept the student's explicit correction of this typo.",
+      "reference_answer": "Calcite precipitates as carbonate-bearing dripwater loses CO2: stalactites hang from the ceiling, stalagmites grow from the floor beneath drips. The overhead feature in the stem would be a stalactite. Accept the student's explicit correction of this typo.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Original stem reverses the name of the overhead feature; do not penalize a correction.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Original stem reverses the name of the overhead feature; do not penalize a correction.",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "23",
+      "position": 23,
+      "page": 189,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "23",
+      "stem": "23. Describe the formation of various cave “foods:” bacon, eggs, and popcorn! [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Rivulets of water repeatedly flows down on a sloped ceiling/wall in a cave, forming a curtain. As it extends from the wall, water drips from the bottom, forming a stalactite [2]Concentric rings build up by calcium deposits form a stalagmite, then through natural erosion, it's sheared off, revealing the darker-colored inside [1] CaCO3 seeps through porewalls and water evaporates quickly via wind currents, leaving tiny mineral deposits [1]",
+      "proposed_reference_answer": "Bacon is banded drapery/flowstone grown from water films on sloping walls or ceilings (2 points). Fried-egg features can expose differently colored concentric stalagmite calcite; local egg terminology may also refer to cave pearls grown in agitated pools (1 point for a justified relevant formation). Popcorn is knobby/coralloid calcite deposited from seepage/splash/films through degassing and/or evaporation (1 point); strong wind is not required.",
+      "reference_answer": "Bacon is banded drapery/flowstone grown from water films on sloping walls or ceilings (2 points). Fried-egg features can expose differently colored concentric stalagmite calcite; local egg terminology may also refer to cave pearls grown in agitated pools (1 point for a justified relevant formation). Popcorn is knobby/coralloid calcite deposited from seepage/splash/films through degassing and/or evaporation (1 point); strong wind is not required.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Local egg terminology is ambiguous; do not force the reviewer's unsupported assumption that only cave pearls were intended.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Local egg terminology is ambiguous; do not force the reviewer's unsupported assumption that only cave pearls were intended.",
+      "figure_files": [
+        "p188-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "24",
+      "position": 24,
+      "page": 189,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "27",
+      "stem": "27. When imagining that this cave might only be full of sedimentary rock, you find secondary minerals right in front of you! Identify them. [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Fluorapatite, pyromorphite, bornite, malachite [1 each]",
+      "proposed_reference_answer": "Fluorapatite, pyromorphite, bornite, malachite [1 each]",
+      "reference_answer": "Fluorapatite, pyromorphite, bornite, malachite [1 each]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p189-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "25",
+      "position": 25,
+      "page": 189,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "28",
+      "stem": "28. In which places do each of these secondary minerals form? What minerals and elements are they secondary of? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: hydrothermal veins, phosphates/calcite/aragonite; B: near-surface oxidation zones, lead elements/galena; C: hydrothermal veins, cupriferous shales, porphyry copper,chalcopyrite/sulfides; D: oxidized zones of copper deposits, sulfides/azurite/copper [1 each]",
+      "proposed_reference_answer": "A fluorapatite: phosphate-bearing igneous/hydrothermal or secondary environments require a P source. B pyromorphite: secondary Pb phosphate in oxidized Pb deposits, commonly derived from galena plus phosphate-bearing fluids. C bornite: commonly primary hydrothermal Cu-Fe sulfide, also secondary enrichment. D malachite: secondary Cu carbonate in oxidized Cu deposits. Do not require all four to be secondary in every occurrence.",
+      "reference_answer": "A fluorapatite: phosphate-bearing igneous/hydrothermal or secondary environments require a P source. B pyromorphite: secondary Pb phosphate in oxidized Pb deposits, commonly derived from galena plus phosphate-bearing fluids. C bornite: commonly primary hydrothermal Cu-Fe sulfide, also secondary enrichment. D malachite: secondary Cu carbonate in oxidized Cu deposits. Do not require all four to be secondary in every occurrence.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Mineral name alone does not establish paragenesis; calcite alone cannot supply phosphorus.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Mineral name alone does not establish paragenesis; calcite alone cannot supply phosphorus.",
+      "figure_files": [
+        "p189-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "26",
+      "position": 26,
+      "page": 190,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "29",
+      "stem": "29. Detail the process of mineral precipitation within hydrothermal veins. [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "hydrothermal fluids (hot, water-rich) from magmatic intrusions or metamorphic dehydration [1] dissolve metal complexes [1] and deposit in cracks/fissures, where it cools andneutralizes [1]",
+      "proposed_reference_answer": "Hot water-rich fluids transport dissolved components through fractures. Cooling, decompression/boiling, mixing or wall-rock/chemical reactions can lower solubility or change saturation, precipitating minerals and filling veins. Do not require all fluids to neutralize or every mechanism in one occurrence.",
+      "reference_answer": "Hot water-rich fluids transport dissolved components through fractures. Cooling, decompression/boiling, mixing or wall-rock/chemical reactions can lower solubility or change saturation, precipitating minerals and filling veins. Do not require all fluids to neutralize or every mechanism in one occurrence.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Allow several valid precipitation mechanisms.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Allow several valid precipitation mechanisms.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "27",
+      "position": 27,
+      "page": 190,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "30",
+      "stem": "30. In hydrothermal veins, what causes them to issue their black smoke? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "cave",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "superheated mineral-rich fluid contacting with freezing water [1], causing it to precipitate dark sulfide particles and appear black [1]",
+      "proposed_reference_answer": "At seafloor hydrothermal vents, hot metal-bearing fluid mixes with cold seawater; finely precipitated dark metal-sulfide particles form the apparent black smoke. It is a vent plume, not combustion smoke and not freezing water.",
+      "reference_answer": "At seafloor hydrothermal vents, hot metal-bearing fluid mixes with cold seawater; finely precipitated dark metal-sulfide particles form the apparent black smoke. It is a vent plume, not combustion smoke and not freezing water.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Question says hydrothermal veins where vents are intended.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Question says hydrothermal veins where vents are intended.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "28",
+      "position": 28,
+      "page": 190,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "31",
+      "stem": "31. What types of grains might you find if the flow velocity is over 1 m/s and the particles are being transported? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "10mm gravel",
+      "proposed_reference_answer": "At velocities above 100 cm/s, a range of grains may be transported; approximately 10 mm gravel is one possible example if in the transport region at the chosen velocity. The inequalities do not select a unique grain size. Accept any justified diagram-consistent example/range.",
+      "reference_answer": "At velocities above 100 cm/s, a range of grains may be transported; approximately 10 mm gravel is one possible example if in the transport region at the chosen velocity. The inequalities do not select a unique grain size. Accept any justified diagram-consistent example/range.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed 10 mm gravel answer is nonunique.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed 10 mm gravel answer is nonunique.",
+      "figure_files": [
+        "p190-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "29",
+      "position": 29,
+      "page": 190,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "32",
+      "stem": "32. What if the grains were sand, and the speed was over 20 cm/s? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "1mm sand",
+      "proposed_reference_answer": "Sand may be transported; whether it is eroded from the bed or only transported depends on exact grain diameter and velocity relative to both curves. About 1 mm sand is a possible example, not a unique inference from velocity greater than 20 cm/s.",
+      "reference_answer": "Sand may be transported; whether it is eroded from the bed or only transported depends on exact grain diameter and velocity relative to both curves. About 1 mm sand is a possible example, not a unique inference from velocity greater than 20 cm/s.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed answer is not uniquely determined by the question.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed answer is not uniquely determined by the question.",
+      "figure_files": [
+        "p190-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "30",
+      "position": 30,
+      "page": 190,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "33",
+      "stem": "33. If the Barton Creek Greenbelt is primarily a low-energy system, what does this say about the grain size? Use the chart to support your answer. [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Low grain size (clay/silt) primarily [1], the chart shows sand is the largest particle transmitted at < 10cm/s.",
+      "proposed_reference_answer": "Low bed shear/energy generally favors accumulation of fine sediment over coarse gravel, but silt/clay may remain suspended at low flow speeds and cohesive clay is hard to erode. Read the diagram's transport/deposition/erosion regions for specified grain sizes; do not conflate fine-grain transport with deposition.",
+      "reference_answer": "Low bed shear/energy generally favors accumulation of fine sediment over coarse gravel, but silt/clay may remain suspended at low flow speeds and cohesive clay is hard to erode. Read the diagram's transport/deposition/erosion regions for specified grain sizes; do not conflate fine-grain transport with deposition.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed key conflates transported grains and deposited sediment.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed key conflates transported grains and deposited sediment.",
+      "figure_files": [
+        "p190-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "31",
+      "position": 31,
+      "page": 191,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "34",
+      "stem": "34. In a more sandy area, you see a lot of dunes all over in Image 2.2! Identify each of them, as well as how the wind direction shapes each of them. [6]",
+      "points": 6.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: concave/semilunar [0.75], wind points up [0.25]; B: longitudinal [0.75], wind points up/right and up/left [0.25]; C: transversal [0.75], wind points up [0.25]; D: parabolic [0.75], wpoints up [0.25]; E: barchanoid [0.75], wind points up [0.25]; F: asterisk [0.75], wind pointing in from all directions [0.25]",
+      "proposed_reference_answer": "A: concave/semilunar [0.75], wind points up [0.25]; B: longitudinal [0.75], wind points up/right and up/left [0.25]; C: transversal [0.75], wind points up [0.25]; D: parabolic [0.75], wpoints up [0.25]; E: barchanoid [0.75], wind points up [0.25]; F: asterisk [0.75], wind pointing in from all directions [0.25]",
+      "reference_answer": "A: concave/semilunar [0.75], wind points up [0.25]; B: longitudinal [0.75], wind points up/right and up/left [0.25]; C: transversal [0.75], wind points up [0.25]; D: parabolic [0.75], wpoints up [0.25]; E: barchanoid [0.75], wind points up [0.25]; F: asterisk [0.75], wind pointing in from all directions [0.25]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 6.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p191-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "32",
+      "position": 32,
+      "page": 191,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "35",
+      "stem": "35. Which dunes are most common in the Sahara Desert? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Barchan (concave/semilunar)",
+      "proposed_reference_answer": "Barchan (concave/semilunar)",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Most common across the Sahara is not supported by a defined dataset; intended key is barchan."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p191-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "33",
+      "position": 33,
+      "page": 191,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "36",
+      "stem": "36. Over time, the sand that forms these dunes can compress into various kinds of sandstones. How might one be able to tell their maturity from basic characteristics? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Any three of: quartz content, no mud matrix, sediment rounding, sediment sorting [1 each]",
+      "proposed_reference_answer": "Any three of: quartz content, no mud matrix, sediment rounding, sediment sorting [1 each]",
+      "reference_answer": "Any three of: quartz content, no mud matrix, sediment rounding, sediment sorting [1 each]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "34",
+      "position": 34,
+      "page": 191,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "37",
+      "stem": "37. In addition, how does the ZTR index allow you to determine sandstone maturity? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "zircon/tourmaline/rutile [0.5] are very resistant to weathering [0.5], so higher concentration means a much longer time [1]",
+      "proposed_reference_answer": "ZTR is the percentage of zircon, tourmaline and rutile among transparent non-micaceous heavy minerals. Their chemical stability makes high ZTR consistent with mineralogical maturity, but provenance, recycling and sorting also matter; it is not a direct clock.",
+      "reference_answer": "ZTR is the percentage of zircon, tourmaline and rutile among transparent non-micaceous heavy minerals. Their chemical stability makes high ZTR consistent with mineralogical maturity, but provenance, recycling and sorting also matter; it is not a direct clock.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "High ZTR does not uniquely prove a much longer time.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. High ZTR does not uniquely prove a much longer time.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "35",
+      "position": 35,
+      "page": 192,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "38",
+      "stem": "38. Identify the following sedimentary markers of depositional environments listed below. [8]",
+      "points": 8.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Marker 1 Cross Bedding Marker 2 Fossilized Tracks Marker 3 Varves Marker 4 Mud Cracks Marker 5 Ripple Marks Marker 6 Graded Bedding Marker 7 Horizontal Bedding MarImbricated Conglom.",
+      "proposed_reference_answer": "1 cross-bedding; 2 fossil tracks/trace fossils; 3 varves; 4 mud cracks; 5 ripple marks; 6 graded bedding; 7 horizontal bedding; 8 imbricated clasts/conglomerate. One point each, accept equivalent terms.",
+      "reference_answer": "1 cross-bedding; 2 fossil tracks/trace fossils; 3 varves; 4 mud cracks; 5 ripple marks; 6 graded bedding; 7 horizontal bedding; 8 imbricated clasts/conglomerate. One point each, accept equivalent terms.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Recover the explicitly numbered eighth image answer from the malformed source key.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 8.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Recover the explicitly numbered eighth image answer from the malformed source key.",
+      "figure_files": [
+        "p192-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "36",
+      "position": 36,
+      "page": 192,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "39",
+      "stem": "39. What is the diagram in Image 2.3 used to classify? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Sandstones based on composition",
+      "proposed_reference_answer": "Sandstones based on composition",
+      "reference_answer": "Sandstones based on composition",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p192-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "37",
+      "position": 37,
+      "page": 192,
+      "section": "Section 2: Back in Home Country [60]",
+      "printed_number": "40",
+      "stem": "40. For the following rocks, identify them and classify where they might be on the QFL diagram, to the nearest given point. [6]",
+      "points": 6.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "river",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Rock A Greywacke [1], F [1] Rock B Greywacke [1], D [1] Rock C Arkose [1], E [1]",
+      "proposed_reference_answer": "Rock A Greywacke [1], F [1] Rock B Greywacke [1], D [1] Rock C Arkose [1], E [1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Specific QFL modal points cannot be independently established from photographs alone."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 6.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p192-image-2.png",
+        "p192-image-3.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "sedimentary"
+      ]
+    },
+    {
+      "label": "38",
+      "position": 38,
+      "page": 193,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "41",
+      "stem": "41. In the rock cycle, how can metamorphic rocks transform back into igneous rock? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Metamorphic rocks undergo such high PT conditions that they begin to melt [1], thus turning into magma and cooling into igneous rocks [1]",
+      "proposed_reference_answer": "Melting of metamorphic rock produces magma; crystallization/cooling produces igneous rock. Melting depends on composition, fluids and P-T path, not a universal requirement for highest pressure.",
+      "reference_answer": "Melting of metamorphic rock produces magma; crystallization/cooling produces igneous rock. Melting depends on composition, fluids and P-T path, not a universal requirement for highest pressure.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Distinguish melting from solid-state metamorphism.",
+      "scientific_sources": [
+        "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Distinguish melting from solid-state metamorphism.",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "39",
+      "position": 39,
+      "page": 193,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "42",
+      "stem": "42. During the early Proterozoic, the Limpopo belt underwent high-grade metamorphism, with some partial melting occurring. What rocks may have been produced in that melt?[3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "High-grade metamorphic rocks [1] like granulite [0.5] or migmatite [0.5] since very high temperature conditions associated with partial melting result in higher-grade metamorphi",
+      "proposed_reference_answer": "Partial melt can crystallize as granitic/leucogranitic igneous material, forming light leucosome in migmatite; composition depends on protolith and melting conditions. Migmatite contains melt-derived and residual metamorphic components. Granulite alone is not the igneous product crystallized from the melt.",
+      "reference_answer": "Partial melt can crystallize as granitic/leucogranitic igneous material, forming light leucosome in migmatite; composition depends on protolith and melting conditions. Migmatite contains melt-derived and residual metamorphic components. Granulite alone is not the igneous product crystallized from the melt.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed answer confuses a melt product with high-grade residual metamorphic rock.",
+      "scientific_sources": [
+        "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed answer confuses a melt product with high-grade residual metamorphic rock.",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "40",
+      "position": 40,
+      "page": 193,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "43",
+      "stem": "43. If many rocks in the central Limpopo region are granulite, what might this say about the facies of metamorphism occurring? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Associated with very high P-T conditions (600–1150 °C, 3–15 kbar) [1, specification is not needed for credit]",
+      "proposed_reference_answer": "Granulite facies indicates high-temperature metamorphism with assemblages dependent on bulk composition, pressure and fluid activity. The rock name alone does not require uniquely extreme pressure or a single numeric P-T pair.",
+      "reference_answer": "Granulite facies indicates high-temperature metamorphism with assemblages dependent on bulk composition, pressure and fluid activity. The rock name alone does not require uniquely extreme pressure or a single numeric P-T pair.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Facies, not universally highest pressure.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Facies, not universally highest pressure.",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "41",
+      "position": 41,
+      "page": 193,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "44",
+      "stem": "44. At the Limpopo belt’s two marginal zones, the concentration of radioactive isotopes is significantly different. Could this have been caused directly by the metamorphism? Ex[2]\n    a) If not, what other factors may have contributed to this? [2]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Barrovian: Follows a facies sequence of greenschist, amphibolite, granulite (also P-P very briefly) [1]; Buchan Metamorphism: Follows a similar facies sequence [1] but at lowerpressures (lower on the diagram) [1] a. How do they differ? [2] PT Conditions: Barrovian has a moderate temperature gradient and lower pressure [1], while Buchan has higher geothermal gradient (36-48 ̊C/km) and lower pressure (3-5 kbar) [1] b. When does one occur in place of the other? [2] Buchan replaces Barrovian under low-P, high-T conditionsand shallow crustal burial [1, reverse explanation obviously valid]",
+      "proposed_reference_answer": "Ordinary metamorphism does not directly transmute nuclei. However, fluid transport, mineral redistribution and partial melting can change bulk U/Th/K concentrations or redistribute/reset isotopic systems; protolith chemistry, age and decay history also matter. The prompt does not specify the isotope or measurement, so no unique yes/no inference is supported.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Prompt clipped and supplied key answers an unrelated question; isotope identity/data absent."
+      ],
+      "key_review": "held",
+      "correction_reason": "Supplied Barrovian/Buchan key belongs to an entirely different question. Radioisotope intended key remains unresolved.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Supplied Barrovian/Buchan key belongs to an entirely different question. Radioisotope intended key remains unresolved.",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "42",
+      "position": 42,
+      "page": 194,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "47",
+      "stem": "47. Geologists debate if the Limpopo Belt formed upon the collision of a microcontinent with the Kaanpaal Craton. If true, what effects would this have produce",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "If they had collided, this would have produced crustal thickening [1], melt segregation [1], and lateral extrusion [1]",
+      "proposed_reference_answer": "If they had collided, this would have produced crustal thickening [1], melt segregation [1], and lateral extrusion [1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "End of prompt clipped in supplied PDF."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "43",
+      "position": 43,
+      "page": 194,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "48",
+      "stem": "48. Scientists have also discovered “Mahalapye granite in the extreme western part of the Central Zone is a post-tectonic intrusion that crystallized at 2.023 Ga.” does this suppreject the previous hypothesis (presented in Q47)? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Rejects it [1], since the mineral ages and crystallization show a change in shear [1] rather than collision.",
+      "proposed_reference_answer": "A 2.023 Ga post-tectonic granite dates a crystallization event after the deformation it cuts, constraining relative timing. That age alone neither proves nor rejects an earlier microcontinent collision; independent structural/geochronological evidence is needed.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Prompt clipped; proposed scientific correction differs from unsupported printed inference."
+      ],
+      "key_review": "held",
+      "correction_reason": "Printed rejection of collision does not follow from a single post-tectonic age.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed rejection of collision does not follow from a single post-tectonic age.",
+      "figure_files": [
+        "p193-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "44",
+      "position": 44,
+      "page": 194,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "49",
+      "stem": "49. Image 3.2 is an example of a metamorphic formation that is similar to one that would be found in the Limpopo Belt. What type of shear zone does this image indicate? [1]\n    a) What does this say about the metamorphic conditions? [2]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Dextral sense ductile shear zone [1] a. What does this say about the metamorphic conditions? [2] extreme PT conditions make the rock ductile [1], so it flows rather than cracks",
+      "proposed_reference_answer": "Source intends dextral ductile shear. Reliable shear sense requires an oriented asymmetric kinematic indicator, which is not securely established here. Ductile deformation involves plastic flow/recrystallization rather than only brittle fracture and depends on temperature, minerals, fluids and strain rate; extreme pressure is not a universal requirement.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Dextral sense is not securely established by the un-oriented supplied photograph."
+      ],
+      "key_review": "held",
+      "correction_reason": "Photo-based shear sense requires confirmation; qualify the P-T claim.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Photo-based shear sense requires confirmation; qualify the P-T claim.",
+      "figure_files": [
+        "p194-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "45",
+      "position": 45,
+      "page": 195,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "50",
+      "stem": "50. In the image on the right, there’s both a rock and a mineral you might find in the Limpopo Belt! Identify each of them. [2]\n    a) How are each of these formed by the metamorphic conditions that created them? [2]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "limpopo",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Gneiss [1] and gold [1] a. How are each of these formed by the metamorphic conditions that created them? [2] Gneiss is formed in relatively high PT conditions where directedpressure caused foliation [0.5] and mineral separation into bands [0.5], while hydrothermal fluids accumulate in metamorphic rocks and then precipitate minerals like gold [1]",
+      "proposed_reference_answer": "Gneiss [1] and gold [1] a. How are each of these formed by the metamorphic conditions that created them? [2] Gneiss is formed in relatively high PT conditions where directedpressure caused foliation [0.5] and mineral separation into bands [0.5], while hydrothermal fluids accumulate in metamorphic rocks and then precipitate minerals like gold [1]",
+      "reference_answer": "Gneiss [1] and gold [1] a. How are each of these formed by the metamorphic conditions that created them? [2] Gneiss is formed in relatively high PT conditions where directedpressure caused foliation [0.5] and mineral separation into bands [0.5], while hydrothermal fluids accumulate in metamorphic rocks and then precipitate minerals like gold [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p195-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "46",
+      "position": 46,
+      "page": 195,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "51",
+      "stem": "51. Identify all specimens listed in the table above! (Hint for I: while not on the list, it is the most common form of asbestos produced in the world) [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "museum",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: amphibolite, B: garnet schist, C: slate, D: phyllite, E: serpentinite, F: almandine, G: muscovite, H: hornblende, I: chrysotile, J: biotite [1 each]",
+      "proposed_reference_answer": "A: amphibolite, B: garnet schist, C: slate, D: phyllite, E: serpentinite, F: almandine, G: muscovite, H: hornblende, I: chrysotile, J: biotite [1 each]",
+      "reference_answer": "A: amphibolite, B: garnet schist, C: slate, D: phyllite, E: serpentinite, F: almandine, G: muscovite, H: hornblende, I: chrysotile, J: biotite [1 each]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p195-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "47",
+      "position": 47,
+      "page": 195,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "52",
+      "stem": "52. In the above table lie 5 rocks and the most common minerals present in each of them! Match them (there may be multiple right answers). [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "museum",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A → H, B → F, C → G, D → J, E → I [1 each]",
+      "proposed_reference_answer": "Intended matches A-H amphibolite/hornblende; B-F garnet schist/almandine; C-G slate/muscovite; D-J phyllite/biotite; E-I serpentinite/chrysotile. Accept additional geologically plausible associations, including mica in schist/slate/phyllite and other serpentine phases; one credited rock association per point, maximum 5.",
+      "reference_answer": "Intended matches A-H amphibolite/hornblende; B-F garnet schist/almandine; C-G slate/muscovite; D-J phyllite/biotite; E-I serpentinite/chrysotile. Accept additional geologically plausible associations, including mica in schist/slate/phyllite and other serpentine phases; one credited rock association per point, maximum 5.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "The original explicitly permits multiple correct answers; one-to-one mapping is not exclusive.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. The original explicitly permits multiple correct answers; one-to-one mapping is not exclusive.",
+      "figure_files": [
+        "p195-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "48",
+      "position": 48,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "53",
+      "stem": "53. Are any of the specimens above from F-J index minerals? Which ones? [2]\n    a) How do index minerals indicate the grade of the overall specimen? [2]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "museum",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "F/G, J [1 each] a. How do index minerals indicate the grade of the overall specimen? [2] Index minerals tend to only occur at a specific grade or PT condition [1], meaning that ifa rock, that rock must be of that grade [1]",
+      "proposed_reference_answer": "Garnet F and biotite J can be index minerals in suitable pelitic assemblages; muscovite G alone spans a broad range and is not a unique grade indicator. Index-mineral appearance constrains metamorphic conditions only with composition, reaction assemblage and stability context; no single mineral uniquely fixes all P-T conditions.",
+      "reference_answer": "Garnet F and biotite J can be index minerals in suitable pelitic assemblages; muscovite G alone spans a broad range and is not a unique grade indicator. Index-mineral appearance constrains metamorphic conditions only with composition, reaction assemblage and stability context; no single mineral uniquely fixes all P-T conditions.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed key overstates unique grade and includes muscovite without context.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed key overstates unique grade and includes muscovite without context.",
+      "figure_files": [
+        "p195-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "49",
+      "position": 49,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "54",
+      "stem": "54. What are the protoliths for each of these rocks (A-E)? If one of the specimens is a protolith for another, make sure to include that. [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "museum",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: basalt or gabbro, B: phyllite (D), C: shale, D: slate (C), E: peridotite [1 each]",
+      "proposed_reference_answer": "A mafic protolith such as basalt/gabbro; B pelitic shale/mudstone or earlier slate/phyllite (D as a plausible intermediate); C shale/mudstone; D slate (C) or equivalent pelitic precursor; E ultramafic rock such as peridotite. Accept appropriate alternate pathways rather than requiring a single universal sequence.",
+      "reference_answer": "A mafic protolith such as basalt/gabbro; B pelitic shale/mudstone or earlier slate/phyllite (D as a plausible intermediate); C shale/mudstone; D slate (C) or equivalent pelitic precursor; E ultramafic rock such as peridotite. Accept appropriate alternate pathways rather than requiring a single universal sequence.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Keep requested specimen intermediates without claiming unique histories.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Keep requested specimen intermediates without claiming unique histories.",
+      "figure_files": [
+        "p195-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "50",
+      "position": 50,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "55",
+      "stem": "55. What is the common type of metamorphism by which each of these rocks form? [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "museum",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A,B,C,D: regional, E: hydrothermal [1 each]",
+      "proposed_reference_answer": "Common examples: A-D regional metamorphism; E hydrothermal serpentinization. Accept scientifically justified alternative settings where appropriate; present rock identity alone does not uniquely prove the setting.",
+      "reference_answer": "Common examples: A-D regional metamorphism; E hydrothermal serpentinization. Accept scientifically justified alternative settings where appropriate; present rock identity alone does not uniquely prove the setting.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Types are common occurrences, not immutable species properties.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Types are common occurrences, not immutable species properties.",
+      "figure_files": [
+        "p195-image-2.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "51",
+      "position": 51,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "56",
+      "stem": "56. What is the difference between regional and contact metamorphism? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Regional occurs over a large area with higher pressure and lower temperature [1], contact occurs over a small area with high temperature and lower pressure [1]",
+      "proposed_reference_answer": "Regional metamorphism affects broad areas through burial/orogenesis and associated heat/deformation. Contact metamorphism occurs in a localized heated aureole adjacent to an intrusion. Neither term imposes a universal ordering of temperature or pressure relative to the other.",
+      "reference_answer": "Regional metamorphism affects broad areas through burial/orogenesis and associated heat/deformation. Contact metamorphism occurs in a localized heated aureole adjacent to an intrusion. Neither term imposes a universal ordering of temperature or pressure relative to the other.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Remove categorical regional lower temperature claim.",
+      "scientific_sources": [
+        "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Remove categorical regional lower temperature claim.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "52",
+      "position": 52,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "57",
+      "stem": "57. How does retrograde metamorphism occur? Where and what conditions? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "At the sea floor [1], temperatures that are far below those the rocks originally formed at [1]",
+      "proposed_reference_answer": "Retrograde metamorphism is re-equilibration at lower temperature (often during decompression/exhumation), commonly promoted by hydration and fluid access. It can occur in many tectonic settings, not just the seafloor.",
+      "reference_answer": "Retrograde metamorphism is re-equilibration at lower temperature (often during decompression/exhumation), commonly promoted by hydration and fluid access. It can occur in many tectonic settings, not just the seafloor.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed location restriction is incorrect.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed location restriction is incorrect.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "53",
+      "position": 53,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "58",
+      "stem": "58. What conditions cause cataclastic metamorphism? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "directed pressure [1] resulting in crushing and grinding of preexisting rocks [0.5], which are still visible as crushed and flattened minerals and as angular fragments [0.5]",
+      "proposed_reference_answer": "Differential stress in relatively cool brittle fault zones crushes, fractures, rotates and grinds grains (cataclasis). Angular fragments/comminution are common evidence; flattened fragments are not required in every specimen.",
+      "reference_answer": "Differential stress in relatively cool brittle fault zones crushes, fractures, rotates and grinds grains (cataclasis). Angular fragments/comminution are common evidence; flattened fragments are not required in every specimen.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Emphasize brittle deformation rather than generic high pressure.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Emphasize brittle deformation rather than generic high pressure.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "54",
+      "position": 54,
+      "page": 196,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "59",
+      "stem": "59. How does impact metamorphism cause shock lamellae? Use how it occurs to help you. [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Immense pressure created by the meteorite impact [1] causes small fractures that deform the mineral and create the appearance of lamellae [1]",
+      "proposed_reference_answer": "Impact shock produces extreme transient pressures and strain rates, causing crystallographic lattice damage and planar deformation features/shock lamellae. Distinguish shock-induced PDFs from ordinary fractures, which alone do not establish impact.",
+      "reference_answer": "Impact shock produces extreme transient pressures and strain rates, causing crystallographic lattice damage and planar deformation features/shock lamellae. Distinguish shock-induced PDFs from ordinary fractures, which alone do not establish impact.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed small-fracture explanation is incomplete.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed small-fracture explanation is incomplete.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "55",
+      "position": 55,
+      "page": 197,
+      "section": "Section 3: Grace (and Transformation) Under Pressure [72]",
+      "printed_number": "60",
+      "stem": "60. What are the three different boundaries found at tectonic boundaries? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Convergent, divergent, and transformation [1 each]",
+      "proposed_reference_answer": "Convergent, divergent and transform boundaries, one point each.",
+      "reference_answer": "Convergent, divergent and transform boundaries, one point each.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed transformation should be transform.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed transformation should be transform.",
+      "figure_files": [],
+      "image_dependent": false,
+      "figure_match": "none",
+      "topic_tags": [
+        "metamorphic"
+      ]
+    },
+    {
+      "label": "56",
+      "position": 56,
+      "page": 197,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "61",
+      "stem": "61. How do the multiple oxidation zones of the Tsumeb mine result in so many types of minerals? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "The oxidation zones allow for zones of primary/secondary mixes [1] based on the primary sulfide assemblages [1] that were present.",
+      "proposed_reference_answer": "Different oxidation/redox zones and fluid pathways alter primary sulfides into varied secondary mineral assemblages, depending on pH, host composition, available metals and repeated fluid/alteration stages. Accept equivalent causal explanations, not only primary/secondary wording.",
+      "reference_answer": "Different oxidation/redox zones and fluid pathways alter primary sulfides into varied secondary mineral assemblages, depending on pH, host composition, available metals and repeated fluid/alteration stages. Accept equivalent causal explanations, not only primary/secondary wording.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Broaden the printed explanation to actual controls on mineral diversity.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Broaden the printed explanation to actual controls on mineral diversity.",
+      "figure_files": [
+        "p197-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "57",
+      "position": 57,
+      "page": 197,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "62",
+      "stem": "62. Per Image 4.1, at what level does dark dolomite breccia begin to form? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "~1.1-1.2km [1]",
+      "proposed_reference_answer": "~1.1-1.2km [1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Image 4.1 is absent from the supplied source."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [],
+      "image_dependent": true,
+      "figure_match": "none",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "58",
+      "position": 58,
+      "page": 197,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "63",
+      "stem": "63. Based on the way the pipe has formed, how does this speleogenesis occur? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Carbonic acid caused a sinkhole-formation via dissolution (see: karst) [1] and then it collapsed, filled with hydrothermal fluids [1]",
+      "proposed_reference_answer": "Carbonic acid caused a sinkhole-formation via dissolution (see: karst) [1] and then it collapsed, filled with hydrothermal fluids [1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "References the missing pipe diagram."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p197-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "59",
+      "position": 59,
+      "page": 197,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "64",
+      "stem": "64. Given how steep the Tsumeb pipe is, why might the bottom host a richer variety of minerals? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Intense PT conditions result in rare mineral formation [1], lots of primary sulfides [0.5] affected first/oxidized by hydrothermal fluids [0.5], and lots of fault interactions [1]",
+      "proposed_reference_answer": "Mineral diversity depends on host rocks, structural fluid pathways, changing fluid chemistry/redox and multiple hydrothermal/supergene stages; depth alone does not ensure greater diversity. The missing pipe diagram prevents testing the specific proposed depth relationship.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "References missing pipe diagram and assumes unsupported depth-diversity relation."
+      ],
+      "key_review": "held",
+      "correction_reason": "Printed explanation assumes an unsupported depth-diversity rule.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed explanation assumes an unsupported depth-diversity rule.",
+      "figure_files": [
+        "p197-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "60",
+      "position": 60,
+      "page": 198,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "65",
+      "stem": "65. Tsumeb’s minerals have formed through a four-fold process of shallow seas, tectonic activity, hydrothermal alteration, and oxidation! Detail each of these steps, and how therepresent different minerals. [8]",
+      "points": 8.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "● Shallow Seas: ~600 mya [1], sediment accumulation formed limestone/dolomite layers [1] ● Tectonic Activity: folded & faulted sedimentary rocks [1], creating pathways for minrich fluids [1] ● Hydrothermal Alteration: hot, mineral-laden fluids began to rise [0.5], fluids interacted w/surrounding carbonate rocks [0.5], dissolved and replaced them → variometal sulfides [1] ● Oxidation: groundwater interacted with primary sulfides after erosions [1], supergene enrichment [0.5] → many secondary minerals [0.5]",
+      "proposed_reference_answer": "Simplified history: marine carbonate sedimentation builds limestone/dolostone host rocks (2); deformation/faulting creates fluid pathways (2); hydrothermal fluids dissolve/replace host carbonate and deposit metal sulfides (2); later oxygenated groundwater alters primary ores to varied secondary minerals, with possible supergene redistribution (2). Stages may overlap; oxidation and supergene enrichment are not synonyms.",
+      "reference_answer": "Simplified history: marine carbonate sedimentation builds limestone/dolostone host rocks (2); deformation/faulting creates fluid pathways (2); hydrothermal fluids dissolve/replace host carbonate and deposit metal sulfides (2); later oxygenated groundwater alters primary ores to varied secondary minerals, with possible supergene redistribution (2). Stages may overlap; oxidation and supergene enrichment are not synonyms.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Do not require a universal strict four-step chronology or an unsupported exact date.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 8.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Do not require a universal strict four-step chronology or an unsupported exact date.",
+      "figure_files": [
+        "p197-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "61",
+      "position": 61,
+      "page": 198,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "66",
+      "stem": "66. Identify all of the following minerals! [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: bornite [1], B: galena [1], C: azurite [1], D: sphalerite [1], E: malachite [1], F: dioptase [1], G: calcite [1], H: pyrite [1], I: chalcopyrite [1], J: dolomite [1]",
+      "proposed_reference_answer": "A: bornite [1], B: galena [1], C: azurite [1], D: sphalerite [1], E: malachite [1], F: dioptase [1], G: calcite [1], H: pyrite [1], I: chalcopyrite [1], J: dolomite [1]",
+      "reference_answer": "A: bornite [1], B: galena [1], C: azurite [1], D: sphalerite [1], E: malachite [1], F: dioptase [1], G: calcite [1], H: pyrite [1], I: chalcopyrite [1], J: dolomite [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p198-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "62",
+      "position": 62,
+      "page": 198,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "67",
+      "stem": "67. Which of these minerals are primary, and which of these are secondary? [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Primary: A,B,D,G,H,I,J [0.5 each]; Secondary: C,E,F [0.5 each]",
+      "proposed_reference_answer": "In the intended simplified assemblage, A/B/D/H/I are primary sulfides and C/E/F are secondary Cu minerals; G calcite and J dolomite may be host/primary or later secondary generations depending on paragenesis. Accept a justified alternative occurrence rather than treating a species as inherently primary or secondary.",
+      "reference_answer": "In the intended simplified assemblage, A/B/D/H/I are primary sulfides and C/E/F are secondary Cu minerals; G calcite and J dolomite may be host/primary or later secondary generations depending on paragenesis. Accept a justified alternative occurrence rather than treating a species as inherently primary or secondary.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Calcite/dolomite can form in several generations.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Calcite/dolomite can form in several generations.",
+      "figure_files": [
+        "p198-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "63",
+      "position": 63,
+      "page": 198,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "68",
+      "stem": "68. Of these minerals, which are in the same family? Can some form from each other? [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "C,E,G,J are all carbonates [1], C→E and G→J are both possible [2, 1 each], A,B,D,H,I are sulfides [2]",
+      "proposed_reference_answer": "C azurite, E malachite, G calcite and J dolomite are carbonates; A/B/D/H/I are sulfides. Azurite can alter to malachite by reaction with water and loss of CO2; Cu remains divalent. Calcite-rich rock can become dolomite through Mg-bearing fluid replacement. F dioptase is a silicate.",
+      "reference_answer": "C azurite, E malachite, G calcite and J dolomite are carbonates; A/B/D/H/I are sulfides. Azurite can alter to malachite by reaction with water and loss of CO2; Cu remains divalent. Calcite-rich rock can become dolomite through Mg-bearing fluid replacement. F dioptase is a silicate.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Azurite-to-malachite is not a required change in Cu oxidation state.",
+      "scientific_sources": [
+        "https://pubs.usgs.gov/of/2003/ofr-03-395/DESCRIPT/M/malachite_hs254.html"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Azurite-to-malachite is not a required change in Cu oxidation state.",
+      "figure_files": [
+        "p198-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "64",
+      "position": 64,
+      "page": 198,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "69",
+      "stem": "69. How do Specimens A and I get their signature colors? How are they different? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Both develop thin surfaces via oxidation [1] that become iridescent due to thin-film interference [1]; however, bornite uses secondary copper minerals [1] while chalcopyrite uses iron/copper thiosulfates [1]",
+      "proposed_reference_answer": "Bornite A and chalcopyrite I can develop iridescent surface tarnish through thin-film optical interference. Film chemistry and thickness vary with alteration or artificial treatment; do not require an unsupported universal thiosulfate film composition.",
+      "reference_answer": "Bornite A and chalcopyrite I can develop iridescent surface tarnish through thin-film optical interference. Film chemistry and thickness vary with alteration or artificial treatment; do not require an unsupported universal thiosulfate film composition.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed film-speciation claim is not supported by the supplied evidence.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed film-speciation claim is not supported by the supplied evidence.",
+      "figure_files": [
+        "p198-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "65",
+      "position": 65,
+      "page": 199,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "70",
+      "stem": "70. How do Specimens C, E, and F use similar elements to achieve vastly different colors? [6]",
+      "points": 6.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "tsumeb",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "In all three cases, they use copper [1] as the metal that gives them their signature colors. Dioptase is a cyclosilicate [1], meaning it has a hexagonal ring structure [1] around whcopper congregates. Meanwhile, malachite and azurite both have octahedral [1] coordinations, however the oxidation of azurite into malachite distorts this octahedron from elonto slightly misshapen [1], changing the way it interacts with light [1].",
+      "proposed_reference_answer": "C azurite, E malachite and F dioptase contain Cu2+. Different Cu-O coordination geometries, bond environments and ligand-field/electronic transitions produce different visible absorption and colors. Dioptase is a ring silicate; malachite and azurite are different basic carbonates. Cu stays divalent in both carbonates; their color change is not Cu oxidation.",
+      "reference_answer": "C azurite, E malachite and F dioptase contain Cu2+. Different Cu-O coordination geometries, bond environments and ligand-field/electronic transitions produce different visible absorption and colors. Dioptase is a ring silicate; malachite and azurite are different basic carbonates. Cu stays divalent in both carbonates; their color change is not Cu oxidation.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed oxidation explanation is chemically misleading.",
+      "scientific_sources": [
+        "https://pubs.usgs.gov/of/2003/ofr-03-395/DESCRIPT/M/malachite_hs254.html"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 6.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed oxidation explanation is chemically misleading.",
+      "figure_files": [
+        "p198-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "66",
+      "position": 66,
+      "page": 199,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "71",
+      "stem": "71. Identify each of these ten varieties of quartz. [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "quartz",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: citrine [1], B: smoky quartz [1], C: aventurine [1], D: amethyst [1], E: tiger’s eye [1], F: opal [1], G: agate [1], H: milky quartz [1], I: jasper [1], J: rose quartz [1]",
+      "proposed_reference_answer": "A: citrine [1], B: smoky quartz [1], C: aventurine [1], D: amethyst [1], E: tiger’s eye [1], F: opal [1], G: agate [1], H: milky quartz [1], I: jasper [1], J: rose quartz [1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Several pictures show atypical or treated varieties; opal is not crystalline quartz. Needs confirmed photo identities."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p199-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "67",
+      "position": 67,
+      "page": 199,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "72",
+      "stem": "72. What normally causes the color of each of these minerals? [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "quartz",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "● Adventurine: green (trace impurities of fuchsite [1] in the quartz - chromium) ● Agate/Chalcedony: reddish/yellowish (tiny crystals of iron [0.5] and magnesium [0.5]) ● Amethyspurple (trace iron via background radiation of K-40 [0.5] and U/Th [0.5]) ● Citrine: yellowish tinge (trace iron [1] NON radiated) ● Jasper: reddish-brown (silica-rich fluids [0.5]hardening into rock, often with inclusions of iron and clay [0.5]) ● Milky Quartz: white (to fluid inclusions in the crystal structure of rock crystal) [1] ● Opal: iridescence due to diffrthrough ordered silica spheres in the material [1] ● Rose Quartz: pink (microscopic inclusions of parallel silicate fibers – titanium [0.5], iron [0.5], dumortierite – scattering light) ●Smoky Quartz: gray-brown/black (natural gamma radiation [0.5] interacting with Aluminum color centers [0.5]) ● Tiger’s Eye: yellow-brown (FeOs [0.5] staining quartz replacingcrocidolite [0.5])",
+      "proposed_reference_answer": "A citrine: Fe-related yellow coloration; natural and heated amethyst routes differ. B smoky: irradiation-related Al-associated hole centers. C aventurine: reflective inclusions (green fuchsite or yellow Fe-bearing inclusions). D amethyst: irradiated Fe-related centers. E tiger/hawk eye: aligned fibrous silica with iron-bearing material. F precious opal: ordered sphere diffraction (not common-opal body color). G agate: bands/inclusions, often Fe oxides/hydroxides. H milky: fluid/gas inclusions scatter light. I jasper: fine inclusions, often iron oxides/clay. J massive rose quartz: microscopic fibrous borosilicate inclusions; rare crystalline pink quartz can differ.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Printed color-origin key has multiple errors; item depends on confirming the Q66 photographs."
+      ],
+      "key_review": "held",
+      "correction_reason": "These are proposed general mechanisms; hold pending confirmation of source specimen identities and a dedicated color-key review.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. These are proposed general mechanisms; hold pending confirmation of source specimen identities and a dedicated color-key review.",
+      "figure_files": [
+        "p199-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "68",
+      "position": 68,
+      "page": 199,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "73",
+      "stem": "73. Which of these minerals do not have their unique color? What causes this difference? [6]",
+      "points": 6.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "quartz",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Specimens C, D, E do not have their normal colors [3, 1 each], C is yellow due to iron inclusions [1], D is yellow-brown due to heat treatment [1], and E is due to unoxidized croc[1]",
+      "proposed_reference_answer": "Specimens C, D, E do not have their normal colors [3, 1 each], C is yellow due to iron inclusions [1], D is yellow-brown due to heat treatment [1], and E is due to unoxidized croc[1]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Heat treatment and inclusion identity cannot be confirmed from these photographs alone."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 6.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p199-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "69",
+      "position": 69,
+      "page": 200,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "74",
+      "stem": "74. How do some of these specimens demonstrate odd optical varieties? What in their structure (chemical or physical) results in these? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "quartz",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "● Specimens C,E,F all have specific optical properties [1, 0.33 each]. ● C has aventurescence [0.25] due to reflection off of platy (fuchsite) inclusions [0.75]. ● E has chatoyancy[0.25] due to the alignment of parallel fibrous crystals [0.75]. ● F has iridescence [0.25] due to the diffraction through ordered silica spheres [0.75]",
+      "proposed_reference_answer": "C aventurescence: reflection/scattering from platy inclusions (yellow material need not have green Cr-fuchsite). E chatoyancy: aligned fibrous structure. F precious opal play of color: diffraction from ordered silica-sphere arrays; common opal need not show play of color.",
+      "reference_answer": "C aventurescence: reflection/scattering from platy inclusions (yellow material need not have green Cr-fuchsite). E chatoyancy: aligned fibrous structure. F precious opal play of color: diffraction from ordered silica-sphere arrays; common opal need not show play of color.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Do not require fuchsite in the pictured yellow aventurine or crystallinity in opal.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Do not require fuchsite in the pictured yellow aventurine or crystallinity in opal.",
+      "figure_files": [
+        "p199-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "70",
+      "position": 70,
+      "page": 200,
+      "section": "Section 4: Colorful Correlation is Not Always Causation [79]",
+      "printed_number": "75",
+      "stem": "75. Which of these minerals has a high proportion of outside minerals inside it? Where else may you see it (hint: a sedimentary rock)? [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "quartz",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Specimen I/Jasper [1], you might find it inside a BIF [2]!",
+      "proposed_reference_answer": "I is intended as jasper, an impure microcrystalline silica-rich rock/aggregate, often containing iron oxides and other inclusions; jasper/chert can form bands in banded iron formation. Accept a justified silica-rich sedimentary occurrence and do not call jasper a single mineral species.",
+      "reference_answer": "I is intended as jasper, an impure microcrystalline silica-rich rock/aggregate, often containing iron oxides and other inclusions; jasper/chert can form bands in banded iron formation. Accept a justified silica-rich sedimentary occurrence and do not call jasper a single mineral species.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Qualify source terminology and occurrence rather than asserting unique provenance.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Qualify source terminology and occurrence rather than asserting unique provenance.",
+      "figure_files": [
+        "p199-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "mineralogy"
+      ]
+    },
+    {
+      "label": "71",
+      "position": 71,
+      "page": 200,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "76",
+      "stem": "76. Identify all of the following gemstones! [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: spodumene [1], B: beryl [1], C: corundum [1], D: beryl [1], E: spodumene [1], F: beryl [1], G: olivine [1], H: corundum [1], I: corundum [1], J: corundum [1]",
+      "proposed_reference_answer": "A: spodumene [1], B: beryl [1], C: corundum [1], D: beryl [1], E: spodumene [1], F: beryl [1], G: olivine [1], H: corundum [1], I: corundum [1], J: corundum [1]",
+      "reference_answer": "A: spodumene [1], B: beryl [1], C: corundum [1], D: beryl [1], E: spodumene [1], F: beryl [1], G: olivine [1], H: corundum [1], I: corundum [1], J: corundum [1]",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "72",
+      "position": 72,
+      "page": 200,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "77",
+      "stem": "77. Which of these gemstones have a variety? Identify them. [10]",
+      "points": 10.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: kunzite [1], B: morganite [1], C: sapphire [1], D: emerald [1], E: hiddenite [1], F: aquamarine [1], G: peridot [1], H: ruby [1], I: sapphire [1], J: sapphire [1]",
+      "proposed_reference_answer": "Intended varieties A kunzite; B morganite; C orange-pink/padparadscha sapphire; D emerald; E hiddenite; F aquamarine; G peridot; H ruby; I blue sapphire; J yellow sapphire. One point each; mineral identity is keyed separately in Q71. Photo color alone does not establish treatment or exact trade-color boundaries.",
+      "reference_answer": "Intended varieties A kunzite; B morganite; C orange-pink/padparadscha sapphire; D emerald; E hiddenite; F aquamarine; G peridot; H ruby; I blue sapphire; J yellow sapphire. One point each; mineral identity is keyed separately in Q71. Photo color alone does not establish treatment or exact trade-color boundaries.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Clarify what variety is requested without silently editing the printed stem.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 10.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Clarify what variety is requested without silently editing the printed stem.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "73",
+      "position": 73,
+      "page": 200,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "78",
+      "stem": "78. Which of these gemstones are precious? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "C, D, H, I, J [1 each, any four]",
+      "proposed_reference_answer": "Traditional precious category: C/H/I/J sapphire or ruby (corundum), D emerald (beryl). Any four correct specimen letters earn the printed 4-point maximum. This is historical trade terminology, not a scientific valuation ranking.",
+      "reference_answer": "Traditional precious category: C/H/I/J sapphire or ruby (corundum), D emerald (beryl). Any four correct specimen letters earn the printed 4-point maximum. This is historical trade terminology, not a scientific valuation ranking.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Make the source any-four allowance explicit.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Make the source any-four allowance explicit.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "74",
+      "position": 74,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "79",
+      "stem": "79. What makes these precious, and why? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "They were the rarest at the time of their discovery [2]",
+      "proposed_reference_answer": "Precious is a historical/trade category for diamond, ruby, sapphire and emerald, associated with beauty, rarity, durability and tradition. There is no scientific boundary or universal value ranking, and rarity at discovery alone is not a definition.",
+      "reference_answer": "Precious is a historical/trade category for diamond, ruby, sapphire and emerald, associated with beauty, rarity, durability and tradition. There is no scientific boundary or universal value ranking, and rarity at discovery alone is not a definition.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Replace unsupported rarest-at-discovery definition.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Replace unsupported rarest-at-discovery definition.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "75",
+      "position": 75,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "80",
+      "stem": "80. Specimen C is unusual for its gemstone! What is its identity, and what causes this new color? [3]\n    a) The same is true for Specimen J! What’s occurring here? [3]\n    b) Which specimen is the typical form of this gemstone? [1]",
+      "points": 7.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Padparascha [1], replacement of iron [0.5] and chromium [0.5] but not so much that it would fall within the classification of a ruby [1] a. The same is true for Specimen J! What’soccurring here? [3] Fe 3+ [1 for Fe, 1 for charge] replaces Al in the color centers [1] b. Which specimen is the typical form of this gemstone? [1] Specimen I [1]",
+      "proposed_reference_answer": "Source intends C padparadscha orange-pink sapphire, J yellow sapphire and I typical blue sapphire. Chromium can contribute pink and Fe-related/hole centers yellow/orange; yellow sapphire mechanisms vary. Typical blue sapphire commonly involves Fe-Ti charge transfer. Exact chromophore/treatment claims require evidence beyond a photo.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Orange-pink sapphire chromophore mechanism needs a verified specimen-specific key, not a color-only inference."
+      ],
+      "key_review": "held",
+      "correction_reason": "Do not enforce the malformed source substitution statement; keep held for a dedicated verified color key.",
+      "scientific_sources": [
+        "https://www.gia.edu/gia-news-research/unstable-color-sapphires"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 7.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Do not enforce the malformed source substitution statement; keep held for a dedicated verified color key.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "76",
+      "position": 76,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "81",
+      "stem": "81. Which mineral has two different varieties composing gemstones? [1]",
+      "points": 1.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Corundum [1]; Note: also accepted any gemstone from 76. but olivine due to the vagueness of the question, it was supposed to say “composing precious gemstones” [-1 for wri",
+      "proposed_reference_answer": "Corundum is the intended answer. Because the original prompt omits precious and asks only for two gem varieties, also accept beryl or spodumene as the source explicitly allows; do not require exclusive corundum.",
+      "reference_answer": "Corundum is the intended answer. Because the original prompt omits precious and asks only for two gem varieties, also accept beryl or spodumene as the source explicitly allows; do not require exclusive corundum.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Retain the original key's ambiguity allowance.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 1.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Retain the original key's ambiguity allowance.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "77",
+      "position": 77,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "82",
+      "stem": "82. If Specimen B were blue instead, would it be a different variety? Which one? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Yes, it would be aquamarine [1], the same as specimen F [1].",
+      "proposed_reference_answer": "Yes, it would be aquamarine [1], the same as specimen F [1].",
+      "reference_answer": "Yes, it would be aquamarine [1], the same as specimen F [1].",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "source_key_transcribed",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "78",
+      "position": 78,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "83",
+      "stem": "83. If you found Specimen D inside an igneous rock, what type of rock might it be found in? What about Specimen E? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Both can be found within granitic pegmatites [2]",
+      "proposed_reference_answer": "E hiddenite/spodumene commonly occurs in granitic pegmatites. D emerald can occur in pegmatite-related metasomatic/hydrothermal systems but is also found in other geological settings; accept a justified igneous-related occurrence rather than insisting both gems formed directly in the same pegmatite.",
+      "reference_answer": "E hiddenite/spodumene commonly occurs in granitic pegmatites. D emerald can occur in pegmatite-related metasomatic/hydrothermal systems but is also found in other geological settings; accept a justified igneous-related occurrence rather than insisting both gems formed directly in the same pegmatite.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Keep the source's conditional igneous premise without universalizing emerald occurrence.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Keep the source's conditional igneous premise without universalizing emerald occurrence.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "79",
+      "position": 79,
+      "page": 201,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "84",
+      "stem": "84. When cleaning gemstones in a typical fashion why are you not able to clean Specimen D? [4]",
+      "points": 4.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "ou Ultrasonicator [1] are primarily used to clean gemstones, but since emeralds are soaked in cedar oil [1] to fill the microscopic pores and improve clarity [1], ultrasonication remthe oils and damages it [1]",
+      "proposed_reference_answer": "D is emerald. Many emeralds have surface-reaching fractures filled with oils or resins to improve apparent clarity. Ultrasonic/steam cleaning can disturb fillers and fractures; gentle warm soapy water is preferred. Not every emerald is cedar-oiled, and ultrasonic cleaning is not appropriate for every other gem either.",
+      "reference_answer": "D is emerald. Many emeralds have surface-reaching fractures filled with oils or resins to improve apparent clarity. Ultrasonic/steam cleaning can disturb fillers and fractures; gentle warm soapy water is preferred. Not every emerald is cedar-oiled, and ultrasonic cleaning is not appropriate for every other gem either.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Clarify cleaning practice and the range of filling materials.",
+      "scientific_sources": [
+        "https://www.gia.edu/gems-gemology/summer-2007-durability-testing-of-filled-emeralds"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 4.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Clarify cleaning practice and the range of filling materials.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "80",
+      "position": 80,
+      "page": 202,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "85",
+      "stem": "85. What is the best substitute for Specimen D in terms of color? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Verdelite [1] tourmaline [1]",
+      "proposed_reference_answer": "Green/verdelite tourmaline is the intended color substitute. Accept another scientifically defensible green gem with an explanation, since best is not uniquely defined.",
+      "reference_answer": "Green/verdelite tourmaline is the intended color substitute. Accept another scientifically defensible green gem with an explanation, since best is not uniquely defined.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Subjective best permits reasoned alternatives.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Subjective best permits reasoned alternatives.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "81",
+      "position": 81,
+      "page": 202,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "86",
+      "stem": "86. What about in terms of sparkle and durability? [2]",
+      "points": 2.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": "gems",
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Tsavorite [1] garnet [1]",
+      "proposed_reference_answer": "Tsavorite (green grossular garnet) is the intended substitute for brilliance and practical wear; comparison depends on refractive index, dispersion, toughness, treatments and use. Do not claim tsavorite is harder than emerald or universally the best; accept justified alternatives.",
+      "reference_answer": "Tsavorite (green grossular garnet) is the intended substitute for brilliance and practical wear; comparison depends on refractive index, dispersion, toughness, treatments and use. Do not claim tsavorite is harder than emerald or universally the best; accept justified alternatives.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Distinguish scratch hardness, toughness and sparkle.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 2.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Distinguish scratch hardness, toughness and sparkle.",
+      "figure_files": [
+        "p200-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "82",
+      "position": 82,
+      "page": 202,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "87",
+      "stem": "87. Identify these organic specimens! Do they have more specific names? List them. [6]",
+      "points": 6.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "A: Pearl [1], Keshi [1], B: Amber [1], N/A [1], C: Amber [1], Copal [1]",
+      "proposed_reference_answer": "Source-intended A: pearl, keshi; B: amber; C: copal (less mature resin). Specific pearl production history and amber-versus-copal maturity cannot be established reliably from these photographs alone; confirmation requires additional testing/provenance.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Keshi provenance and amber/copal distinction are not established by photo alone."
+      ],
+      "key_review": "held",
+      "correction_reason": "Six-point key includes a point for N/A; identity-specific evidence is incomplete.",
+      "scientific_sources": [
+        "https://www.gia.edu/amber"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 6.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Six-point key includes a point for N/A; identity-specific evidence is incomplete.",
+      "figure_files": [
+        "p202-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "83",
+      "position": 83,
+      "page": 202,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "88",
+      "stem": "88. How does Specimen B form? What is the difference between Specimen C [3]",
+      "points": 3.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Specimen B forms from the fossilization of ancient tree resin sap [1]. Specimen C, copal, is an intermediate stage between resin and amber [2].",
+      "proposed_reference_answer": "Amber is matured fossil tree resin, not sap. Copal is a less mature resinous material, typically less polymerized/crosslinked; age alone is not a universal sharp boundary between copal and amber.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Comparison clause in supplied prompt is incomplete."
+      ],
+      "key_review": "held",
+      "correction_reason": "Resin and sap are distinct.",
+      "scientific_sources": [
+        "https://www.gia.edu/amber"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 3.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Resin and sap are distinct.",
+      "figure_files": [
+        "p202-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "84",
+      "position": 84,
+      "page": 202,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "89",
+      "stem": "89. Detail the formation of amber, listing all the different classes it goes through on the way there. How does the hardness and composition evolve over time? [8",
+      "points": 8.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "● Class I: most common/ abundant, labdatriene carboxylic acids (communic/ozic acids) [1] ○ Class 1a: Labdanoid diterpenes (communic acid, communol, biformenes) [0.5]; harbetween 2-3, SG between 1.05-1.10 [0.5] ○ Class 1b; Labdanoid diterpenes; based on communic acid but no succinic acid [1] ○ Class 1c; Enantio labdanoids (ozic acid, ozol, ebiformenes [0.5]); Transparent, highest probability of inclusions [0.5] ● Class II: Sesquiterpenoid base [0.5; Typically includes C15H24 and 3 isoprene units [0.5] ● Class III:Polystyrenes [1] ● Class IV: Not polymerized but mainly made of cedrene-based sesquiterpenoids [1] ● Class V: Diterpenoid resins and n-alkyl compounds [0.5], Highgate copa[0.5]",
+      "proposed_reference_answer": "Tree resin loses volatile components and undergoes polymerization/crosslinking during maturation, with properties dependent on chemistry and burial history. Chemical classes I-V are alternative compositions, NOT successive maturation stages: I labdanoid diterpenoid polymers (Ia/Ib/Ic subtypes), II cadinene-related sesquiterpenoid polymers, III polystyrene, IV nonpolymeric sesquiterpenoid-rich resin, V other diterpenoid/n-alkyl material. No universal I-to-V hardness progression exists.",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "Prompt clipped and incorrectly treats chemical classes as chronological stages."
+      ],
+      "key_review": "held",
+      "correction_reason": "Original stem has a false premise; classes are not sequential stages.",
+      "scientific_sources": [
+        "https://www.gia.edu/doc/Fall-2009-Gems-Gemology-Green-Amber-Infrared-Nuclear-Magnetic-Spectroscopy.pdf"
+      ],
+      "acceptance_notes": "Preserve the original maximum of 8.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Original stem has a false premise; classes are not sequential stages.",
+      "figure_files": [
+        "p202-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "85",
+      "position": 85,
+      "page": 203,
+      "section": "Section 5: Don’t Be a Hard Rock When You Really Are a Gem [68]",
+      "printed_number": "90",
+      "stem": "90. How does specimen A form? What are the other varieties of this specimen? [5]",
+      "points": 5.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "After some form of tissue damage (NOT grains of sand) [1], pearls are produced by protective secretions of calcium carbonate layering in a spherical [1] formation and being botogether by proteins [1], Akoya pearls [0.5], South sea pearls [0.5], Tahitian pearls [0.5], Freshwater pearls [0.5]",
+      "proposed_reference_answer": "Mantle epithelial cells form a pearl sac and deposit calcium carbonate with an organic matrix around an irritant or implant; pearl form is not necessarily spherical. Accept aragonite/nacre with conchiolin for nacreous pearls. Akoya, South Sea, Tahitian and freshwater are valid named groups; keshi are typically non-bead-nucleated cultured pearls. Do not require the folk grains-of-sand story.",
+      "reference_answer": "Mantle epithelial cells form a pearl sac and deposit calcium carbonate with an organic matrix around an irritant or implant; pearl form is not necessarily spherical. Accept aragonite/nacre with conchiolin for nacreous pearls. Akoya, South Sea, Tahitian and freshwater are valid named groups; keshi are typically non-bead-nucleated cultured pearls. Do not require the folk grains-of-sand story.",
+      "accepted": [],
+      "hold_reasons": [],
+      "key_review": "proposed_scientific_correction",
+      "correction_reason": "Printed spherical condition contradicts the pictured irregular pearls.",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 5.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. Printed spherical condition contradicts the pictured irregular pearls.",
+      "figure_files": [
+        "p202-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "gemology"
+      ]
+    },
+    {
+      "label": "86",
+      "position": 86,
+      "page": 203,
+      "section": "Section 6: It’s a Race Against Time [50]",
+      "printed_number": null,
+      "stem": "Section 6: It’s a Race Against Time [50]\n Identify each of these specimens!! You got this, it's the home stretch! When giving answers, please list them by row, then by specimen.",
+      "points": 50.0,
+      "question_type": "short_answer",
+      "choices": [],
+      "context_key": null,
+      "correct_index": null,
+      "has_key_source": true,
+      "source_key": "Rhodochrosite, stibnite, tremolite, kaolinite, zincite Beryl, chalcedony, celestine, graphite, siderite Rutile, dioptase, fluorapatite, rhodonite, orthoclase Goethite, stilbite, dolomite, actinolite Satin spar, ulexite, prehnite, lepidolite, grossular [2 each]",
+      "proposed_reference_answer": "Rhodochrosite, stibnite, tremolite, kaolinite, zincite Beryl, chalcedony, celestine, graphite, siderite Rutile, dioptase, fluorapatite, rhodonite, orthoclase Goethite, stilbite, dolomite, actinolite Satin spar, ulexite, prehnite, lepidolite, grossular [2 each]",
+      "reference_answer": "",
+      "accepted": [],
+      "hold_reasons": [
+        "25 labeled photographs A-Y but only 24 printed answers; specimen S has no established answer. Preserve the 50-point item intact."
+      ],
+      "key_review": "held",
+      "correction_reason": "",
+      "scientific_sources": [],
+      "acceptance_notes": "Preserve the original maximum of 50.0 points. Award partial credit for independently correct requested parts, accept scientifically equivalent wording, and cap at this item maximum. Printed bracket subtotals may be inconsistent. ",
+      "figure_files": [
+        "p203-image-1.png"
+      ],
+      "image_dependent": true,
+      "figure_match": "label_matched",
+      "topic_tags": [
+        "specimen-identification"
+      ]
+    }
+  ]
+}

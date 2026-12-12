@@ -1,0 +1,9 @@
+{
+  "original": "docs/season_2027/manual_scope/water-quality.md",
+  "original_sha256": "48bd1d170e365837b91f408b02ce331a5a731179f6ab9d0a2828fc3c038ea283",
+  "overlay": "docs/season_2027/manual_scope/water-quality-corrections-2026-11-06.md",
+  "overlay_sha256": "ddad0c20a595ffafeac6cd55deaf8df92feb76004cc60758d2b34e0dcd5027fe",
+  "effective": "docs/season_2027/manual_scope/water-quality-2027-effective.md",
+  "effective_sha256": "c35926ca5685e7aa0c9d0b8a518c94f9d8f34cc67d8f40e2e9f2723d1c4ad028",
+  "original_unchanged": true
+}

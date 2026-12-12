@@ -1,0 +1,136 @@
+{
+  "input_sha256": "2dd4d8bd19d7ae6530bc8a55f7cac3f805fdd67298657afe1af64d1c4148bb21",
+  "draft": {
+    "summary": "Use complementary signals and cautious evidence chains to infer exoplanet size, mass, atmosphere, detectability, and possible habitability.",
+    "estimated_minutes": 30,
+    "cards": [
+      {
+        "title": "Habitability is a conditional inference",
+        "body": "A habitable zone is an orbital region where surface liquid water could exist; it is not proof of habitability or life. Host-star brightness sets its distance: red-dwarf zones are close-in, while Sun-like-star zones are farther out. The TRAPPIST-1 and LHS 1140 systems have M-type host stars; Kepler-452 has a G-type, Sun-like host star. Close-in red-dwarf planets may face strong stellar flares and X-ray/UV exposure. Kepler-452b is a reported near-Earth-size, approximately 385-day habitable-zone planet, but its mass, surface, and life status are not established."
+      },
+      {
+        "title": "Transit: geometry gives radius",
+        "body": "A transit occurs when a planet crosses the stellar disk. For a full, non-grazing transit with a uniform star, transit depth d is approximately (R_p/R_*)², so R_p/R_* = √d. Repeated dips give the orbital period; dip depth primarily gives relative radius, not mass. Transit spectroscopy measures starlight filtered through an atmosphere, but signals from small rocky planets are tiny and clouds, stellar activity, and overlapping molecular bands create uncertainty. Kepler's science objective was repeated transit discovery and population measurement; its tradeoff was long, fixed staring that favored repeated, favorably aligned transits."
+      },
+      {
+        "title": "Radial velocity: the star wobbles",
+        "body": "Doppler shift follows Δλ/λ = v_r/c: longer wavelengths mean recession (redshift), shorter wavelengths approach (blueshift). A repeating stellar radial-velocity curve gives orbital period and its amplitude constrains the planet's minimum mass. Inclination matters because only line-of-sight motion is measured; an edge-on transiting system improves the mass interpretation. Combining radius from transit with mass from radial velocity gives density, ρ = M/(4πR³/3). The curve measures stellar motion, not planetary radius or atmospheric composition."
+      },
+      {
+        "title": "Microlensing and direct imaging",
+        "body": "Microlensing uses a foreground star's gravity to magnify a background star; a planet around the lens can create a short secondary anomaly. It can probe distant or relatively wide-orbit planets, but alignment is rare and the event generally does not repeat, so mass and habitability are model-dependent. Direct imaging measures faint planetary light against stellar glare. A coronagraph suppresses the star; angular separation is θ = projected separation (AU)/distance (pc), in arcseconds. Larger separation helps, but contrast and inner-working-angle limits remain. Roman's coronagraph technology objective tests starlight suppression; tradeoffs include contrast, separation, and instrument complexity."
+      },
+      {
+        "title": "Atmospheres: spectra constrain, not certify",
+        "body": "Molecular bands constrain atmospheric interpretations only alongside noise, clouds, stellar contamination and retrieval assumptions. NASA’s June 2024discussion identified LHS 1140b and TRAPPIST-1 e as potentially accessible targets for atmospheric study and emphasized how tiny their transmission signals can be. That dated discussion did not establish that either world is habitable or inhabited. A signal may originate partly in the star rather than the planet; repeated observations, alternative models and independent evidence are essential. Water vapor or organics alone do not identify a liquid surface or a biological source. These lesson charts are synthetic, not real measurements."
+      }
+    ],
+    "worked_example": {
+      "prompt": "A synthetic transiting planet blocks 1% of its star's light. The star's radius is 20 Earth radii. A separate edge-on radial-velocity fit has a 4-day period and a 10 m/s semi-amplitude. What size information is securely obtained, and what additional interpretation is justified?",
+      "steps": [
+        "Use d = (R_p/R_*)². Since d = 0.01 = 1/100, R_p/R_* = 1/10.",
+        "Multiply the relative radius by the supplied stellar radius: R_p=(1/10)(20 Earth radii)=2 Earth radii.",
+        "The repeated radial-velocity period is 4 days, so the planet's orbital period is 4 days.",
+        "The 10 m/s semi-amplitude indicates the star's line-of-sight wobble and constrains the planet's mass; because the orbit is stated edge-on, the usual inclination ambiguity is reduced.",
+        "Do not infer atmospheric composition, surface liquid water, or life from these two signals. Density would require a mass estimate and the radius, using ρ = M/(4πR³/3)."
+      ]
+    },
+    "reading": [
+      {
+        "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+        "what_to_read": "Sections on radial velocity, transits, transit spectroscopy, microlensing, and direct imaging.",
+        "what_to_extract": "For each method, record its signal, main inference, and limiting tradeoff."
+      },
+      {
+        "url": "https://science.nasa.gov/blogs/webb/2024/06/05/reconnaissance-of-potentially-habitable-worlds-with-nasas-webb/",
+        "what_to_read": "The discussion of small-planet transmission spectroscopy and uncertainty.",
+        "what_to_extract": "Why clouds, stellar activity, overlapping gases, repeated transits, and signal size limit atmospheric and biosignature claims."
+      }
+    ],
+    "transfer": {
+      "prompt": "Use the supplied synthetic imaging data. Candidate A is at 1 AU and 10 pc with contrast 10^-6; B is at 4 AU and 20 pc with contrast 10^-8; C is at 8 AU and 30 pc with contrast 10^-9. The instrument requires separation strictly greater than 0.15 arcsec and contrast at least 10^-8. Which candidates are detectable? Self-check: calculate θ = AU/pc: A = 0.1 arcsec, B = 0.2 arcsec, C is approximately 0.27 arcsec. A fails separation; B passes both thresholds; C passes separation but its 10^-9 contrast is below the 10^-8 floor. Only B is detectable. This does not establish atmospheres or habitability.",
+      "criteria": [
+        "Uses the supplied angular-separation equation with units.",
+        "Applies the strict inner-working-angle condition rather than ≥.",
+        "Applies the contrast floor independently.",
+        "Separates detectability from habitability or atmospheric evidence."
+      ]
+    },
+    "checks": [
+      {
+        "question": "Compare two synthetic full, non-grazing transits around the same otherwise uniform, unspotted star, in the same wavelength band. One has depth 1% and the other 4%. Neglect planet light and limb darkening. What is the ratio of the corresponding planet-to-star radius ratios?",
+        "choices": [
+          "The 4%-depth radius ratio is twice the 1%-depth ratio",
+          "The 4%-depth radius ratio is four times the 1%-depth ratio",
+          "The two radius ratios must be equal",
+          "The 4%-depth radius ratio is half the 1%-depth ratio"
+        ],
+        "correct_index": 0,
+        "explanation": "For the specified model d=(R_p/R_star)². The radius-ratio factor is√(4/1)=2. The assumptions matter; transit geometry, stellar structure or contamination can otherwise change depth.",
+        "image_kinds": []
+      },
+      {
+        "question": "A host star's spectral line shifts from 600 nm to 599 nm, then later to 601 nm in a repeating cycle. What is best supported?",
+        "choices": [
+          "The star alternates toward and away from Earth, consistent with an orbiting companion",
+          "The star moves only sideways, so no orbital information is available",
+          "The companion's radius is directly measured from the wavelength change",
+          "The longer wavelength proves the planet is emitting infrared radiation"
+        ],
+        "correct_index": 0,
+        "explanation": "Shorter wavelength is blueshift and approach; longer wavelength is redshift and recession. Repetition indicates periodic line-of-sight stellar motion. Radial velocity constrains mass, not radius.",
+        "image_kinds": []
+      },
+      {
+        "question": "In the supplied synthetic microlensing figure, a main brightening occurs with a short secondary anomaly. Which interpretation is most defensible?",
+        "choices": [
+          "A foreground lens magnified a background star, and a planet may have caused the anomaly",
+          "The planet was spatially resolved twice in a direct image",
+          "The background star transited its own planet twice",
+          "The event proves the planet has a liquid surface"
+        ],
+        "correct_index": 0,
+        "explanation": "The main microlensing event comes from foreground-star gravity; a planet around that lens can perturb the light curve. The event alone does not uniquely establish mass, surface conditions, or habitability.",
+        "image_kinds": [
+          "lensing"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+        "title": "How We Find and Characterize - NASA Science"
+      },
+      {
+        "url": "https://science.nasa.gov/exoplanets/habitable-zone/",
+        "title": "The Habitable Zone - NASA Science"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+        "title": "5.6 The Doppler Effect - Astronomy 2e"
+      },
+      {
+        "url": "https://science.nasa.gov/blogs/webb/2024/06/05/reconnaissance-of-potentially-habitable-worlds-with-nasas-webb/",
+        "title": "Reconnaissance of Potentially Habitable Worlds with NASA's Webb"
+      },
+      {
+        "url": "https://www.nasa.gov/news-release/nasas-kepler-mission-discovers-bigger-older-cousin-to-earth/",
+        "title": "NASA's Kepler Mission Discovers Bigger, Older Cousin to Earth"
+      }
+    ],
+    "scope_coverage": [
+      "Transit depth, radius, geometry, and transit spectroscopy",
+      "Radial velocity, Doppler sign, period, amplitude, minimum mass, and inclination",
+      "Microlensing limits and direct-imaging contrast, resolution, coronagraphs, and Roman",
+      "TRAPPIST-1, Kepler-452, and LHS 1140 with qualified habitability interpretation",
+      "Spectral atmospheric constraints, uncertainty, and limits on life claims",
+      "Calculator-free ratios, square roots, angular separation, and density reasoning"
+    ],
+    "limitations": [
+      "This lesson does not cover all nine Solar System objects or all sixteen permitted missions.",
+      "Mission details are limited to Kepler, JWST, and Roman because they directly support this exoplanet lesson.",
+      "Current atmospheric conclusions are dated and qualified; preliminary models are not treated as discoveries of life.",
+      "Synthetic figure data are instructional and are not real measurements or laboratory spectra."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+# Exact-scope checks for the remaining academic events
+
+The official2027DivisionB event sections were read in full before authoring.
+These notes are implementation constraints, not a claim that content or runtime
+support has been completed. Initial inventories/audits remain available in
+output/academic-expansion-2026-11-29 and data/review/academic-expansion-2027.
+
+| Event | Exact scope and assessment consequences |
+| --- | --- |
+| Water Quality | Marine and estuary environments. Points30%ecology,30%the23listedreef-organism groups,30%monitoring,10%actual salinometer. Common-name identification only, with actual images and unambiguous size/geographic context. Device range1–10%mass/volume; nearest0.1%; Regional tolerance±1percentage point, State/Nationals±0.5. Written/simulated interpretation cannot demonstrate bringing or operating a built device. |
+| Remote Sensing | Observable Earth. Concepts25–35%, interpretation65–75%. Only Wien, wave equation and radar-altimetry range may be tested quantitatively among the named physics equations. Snell, inverse-square, Stefan–Boltzmann and Kepler are qualitative here. Use only listed satellite/sensor generations; do not substitute newer Sentinel units. Mapping measurements need scales, orientation, projection/context and units. No advanced derivations. |
+| Botany | Cells/organs, growth/differentiation, transport/storage, major groups, history, genetics/reproduction, photosynthesis, taxonomy/evolution, global cycles, uses/products, competition, GMOs, diseases/infections and deficiencies. Include real readable specimens/micrographs plus unfamiliar data. Images cannot establish that a student can operate a microscope. |
+| Circuit Lab | Regional written coverage includes all eight listed areas, including historical contributors, charge/fields, AC/DC characteristics/hazards, quantities/units, DC series/parallel/open/short, control/protection devices, PN diodes/LEDs and combinational logic. Kirchhoff circuit analysis is State/Nationals only. Exclude capacitance, inductance, AC circuit theory, frequency analysis, oscilloscopes, sequential logic, Norton/Thevenin and advanced semiconductors. No trigonometry, complex numbers, matrices or calculus; systems at most two equations. Written50–75%, actual practical25–50%; do not label a schematic question a completed physical task. |
+| Crime Busters | Exact unknown-material lists and tournament-level counts/mixture limits control. Regional6–15qualitative unknowns, up to two eligible two-solid mixtures;5–7polymer/natural-material items; one chromatography type;1–2physical-evidence topics plus mandatory reasoned suspect analysis. Approximate points50/10/5/10/25. Hair only human/dog/cat; fibers animal/vegetable/synthetic, not specific fiber species. No calculations for tire/shoeprints or spatter. Supplied observations can support written practice, but are not completed lab tests. Analysis must explain both implicated and excluded suspects. |
+| Food Science | Dairy, not a generic food survey. Written science includes the complete dairy-only topic list. Teach nine prior experiments minimum: three for each of ice cream, curd mass and milk-fat tasks, one independent variable per experiment. Regional1actualtask, State1–2, Nationals2–3. Written percentage/2 gives max50eventpoints; notebook max18; lab scores require actual measurements and supervisor references. A text submission cannot earn a fictitious height, curd mass, notebook completion or practical score. Label written practice separately from full-event scoring. |
+| Codebusters | Team up to3; no calculators or outside reference materials; provide the prescribed resource tables. Twelve Regional cipher families with exact key/crib constraints; advanced cryptanalysis additions and Xenocrypt counts vary by level. No self-decrypting letters for Aristocrats/Patristocrats/Xenocrypts. Native scoring is required: two free plaintext errors except cryptarithms,100point penalties thereafter capped at question value; cryptarithms require zero errors for full credit. First Aristocrat gets repeated penalty-free timed attempts for10minutes, server-recorded solve time and2(600−seconds)bonus. Up to3specialquestions including Homophonic; bonuses150/400/750. Generic LLM prose grading and one final percentage are insufficient. |
+
+Every subject still needs source-grounded teaching, actual retained-paper cover and
+figure inspection, assessed-scope mapping, independent keys, image inspection,
+student/teacher usability checks, rollback and saved-work protection. A model
+critique is not human expert approval. Prior-rotation papers establish format,
+not current scope or scientific truth. Practical performance and special scoring
+must remain explicit; they cannot be silently approximated by generic questions.
+
+Water Quality update: the November 6 national correction changes the lobster group to spiny lobsters (Palinuridae) and updates names and spelling. Apply `manual_scope/water-quality-corrections-2026-11-06.md` with the original excerpt. The correction source was checked November 30; source evidence distinguishes a public-web reading note from direct HTTP responses.

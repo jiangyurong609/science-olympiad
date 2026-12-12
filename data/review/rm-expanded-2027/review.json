@@ -1,0 +1,248 @@
+{
+  "checks": {
+    "rm-2027-b-mock-4/station-1": {
+      "input_sha256": "30144c51be4cc78e041ed413382b6b0e8f31d8c34a8c77c5f0367047d8d0f6ab",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:18:18.349167+00:00"
+    },
+    "rm-2027-b-mock-4/station-4": {
+      "input_sha256": "ac11a91776e939e83a66ebff929500ee97b4d6db0d9fc830d1ef4a8026c824a4",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:16:41.695008+00:00"
+    },
+    "rm-2027-b-mock-4/station-3": {
+      "input_sha256": "837438e951c6acff23a48623040ae76ba9402ea0ce26a04859811e6f03647a50",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:03.684376+00:00"
+    },
+    "rm-2027-b-mock-4/station-5": {
+      "input_sha256": "325cd15b44268e2a059441d2118ef900f64a9360b30da12b7a88b83052cd0b1e",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:11.394134+00:00"
+    },
+    "rm-2027-b-mock-4/station-7": {
+      "input_sha256": "a04bc8328d079a9dfebc1b5e1b2abddfd36400f2876e883cbc5224ffc4c533b6",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:13.741478+00:00"
+    },
+    "rm-2027-b-mock-4/station-6": {
+      "input_sha256": "791a22b3111b536abd776199add051dff41692bbdb43c923334543eb9b81c1c5",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:05.068521+00:00"
+    },
+    "rm-2027-b-mock-5/station-2": {
+      "input_sha256": "cd7451a912335121e1b0538b4f7ddda6944de71fa89d5ff0e5b1557e8ae6aa3b",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:20.505969+00:00"
+    },
+    "rm-2027-b-mock-4/station-8": {
+      "input_sha256": "8bdd75a4ed12ffdf13df4918e99f898cf4aab9c43f51d78c4ba08862001f7787",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Figure 8B is a collage containing multiple pearl forms and other organic/nacre materials rather than one isolated specimen; it remains usable, but a single clearly identified specimen image would reduce possible visual distraction."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:16:53.557691+00:00"
+    },
+    "rm-2027-b-mock-5/station-1": {
+      "input_sha256": "f3df29f43f73e8afc03e94ae89de5ec39368627afd7ed0a8cef6e81f2bfbd78f",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:17.385394+00:00"
+    },
+    "rm-2027-b-mock-5/station-3": {
+      "input_sha256": "2e06567bbc4a33a306cbf2d6f0182c1153eec48f2d23f8c5a10dcabcddf2b474",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:16:54.608815+00:00"
+    },
+    "rm-2027-b-mock-5/station-4": {
+      "input_sha256": "ee75704e3dfe55432dc819b425a2fb22f1360a9b829d4c00a35f1905e96bf03e",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:18:15.127304+00:00"
+    },
+    "rm-2027-b-mock-5/station-5": {
+      "input_sha256": "a81aecf6f7dd0c97f7441ad6c06082ed387a0c7bfe5cd8802aea850f0b809d11",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:30.341912+00:00"
+    },
+    "rm-2027-b-mock-5/station-6": {
+      "input_sha256": "082096000b707fac5aed3e8dd1b4666a88b0af4d114c968305c8e91e419a5ba4",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Figures 6D and 6E show associated zeolite assemblages rather than unequivocally monomineralic specimens; however, the supplied chemical-composition observations make the keyed identifications distinguishable, so this is not a scoring defect."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:39.304662+00:00"
+    },
+    "rm-2027-b-mock-5/station-7": {
+      "input_sha256": "3a9c6db4b2e5eb455fd3be619515a3bbe6bde5e1dcc14d865f5257b044bd1bda",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:46.207776+00:00"
+    },
+    "rm-2027-b-mock-5/station-8": {
+      "input_sha256": "840cb7ede549a406cf3b4126f2b0346b79ec892df22c3e15f16e5b576d0e54a8",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:17:04.423519+00:00"
+    },
+    "rm-2027-b-mock-6/station-1": {
+      "input_sha256": "40fb0c7b5dc6085f82a0cfa7ed60a098cbbb7436be9be5b00ed5d0d24ab0728b",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:14:45.085738+00:00"
+    },
+    "rm-2027-b-mock-6/station-2": {
+      "input_sha256": "12fa7cff46530708f3631d4886ba1751abc6f86a7607e747c454938fb050cbcc",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:18:18.181554+00:00"
+    },
+    "rm-2027-b-mock-6/station-3": {
+      "input_sha256": "c423fa6724aae1b9b0a1bd90b48f25f1be09e340f9ca6b0eb771dbab2a974a1b",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:17:06.602618+00:00"
+    },
+    "rm-2027-b-mock-6/station-4": {
+      "input_sha256": "71d992cfe0ea730f47ca1adaddc2d14b031aef7bee6439be4d0f0ff26e4951f7",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:17:02.993314+00:00"
+    },
+    "rm-2027-b-mock-6/station-5": {
+      "input_sha256": "5c7b4d0a79fa026dd35ac99a714e4563e2ebfe21d5be475360ed1c6f1d7f49f9",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:15:18.729069+00:00"
+    },
+    "rm-2027-b-mock-6/station-7": {
+      "input_sha256": "008dc4df1d5556eb6e38a83dfb25025e264ae306c9f8f7f9a7a7733d060e5f4a",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:15:51.185138+00:00"
+    },
+    "rm-2027-b-mock-6/station-6": {
+      "input_sha256": "a82a76557f2eab23b9b3e08e291a7a72cf2b15f5168c7b2903c27741ca255406",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:17:11.997297+00:00"
+    },
+    "rm-2027-b-mock-6/station-8": {
+      "input_sha256": "a6b1915465787d72f59b5a95a5c83540c2ac1579d725db7fe80c8076304da86c",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:16:00.732148+00:00"
+    },
+    "rm-2027-b-mock-4/station-2": {
+      "input_sha256": "dc9924988e0340829fad7136882da81773fd7650b8effe1eb2c9c32ab80ae790",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:16:39.926400+00:00"
+    }
+  }
+}

@@ -1,0 +1,1436 @@
+{
+ "table_sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+ "checked": 101,
+ "results": [
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Glass hardness can vary, commonly around Mohs 5–6; the item appropriately uses the conventional comparison that graphite (Mohs 1–2) cannot scratch glass.",
+    "Pyrite and rutile are typically harder than glass, though mineral hardness may vary slightly by specimen and crystallographic direction."
+   ]
+  },
+  {
+   "lesson": "photo-lab-native-elements",
+   "id": "native-elements-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Specific gravity values can vary slightly by specimen composition and source, but the stated ranges are non-overlapping and support the given order."
+   ]
+  },
+  {
+   "lesson": "photo-lab-sulfides",
+   "id": "sulfides-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Glass hardness can vary slightly, but under standard Mohs-scale assumptions, galena is the single correct answer."
+   ]
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-oxides",
+   "id": "oxides-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Specific gravity values can vary somewhat with composition and impurities, but the stated ranges support the given unambiguous order."
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonates",
+   "id": "carbonates-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Use appropriate eye protection and supervision when handling hydrochloric acid, especially with younger learners."
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Apatite can contain fluorine (especially fluorapatite), but fluorite is the standard and principal ore mineral of fluorine, so the intended answer remains unambiguous."
+   ]
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-halides-sulfates",
+   "id": "halides-sulfates-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Glass hardness can vary somewhat by composition, but under standard Mohs-scale assumptions the question is scientifically sound."
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Pyromorphite is also a phosphate mineral, but it is primarily a lead ore rather than a commercially significant phosphorus ore; the intended answer, apatite group, is unambiguous in standard mineralogy contexts.",
+    "Age appropriateness cannot be fully assessed because the target learner age or grade level was not provided."
+   ]
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-phosphates-borates",
+   "id": "phosphates-borates-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-2",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-3",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed without the target learner age or grade level."
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-crystals",
+   "id": "quartz-crystals-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-1",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed because the learner's age or grade level was not provided."
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-2",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The choices are not perfectly parallel in classification: they include a mineral group, individual minerals, and a rock/variety. Jasper is a silicate-rich rock or quartz variety rather than a single mineral species."
+   ]
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-3",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-quartz-microcrystalline",
+   "id": "quartz-microcrystalline-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The hardness distinction is valid, but the scratch test should be performed carefully because albite hardness can vary slightly within its stated range."
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Mohs hardness can vary somewhat by specimen, but Amazonite (typically 6–6.5) is the only listed mineral expected to scratch glass."
+   ]
+  },
+  {
+   "lesson": "photo-lab-feldspars",
+   "id": "feldspars-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": false,
+   "verifier_errors": [
+    "The item is not single-answer: both Albite and Barite have two cleavage directions. Therefore, selecting Albite alone is not unambiguous.",
+    "The explanation is factually incomplete because it does not address Barite, which also shows two cleavage directions."
+   ],
+   "verifier_warnings": [
+    "The question should specify a distinguishing property, such as cleavage quality or cleavage angle, to yield one correct answer.",
+    "The item is otherwise age-appropriate if learners have been taught mineral cleavage directions."
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Cleavage angles are approximate and can vary somewhat among specimens, but the stated distinction is scientifically correct.",
+    "Age appropriateness cannot be fully assessed without knowing the target learner age or grade level."
+   ]
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-pyroxene-amphibole",
+   "id": "pyroxene-amphibole-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-micas-clays",
+   "id": "micas-clays-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The answer is scientifically supported: grossular lacks cleavage, while epidote has one prominent cleavage direction.",
+    "The item's age appropriateness cannot be fully assessed without a specified learner age or grade level.",
+    "For greater precision, 'Number of cleavage directions' could be phrased as 'Presence and number of cleavage directions.'"
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Specific gravity values can vary somewhat with mineral composition, but the cited typical ranges do not overlap and support the stated order."
+   ]
+  },
+  {
+   "lesson": "photo-lab-garnets-index-silicates",
+   "id": "garnets-index-silicates-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully evaluated because the target age or grade level is not specified."
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The item is scientifically supported: beryl is substantially harder than apatite-group minerals, making the scratch test the best listed discriminator.",
+    "Hardness values can vary somewhat within the apatite group, and scratch testing may damage specimens, but these do not affect the answer.",
+    "Age appropriateness cannot be fully assessed without a specified learner age or grade level."
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Specific gravity values can vary somewhat by specimen composition and measurement conditions, but the listed ranges are standard and sufficiently separated to make the ordering unambiguous."
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-beryl-spodumene",
+   "id": "gems-beryl-spodumene-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Glass hardness can vary, but under the stated criterion of Mohs hardness at least 6, aquamarine (beryl) is the only unambiguous choice.",
+    "Age appropriateness cannot be fully assessed without a specified target age."
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "A scratch test can damage the specimens, so it should be performed cautiously or on an inconspicuous area."
+   ]
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-gems-corundum-olivine-organic",
+   "id": "gems-corundum-olivine-organic-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed because the target age or grade level is not specified."
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Hardness ranges are generally distinct, but scratch testing can damage specimens and should be performed carefully using appropriate reference materials."
+   ]
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-2",
+   "gen": "ore",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-4",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-other-silicates",
+   "id": "other-silicates-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Glass hardness can vary, so 'cannot scratch glass' is a generalization; typical glass is approximately Mohs 5.5.",
+    "The item assumes the stated hardness ranges: prehnite (about 6–6.5), olivine (about 6.5–7), wollastonite (about 4.5–5), and corundum (9)."
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed without a specified learner age or grade level.",
+    "The distinction is more precisely based on igneous texture and emplacement: granite is coarse-grained/intrusive, whereas rhyolite is fine-grained/extrusive."
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Obsidian is volcanic glass and generally contains no visible crystals, so describing it as having the 'finest crystals' is technically imprecise; 'least crystalline to coarsest-grained' would be more accurate.",
+    "Andesite can be porphyritic and therefore may contain larger crystals, but its overall texture is typically finer than granite."
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The stated order is scientifically appropriate under standard igneous-rock compositional categories. However, natural rock compositions occur across ranges, so the claim that none of the silica values overlap is an oversimplification.",
+    "Age appropriateness cannot be fully assessed without a specified learner age or grade level."
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": false,
+   "verdict": "solver_reports_ambiguous",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": true,
+   "verifier_passed": false,
+   "verifier_errors": [
+    "The item has more than one plausible correct answer: both Pegmatite and Granite are coarse-grained igneous rocks with visible crystals. Pegmatite is typically especially coarse-grained.",
+    "The stated correct answer, Granite, is factually valid but not uniquely supported by the stem."
+   ],
+   "verifier_warnings": [
+    "The stem could be made more unambiguous by specifying a typical intrusive rock with visible crystals, or by describing exceptionally large crystals if Pegmatite is intended."
+   ]
+  },
+  {
+   "lesson": "photo-lab-intrusive-igneous",
+   "id": "intrusive-igneous-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 1,
+   "key": 1,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed because no target age or grade level is provided.",
+    "The phrase \"None of the values overlap\" is awkward for qualitative crystal-size categories; \"These categories are distinct\" would be clearer."
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The stated order is scientifically correct for typical SiO₂ content: peridotite < basalt < andesite < rhyolite. However, compositional ranges can overlap slightly depending on classification and sample, so the claim that 'none of the values overlap' is somewhat too absolute."
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": false,
+   "verifier_errors": [
+    "The question is not fully unambiguous: obsidian and pumice are also generally glassy and may lack visible crystals, so the wording \"crystals too small to see\" can apply to more than just rhyolite."
+   ],
+   "verifier_warnings": [
+    "The explanation is factually correct but incomplete; it should distinguish rhyolite's fine-grained crystalline texture from obsidian's glassy texture and pumice's vesicular, commonly glassy texture.",
+    "Age appropriateness cannot be assessed because the target learner age or grade level is not provided."
+   ]
+  },
+  {
+   "lesson": "photo-lab-extrusive-igneous",
+   "id": "extrusive-igneous-photo-lab-check-5",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-2",
+   "gen": "next_grade",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The statement that grain sizes do not overlap is an oversimplification; the categories are conventionally ordered, but natural grain-size distributions can overlap.",
+    "\"Shale (mud)\" is appropriate for this level but is a simplified description, since shale consists primarily of compacted clay- and silt-sized particles."
+   ]
+  },
+  {
+   "lesson": "photo-lab-clastic-sedimentary",
+   "id": "clastic-sedimentary-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-carbonate-rocks",
+   "id": "carbonate-rocks-photo-lab-check-1",
+   "gen": "next_grade",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The phrase \"first metamorphosed\" is somewhat awkward or ambiguous; \"What rock does limestone become when it is metamorphosed?\" would be clearer.",
+    "Rock names need not be capitalized in the stem."
+   ]
+  },
+  {
+   "lesson": "photo-lab-carbonate-rocks",
+   "id": "carbonate-rocks-photo-lab-check-2",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Conglomerate or breccia containing abundant carbonate fragments or cement could also fizz, so the item assumes standard representative specimens."
+   ]
+  },
+  {
+   "lesson": "photo-lab-evaporite-silica-iron",
+   "id": "evaporite-silica-iron-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The hardness difference is small: halite is typically Mohs 2–2.5, while gypsum is Mohs 2. A scratch test can separate them but may be inconclusive with poorly chosen tools or specimens.",
+    "The explanation would be more precise if it stated that halite is generally slightly harder than gypsum, rather than assigning halite a fixed hardness of 2.5."
+   ]
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-2",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": []
+  },
+  {
+   "lesson": "photo-lab-coal-bauxite",
+   "id": "coal-bauxite-photo-lab-check-3",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The wording 'Which test' is slightly imprecise because coal rank is a classification based on properties such as carbon content, rather than a single specific test."
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The labels 'grade 1' and 'grade 2' are an oversimplification and are not universally standardized; it would be more precise to say that slate has a finer-grained texture and phyllite is slightly coarser and has a silky sheen due to higher metamorphic grade.",
+    "Age appropriateness cannot be fully assessed without knowing the target learner age or educational level."
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-2",
+   "gen": "next_grade",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 2,
+   "key": 2,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The wording 'on the List' is awkward; 'from the list' would be clearer.",
+    "The sequence from slate to phyllite is a generalized metamorphic progression and can vary with composition and conditions."
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-3",
+   "gen": "rank",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 3,
+   "key": 3,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The sequence is correct for the standard introductory metamorphic-grade progression, though actual metamorphic conditions can overlap among broad rock categories such as mica schist and gneiss."
+   ]
+  },
+  {
+   "lesson": "photo-lab-foliated-metamorphic",
+   "id": "foliated-metamorphic-photo-lab-check-4",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed because the target learner age or grade level is not specified."
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-1",
+   "gen": "lookalike",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The explanation is accurate for calcitic marble. Dolomitic marble may react weakly or require scratching/powdering, so 'fizzes vigorously' is not universal."
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-2",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "The reaction depends on mineral composition: calcitic marble fizzes vigorously, whereas dolomitic or impure marble may react weakly. The item is unambiguous under the usual assumption that the marble is calcite-rich.",
+    "Age appropriateness cannot be fully assessed without the intended learner age or grade level; the terminology is appropriate for introductory geology."
+   ]
+  },
+  {
+   "lesson": "photo-lab-non-foliated-metamorphic",
+   "id": "non-foliated-metamorphic-photo-lab-check-3",
+   "gen": "unique_value",
+   "agreed": true,
+   "verdict": "solver_agrees",
+   "solver_choice": 0,
+   "key": 0,
+   "ambiguous": false,
+   "verifier_passed": true,
+   "verifier_errors": [],
+   "verifier_warnings": [
+    "Age appropriateness cannot be fully assessed because the learner's age or grade level was not provided."
+   ]
+  }
+ ]
+}

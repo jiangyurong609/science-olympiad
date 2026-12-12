@@ -1,0 +1,201 @@
+[
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+    "purpose": "Spectral response, channel assignment, actual permitted-mission imagery",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites",
+    "purpose": "Landsat5\u20139 bandpasses; native versus delivered pixel size",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://documentation.dataspace.copernicus.eu/Data/Sentinel2.html",
+    "purpose": "MSI bands and resolutions; restrict lessons to permitted2A/2B",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel1.html",
+    "purpose": "SAR metadata and backscatter; permitted1A/1B historical data only",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://science.nasa.gov/mission/srtm/",
+    "purpose": "SRTM elevation, radar-derived product interpretation",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/sar",
+    "purpose": "SAR backscatter and InSAR interpretation",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.nasa.gov/image-article/tracking-spring-flooding/",
+    "purpose": "Actual Landsat9 flood image and mission metadata",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "purpose": "NASA media usage and third-party credit exceptions",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://science.nasa.gov/mission/terra/",
+    "purpose": "Terra MODIS/ASTER instrument context",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://ecostress.jpl.nasa.gov/science",
+    "purpose": "ECOSTRESS temperature and plant water stress",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.goes-r.gov/spacesegment/abi.html",
+    "purpose": "GOES ABI instrument, temporal/spectral monitoring",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description",
+    "purpose": "NLCD class legend and definitions",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+    "purpose": "Cloud/aerosol/quality masks and valid comparison",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+    "purpose": "Remote sensing physical principles",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/Remote_Sensing_B.pdf",
+    "purpose": "Prior-year four-task sample, format only",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html",
+    "purpose": "MSI current substantive documentation, restrict satellites2A/2B",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/",
+    "purpose": "Scale, patterns, texture, context, legend and image interpretation",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.nasa.gov/missions/aqua/amazing-earth-satellite-images-from-2018/",
+    "purpose": "Exact government image credits and acquisition metadata; select only eligible missions",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.usgs.gov/faqs/how-are-contour-lines-drawn-topographic-maps",
+    "purpose": "Contour interpretation and topographic scale",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction",
+    "purpose": "Qualitative refraction and normal; exclude numerical Snell testing",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+    "purpose": "Polarization mechanisms qualitatively; no Malus/Brewster quantitative expansion",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation",
+    "purpose": "Wien quantitative, Stefan\u2013Boltzmann qualitative only",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/",
+    "purpose": "Orbit types, coverage and revisit; historical operation statements are dated",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+    "purpose": "Map symbols, datum, marginal information and contours",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://www.usgs.gov/faqs/what-a-topographic-map",
+    "purpose": "Topographic maps and contour concepts",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://ntrs.nasa.gov/api/citations/20010069261/downloads/20010069261.pdf",
+    "purpose": "Primary radiance/irradiance definitions; retain exact page-specific excerpt for teaching",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://appliedsciences.nasa.gov/sites/default/files/2023-02/Fundamentals_of_RS.pdf",
+    "purpose": "NASA ARSET fundamental sensor types, resolutions and image interpretation; restrict quantitative scope to manual",
+    "approval": "unverified_until_cached_and_reviewed"
+  },
+  {
+    "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers",
+    "purpose": "Independent exam-review repair: glacier motion, radar backscatter, or resampling principles; exact source still requires fetch/content validation."
+  },
+  {
+    "url": "https://science.data.nasa.gov/disasters/data-gallery/capella-backscatter",
+    "purpose": "Independent exam-review repair: glacier motion, radar backscatter, or resampling principles; exact source still requires fetch/content validation."
+  },
+  {
+    "url": "https://pro.arcgis.com/en/pro-app/3.3/help/data/imagery/pixel-size-of-image-and-raster-data-pro-.htm",
+    "purpose": "Independent exam-review repair: glacier motion, radar backscatter, or resampling principles; exact source still requires fetch/content validation."
+  },
+  {
+    "url": "https://support.esri.com/en-us/gis-dictionary/radiometric-resolution",
+    "purpose": "Independent review repair, authoritative instrument/physics definition."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+    "purpose": "Independent review repair, authoritative instrument/physics definition."
+  },
+  {
+    "url": "https://science.nasa.gov/missions/landsat/flying-high-landsat-8-sees-the-international-space-station/",
+    "purpose": "Pushbroom imaging, along-track spacecraft motion; no ISS event questions."
+  },
+  {
+    "url": "https://pro.arcgis.com/en/pro-app/3.3/help/analysis/image-analyst/the-image-classification-wizard.htm",
+    "purpose": "Exact exam review repair: classification workflow, geospatial overlay, groundwater subsidence."
+  },
+  {
+    "url": "https://developers.arcgis.com/documentation/spatial-analysis-services/feature-analysis/combine-data/overlay-layers/",
+    "purpose": "Exact exam review repair: classification workflow, geospatial overlay, groundwater subsidence."
+  },
+  {
+    "url": "https://www.usgs.gov/mission-areas/water-resources/science/land-subsidence",
+    "purpose": "Exact exam review repair: classification workflow, geospatial overlay, groundwater subsidence."
+  },
+  {
+    "url": "https://mynasadata.larc.nasa.gov/basic-page/albedo-values",
+    "purpose": "Exact whole-paper coverage repair: albedo, landslides, ASTER thermal capability."
+  },
+  {
+    "url": "https://www.usgs.gov/faqs/what-a-landslide-and-what-causes-one",
+    "purpose": "Exact whole-paper coverage repair: albedo, landslides, ASTER thermal capability."
+  },
+  {
+    "url": "https://asterweb.jpl.nasa.gov/characteristics.asp",
+    "purpose": "Exact whole-paper coverage repair: albedo, landslides, ASTER thermal capability."
+  },
+  {
+    "url": "https://ecostress.jpl.nasa.gov/downloads/atbd/ECOSTRESS_L2_ATBD_LSTE_2018-03-08.pdf",
+    "purpose": "Source-only algorithm basis for qualitative spectral emissivity and emitted radiance. No extra quantitative equation is assessed."
+  },
+  {
+    "url": "https://www.fws.gov/media/meandering-river-0",
+    "purpose": "Source/rights/metadata for original USFWS aerial photograph used in unfamiliar mapping comparison."
+  },
+  {
+    "url": "https://modis.gsfc.nasa.gov/about/specifications.php",
+    "purpose": "Direct NASA MODIS band/resolution specification for formal instrument comparison."
+  },
+  {
+    "url": "https://atmosphere-imager.gsfc.nasa.gov/links/modis-instrument",
+    "purpose": "NASA MODIS instrument band, resolution and thermal-channel specification; original specifications site returns502."
+  }
+]

@@ -1,0 +1,1833 @@
+{
+ "checks": {
+  "fw-precipitation-climatic-controls-reasoning": {
+   "kind": "science",
+   "input_sha256": "15c64e387faed75cd44cdbe12122f9978c1f8e455bcd37fd369441d22171c946",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Step 3 on orographic ascent and lake-effect snow is scientifically sound but not needed to answer the runoff question; it introduces scope drift unless precipitation-pattern controls are an intended extension.",
+     "The cited source supports lake-effect processes but does not directly support the core claims about infiltration, evapotranspiration, groundwater, or annual water budgets."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:16.495797+00:00"
+  },
+  "fw-hydrologic-cycle-fluxes-reasoning": {
+   "kind": "science",
+   "input_sha256": "102000f592658c7157d0cf986e5811423ecb2bd8630eef46a294dd1001cf626d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The response should state explicitly that only the lake's net storage change is determined; the separate inflow/outflow components, groundwater exchange, recharge, evaporation, water level, and residence-time distribution remain unknown.",
+     "Because the prompt says both totals include all boundary-crossing transfers, discussion of an unmeasured boundary-flux residual is conditional and may confuse students unless clearly labeled as a general caution rather than an unresolved term in this calculation.",
+     "V/Q residence time is scientifically reasonable enrichment, but it is not needed to answer the prompt and should be included only if residence times are within the intended scope. Clarify that V/Q requires a defined storage volume and representative throughflow."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:18.598079+00:00"
+  },
+  "fw-watersheds-divides-basins-reasoning": {
+   "kind": "science",
+   "input_sha256": "8e36ddb72d08155a463c284a06175e79a138a58834df96ec09426654045672bc",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The examples correctly show that four first-order headwaters can yield either Strahler order 3 or order 2, depending on topology. It may help to state explicitly that the second case assumes the remaining first-order tributaries join successively along an existing order-2 channel.",
+     "The Shreve magnitude statement is correct under the stated loop-free/tree-network assumption, with each first-order headwater assigned magnitude 1. Stream-order and drainage-density classifications can also depend on map scale and channel-identification criteria; the response appropriately notes this for drainage density.",
+     "The cited USGS watershed source may not independently document every stream-order, Shreve-magnitude, or karst-groundwater statement, so those claims should be checked against suitable hydrology references if citations are required."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:22.154585+00:00"
+  },
+  "fw-discharge-velocity-regimes-reasoning": {
+   "kind": "science",
+   "input_sha256": "618f626ccfe02ffb862cca07a8e43c83857e8865dc29489950158f453db49337",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The volume calculations are correct: each triangular stormflow excess volume is 360,000 m³, assuming the stated durations are the full baseflow-excess durations and the peaks are excess discharge above baseflow.",
+     "The statements about probability and Manning’s equation are scientifically accurate but are not needed to answer the prompt; they may be better labeled as optional enrichment.",
+     "“Different lag times” is plausible but not specified by the prompt. If retained, clarify that timing differences do not affect the volume comparison when the hydrograph shapes and durations are otherwise defined.",
+     "For maximum clarity, explicitly state that the comparison concerns stormflow volume above baseflow, not total streamflow volume."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:26.393785+00:00"
+  },
+  "fw-reservoirs-residence-time-budgets-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "6bbef1cab3f6807faee1585003100bc834cb7ab903f8732635c8506b9bba063e",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Compute dS = P − ET − Q for each year: Year 1 = −70 mm, Year 2 = +110 mm, Year 3 = +20 mm, Year 4 = −40 mm, and Year 5 = −120 mm. The greatest storage loss is the most negative change, in Water year 5, which is choice index 1."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Compute dS = P - ET - Q for each year: Year 1 = -70 mm, Year 2 = 110 mm, Year 3 = 20 mm, Year 4 = -40 mm, and Year 5 = -120 mm. The greatest storage loss is the most negative change, occurring in Water year 5."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Compute dS = P - ET - Q for each year: Year 1 = -70 mm, Year 2 = 110 mm, Year 3 = 20 mm, Year 4 = -40 mm, and Year 5 = -120 mm. The greatest loss is the most negative change, Water year 5. The 120 km² area is unnecessary because all values are already given as depths."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:29.208316+00:00"
+  },
+  "fw-floods-recurrence-intervals-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "cb9ebbaffd64b7eb1f24f48d14ec87440ba12e4457a11ba1c08900140817cec1",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 3,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The annual peak discharges show the largest value as 1594 m^3/s in 2015 and the second-largest as 1509 m^3/s in 2016. Therefore, the correct choice is 2016 (zero-based index 3)."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 3,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The largest annual peak is 1594 m³/s in 2015, and the second-largest is 1509 m³/s in 2016. Therefore, the correct choice is 2016."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 3,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The largest annual peak is 1594 m^3/s in 2015, and the second-largest is 1509 m^3/s in 2016. Therefore, the correct choice is 2016."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:10.627021+00:00"
+  },
+  "fw-sediment-properties-reasoning": {
+   "kind": "science",
+   "input_sha256": "7ce72043872a6efb76bac3fef73b9d8546fa68402020759f77f494f20435f0d8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The explanation is scientifically accurate and fully answers the prompt. For additional precision, note that clay may flocculate, increasing its effective settling rate, and that remaining suspended still requires sufficient turbulence or upward flow; settling is not determined by particle size alone.",
+     "The statement about bedform inference is correct but optional enrichment for this prompt. If retained, bedform interpretation also depends on flow depth, sediment supply, and bed-material characteristics, not just grain size and flow regime."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:32.542864+00:00"
+  },
+  "fw-precipitation-climatic-controls-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "15aa781850b91086657266b7bd977c61ee9b56ecf222cf7748693dfac285538d",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The prevailing wind is west-to-east, so stations east of the crest (S3) are downwind; among the downwind stations S4, S5, and S6, S6 has the lowest precipitation (210 mm/yr) and the lowest P/PET ratio (210/1240 ≈ 0.17), indicating the driest conditions and deepest rain shadow."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The crest is at S3, and prevailing winds blow west to east, so the downwind rain-shadow stations are S4, S5, and S6. S6 is farthest downwind and has the lowest precipitation (210 mm/yr) and lowest P/PET ratio (210/1240), making it the driest station in the rain shadow."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The explanation lists leeward precipitation values but should explicitly state that they correspond to S4, S5, and S6 respectively and that S6 is the driest, matching the keyed answer."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The prevailing wind is west-to-east, so stations S4, S5, and S6 are downwind of the crest at S3. S6 is the driest: it has the lowest precipitation (210 mm/yr), the highest PET (1240 mm/yr), and the smallest P/PET ratio, indicating the strongest moisture deficit."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:34.840720+00:00"
+  },
+  "fw-longitudinal-profile-base-level-reasoning": {
+   "kind": "science",
+   "input_sha256": "82fd1b00dbd54fffc29df2cf50c310b193e71fe20f6dd317871a9587566f4b90",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The response is scientifically sound and appropriately conditional. For added clarity, it could state that downstream bed incision/degradation is the most direct expected response to sediment starvation, while bank erosion is reach- and bank-material-dependent rather than inevitable.",
+     "The cited USGS source supports general sediment-transport concepts but may not directly document every downstream dam-response claim; a source on sediment trapping and downstream sediment starvation could optionally be added."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:36.382919+00:00"
+  },
+  "fw-zones-water-table-aquifers-reasoning": {
+   "kind": "science",
+   "input_sha256": "83e8136a226471b74ad7813359a8acb3fcc81938116186978ecd2079111c7501",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The calculation is correct: heads are 92 m and 88 m, the gradient is 0.020, Darcy flux is 0.24 m/day, and discharge is 72 m³/day from A toward B. For maximum clarity, state explicitly that the 300 m² area is a saturated cross-sectional area normal to flow and that 72 m³/day is the discharge magnitude. The pumping and karst/fracture caveats are scientifically reasonable optional enrichment, but are not needed to answer the prompt."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:40.947000+00:00"
+  },
+  "fw-longitudinal-profile-base-level-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "e38ca6a5fdc6cb2a6314d53d78b5b9205c459021357c0fa66beafb1450696d22",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Gradients are: A-B = (860-779)/18 = 4.5 m/km; B-C = (779-746)/(24-18) = 5.5 m/km; C-D = (746-703)/(50-24) ≈ 1.65 m/km; D-E = (703-682)/(80-50) = 0.7 m/km. Therefore, Reach B-C is steepest."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The C-D gradient is 43/26 = 1.65 m/km, which is appropriately rounded to 1.7 m/km."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Using gradient = elevation drop / horizontal distance: A-B = (860-779)/18 = 4.5 m/km; B-C = (779-746)/6 = 5.5 m/km; C-D = 43/26 ≈ 1.65 m/km; D-E = 21/30 = 0.7 m/km. Therefore, Reach B-C is steepest."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "C-D is 43 m / 26 km = 1.65 m/km, appropriately rounded to 1.7 m/km."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Using gradient = elevation drop / distance: A-B = (860−779)/18 = 4.5 m/km; B-C = (779−746)/6 = 5.5 m/km; C-D = 43/26 ≈ 1.65 m/km; D-E = 21/30 = 0.7 m/km. Reach B-C is steepest."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:48.602032+00:00"
+  },
+  "fw-stream-order-networks-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "b19520a1aa7125de091987d72b9ad727e5e0fa6e2c44d89cf88d59bea81c0201",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Each upper Y-shaped source pair forms an order-2 stream. On the left, two order-2 streams join to form order 3. On the right, an order-2 stream joins an order-1 tributary and remains order 2. At the central junction, order 3 joins order 2, so the main stream remains order 3. P and Q are labels on stream segments, not junctions."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The left network forms order 2 streams that join to produce order 3. The right network is order 2. At the final junction, order 3 joins order 2, so the main stream retains order 3. Therefore, choice 0 ('3') is correct."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The left network forms order 2 branches that join to produce order 3 before reaching the central junction. The right network is order 2. At the central junction, order 3 joins order 2, so the main stream retains order 3. Therefore, the first choice is correct."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:49.815045+00:00"
+  },
+  "fw-lake-formation-shorelines-reasoning": {
+   "kind": "science",
+   "input_sha256": "08f8ac4c9f2c58728d50a5595fa1476485fa21060c9d70ca54f5eb6f10d0db99",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Site A is appropriately described as consistent with a fen, but Site B should likewise be phrased as consistent with or suggestive of a swamp. Woody vegetation and seasonal flooding are strong clues, but definitive wetland identification normally also considers hydric soils and hydrology.",
+     "A summer temperature profile demonstrates stratification only if the measured temperatures show a substantial vertical gradient, such as a thermocline. The prompt gives no actual temperature values, so no specific stratification conclusion is justified.",
+     "A temperature profile at one time cannot by itself establish the lake's complete mixing regime. The statements about dimictic lakes and the factors affecting mixing are accurate, but the example should explicitly distinguish observed thermal structure from inferred annual mixing type.",
+     "The hydroperiod description could be more precise: hydroperiod refers to the timing, duration, frequency, and sometimes depth of inundation or saturation, not merely water level.",
+     "The lake-related claims are scientifically sound, but the listed EPA wetland source does not substantiate the limnology claims about stratification, mixing regimes, or nutrient status. A limnology source would improve support."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:04.652697+00:00"
+  },
+  "fw-zones-water-table-aquifers-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "550bc5b637e5b1ffd4737210223d054ab1f17c18ce27c60930fb133ed5301edd",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "W2’s screen is in the lower sand-and-gravel layer, which is overlain by a clay confining layer. Its water level is 132 m above sea level, well above the top of that aquifer (about 80 m), indicating pressure and a potentiometric level above the aquifer. Thus it taps a confined aquifer."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "W2's screen is in the lower sand-and-gravel layer beneath the clay confining layer, so it taps a confined aquifer. The water level in W2 is 132 m above sea level, well above the aquifer's top (approximately 80 m), indicating pressure that causes water to rise above the aquifer."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "W2's well screen is in the lower sand-and-gravel layer beneath the clay confining layer. Its water level is 132 m above sea level, well above the top of that aquifer (about 80 m), indicating pressure in a confined aquifer and a potentiometric level above the aquifer top."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:58.745276+00:00"
+  },
+  "fw-karst-dissolution-landforms-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "12736890b27a6b7cd1abea76011a13b8c5f3386e3cd334af6bffacf2c46fe57b",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "B marks a closed surface depression in the limestone, characteristic of a sinkhole formed by dissolution or collapse."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "B marks a closed surface depression in the limestone, characteristic of a sinkhole formed by dissolution or collapse."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "B marks a closed surface depression in the limestone, which is a sinkhole formed by dissolution or collapse."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:59.638680+00:00"
+  },
+  "fw-sedimentary-structures-flow-reasoning": {
+   "kind": "science",
+   "input_sha256": "4ac325566bce5c61adec628c9b8d5e1882cb99302e50eccf30d2facf7b031321",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "“Migrating bedforms” is an interpretation inferred from the cross-beds, not a directly stated observation; phrasing it as evidence consistent with bedform migration would better model observation-versus-inference reasoning.",
+     "Rounded gravel and a channel-shaped erosional base support fluvial deposition but are not diagnostic by themselves; other flowing-water settings, including ephemeral streams or tidal channels, remain possible. The response’s qualification that the interpretation is not unique appropriately addresses this.",
+     "Desiccation cracks support wet sediment followed by drying/exposure, but do not by themselves prove that the mud was deposited by the same river system. Mentioning floodplain, pond, or abandoned-channel mud as possible contexts would be optional enrichment.",
+     "If paleoflow direction is discussed, the answer could note that cross-bed dip direction is most reliable when bedform geometry, tectonic rotation, and three-dimensional exposure are adequately constrained. The existing caveat is generally sufficient."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:06.846878+00:00"
+  },
+  "fw-lake-budgets-stratification-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "ffee52783a0a12779b681bef718e9ea1f69c2f803615be75b5f776828ea00049",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "In July, temperature drops from 24.1°C at 8 m to 17.6°C at 10 m, a 6.5°C change over 2 m—the largest temperature change per 2-m layer. Therefore, the thermocline is between 8 and 10 m."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "In July, temperature drops from 24.1°C at 8 m to 17.6°C at 10 m, a 6.5°C change over 2 m—the largest change among the measured layers. Thus, the thermocline is between 8 and 10 m."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "In July, temperature drops from 24.1°C at 8 m to 17.6°C at 10 m, a 6.5°C change over 2 m—the steepest change among all measured layers. Thus the thermocline is 8 to 10 m."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:08.524947+00:00"
+  },
+  "fw-land-use-change-reasoning": {
+   "kind": "science",
+   "input_sha256": "0275bde2f315c23e2635f1271730b9f3f877e05a7a0bf64f06b80f9080d05ae4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The prompt’s phrase “pollutant delivery” is ambiguous: the worked example correctly shows that instantaneous delivery (load) rises, but total storm-event delivery cannot be determined without concentration and discharge over the event duration. State this conclusion explicitly.",
+     "The cited USGS groundwater-contamination source may not directly support the stormwater load calculations or flood-control discussion; a source addressing discharge, pollutant loads, stormwater runoff, or watershed land-use effects would be more relevant."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:09.844788+00:00"
+  },
+  "fw-wetlands-types-hydrology-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "244330659deb5cd619af8332fd8f5b1de2d962c6ccb6c10baff32b5aa92ee1bd",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has a negative monthly mean water level in all 12 months, so no months have standing water above the soil surface. Under the stated operational thresholds, it is classified as having rare or brief standing water (fewer than 3 months)."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has negative monthly mean water levels in all 12 months, so it has 0 months above the soil surface. Under the stated rule, this is fewer than 3 months with standing water: rare or brief standing water."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has monthly mean water levels below zero in all 12 months, so it has 0 months with standing water above the soil surface. Under the stated thresholds, this is rare or brief standing water (fewer than 3 months)."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "method": "Actual three blind solver/image verifier rounds transferred after block and image byte-hash equality checks",
+   "source": "data/review/dp-coach-2027/course-checkpoint-review.json",
+   "human_sme_approved": false
+  },
+  "fw-topographic-maps-freshwater-reasoning": {
+   "kind": "science",
+   "input_sha256": "94933fe6262b0930f5219ba686e21ddcc4eba565226692f07def81ee8c6c0da0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The groundwater response should explicitly distinguish inferring flow direction from estimating flow rate. Direction requires spatially distributed water-level elevations and well locations; estimating rate additionally requires hydraulic conductivity (including anisotropy) and, for pore-water velocity, effective porosity.",
+     "For a two-dimensional potentiometric map, three or more suitably distributed, noncollinear wells are generally needed to define a hydraulic gradient; two wells only establish head change along their connecting line. Similar measurement times are important, but transient conditions may require simultaneous measurements or a time-series analysis.",
+     "The supplied source supports the streamflow portion but does not substantiate the groundwater claims; a groundwater-flow source would improve documentation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:04.071512+00:00"
+  },
+  "fw-sedimentary-structures-flow-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "b5a8939cc0793092fc94b3a2fb6de3d3164c355e601c89ce5f161b9beea362a4",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Panel C shows polygonal desiccation cracks (mud cracks) viewed from above, which form when a muddy surface dries in air."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Panel C shows polygonal mud cracks viewed from above, characteristic of a muddy surface that dried and contracted in air."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Panel C shows a polygonal network of cracks viewed from above, characteristic of mud cracks formed when wet sediment dries in air."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:17.648827+00:00"
+  },
+  "dp-orig-hydro-1-written-0": {
+   "kind": "science",
+   "input_sha256": "aa4f68e74596c398f528fb231a2242cea065e8df013bbdce239eda2ceb19d8e6",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:07:26.017472+00:00"
+  },
+  "fw-water-pollution-quality-treatment-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "6239b44846aae83cc90db74560df5bb82e7e94f55db9e02cba90863ec8d0b38a",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The lowest measured dissolved oxygen is 3.0 mg/L at station S4, located 20 km downstream of the outfall. Thus the correct choice is \"20 km\"."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The DO saturation value is not needed to determine the lowest measured DO, but it does not affect the answer."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The lowest measured dissolved oxygen is 3.0 mg/L at station S4, which is 20 km downstream of the outfall. This corresponds to choice index 2."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The DO saturation value is not needed to identify the minimum."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The lowest measured dissolved oxygen is 3.0 mg/L at station S4, located 20 km downstream of the outfall."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:24.779143+00:00"
+  },
+  "fw-topographic-maps-freshwater-visual-transfer": {
+   "kind": "visual",
+   "input_sha256": "7f797a2d54689dedd02d8b1bd667d41178679285194d3c177f5d498c356f0df1",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "A is on the 340 m contour and B is on the 240 m contour, so the elevation change is 100 m. Their coordinate distance is sqrt((3.57-0.89)^2+(3.45-1.08)^2) = 3.58 km. The average gradient is 100/3.58 = 27.95 m/km, which rounds to 28.0 m/km."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "A is on the 340 m contour and B is on the 240 m contour, so the elevation change is 100 m. Their coordinate distance is sqrt((3.57-0.89)^2 + (3.45-1.08)^2) = 3.58 km. Average gradient = 100/3.58 = 27.95 m/km, which rounds to 28.0 m/km."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "A is on the 340 m contour and B is on the 240 m contour, so the elevation change is 100 m. Their coordinate distance is sqrt((3.57-0.89)^2 + (3.45-1.08)^2) = 3.5776 km. The average gradient is 100/3.5776 = 27.95 m/km, which rounds to 28.0 m/km."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:07:50.500744+00:00"
+  },
+  "dp-orig-hydro-1-written-6": {
+   "kind": "science",
+   "input_sha256": "e94c5590a2dd495bb960bf1e016ac6753a3af97749fe73dc3fca35dac12a22dc",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The explanation that flow “swings” toward the outer bank is a simplification; faster, deeper helical flow and secondary circulation commonly concentrate erosion there. The keyed answer and rubric are nevertheless scientifically acceptable.",
+     "The statement that all pores below the water table are filled with water is a standard simplification; trapped air or local heterogeneity can occur. It does not affect the correctness of the keyed distinction between the water table and capillary fringe.",
+     "For maximum precision, stream capacity can be described as the quantity or mass rate of sediment a stream can transport under specified conditions, but the existing wording is acceptable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:06.290763+00:00"
+  },
+  "dp-orig-hydro-2-written-0": {
+   "kind": "science",
+   "input_sha256": "71525f11b062eaced8fb9768f414215f04cf87938c63b2f44264ed63a65be3ff",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 1's explanation mentions atmospheric residence time, which is not needed to answer the river-versus-ice-sheet comparison; it would be clearer to state that river residence times are generally much shorter and vary with basin and flow conditions. The rubric should also avoid implying that the caveat about individual molecules having different ages is required for full credit, since the storage-to-throughput explanation alone directly answers the prompt.",
+     "All other answers, figure readings, scientific explanations, numerical values, and partial-credit rules are accurate and appropriately scoped."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:07:29.800489+00:00"
+  },
+  "dp-orig-hydro-1-written-12": {
+   "kind": "science",
+   "input_sha256": "ff4c81ee7ee07bdd2e7c8639f73cfc9f278e804b2692795c85efce45781fcc2c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:19.174351+00:00"
+  },
+  "dp-orig-hydro-2-written-6": {
+   "kind": "science",
+   "input_sha256": "a36c5ced7f8bbc4f4df5d484404cb1546f32663de271eda808fee184b7c012e4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "For additional precision in the turnover item, the answer could mention that cooling toward approximately 4 °C increases surface-water density, promotes convective sinking, and allows wind-driven mixing once stratification weakens. The existing answer is scientifically acceptable.",
+     "The fen comparison could optionally state that bogs are typically ombrotrophic, acidic, and nutrient-poor, while fen chemistry varies with its groundwater and surface-water sources. The existing answer appropriately avoids treating fen pH as fixed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:23.146563+00:00"
+  },
+  "dp-orig-hydro-2-written-12": {
+   "kind": "science",
+   "input_sha256": "9fcce5467086b4d3bc128bfe96b2c9ce1f9ed32aaa8dd5b2da3aed931912c466",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 49's answer says “bacteria,” while organic-waste decomposition may also involve fungi and other microorganisms; the rubric appropriately accepts broader microbial wording. Consider using “microorganisms” in the reference answer for maximum scientific precision.",
+     "Item 1 appropriately qualifies paleoflow interpretation, since foreset dip commonly indicates downstream migration in fluvial dunes or bars but should not be treated as universally diagnostic in every depositional setting."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:25.226457+00:00"
+  },
+  "dp-orig-hydro-3-written-6": {
+   "kind": "science",
+   "input_sha256": "977e44636117576a2f5f3b7d9a1a1135131c9d06d119916a2bf160899a3c3c4d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 1 rubric wording is slightly imprecise: a shorter channel reduces travel distance and can make the flood peak arrive sooner, but does not necessarily increase flow velocity or \"routing speed.\" Smoothing can reduce hydraulic resistance and increase velocity under otherwise comparable conditions. Consider separating these ideas explicitly in the rubric.",
+     "For the eutrophication item, explicitly accept scientifically equivalent nutrient forms such as nitrate, ammonium, phosphate, and other bioavailable nitrogen or phosphorus compounds, rather than only the element names nitrogen and phosphorus.",
+     "The explanation that denser seawater moves inland is simplified; the primary mechanism is reduced freshwater hydraulic head and a weakened seaward hydraulic gradient, with density differences influencing the freshwater-saltwater interface. The keyed answer itself states this more accurately.",
+     "The lake and wetland numerical answers are correct: the largest July temperature change is 6.8 °C from 4–6 m, and Site X reaches its maximum level of 30 cm in September."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:31.181196+00:00"
+  },
+  "dp-orig-hydro-3-written-12": {
+   "kind": "science",
+   "input_sha256": "f549b7d0e5ec3142f8013c5b4c4aa59eaab367ffce3c06b6242c2e6e17131427",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:36.221178+00:00"
+  },
+  "dp-orig-hydro-3-written-0": {
+   "kind": "science",
+   "input_sha256": "62fdf294ce57f08eccf9849657f13c0ef1d98deaaef044a6e0675781532ab38d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:25.068065+00:00"
+  },
+  "fw-hydraulic-head-darcy-science-correction": {
+   "kind": "science",
+   "input_sha256": "76a6ca3de4ac7c2cfac31d119c9a5a3cc814130ae5e43c9bb7061538550136b0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The material is scientifically accurate for an introductory saturated-groundwater treatment of Darcy's law.",
+     "For maximum precision, identify q as Darcy flux (specific discharge), with units of length/time; volumetric discharge is Q = qA.",
+     "The equation q = -K∇h assumes an isotropic scalar hydraulic conductivity. In anisotropic media, K is a tensor, and the equation should be written q = -K·∇h.",
+     "The statement about increased K assumes the hydraulic-head gradient and flow cross-sectional area remain unchanged. Greater K increases Darcy flux, and consequently discharge if area is also fixed.",
+     "Vector notation and differential-gradient language may be somewhat advanced for Division B, so an equivalent one-dimensional form, q = -K(dh/dl), could improve accessibility."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:11.184518+00:00"
+  },
+  "fw-karst-hydrology-science-correction": {
+   "kind": "science",
+   "input_sha256": "dc5b72ee5dbfc222c74c5b095243039a29e2d72be6edffc072494fe079c5baaa",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The bound that onset speed is strictly less than 4,000/12 m/h assumes the 12-hour negative sample means the dye was not yet detectable and that the 16-hour positive sample establishes detection by that time. Because sampling detects concentration relative to a threshold, it does not determine the true arrival/onset time continuously.",
+     "“Rapid detection indicates a short warning time” is reasonable in the stated monitoring context, but actual warning time also depends on sampling frequency, laboratory/field detection limits, reporting, and response time.",
+     "The 200 m/h peak speed is correctly labeled an apparent sampled-peak speed; the actual concentration maximum could occur between sampling times and does not necessarily represent mean groundwater or solute velocity."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:35:11.540103+00:00"
+  },
+  "fw-sediment-properties-science-correction": {
+   "kind": "science",
+   "input_sha256": "e26e673386926660f020585f0c1231dc6d3fafdbbeb5b6d01c0b42fdb3b3b694",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The table uses a valid explicit boundary convention, but many standard Wentworth references state boulder as greater than 256 mm and cobble as 64–256 mm (including 256 mm). Because exact-boundary conventions can vary, the material should identify its convention as a deliberate convention rather than implying it is the only universal one.",
+     "For maximum precision, note that sediment “diameter” is an idealized or measured grain-size dimension; irregular grains may be classified using sieve size or a specified axis. This is optional enrichment, not a substantive defect.",
+     "The statement that gravel includes granules, pebbles, cobbles, and boulders is scientifically appropriate in the Wentworth size classification, although some references use slightly different wording or boundary conventions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:12.033408+00:00"
+  },
+  "fw-sediment-transport-science-correction": {
+   "kind": "science",
+   "input_sha256": "b2d3b8d5619deb3e50184a9652ffb93b4be0d3d6ede613c6d0f3e257094eac1e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Wash-load terminology varies somewhat among texts and transport frameworks. It may be useful to state explicitly that wash load is a subset of suspended load, not synonymous with all suspended sediment, and that its boundary is not a universal fixed particle-size threshold.",
+     "The passage is scientifically conceptual and contains no numerical work to verify. For assessment use, award credit for equivalent explanations based on settling velocity, turbulence, bed contact, or grain-size representation in the bed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:13.094043+00:00"
+  },
+  "fw-water-pollution-quality-treatment-science-correction": {
+   "kind": "science",
+   "input_sha256": "81e4ae762a872c67f14df2a6c65943f475df18c98593688a0971ba7f1332dddd",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The cue \"Indicator of pollution\" is somewhat overbroad: coliforms, especially total coliforms, are indicators of possible fecal contamination or sanitary conditions rather than definitive proof of pollution or pathogens. The detail appropriately qualifies this, but the cue could be revised to \"Indicator of possible fecal contamination.\"",
+     "\"Sediment such as silt and suspended solids\" is slightly imprecise because silt is a type of particle and suspended solids may include organic material as well as sediment. Consider: \"Suspended particles, including silt and organic matter, create turbidity.\"",
+     "The dissolved-oxygen card is accurate but simplified: nutrient enrichment lowers dissolved oxygen primarily through increased algal production and subsequent microbial decomposition, and not every nutrient increase necessarily produces low oxygen. The detail already identifies decomposition, so this is suitable for Division B with that causal qualification understood.",
+     "The listed scientific source directly supports the E. coli discussion but does not obviously provide primary support for every other card. For teaching materials, add authoritative sources such as EPA, USGS, or state water-quality references for turbidity, pH, and dissolved oxygen."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:18.692552+00:00"
+  },
+  "fw-paleochannels-preserved-deposits-science-correction": {
+   "kind": "science",
+   "input_sha256": "7952498ae737ea67b1eee7b9b2d967047da9990ef353f8af8433404c961e9591",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The statement that fluvial deposits, terraces, and sediment textures record climate and tectonic influences is broadly correct but potentially overgeneralized: these features provide evidence that must be interpreted with stratigraphic, geomorphic, and regional context, and they do not uniquely distinguish climatic from tectonic causes.",
+     "A paleochannel is primarily a geomorphic feature or former channel; it may contain fluvial sediment, but not every preserved deposit associated with an old channel is itself a paleochannel. The next-step wording appropriately says “evidence,” but this distinction could be made explicit.",
+     "The summary gives useful caveats for lacustrine deposits and varves, but it does not yet state concrete diagnostic criteria for distinguishing fluvial, lacustrine, paleochannel, and terrace evidence. Adding examples such as channel geometry, cross-bedding or point-bar deposits, lake laminations, and terrace elevation/soil development would improve preparation for unfamiliar samples.",
+     "The varve description is appropriate for a typical glacial lake, but the cited Tufts educational source and Wikipedia links should supplement, not replace, authoritative geomorphology or sedimentology references."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:15.859438+00:00"
+  },
+  "dp-orig-hydro-1-science-correction-55": {
+   "kind": "science",
+   "input_sha256": "9446c6de9dd4f4be43078871270b3d839f07d25dc5275f98feb8a4f242bc153f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The explanation could show the intermediate calculation explicitly: distance = sqrt((800−500)^2 + (1600−600)^2) = 1044.03 m, gradient = 10.6/1044.03 = 0.01015, and q_parallel = 30(0.01015) = 0.3046 m/day, which rounds to 0.30 m/day. This is an optional clarity improvement, not a scientific defect.",
+     "The empty accepted-answer list is acceptable only if the platform uses key_value and tolerance for numeric grading. If alternate numeric formats are handled manually or through accepted strings, accepting 0.3046, 0.305, and 0.30 would be fair."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:13.694502+00:00"
+  },
+  "dp-orig-hydro-3-science-correction-55": {
+   "kind": "science",
+   "input_sha256": "d0a715f7f7f27e7713fb42b872cf262b9c30aec57788b0347d04f9f82d26a6ab",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The 3-point rubric is underspecified: it should indicate fair partial credit, such as credit for computing the 984.9 m W2–W3 distance and/or the approximately 0.00305 gradient, and accept equivalent unrounded or scientifically equivalent numeric forms. The stated tolerance does accept the correct rounded result, however.",
+     "The explanation rounds the gradient to 0.0030; giving the more precise value (3.05 × 10^-3) would make the numerical work easier to verify."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:20.219721+00:00"
+  },
+  "dp-orig-hydro-3-science-correction-48": {
+   "kind": "science",
+   "input_sha256": "e1c37ec957e27ad02071d80e0d4b3e234c98ef6593f3af28684a0594e760636e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:21.435874+00:00"
+  }
+ },
+ "history": [
+  {
+   "id": "fw-sedimentary-structures-flow-reasoning",
+   "kind": "science",
+   "input_sha256": "b9ce9028d5f67ef5a10627c3944017dc570686eaadaab01d1786ea637720af2d",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The worked example does not explicitly answer the prompt's central question: it should characterize the river interpretation as reasonably strong or strongly supported but not unique, rather than only listing supporting evidence and caveats.",
+     "It instructs the learner to state an alternative and a distinguishing observation but does not actually provide either one. A complete example should name an alternative interpretation, such as an aeolian or tidal/fluvial-mixed setting, and give an observation that could discriminate among them.",
+     "The evidence is supportive but not independently diagnostic: rounded gravel, a channel-shaped erosional base, cross-beds, and desiccation cracks can occur in more than one depositional setting. The example should explicitly state that the combined interpretation is stronger than any single observation but remains non-unique."
+    ],
+    "warnings": [
+     "Clarify that desiccation cracks indicate subaerial exposure and drying of cohesive, water-saturated sediment; saying merely that they indicate 'drying of wet sediment' is broadly correct but imprecise.",
+     "The fining-upward discussion is scientifically reasonable but introduces an observation not present in the prompt. Either identify it as optional enrichment or explain that it is a hypothetical additional observation.",
+     "A useful distinguishing observation could include channel-fill architecture and repeated fining-upward successions for fluvial deposition, versus highly well-sorted, well-rounded sand with large-scale high-angle cross-beds and scarce mud for an aeolian alternative. Equivalent scientifically justified observations should also be accepted.",
+     "The source link may support bedform and cross-bed concepts, but it should not be treated as authority for the entire environmental interpretation; the reasoning should stand on sedimentologic principles."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:05.904934+00:00"
+  },
+  {
+   "id": "fw-topographic-maps-freshwater-reasoning",
+   "kind": "science",
+   "input_sha256": "edd0fcd47e3fdd0542b1184a274724289abba9efc3c06a2fe6ac34b806d6b83a",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The third step is unrelated to the stated stream-gauging question. It introduces groundwater head contours, aquifer screens, and subsurface pathways without an observation or quantity in the prompt to match, so the worked example lacks coherent scope.",
+     "The groundwater statement is imprecise: 'well contours' should be described as water-table or potentiometric-head contours, and the perpendicular-flow claim should explicitly refer to the Darcy-flow direction under an isotropic hydraulic-conductivity model. As written, this material could confuse students even though its general idea is scientifically sound."
+    ],
+    "warnings": [
+     "The first two steps correctly explain that equal stage does not guarantee equal discharge after channel alteration. It may be useful to state explicitly that a new rating relation or discharge measurement at the observed stage is needed, rather than merely assuming the prior rating remains valid.",
+     "The surface-float statement is appropriately cautious; no single universal correction factor should be implied because the conversion from surface speed to cross-section mean velocity depends on site conditions.",
+     "The heading suggests a broader observation-to-quantity matching activity, whereas the prompt is a single conceptual question. Either revise the heading or add clearly separated groundwater prompts if that material is intended as enrichment.",
+     "The cited USGS source is relevant to stage, discharge, and rating curves, but it does not appear necessary for the unrelated groundwater-contour material."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:16.958309+00:00"
+  },
+  {
+   "id": "fw-lake-formation-shorelines-reasoning",
+   "kind": "science",
+   "input_sha256": "0e88cf3314b09caf67f98c6e1dcc137542ef806c90c220961ba7e8834bd24675",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The worked-example steps substantially exceed the prompt's scope: the prompt asks for wetland classification, but the final step introduces lake thermal stratification, mixing regimes, and nutrient status. This is unrelated to the stated task and may confuse learners or indicate content copied from a different lesson.",
+     "The wording that a marsh is dominated by \"emergent soft-stemmed vegetation\" is broadly appropriate, but it is presented as an absolute definition. Marshes are generally dominated by herbaceous vegetation, which may include emergent, floating, or submerged forms depending on the classification system."
+    ],
+    "warnings": [
+     "Site A is best classified as a fen, and Site B as a swamp or wooded/floodplain swamp. The prompt is scientifically supportable, but accepting equivalent answers such as \"groundwater-fed peatland\" for fen and \"forested wetland\" or \"floodplain forest\" for swamp would make assessment fairer.",
+     "The statement that bogs depend mainly on precipitation is appropriate for ombrotrophic bogs but should not be treated as an absolute rule for every peatland described as a bog; hydrology and classification terminology vary by system.",
+     "The statement that a fen need not have one fixed pH is correct. Mineral-rich groundwater commonly raises fen pH relative to bogs, but fens can be acidic, so pH alone should not be required for credit.",
+     "Hydroperiod includes more than water level and seasonal duration; timing, frequency, depth, and duration of inundation or saturation may all be relevant.",
+     "The lake-related statements are generally scientifically accurate as optional enrichment: temperature profiles indicate thermal structure rather than directly measuring oxygen, dimictic lakes typically mix twice annually, and shoreline shape alone does not establish trophic status. They should be removed from this example or placed in a clearly labeled separate lake lesson.",
+     "No explicit rubric is supplied. If this is assessed, award partial credit for identifying fen from peat plus mineral groundwater and swamp from woody vegetation plus flooding, even if the learner omits the explanatory rationale."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:56.152534+00:00"
+  },
+  {
+   "id": "fw-floods-recurrence-intervals-visual-transfer",
+   "kind": "visual",
+   "input_sha256": "fe69cd7c7164da7dc77e01e3fb921beacf4e4d273072c453f2aaff7b319bcaeb",
+   "result": {
+    "passed": false,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "The largest annual peak is 1594 m^3/s in 2015. The second-largest is 1509 m^3/s in 2016, corresponding to choice index 1."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": false
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:57:31.186570+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-6",
+   "kind": "science",
+   "input_sha256": "93371e8fc99f98e68b727e621cb554fcd800491053ed9b5f0e5d62cd95e7bbab",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 1: The answer is accurate, but the explanation phrase “capacity is the total load” could be misread as the sediment actually being transported rather than the maximum amount the stream can transport under specified conditions. “Capacity is the maximum sediment load the stream can carry” would be more precise.",
+     "Item 2: “The fastest flow swings toward the outer bank” is acceptable but informal. A more precise explanation would reference the thalweg and/or secondary, helicoidal circulation that concentrates erosion on the outer bank.",
+     "Item 4: The distinction is scientifically adequate, although the capillary fringe is not always bounded by a sharply defined upper surface. The answer appropriately identifies the water table as the atmospheric-pressure boundary and notes that capillary water can extend above it.",
+     "Item 5: “Surface tension lifts water” is a reasonable introductory explanation, but “capillary forces caused by surface tension and adhesion” would be more precise. The capillary fringe may be nearly saturated near its base and progressively less saturated upward.",
+     "Item 6: The response is sufficient for the point value. For greater completeness, it could mention dissolved carbon dioxide forming carbonic acid and groundwater enlarging fractures and conduits over time. The rubrics generally allow scientifically equivalent wording and provide reasonable partial credit."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:30.426892+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-0",
+   "kind": "science",
+   "input_sha256": "44c1d7721fc8e5a7ec303e96b71ee099dde951d982db14b8d68f0f05f48ae583",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Items 8 and 10 refer to a figure that is not included in the supplied material. Therefore, the stated answers (3 and 2) cannot be verified, and the questions are not answerable as presented.",
+     "The explanation for item 8 only asserts the orders present ({1: 9, 2: 6, 3: 2}) without showing how the network produces them. Because the figure is missing, the calculation and final order cannot be checked."
+    ],
+    "warnings": [
+     "The rubrics for items 8 and 10 award either full credit or zero despite being two-point stream-ordering questions. Consider awarding partial credit for correctly ordering most of the network or correctly applying the ordering rules except for one localized error.",
+     "The explanation for item 3 is scientifically adequate, although it could be more precise by stating that water vapor exits primarily through leaf stomata after water is transported through the plant.",
+     "The explanation for item 7 is scientifically accurate. Descending air generally warms adiabatically and has lower relative humidity after moisture loss on the windward slope; this does not necessarily mean the air contains absolutely no water vapor.",
+     "The answer for item 12 is acceptable for standard surface-water terminology, though 'topographic drainage divide' would be more precise than simply 'high ground,' since some divides are subtle rather than prominent ridges.",
+     "The answer and explanation for item 13 are scientifically accurate. 'Trellis' is the expected pattern, and the reference to weak belts is appropriate but not necessary for full credit."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:24.305477+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-0",
+   "kind": "science",
+   "input_sha256": "2f815d8a0b008c9f746b20ed40adacc09ca32d7d2e704fad5c1ff0adaf6e1473",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Position 8 is not independently assessable because the stem refers to a figure/table that is not included. The station elevations, precipitation, PET values, station labels, and mountain-crest location are needed to verify that S6 is the driest downwind station and that the cited precipitation values are correct.",
+     "Position 13's explanation is scientifically misleading: dendritic drainage does not branch 'randomly.' It develops under relatively uniform lithology/resistance and weak structural control, with tributaries generally joining at acute angles. The identification itself is correct, but the explanation should be corrected or not credited if explanation quality is being assessed."
+    ],
+    "warnings": [
+     "Position 1 is scientifically sound, but the explanation would be stronger and more directly responsive if it explicitly compared ice-sheet storage/throughput with river residence times; atmospheric residence time is not necessary to answer the question and may distract from the requested comparison.",
+     "Position 8's criterion should specify whether 'driest' means lowest mean annual precipitation, greatest aridity (for example, lowest P/PET), or another metric. Including PET in the stem suggests aridity may be intended, whereas the answer cites only precipitation.",
+     "Position 11 is acceptable, but the mechanism could be more complete by mentioning enhanced evaporation, atmospheric instability/convection, and continued cooling as moist air rises and produces snowfall downwind. The current answer is sufficient for the stated two-point rubric.",
+     "Position 13 asks only for the pattern name, so the full-credit identification rubric is appropriate; however, if the explanation is displayed as instructional content, the erroneous 'randomly' wording should be removed.",
+     "Positions 14 and 19 are scientifically accurate and their rubrics accept the stated answers. Scientifically equivalent wording such as 'second order' and 'inner bend/inner bank deposition' should remain acceptable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:32.953563+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-12",
+   "kind": "science",
+   "input_sha256": "0ad849345aba274027b07c659c0ad00303967b89a42324a4b6b53cdf1cd93fd8",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The two figure-dependent items cannot be verified from the material provided because the temperature/depth figure and groundwater-head contour map are absent. The numerical claim that the largest July temperature change is 7.2 °C over 6–8 m, and the resulting northeast groundwater direction, may be correct, but the supplied assessment is not independently checkable or usable without those figures.",
+     "The rubrics for the explanatory questions are too generic and do not identify the specific partial-credit components. For example, the bog question should separately specify precipitation-dominated water supply, nutrient-poor conditions, and acidic conditions; the kettle question should distinguish the buried/dead-ice block from its melting and resulting depression. This ambiguity can produce inconsistent scoring even though the reference answers are scientifically sound."
+    ],
+    "warnings": [
+     "The thermocline answer is scientifically appropriate only if all depth intervals are the same 2 m, as stated, and if 6–8 m has the greatest temperature difference. More precisely, the steepest interval should be identified by the greatest temperature gradient (temperature change per unit depth), not merely by a large absolute temperature drop; equal interval widths make those equivalent here.",
+     "Kettle-basin formation is accurately described. The answer could be slightly more complete by stating that the depression commonly fills with water to form a kettle lake, although this is not necessary if the prompt asks only how the basin forms.",
+     "The bog response is accurate as a typical description, but not every bog is strictly rain-fed; some receive groundwater or surface-water inputs. Retaining wording such as 'typically' or 'mainly precipitation-fed' is appropriate.",
+     "Raindrop imprints generally support exposure of wet sediment to rainfall and subsequent rapid burial or preservation. They do not by themselves establish the exact timing or duration of exposure, so the answer should be scored for the supported conditions rather than for an overly specific burial history.",
+     "The reservoir response is scientifically sound: sediment trapping can produce sediment-starved downstream water and bed incision and/or bank erosion. Bank erosion is not inevitable in every channel, so answers identifying downstream bed erosion, channel incision, or sediment deficit should also receive full credit when adequately explained.",
+     "The groundwater direction is correct under the usual isotropic-aquifer assumption: flow is from higher hydraulic head toward lower head, approximately perpendicular to water-table contours. The stem or scoring guidance should state or imply that assumption, since heterogeneity and anisotropy can make actual flow directions depart from the contour-normal direction.",
+     "The explanatory rubrics appropriately reject a bare term for full credit, but they should explicitly accept equivalent terms such as 'dead ice,' 'buried ice block,' 'ombrotrophic/precipitation-fed,' 'subaerial exposure,' 'sediment-starved flow,' and 'downstream incision' where scientifically applicable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:36.340720+00:00"
+  },
+  {
+   "id": "fw-topographic-maps-freshwater-visual-transfer",
+   "kind": "visual",
+   "input_sha256": "6175b6d31d2691356c3ea95a6a77711f17192657b3844b232cfc6489b30e71f5",
+   "result": {
+    "passed": false,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Point A lies on a higher contour (about 340 m) than point B (about 240 m). Water flows downhill from A to B; the coordinate change is westward and southward, so the stream flows toward the southwest."
+      },
+      "verifier": {
+       "passed": false,
+       "errors": [
+        "The statement that every contour is labelled is not true in the figure: at least the lowest and highest visible contour lines lack elevation labels. The correct direction is southwest because elevation decreases from about 340 m at A to about 240 m at B, but the explanation's claim about V-shaped contours is not clearly supported by the drawn contours; the direction should instead be justified directly from the elevation gradient."
+       ],
+       "warnings": []
+      },
+      "passed": false
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:29.356566+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-6",
+   "kind": "science",
+   "input_sha256": "9e50b3c5910922ec011dc20bf3828d12a82a6daeeab8da324d1af3e5a32df0da",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Items 3 and 5 refer to a figure that is not included in the supplied material. Their numerical answers (\"6 to 8 m\" and \"Jun\") therefore cannot be independently checked, and the questions are not answerable as presented without the figures."
+    ],
+    "warnings": [
+     "Item 3's all-or-nothing rubric is acceptable only if the figure clearly identifies a single steepest 2-m interval; consider allowing equivalent interval notation such as \"between 6 and 8 m depth.\"",
+     "Item 4 is scientifically sound, but the explanation could be more precise by noting that autumn surface cooling increases density until the lake approaches temperature/density uniformity; in freshwater, density is greatest near 4 °C. Cooling below that before ice formation can instead make surface water less dense.",
+     "Item 1 is accurate, though braiding is favored by several interacting factors, including high sediment supply, variable discharge, erodible banks, and relatively steep gradient. The answer appropriately identifies sufficient conditions rather than implying that excess sediment alone is always necessary.",
+     "Item 2 is accurate for a connected karst system. \"Little filtering\" is a useful generalization, but acceptance should include rapid transport through enlarged fractures, conduits, or sinkholes with limited soil/unsaturated-zone attenuation.",
+     "Item 6 appropriately avoids treating all fens as having identical pH. Rubric scoring should accept wording such as mineral-rich groundwater or surface-water influence versus predominantly precipitation-fed conditions, even if students do not explicitly mention community diversity."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:36.529400+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-12",
+   "kind": "science",
+   "input_sha256": "723ed9694776e60827436707546a3fb3ab050b762daa52a5542e69d79014a83e",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Item 52 is not answerable as provided: it refers to a figure and a table of point coordinates, but neither the figure nor the table is included. The keyed answer \"Toward the northeast\" therefore cannot be verified, and the item lacks the information needed to determine stream-flow direction."
+    ],
+    "warnings": [
+     "Item 48 is scientifically sound, including the useful qualification that foreset dip indicates paleoflow direction only in a supported river interpretation. For maximum clarity, the answer could explicitly mention erosion on the stoss/upstream face and deposition on the lee/downstream face, but this is optional enrichment rather than an error.",
+     "The rubrics for items 48–51 use a highly generic two-point allocation. They are usable because the references identify the required content, but they would be fairer and more consistent if they explicitly assigned one point to each requested component—for example, process plus interpretation in item 48, oxygen-consuming decomposition plus downstream oxygen reduction in item 49, and infiltration plus runoff in item 50.",
+     "Items 49–51 are scientifically accurate and appropriately scoped. Scientifically equivalent wording such as aerobic microorganisms, oxygen-consuming decomposition, agricultural runoff, or diffuse agricultural sources should receive credit.",
+     "Item 52's rubric awards full credit for the keyed direction and zero otherwise, which is reasonable only after the referenced map and coordinate table are supplied and the direction is independently checked from them."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:37.571408+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-3-written-0",
+   "kind": "science",
+   "input_sha256": "2f19f37266ae79a8943b5c272d54ce8ea0303158b25b2acb2eb33ce2625f0553",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:01:33.348981+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-3-written-6",
+   "kind": "science",
+   "input_sha256": "725954918990b8fb459bfb5c69e2b9d4e3c55b3ac07814b592571d546e4ca639",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Items 3 and 5 reference figures that are not included, so the numerical/month answers cannot be independently checked for scientific accuracy or answer-key correctness.",
+     "Item 3's answer may be correct, but without the temperature-depth figure it is impossible to verify that 4–6 m contains the steepest 2-m temperature change.",
+     "Item 5's answer may be correct, but without the wetland water-level figure it is impossible to verify that September is the highest month at Site X."
+    ],
+    "warnings": [
+     "Item 1 is scientifically sound for flood-wave timing: channel straightening and smoothing generally increase velocity and reduce travel time. The explanation explicitly supports the faster arrival but does not explain the reduced attenuation; this is not a substantive problem because the stem asks primarily about timing, and the rubric should award the mechanism point only when the response explains the relevant change.",
+     "Item 2 is scientifically accurate. For maximum clarity, the answer should explicitly state that the named problem is saltwater intrusion before describing the mechanism; the current wording effectively does so.",
+     "Item 3 uses a reasonable operational definition of the thermocline as the steepest measured 2-m interval. The rubric should accept equivalent interval notation such as 4–6 m or the layer between 4 m and 6 m.",
+     "Item 4 is accurate: phosphorus and nitrogen are appropriate nutrient examples. The rubric should award credit for either nutrient when two correct nutrients are requested, including scientifically equivalent forms such as phosphate and nitrate, while avoiding credit for substances that are not nutrients merely associated with eutrophication.",
+     "Item 5's all-or-nothing rubric is appropriate for a single month-identification question only if the figure is clear and one month is unambiguously highest. The missing figure prevents checking that condition.",
+     "Item 6 is scientifically accurate as a general distinction: swamps are dominated by woody plants, whereas marshes are dominated by herbaceous or soft-stemmed plants. The rubric should also accept terms such as woody versus nonwoody/herbaceous vegetation and should not require the specific examples of reeds and cattails."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:43.655988+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-6",
+   "kind": "science",
+   "input_sha256": "c3ca840677307a5750c65daf4d4795dd717a109a71b53856bc5a2263ce205f50",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 18: For maximum precision, define capacity as the total mass or volume of sediment a stream can transport per unit time under stated conditions; the provided wording is scientifically acceptable.",
+     "Item 19: The explanation could mention the thalweg and/or helicoidal flow, but identifying faster flow and erosion at the outer bank is sufficient.",
+     "Item 30: The water-table definition is appropriately precise. The capillary fringe's upper boundary can be diffuse rather than sharply defined, but this does not create an error.",
+     "Item 31: Capillary rise is more precisely attributed to adhesion, cohesion, and capillary forces rather than surface tension alone; the provided explanation is acceptable at Division B level."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:12.710487+00:00"
+  },
+  {
+   "id": "fw-sedimentary-structures-flow-reasoning",
+   "kind": "science",
+   "input_sha256": "5c691993c4e70e83970c1b12b94f15e77f9d68f4fe42d3f40de3b33b8567038c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The interpretation is appropriately qualified, but “migrating bedforms” is an inference from cross-bedding rather than a direct observation; label it as inferred bedform migration.",
+     "Cross-bed foreset dip generally provides paleoflow direction for current-ripple or dune cross-strata, but students should be reminded that true three-dimensional bed orientation and bedform type must be established; an apparent dip in an outcrop may be misleading.",
+     "Rounded gravel, a channel-shaped base, and desiccated overlying mud support a fluvial or ephemeral-stream history but do not uniquely establish a river. Other water-laid channel settings, such as tidal or outwash channels, may be possible depending on the broader evidence. “Reasonably strong but not unique” appropriately addresses this limitation.",
+     "A fining-upward succession can reflect waning transport or channel abandonment, but it is not diagnostic by itself. The statement that several layers are not automatically separate floods is scientifically appropriate.",
+     "The cited animation may support general bedform and cross-bedding concepts, but the example’s broader reasoning about channel fills, paleoflow, and alternative depositional environments should not be presented as directly established by that single source."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:03.190077+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-0",
+   "kind": "science",
+   "input_sha256": "3462baef0506c72bb48983de13fdca999d50abc4aab3761edf0700ec55d8b4cf",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure includes a label P, but none of the provided questions uses it. This is not scientifically harmful, but it may distract competitors or indicate an omitted question; remove it or add the intended question.",
+     "For the identification-only rubrics, consider listing representative accepted terms (for example, “drainage divide,” “watershed divide,” or “topographic divide”) rather than relying only on the general phrase “scientifically equivalent wording.”"
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:22.251824+00:00"
+  },
+  {
+   "id": "fw-topographic-maps-freshwater-visual-transfer",
+   "kind": "visual",
+   "input_sha256": "d431036a58039b6c97399f2501ec6dd27ae5f220eee2e0168d0b0f7888d99571",
+   "result": {
+    "passed": false,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Elevation increases from point B in the southwest (about 240 m) toward point A in the northeast (about 340 m). A stream flows downhill, so it flows from A toward B, generally southwest."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Point A is at a higher elevation (about 340 m) than point B (about 240 m). Streams flow downhill, so the stream flows from A toward B. Since B is southwest of A on the map, the direction is toward the southwest."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 0,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Point B is at a lower elevation (about 240 m) than point A (about 340 m). Since streams flow downhill, the stream flows from B toward A, generally toward the northeast."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": false
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:35.230441+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-12",
+   "kind": "science",
+   "input_sha256": "d22933ece1da2b4cc2b040778b774dda8dd4b3b7d3b69b819f2b99fd80946074",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Several 2-point rubrics are all-or-nothing despite testing more than a bare one-word identification. In particular, the groundwater item should award partial credit for recognizing that groundwater flows from higher hydraulic head toward lower head, even if the map direction is missing or slightly imprecise. The thermocline item could similarly award partial credit for identifying the correct region but misstating the exact interval.",
+     "The repeated generic rubric language is not well matched to several prompts. For example, the bog question asks for water source and nutrient/acidity conditions, not a mechanism, comparison, or evidence; the rubric should explicitly assign one point to precipitation-based recharge and one point to acidic, nutrient-poor conditions. The raindrop-imprint item likewise needs explicit criteria for subaerial exposure and, if intended, preservation/burial."
+    ],
+    "warnings": [
+     "The reservoir answer is broadly correct, but 'erodes its bed and banks' is more categorical than the information given supports. Clear-water releases commonly cause downstream bed degradation/incision; bank erosion is possible but depends on bank material, channel geometry, and flow conditions. The answer or rubric should make bank erosion optional rather than required.",
+     "The groundwater direction assumes a homogeneous, isotropic aquifer so that flow is perpendicular to water-table contours. That is the standard map-reading assumption, but it should be stated or implied clearly because anisotropy can alter the flow direction.",
+     "The bog answer is appropriate for a typical ombrotrophic bog, but not every peatland classified as a bog is exclusively precipitation-fed. Wording such as 'typically precipitation-fed' would be more scientifically precise.",
+     "The scientific answers themselves are otherwise accurate: the July thermocline is correctly identified as 6–8 m, the kettle-basin mechanism is correct, preserved raindrops indicate subaerial exposure, and groundwater generally flows from high head toward low head."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:33.463432+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-0",
+   "kind": "science",
+   "input_sha256": "7a8a04cbd519ca547b777851cca6ced96c435f37fb42f6c6e8dc3bd7f2e5e121",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Item 13's explanation states that, without structural control, streams branch 'randomly.' Dendritic drainage is not random; its tree-like branching reflects relatively uniform resistance/lithology and weak structural control, along with slope and drainage-network processes. Replace this with scientifically accurate wording.",
+     "Several two-point rubrics use an all-or-nothing rule without explaining how partial understanding should be scored. For example, a response to the rain-shadow item that correctly identifies the leeward side but names the wrong station, or a response to the point-bar item that identifies the inside bend but gives an incomplete process, has no stated partial-credit treatment. The point-bar rubric does provide 1 point for each component, but the identification-only rubrics do not."
+    ],
+    "warnings": [
+     "Item 1's explanation mentions atmospheric residence time ('about a week'), which is scientifically reasonable but is not needed to answer the ice-sheet-versus-river comparison and does not itself explain the mechanism. The main answer and reference correctly use storage relative to throughput; retain that as the central explanation.",
+     "The explanation for the lake-effect item is correct, but it could be more complete by mentioning enhanced instability/convection as the warmed, moistened air moves over the lake and produces downwind precipitation.",
+     "The reference for item 1 contains a duplicated final period ('age..'). This is only a typographical issue.",
+     "The answer and references are otherwise scientifically accurate: S6 is the driest downwind station, the lake-effect mechanism is valid, Strahler ordering gives second order, and point bars form by deposition on the inside of meanders."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:27.364963+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-6",
+   "kind": "science",
+   "input_sha256": "15067e07bcd338e2f7b95e7ef3b4f5daa4ff214cb98491bda2c2b946d3b79159",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The 2-point rubrics for the two figure-identification questions are all-or-nothing. Consider allowing limited partial credit for a scientifically reasonable broader thermocline interval that includes the steepest 6–8 m layer, or for correctly identifying June as the maximum while making a minor transcription error.",
+     "The turnover answer is scientifically adequate, but it would be more precise to state that freshwater reaches maximum density near 4 °C; surface cooling to approximately that temperature allows sinking and wind-driven whole-lake mixing. Below approximately 4 °C, further cooling makes surface water less dense and can inhibit turnover.",
+     "The karst explanation is appropriate for a rapid-threat scenario, but 'little filtering' is not universal: attenuation varies with soil cover, epikarst, conduit structure, and discharge. The stem's use of 'can' makes the answer acceptable, but the rubric could explicitly accept rapid conduit transport with limited or variable filtration.",
+     "The fen/bog response is accurate in context, especially because the stem specifies a rain-fed bog. For maximum precision, the rubric could accept that fens commonly receive groundwater or surface-water inputs and are often more mineral-rich, while avoiding a requirement that every fen have a particular pH or that every bog be exclusively precipitation-fed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:37.257768+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-3-written-0",
+   "kind": "science",
+   "input_sha256": "9e0ccf47970c31c63aad5bc00783614822f9c2c3eddd2b3f07098a4222f7adae",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The playa explanation is scientifically imprecise: evaporation can leave dissolved salts and other evaporite minerals, but fine sediment is primarily deposited by runoff, settling, or wind. Revise to state that inflowing water and wind deposit sediment, while evaporation concentrates and precipitates salts.",
+     "The Strahler-order rubric is all-or-nothing despite the problem requiring a multistep calculation. Awarding 1 point for substantially correct intermediate stream orders or method, with 1 point for the correct final order, would provide fair partial credit."
+    ],
+    "warnings": [
+     "For the playa item, include the actual term “playa” or “playa lake” in the reference answer, while explicitly accepting an accurate descriptive response such as “dry lake bed in a closed arid basin.”",
+     "The distance-from-ocean answer is broadly valid, but “less direct access to ocean moisture” should not be treated as universally true; atmospheric circulation, topography, season, and moisture recycling can make inland precipitation highly variable.",
+     "Knickpoints commonly migrate upstream through erosion, but migration is not inevitable in every setting; this statement is acceptable as enrichment but should not be required for credit.",
+     "The Strahler calculation itself is correct: the outlet stream is fourth order, with nine first-order, five second-order, two third-order, and one fourth-order segments."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:50.890694+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-12",
+   "kind": "science",
+   "input_sha256": "aaec91664e6c2f3a78b6c6621498fa99f098495fbed149adf712699ffb2b6074",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 52's all-or-nothing rubric could be made fairer by awarding partial credit for identifying that flow is from A to B/downhill even if the compass direction is omitted or slightly misstated; accept 'northeast,' 'north-northeast,' or equivalent wording for full credit.",
+     "For item 49, the explanation field could explicitly define biochemical oxygen demand as oxygen consumed by microbial decomposition, although the answer itself adequately explains the requested mechanism.",
+     "The item 48 answer appropriately uses 'generally' and limits the paleoflow inference to a supported river interpretation; this qualification is scientifically important because bedform orientation can be affected by complex or reversing currents."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:41.025724+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-3-written-6",
+   "kind": "science",
+   "input_sha256": "c4b9927cf0b893d13a74b4224bfaa7264281d2321bd00377e49630d3651b8dd2",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The eutrophication item asks students to name two nutrients but its rubric awards either 2 points for the complete answer or 0 for another identification. It should award partial credit, such as 1 point for correctly naming one relevant nutrient and 2 points for two relevant nutrients. Scientifically equivalent answers such as phosphate, nitrate, or other bioavailable forms should be accepted."
+    ],
+    "warnings": [
+     "The channel-straightening answer is broadly correct, but increased velocity and reduced attenuation are not guaranteed solely by straightening and smoothing. Flood-wave celerity, peak attenuation, and travel time also depend on slope, channel geometry, floodplain storage, discharge, and downstream conditions. Wording such as 'typically, under otherwise comparable conditions' would be more precise.",
+     "The channel answer conflates shorter travel distance with increased velocity: shortening the channel can reduce arrival time even if velocity is unchanged, whereas smoothing generally reduces hydraulic resistance and may increase velocity.",
+     "The swamp-versus-marsh distinction is appropriate for the intended level, but 'typically dominated by' would be more scientifically precise because wetland boundaries can be transitional and some marshes contain woody plants or some swamps contain substantial herbaceous vegetation.",
+     "The thermocline calculation is correct: the July change from 23.2 °C at 4 m to 16.4 °C at 6 m is 6.8 °C, larger than any other 2-m interval. The January profile and the wetland Site X maximum at September (30 cm) are also internally consistent. The saltwater-intrusion mechanism and the phosphorus/nitrogen answer are scientifically appropriate."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:03:54.441232+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-3-written-12",
+   "kind": "science",
+   "input_sha256": "960b66093cbed03e151b898b0be23154a56b174c708c6d0764fb27bbb64106bb",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Item 3 is not assessable as provided: the stem refers to a figure, contours, and a well-coordinate table, but none of those data are included. The stated answer \"Toward the south\" therefore cannot be independently verified, and the item may be unusable for students if the figure is actually omitted.",
+     "Item 3's rubric awards either full credit or zero, but it does not allow partial credit for identifying the correct groundwater-flow principle or describing flow from higher to lower hydraulic head if the final direction is incorrect. A partial-credit option would be fairer, especially if the map is difficult to interpret."
+    ],
+    "warnings": [
+     "Item 1's explanation is somewhat overgeneralized: sand and gravel fill can support a paleochannel interpretation, but such deposits alone do not establish that interpretation because they can occur in other settings. The answer and reference appropriately qualify this by noting that context is needed.",
+     "Item 3's explanation is scientifically sound for a simplified unconfined-aquifer map: groundwater generally flows down the hydraulic gradient, approximately perpendicular to water-table contours. Consider stating that the direction is inferred from decreasing hydraulic head and that local heterogeneity can cause deviations in real aquifers.",
+     "Items 1 and 2 are scientifically accurate and within the apparent Division B scope. Their rubrics appropriately accept equivalent wording and distinguish a bare identification from an explanation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:44.057642+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-1-written-0",
+   "kind": "science",
+   "input_sha256": "e0932b6722721b4beb6fea28fc7d3ab470020df254fe752612c5b26679a6d6a1",
+   "result": {
+    "passed": false,
+    "errors": [
+     "Item 10 is incorrect. Segment Q is correctly Strahler order 2, but the stem asks for segment Q and the provided answer is 2, so this item is actually scientifically correct. However, the explanation is mislabeled as referring to segment Q only and does not provide any meaningful justification; revise it to state that Q lies downstream of the confluence of two first-order streams, making it second order."
+    ],
+    "warnings": [
+     "The figure includes a marker labeled P, but none of the listed questions use it. This is not a scientific error, but removing the unused label or adding an item about it could reduce possible student confusion.",
+     "The transpiration explanation is accurate but could mention that water vapor is released primarily through stomata for greater precision."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:14.078434+00:00"
+  },
+  {
+   "id": "dp-orig-hydro-2-written-0",
+   "kind": "science",
+   "input_sha256": "3da0daa9a5177fefc546abf6aadf623a74f1c7805cf8a2873fb3b0440c6b568e",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The lake-effect item is too narrowly keyed to snow. The prompt asks how precipitation increases, and a relatively warm, ice-free lake can produce rain, mixed precipitation, or snow depending on atmospheric and surface temperatures. The answer and rubric should accept enhanced precipitation generally, with snow identified as a common cold-season outcome rather than a required result."
+    ],
+    "warnings": [
+     "For the lake-effect item, the reference answer states that air 'drops snow' but does not explicitly mention instability, ascent, condensation, or cloud formation. The rubric awards a point for those processes, so it should state that wording such as 'becomes unstable, rises, condenses, and produces enhanced downwind precipitation' earns that point, while accepting scientifically equivalent descriptions.",
+     "The ice-sheet answer is scientifically sound for bulk ice-sheet storage, but the explanation 'Ice sheets hold water for thousands of years' is a broad average/generalization. Residence times vary substantially within an ice sheet; the storage-to-throughput framing in the answer is the more precise basis for the explanation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:20.381107+00:00"
+  },
+  {
+   "id": "fw-topographic-maps-freshwater-visual-transfer",
+   "kind": "visual",
+   "input_sha256": "db6acb381ad55b0cedfa23cac72703575e8ed50568e2ecd1ab07a3d00d36ea79",
+   "result": {
+    "passed": false,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 1,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "A lies on the 340 m contour and B lies on the 240 m contour, so the elevation change is 100 m. Their coordinate distance is sqrt((3.57-0.89)^2 + (3.45-1.08)^2) = 3.58 km. Average gradient = 100/3.58 = 27.95 m/km, which rounds to 28.0 m/km; choice index 1."
+      },
+      "verifier": {
+       "passed": false,
+       "errors": [
+        "The correct gradient is 100/sqrt((3.57−0.89)^2+(3.45−1.08)^2) = 27.95 m/km, which rounds to 28.0 m/km. The keyed choice “28” is numerically equivalent but does not follow the requested one-decimal format, and the explanation’s “100 m over 3.58 km” yields 27.9 m/km if rounded to one decimal."
+       ],
+       "warnings": []
+      },
+      "passed": false
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T05:06:17.254707+00:00"
+  },
+  {
+   "id": "fw-sediment-transport-science-correction",
+   "kind": "science",
+   "input_sha256": "15ccf0af8f0ca837bf5a515398127bb2aff83a27a91c566ee3cac42f5b98efbd",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The comparison of “upward velocity from lift and drag” with settling velocity is physically oversimplified and partly incorrect. Drag is not inherently upward; vertical support can result from turbulent velocity fluctuations, pressure/lift effects, collisions, and fluid–particle interactions. The relevant balance is not simply a single upward velocity versus settling velocity.",
+     "The statement that sediment is suspended when upward motion is “approximately equal to” settling velocity is misleading. A suspended particle can have little or no mean vertical velocity while remaining aloft because turbulent diffusion offsets settling over time. Suspension depends on turbulence, particle settling velocity, bed shear, and the vertical concentration profile; it is not defined by equality of two instantaneous velocities.",
+     "The bed-load description is too categorical. Bed load generally moves near the bed by rolling, sliding, and/or saltation, but saltating particles can have substantial upward excursions, and the boundary between bed load and suspended load is gradual rather than a strict threshold based on upward motion being “much less” than settling velocity.",
+     "The passage does not adequately distinguish transport mode from particle location. Bed load and suspended load describe how sediment is transported, and a particle can transition between them; a particle’s instantaneous height alone does not reliably identify its load category. Wash load is sediment transported in suspension that is poorly represented in, or does not substantially exchange with, the channel bed, not merely sediment found at a particular height."
+    ],
+    "warnings": [
+     "The explanation would be stronger and more useful for Division B if it introduced the role of particle size and density, flow speed and depth, bed shear stress, and turbulence, while avoiding a requirement for advanced equations such as the Rouse profile unless appropriate to the event scope.",
+     "“Wash load” terminology and boundaries vary somewhat among sources. Accept scientifically equivalent descriptions such as fine sediment carried in suspension with little interaction or exchange with the bed, rather than requiring the exact wording that it is supplied mainly from upstream or the catchment.",
+     "No numerical work is included, so there are no calculations to verify. If this is intended as an answer key, it should specify fair credit for identifying traction/bed load, suspended load, and wash load even when students explain them using different but scientifically valid mechanisms."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:12.978167+00:00"
+  },
+  {
+   "id": "fw-karst-hydrology-science-correction",
+   "kind": "science",
+   "input_sha256": "dcadedcc1ab69137aaa64c77e441c8ebfcf402f3989d218440b8785e219b5702",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Clarify that 250 m/h is the apparent speed calculated using the 16-hour first-positive observation, whereas the inferred actual first-detection speed lies between greater than 250 m/h and less than 333.3 m/h under the stated sampling assumptions.",
+     "The interpretation assumes travel time is measured from injection to sampling, the dye was detectable at the stated threshold, and sampling did not miss an earlier short-lived signal. These assumptions are substantially acknowledged but could be stated more explicitly.",
+     "The statement that rapid karst connections imply limited attenuation should be qualified: rapid transport may reduce opportunities for attenuation, but attenuation depends on dilution, dispersion, sorption, degradation, and aquifer properties; travel time alone does not establish the amount of attenuation.",
+     "The cited point-bar and streamflow references appear unrelated to this dye-trace calculation, though their irrelevance does not affect the scientific correctness of the worked example."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:12.014079+00:00"
+  },
+  {
+   "id": "fw-paleochannels-preserved-deposits-science-correction",
+   "kind": "science",
+   "input_sha256": "53bc5c11100d259b40fe765995b3279a1881519c60ee26ac19815eba2dd2351a",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The statement that lacustrine deposits are commonly well sorted and laminated is too broad. Many lake sediments are fine-grained, well sorted, and laminated, but nearshore, deltaic, shoreline, mass-transport, biologically disturbed, or otherwise disturbed lacustrine deposits may be poorly sorted, massive, cross-bedded, or nonlaminated. Present these as common characteristics of some lake settings rather than general requirements for lacustrine deposits.",
+     "The description of paleochannels should not imply that full avulsion is the usual or necessary cause. Paleochannels can also result from channel migration, meander cutoffs, stream capture, tectonic or base-level changes, and other abandonment processes. Also, “full avulsion” is not essential terminology for the definition."
+    ],
+    "warnings": [
+     "“Fluvial deposits, terraces, and sediment textures record” climate and tectonic influences, but these interpretations are nonunique. Sediment supply, discharge, base level, basin geometry, vegetation, local substrate, and human modification can produce similar evidence; students should be taught to use multiple lines of evidence rather than assign a single cause.",
+     "A paleochannel may be intermittently reoccupied or only partly abandoned, so “inactive” is useful but should not be treated as an absolute requirement in every classification context.",
+     "The varve statement is appropriately qualified, but a light melt-season layer and dark non-melt-season clay layer are typical of many glacial lakes, not universal. Varve color, grain size, and even the number of layers per year can vary; annual interpretation may require independent chronology or corroborating evidence.",
+     "The summary provides no examples or criteria for distinguishing fluvial, lacustrine, paleochannel, and terrace evidence. For the proposed practice activity, an answer key should allow scientifically equivalent evidence-based interpretations and partial credit for correctly identifying features while giving a cautious, context-dependent explanation of past water conditions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:31:22.074229+00:00"
+  },
+  {
+   "id": "fw-karst-hydrology-science-correction",
+   "kind": "science",
+   "input_sha256": "73f484b4629a6b9017b43a6fe4c244af299c05c19c07550bdadc3612f2a5ba0d",
+   "result": {
+    "passed": false,
+    "errors": [
+     "The computed answer field reports only 250 m/h, but the prompt asks for apparent speeds from both the first positive detection and the concentration peak. It should also report the peak-based apparent speed: 4,000 m / 20 h = 200 m/h, along with the first-detection bound of 250–<333.3 m/h.",
+     "The statement that rapid observed connections imply limited attenuation is somewhat too broad if presented as a conclusion. Rapid transport generally allows less time for some attenuation processes, but the observation alone does not establish the degree of attenuation; it depends on contaminant properties, concentration, matrix exchange, dilution, and karst structure."
+    ],
+    "warnings": [
+     "The 250 m/h value is an apparent straight-line speed, not a groundwater or conduit velocity. The limitations are mostly stated correctly, but the answer should explicitly distinguish straight-line distance from the potentially longer actual flow path and distinguish peak arrival time from mean travel time.",
+     "The first-positive bound assumes the dye would have been detected if it had arrived during the preceding sampling interval and that detection timing is represented only by the sample times. Detection limits, intermittent transport, and sampling frequency could make the true arrival time earlier or make the bound inapplicable.",
+     "The 12-hour negative and 16-hour positive samples support an operational detection-time interval of greater than 12 and no later than 16 hours under the stated assumptions; the corresponding speed bound is at least 250 m/h and less than 333.3 m/h. This should be labeled a sampling-resolution bound, not a precise velocity estimate.",
+     "The cited Wikipedia pages are not needed to justify the numerical calculation and should not be treated as authoritative scientific sources; the educational content should stand on the stated assumptions and preferably use authoritative karst and dye-tracing references."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:33:14.673750+00:00"
+  },
+  {
+   "id": "fw-karst-hydrology-science-correction",
+   "kind": "science",
+   "input_sha256": "6cb50c1a7e23aace62b923e45dec426666dad8e375ca11babdc7e6c8b1d77ced",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The 250 m/h and 200 m/h values are apparent straight-line rates, not groundwater or conduit velocities; the response appropriately states this limitation. The first-detection bound assumes detectability would have been recorded at the 12-hour sample if present, and the peak-time calculation is only an observed-sample estimate.",
+     "The supplied point-bar and streamflow references are not directly relevant to the karst dye-tracing calculation. More directly relevant sources on tracer tests, karst transport, detection limits, and breakthrough curves would improve documentation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T16:34:29.694555+00:00"
+  },
+  {
+   "id": "fw-wetlands-types-hydrology-visual-transfer",
+   "kind": "visual",
+   "input_sha256": "17c7dd62e93cb6bbb1278b13e00799d015fc0566fc7af9d7526142e02d637fd3",
+   "result": {
+    "passed": true,
+    "rounds": [
+     {
+      "round": 1,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has negative water levels in all 12 months, meaning the water table remains below the soil surface and there is no standing water. Thus it falls into the 'Saturated, with little or no standing water' class."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The explanation is correct but could be more explicit: Site Y has 0 months with positive water levels, so it is saturated with little or no standing water."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 2,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has negative water levels in all 12 months, meaning the water table remains below the soil surface and there is no standing water. It therefore does not meet the permanently or seasonally flooded criteria and is classified as saturated, with little or no standing water."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": [
+        "The explanation is correct but could be more explicit: Site Y has 0 months with positive water levels, so it is classified as saturated, with little or no standing water."
+       ]
+      },
+      "passed": true
+     },
+     {
+      "round": 3,
+      "solver": {
+       "chosen_index": 2,
+       "ambiguous": false,
+       "insufficient": false,
+       "reason": "Site Y has negative water levels in all 12 months, meaning no standing water above the soil surface. It therefore does not meet the permanently flooded or seasonally flooded criteria and falls into the supplied 'saturated, with little or no standing water' class."
+      },
+      "verifier": {
+       "passed": true,
+       "errors": [],
+       "warnings": []
+      },
+      "passed": true
+     }
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-10-23T04:58:15.866289+00:00"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 from functools import lru_cache
-from pydantic import model_validator
+from pydantic import AliasChoices, Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -17,9 +17,25 @@ class Settings(BaseSettings):
     allowed_crawl_domains: str = "nasa.gov,noaa.gov,usgs.gov,nih.gov,cdc.gov,epa.gov,nist.gov"
     crawl_max_bytes: int = 5_000_000
     artifact_store_path: str = "./data/artifacts"
+    artifact_store_backend: str = "local"
+    artifact_store_bucket: str | None = None
+    antivirus_command: str | None = None
+    antivirus_required: bool = False
     openai_compatible_base_url: str | None = None
     openai_api_key: str | None = None
     openai_model: str = "gpt-4.1-mini"
+    openai_embedding_model: str | None = None  # set to enable semantic similarity checks
+    # Phase V — generated video lessons.
+    # Accept either DEEPGRAM_API_KEY or the shorter DEEPGRAM that deployments already use.
+    deepgram_api_key: str | None = Field(
+        default=None, validation_alias=AliasChoices("DEEPGRAM_API_KEY", "DEEPGRAM")
+    )
+    deepgram_tts_model: str = "aura-2-thalia-en"
+    video_render_worker_url: str | None = None   # dreamvibe Remotion worker (Cloud Run)
+    # Neither user ADC nor Cloud Run metadata credentials can sign URLs locally; signing is
+    # done by impersonating this service account through the IAM API.
+    gcs_signing_service_account: str | None = None
+    video_render_timeout_seconds: float = 960.0
     rate_limit_requests: int = 120
     rate_limit_window_seconds: int = 60
     redis_url: str | None = None
@@ -47,6 +63,10 @@ class Settings(BaseSettings):
             raise ValueError("AUTH_PROVIDER=firebase is required in production")
         if self.environment.lower() == "production" and not self.artifact_store_path:
             raise ValueError("ARTIFACT_STORE_PATH is required in production")
+        if self.artifact_store_backend not in {"local", "gcs"}:
+            raise ValueError("ARTIFACT_STORE_BACKEND must be local or gcs")
+        if self.environment.lower() == "production" and self.artifact_store_backend == "gcs" and not self.artifact_store_bucket:
+            raise ValueError("ARTIFACT_STORE_BUCKET is required when using GCS artifacts")
         if self.auth_provider == "firebase" and not self.firebase_project_id:
             raise ValueError("FIREBASE_PROJECT_ID is required when Firebase authentication is enabled")
         if self.auth_provider == "firebase" and not self.firebase_web_api_key:

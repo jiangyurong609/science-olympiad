@@ -1,0 +1,148 @@
+{
+  "venus": [
+    {
+      "url": "/static/media/solar-2027/3b065a7aa70cc7568ae7.jpg",
+      "file": "app/static/media/solar-2027/3b065a7aa70cc7568ae7.jpg",
+      "sha256": "3b065a7aa70cc7568ae75af902c3700ad4df4547866c5efd3d64f84ce830f1bb",
+      "width": 1280,
+      "height": 1280,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Venus: radar-derived surface reconstruction",
+      "alt": "Radar-derived global reconstruction showing broad Venus surface patterns in false color",
+      "note": "Processed radar data displayed as a computer-generated globe; these are not natural surface colors. Source image bytes unchanged.",
+      "attribution": "NASA/JPL",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA00252",
+      "purpose": "note"
+    }
+  ],
+  "mars": [
+    {
+      "url": "/static/media/solar-2027/b52a944d41b3122b3cf1.jpg",
+      "file": "app/static/media/solar-2027/b52a944d41b3122b3cf1.jpg",
+      "sha256": "b52a944d41b3122b3cf1d649b7985ad2d894b4a0178a7d309d0d73335ec4736f",
+      "width": 1280,
+      "height": 720,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Mars: Jezero delta and rover context",
+      "alt": "Annotated orbital image showing Jezero delta, crater floor and a rover route",
+      "note": "Annotated orbital map; labels identify the delta and surface route rather than an unlabelled identification challenge. Source image bytes unchanged.",
+      "attribution": "NASA/JPL-Caltech/University of Arizona/USGS",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA24923",
+      "purpose": "note"
+    }
+  ],
+  "jovian-oceans": [
+    {
+      "url": "/static/media/solar-2027/a6a939b9e0bc0472afb5.jpg",
+      "file": "app/static/media/solar-2027/a6a939b9e0bc0472afb5.jpg",
+      "sha256": "a6a939b9e0bc0472afb5645efaf2ae46fcd6c90113bd79c171b920347080c5c7",
+      "width": 603,
+      "height": 433,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Europa: intersecting surface ridges",
+      "alt": "Intersecting bright and dark linear ridges on an icy surface",
+      "note": "A processed spacecraft surface image; appearance alone does not establish an ocean or biological activity. Source image bytes unchanged.",
+      "attribution": "NASA/JPL-Caltech",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA17737",
+      "purpose": "note"
+    },
+    {
+      "url": "/static/media/solar-2027/963ac387335f414e277e.jpg",
+      "file": "app/static/media/solar-2027/963ac387335f414e277e.jpg",
+      "sha256": "963ac387335f414e277e044063f6bf5118aea94534145abb0a4de8341d4cf4cc",
+      "width": 640,
+      "height": 640,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Ganymede: global spacecraft view",
+      "alt": "Grayscale global view of Ganymede with contrasting bright and dark terrain",
+      "note": "Bright and dark terrain are visible; an ocean inference also needs geophysical and compositional evidence. Source image bytes unchanged.",
+      "attribution": "NASA/JPL",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA00706",
+      "purpose": "note"
+    }
+  ],
+  "saturn-habitats": [
+    {
+      "url": "/static/media/solar-2027/125a4ecc0b87565d5054.jpg",
+      "file": "app/static/media/solar-2027/125a4ecc0b87565d5054.jpg",
+      "sha256": "125a4ecc0b87565d5054ff6572d631dfbae073732ecc9bc24ca318aed5f2e33f",
+      "width": 640,
+      "height": 640,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Enceladus: backlit plume",
+      "alt": "A small illuminated icy moon with a visible plume against dark space",
+      "note": "The plume is illuminated by the Sun while reflected Saturn light helps reveal the moon. The image does not measure plume composition. Source image bytes unchanged.",
+      "attribution": "NASA/JPL-Caltech/Space Science Institute",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA17129",
+      "purpose": "note"
+    },
+    {
+      "url": "/static/media/solar-2027/8a0fbada77a0e62ad6d2.jpg",
+      "file": "app/static/media/solar-2027/8a0fbada77a0e62ad6d2.jpg",
+      "sha256": "8a0fbada77a0e62ad6d2a93f6812851f6d1180b61d34762f6e949540f82af63c",
+      "width": 1790,
+      "height": 649,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Titan: radar-dark lake shapes",
+      "alt": "Cassini radar image with dark irregular lake-shaped regions and brighter surrounding terrain",
+      "note": "Brightness represents radar return, not natural color. Other observations and physical context are needed to infer composition. Source image bytes unchanged.",
+      "attribution": "NASA/JPL-Caltech/ASI",
+      "license": "NASA/JPL image-use policy",
+      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "source_url": "https://images.nasa.gov/details/PIA01943",
+      "purpose": "note"
+    }
+  ],
+  "small-bodies": [
+    {
+      "url": "/static/media/solar-2027/439479f643231aa97db2.jpg",
+      "file": "app/static/media/solar-2027/439479f643231aa97db2.jpg",
+      "sha256": "439479f643231aa97db262f80578aeb4b82f6abee22e200d2fe22b51e8196147",
+      "width": 1024,
+      "height": 968,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "Bennu: OSIRIS-REx image mosaic",
+      "alt": "Bennu image mosaic showing a rocky, boulder-strewn asteroid surface",
+      "note": "A mosaic of spacecraft observations; visible rocks and texture do not by themselves identify organic chemistry or past water. Source image bytes unchanged.",
+      "attribution": "NASA/Goddard/University of Arizona",
+      "license": "NASA media usage policy",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "source_url": "https://science.nasa.gov/resource/bennu-mosaic/",
+      "purpose": "note"
+    },
+    {
+      "url": "/static/media/solar-2027/631b5c57d80045cd2fb5.jpg",
+      "file": "app/static/media/solar-2027/631b5c57d80045cd2fb5.jpg",
+      "sha256": "631b5c57d80045cd2fb577f9ecab94d7900c041e5f573c73aa85285883bff5cc",
+      "width": 1024,
+      "height": 1024,
+      "kind": "photo",
+      "content_type": "image/jpeg",
+      "label": "67P: Rosetta navigation-camera image",
+      "alt": "Grayscale spacecraft view of a two-lobed comet nucleus",
+      "note": "Original ESA source file, unmodified. The two-lobed appearance constrains shape; chemical composition requires additional measurements. Source image bytes unchanged.",
+      "attribution": "European Space Agency \u2014 ESA/Rosetta/NAVCAM",
+      "license": "CC BY-SA 3.0 IGO",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "source_url": "https://www.esa.int/media/comet-on-20-august-2014-navcam",
+      "purpose": "note"
+    }
+  ]
+}

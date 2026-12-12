@@ -1,0 +1,27 @@
+{
+  "status": "awaiting real student attempts",
+  "purpose": "Measure timing, scoring reliability and transfer against a topic-matched real paper; current revisions are not empirically calibrated.",
+  "conditions": [
+    "Use first attempts on the revised edition, with no prior exposure to its questions.",
+    "Teacher records whether the attempt was unassisted; do not infer assistance from a high score.",
+    "Use the same 50-minute deadline, allowed resources and individual/team setup for each compared paper.",
+    "Use at least several learners spanning the intended ability range; one learner cannot establish difficulty."
+  ],
+  "review": [
+    "Compare score distributions and ceiling/floor effects, not only mean scores.",
+    "Report unanswered points separately from accuracy on answered points.",
+    "Inspect time per question, pacing by section, and failures on unfamiliar application items.",
+    "Sample incorrect and partially credited prose against the actual rubric; retain submission and grading provenance.",
+    "Change content or difficulty only in another immutable edition; do not rewrite completed attempts."
+  ],
+  "suggested_metrics": [
+    "completion_time_seconds",
+    "score_over_total_points",
+    "unanswered_points_over_total_points",
+    "score_on_answered_points",
+    "section_score",
+    "first_attempt_only",
+    "teacher_confirmed_unassisted"
+  ],
+  "readiness_note": "Publication as clearly labeled practice is separate from an empirical difficulty-equivalence claim. No human SME or student-calibration approval has been created."
+}

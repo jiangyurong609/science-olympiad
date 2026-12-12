@@ -1,0 +1,127 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "8b44fc20758cef520cc43a4e5e899e8ea7dc2e717fb37778a537af9d36e0c9ee",
+  "result": {
+    "reviewed_items": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "findings": [
+      {
+        "item": 20,
+        "severity": "high",
+        "issue": "The rubric says limestone reacts especially readily with HCl, although the question concerns natural cave formation by water. Hydrochloric acid is not the principal natural cave-forming agent and is not present in ordinary rainwater in the relevant sense.",
+        "recommendation": "Award the point for recognizing that acidic water dissolves carbonate rock, preferably carbonic-acid-bearing soil or rainwater. Do not require or reward HCl as the natural explanation; revise the key to emphasize carbonate dissolution by acidic water."
+      },
+      {
+        "item": 21,
+        "severity": "high",
+        "issue": "The supplied student-visible stem is clipped after '[2' and includes an image credit in place of the remainder of the prompt. The intended question cannot be reconstructed reliably from the student version.",
+        "recommendation": "Restore the complete prompt before grading or publication. If the clipped version was distributed, accept any scientifically valid surface-karst consequence supported by the available wording and do not penalize students for the missing text."
+      },
+      {
+        "item": 22,
+        "severity": "high",
+        "issue": "The stem incorrectly calls the overhead feature a stalagmite; an overhead dripstone is a stalactite. The source rubric also describes stalactites as decreasing in diameter, which is not a general formation requirement and omits the key precipitation process.",
+        "recommendation": "Explicitly accept answers that correct the stem. Grade for calcite or carbonate precipitation from dripwater, with stalactites growing from ceilings and stalagmites from floors. Do not require the inaccurate 'decrease in diameter' description."
+      },
+      {
+        "item": 23,
+        "severity": "high",
+        "issue": "The source rubric does not clearly map bacon, eggs, and popcorn to their respective cave features. Its description of a curtain/stalactite appears to address bacon, but its proposed explanation of eggs as a sheared stalagmite is not a standard definition of cave pearls, and its popcorn explanation incorrectly makes wind-driven evaporation central.",
+        "recommendation": "Provide separate, unambiguous criteria: bacon is a banded curtain or drapery formed by thin flowing films; cave eggs generally refer to cave pearls formed by concentric mineral growth around grains in agitated pools; popcorn is knobby or coralloid calcite deposited on cave surfaces, commonly from seepage and evaporation/degassing. Accept scientifically equivalent local terminology if the formation process is correct."
+      },
+      {
+        "item": 24,
+        "severity": "medium",
+        "issue": "The four photograph-only identifications are not reliably diagnostic from appearance alone, especially for fluorapatite versus other pale minerals, pyromorphite, and copper sulfide/carbonate specimens. Color and habit are insufficient to establish identity without the original station specimens or diagnostic data.",
+        "recommendation": "Supply diagnostic labels, tests, locality information, or the physical specimens. If only these images were available to students, accept defensible alternatives and do not require exact species identification solely from color or general habit."
+      },
+      {
+        "item": 25,
+        "severity": "high",
+        "issue": "The stem presupposes that all four minerals are secondary, but fluorapatite and bornite commonly occur as primary minerals as well. Mineral name alone does not determine its paragenesis, and the requested source mineral and formation setting are underdetermined from the photographs.",
+        "recommendation": "State that the question concerns possible occurrences or intended specimens, not universal genesis. Grade the proposed rubric: fluorapatite requires a phosphorus source; pyromorphite is commonly a secondary lead phosphate in oxidized lead deposits; bornite is commonly primary hydrothermal but may participate in enrichment; malachite is a secondary copper carbonate in oxidized copper deposits. Do not require every occurrence to be secondary."
+      },
+      {
+        "item": 26,
+        "severity": "medium",
+        "issue": "The key presents hydrothermal-vein precipitation as fluids simply cooling and neutralizing. Cooling is common, but pressure changes, boiling, fluid mixing, wall-rock reaction, oxidation-reduction, and saturation changes can also control precipitation; neutralization is not universal.",
+        "recommendation": "Award credit for any accurate mechanism that changes solubility or fluid chemistry and causes minerals to precipitate in fractures. Revise the key to use 'may cool, boil, mix, or react with wall rock' rather than requiring neutralization."
+      },
+      {
+        "item": 27,
+        "severity": "high",
+        "issue": "Hydrothermal veins do not themselves issue black smoke. The intended phenomenon is a seafloor hydrothermal vent plume, and 'freezing water' in the source key is scientifically wrong; the relevant contrast is hot vent fluid mixing with cold seawater.",
+        "recommendation": "Correct the student-visible terminology or explicitly state that hydrothermal vents are intended. Accept answers describing finely precipitated dark metal sulfides produced when hot, metal-rich fluid mixes with cold seawater. Do not require freezing water or combustion-like smoke."
+      },
+      {
+        "item": 28,
+        "severity": "medium",
+        "issue": "A flow speed greater than 1 m/s does not select one grain size. The graph supports a range of transported or eroded sizes depending on the exact velocity and the distinction between erosion and transport.",
+        "recommendation": "Treat 10 mm gravel as one possible graph-consistent answer, not the unique answer. Award any justified grain-size range or example that correctly uses the plotted erosion and settling curves."
+      },
+      {
+        "item": 29,
+        "severity": "medium",
+        "issue": "The condition 'sand' and speed greater than 20 cm/s still does not uniquely determine a 1 mm grain or whether the grain is eroded, transported, or deposited. Exact grain diameter and the chosen velocity are needed.",
+        "recommendation": "Accept a range of sand sizes with a correct explanation based on the chart. Distinguish transport from entrainment and deposition, and do not require exactly 1 mm."
+      },
+      {
+        "item": 30,
+        "severity": "medium",
+        "issue": "‘Primarily a low-energy system’ is undefined, and low flow does not simply imply that clay and silt are deposited. Fine sediment can remain suspended, while cohesive clay has a different erosion threshold from the settling behavior shown on the chart.",
+        "recommendation": "Grade for a qualified answer linking lower bed shear to less transport or deposition of coarse grains, while recognizing suspension and cohesive-sediment effects. Require students to use the chart only for the plotted transport, erosion, and settling regions."
+      },
+      {
+        "item": 32,
+        "severity": "medium",
+        "issue": "The claim that barchan dunes are the most common dunes in the Sahara is not a well-defined, universally supported inference without specifying whether frequency, area, or a particular subregion is meant. Linear and transverse dune systems are also extensive.",
+        "recommendation": "Define the intended metric or ask which dune type is associated with limited sand supply and predominantly unidirectional winds. Accept barchan where that is the intended context, but do not treat it as an unconditional Sahara-wide fact."
+      },
+      {
+        "item": 33,
+        "severity": "low",
+        "issue": "The listed maturity indicators are useful, but sandstone maturity is not determined by a universal checklist alone; provenance, recycling, weathering regime, and depositional setting can affect quartz content, sorting, rounding, and matrix.",
+        "recommendation": "Accept the listed characteristics with appropriate comparative wording such as 'more mature' or 'generally indicates greater maturity.' Avoid implying that any single characteristic proves maturity."
+      },
+      {
+        "item": 34,
+        "severity": "medium",
+        "issue": "The source key treats a high ZTR value as evidence of a 'much longer time.' ZTR is an indicator of mineralogical maturity based on resistant heavy minerals, not a direct time scale, and it is affected by provenance, recycling, hydraulic sorting, and sampling.",
+        "recommendation": "Use the proposed qualified rubric: define ZTR as the proportion of zircon, tourmaline, and rutile among appropriate transparent heavy minerals, and award credit for linking higher values to possible mineralogical maturity while recognizing the listed limitations."
+      },
+      {
+        "item": 35,
+        "severity": "high",
+        "issue": "The source key for eight markers is malformed and appears to omit or concatenate the answer for Marker 8: 'MarImbricated Conglom.' This creates a direct grading ambiguity even though the image visibly contains eight labeled panels.",
+        "recommendation": "Rewrite the key as eight separately numbered answers, including Marker 8 as imbricated conglomerate if that is the intended identification. Verify each image-to-answer mapping and assign one clearly defined point per marker."
+      },
+      {
+        "item": 37,
+        "severity": "high",
+        "issue": "Exact QFL modal points and even some hand-sample identities cannot be established reliably from the three low-resolution photographs. Greywacke is not a unique QFL point, and visual estimates of quartz, feldspar, and lithics from these images are not sufficiently constrained.",
+        "recommendation": "Provide measured modal compositions or clearly labeled petrographic data if exact QFL points are required. Otherwise grade broad compositional placement and accept nearby or scientifically defensible classifications rather than requiring the printed A/F, B/D, and C/E pairings."
+      }
+    ],
+    "summary": "The imported set contains several substantive scientific and grading problems beyond transcription defects. The most serious are the clipped Item 21 prompt, the stalactite/stalagmite reversal and flawed rubric in Item 22, the ambiguous cave-food rubric in Item 23, the unsupported blanket secondary-mineral premise in Items 24–25, the vein-versus-vent error in Item 27, the malformed eight-marker key in Item 35, and the photograph-only demand for exact QFL classifications in Item 37. Items 28–30 and 32–34 require qualified rubrics because their printed answers overstate what the supplied graph or geological information uniquely determines."
+  }
+}

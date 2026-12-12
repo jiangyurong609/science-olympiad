@@ -1,0 +1,1801 @@
+{
+ "table_sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+ "rounds": [
+  [
+   {
+    "lesson": "photo-lab-native-elements",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson teaches identification of the six listed native-element specimens using appearance, hardness, specific gravity, cleavage, fracture, streak, and look-alike comparisons. All checkpoints are answerable from the provided material, and the ordering and comparison facts are coherent and accurate.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-sulfides",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is focused, ordered coherently, and provides the hardness, specific gravity, ore-use, and look-alike information needed to answer every checkpoint. The correct choices are all directly supported by the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-oxides",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the necessary specimen properties and comparison tests, and all checkpoints are answerable from the provided material.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-carbonates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson teaches identification of the eight listed carbonate minerals through photos, properties, acid reactions, look-alike comparisons, and station procedure. All checkpoints are answerable from the lesson, and the sequence is coherent and on topic.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-halides-sulfates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, factually sound, and ordered coherently. It presents the properties needed to identify all eight specimens and provides enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-phosphates-borates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant properties and comparisons in a coherent order, and provides enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-quartz-crystals",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, logically ordered, and provides enough information to answer every checkpoint from the lesson alone. The seven quartz specimens, their diagnostic properties, comparison minerals, identification procedure, and look-alike tests are presented coherently without clear factual errors.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-quartz-microcrystalline",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, ordered coherently, and provides the properties needed to answer every checkpoint. The specimen descriptions and comparison cards support the stated identification tests without clear factual errors.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-feldspars",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson presents feldspar-group properties, specimen distinctions, comparison tests, station-identification steps, and a worked example. All checkpoints are answerable from the lesson, with Albite, Labradorite, Amazonite, Albite, and hardness respectively as the correct choices.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-pyroxene-amphibole",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, presents the relevant cleavage, luster, hardness, habit, and comparison facts in a coherent order, and all checkpoints can be answered directly from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-micas-clays",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant properties and comparisons, and all checkpoints are directly answerable from the provided material. The sequence is coherent and contains no clear factual errors.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-garnets-index-silicates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents identifying properties and comparison tests for all listed specimens, and provides enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-gems-beryl-spodumene",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant properties and comparisons in a coherent order, and all checkpoints are answerable from the provided material.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-gems-corundum-olivine-organic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant properties and identification tests, and orders its explanations so every checkpoint can be answered from the lesson alone. The checkpoints have clear, supported answers and no material factual errors are apparent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-other-silicates",
+    "verdict": "reject",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [
+     "The Willemite card says “Breakage: imperfect basal,” but willemite has perfect basal cleavage; its fracture is uneven. This misstates a diagnostic property."
+    ],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, coherent, and presents enough information to answer all checkpoints. However, it contains a clear factual error in Willemite's cleavage description, so it should be rejected until corrected.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-intrusive-igneous",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches identification of the six listed intrusive igneous rocks, provides relevant comparison specimens and diagnostic properties, and presents a coherent station-identification routine. All checkpoints are answerable from the lesson, with no clear factual errors.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-extrusive-igneous",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on the stated extrusive igneous rock topic, presents the properties needed for identification, and gives enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-clastic-sedimentary",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the defining grain sizes, textures, compositions, look-alike distinctions, and metamorphic relationships, and supplies enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-carbonate-rocks",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 3,
+     "mismatched": 0,
+     "keys": 3
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents distinguishing properties for all seven specimens, explains relevant look-alikes, and provides enough information to answer every checkpoint from the lesson alone. The identification routine and worked comparison are coherent with the specimen cards.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-evaporite-silica-iron",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 3,
+     "mismatched": 0,
+     "keys": 3
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson directly teaches identification properties and comparison tests for the five stated specimens. All three checkpoints are answerable from the lesson, and the sequence from specimen introduction through comparison, station procedure, and worked example is coherent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-coal-bauxite",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 4,
+     "mismatched": 0,
+     "keys": 4
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly presents the four specimens, their diagnostic properties, relevant comparisons, and station-identification procedures. All checkpoints are answerable from the lesson, with no clear factual errors or major coherence problems.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-foliated-metamorphic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the seven listed specimens and their distinguishing properties, and provides a coherent slate-to-gneiss metamorphic-grade sequence. Every checkpoint has one answer directly supported by the lesson, with no clear factual errors that prevent learning or identification.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-non-foliated-metamorphic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 4,
+     "mismatched": 0,
+     "keys": 4
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents identifying properties for marble, quartzite, and serpentinite, and supplies enough information to answer all four checkpoints. The answers are directly supported by the specimen and comparison cards.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   }
+  ],
+  [
+   {
+    "lesson": "photo-lab-native-elements",
+    "verdict": "revise",
+    "checks": {
+     "agreed": 4,
+     "mismatched": 1,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches identification properties and look-alike tests for the six native-element specimens. All checkpoints are answerable from the presented hardness, specific gravity, cleavage, use, and comparison information, with coherent progression from observation to application.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": [
+     "Rank them"
+    ]
+   },
+   {
+    "lesson": "photo-lab-sulfides",
+    "verdict": "revise",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [
+     "The 'Name the ore' checkpoint is not uniquely answerable: both Bornite and Chalcopyrite are explicitly identified in the lesson as ores of copper, but only one answer is expected."
+    ],
+    "unanswerable_checkpoints": [
+     "Name the ore"
+    ],
+    "summary": "The lesson is on topic, logically ordered, and teaches the listed sulfide specimens with enough information to answer nearly all checks. Revise the copper-ore checkpoint because both Bornite and Chalcopyrite are stated to be copper ores, making the single-answer question ambiguous.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-oxides",
+    "verdict": "reject",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [
+     "The Zincite property card says it shows no reaction in cold dilute HCl. Zincite (ZnO) reacts with and dissolves in hydrochloric acid, so this is a materially incorrect diagnostic property."
+    ],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, ordered coherently, and provides enough information to answer every checkpoint: Stibnite < Zincite < Rutile < Diamond; Chalcopyrite < Magnetite < Zincite < Galena; Hematite; Hematite; and streak color. However, the incorrect acid behavior given for Zincite is a clear factual error requiring rejection.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-carbonates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents identifying properties and look-alike tests for all listed specimens, and provides enough information to answer every checkpoint directly.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-halides-sulfates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the relevant properties and look-alike comparisons in a coherent sequence, and provides enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-phosphates-borates",
+    "verdict": "reject",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [
+     "The lesson repeatedly states that apatite, turquoise, pyromorphite, vanadinite, and ulexite show no reaction in cold dilute hydrochloric acid. These minerals can react with or dissolve in acids; at minimum, the lesson must distinguish 'no visible effervescence' from 'no reaction.' As written, the acid-property claims are factually misleading."
+    ],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, ordered coherently, and provides enough information to answer every checkpoint. However, its repeated acid-test claims are materially misleading because 'no reaction' is not accurate for these acid-soluble minerals; the lesson should instead specify the absence of visible fizz or describe dissolution behavior precisely.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-quartz-crystals",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson consistently teaches quartz and its listed macrocrystalline varieties, provides the properties needed for all comparisons, and every checkpoint is answerable from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-quartz-microcrystalline",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson presents the five target specimens, gives relevant comparison properties, explains identification steps, and provides enough information to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-feldspars",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly presents feldspar-group properties, specimen distinctions, comparison tests, and a usable station-identification routine. All checkpoints are answerable from the lesson, with Albite, Labradorite, Amazonite, Albite, and hardness respectively as the correct choices.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-pyroxene-amphibole",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is coherent, on topic, and presents the cleavage, luster, mineral class, and look-alike information needed to answer every checkpoint from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-micas-clays",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson presents the six target specimens, relevant comparison minerals, diagnostic properties, identification steps, look-alike tests, and a worked example. All checkpoints are answerable from the lesson, and the ordering and content are coherent and on topic.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-garnets-index-silicates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents identifying properties and comparison tests for all listed specimens, and maintains a coherent progression from observation to diagnostics and station procedure. Every checkpoint is answerable from the lesson alone.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-gems-beryl-spodumene",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays focused on beryl and spodumene gem varieties, presents the properties needed for identification, and provides enough information to answer every checkpoint directly.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-gems-corundum-olivine-organic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is focused, ordered coherently, and provides the properties and comparison tests needed to answer every checkpoint from the lesson alone. The listed answers follow directly from the stated hardness, composition, cleavage, and use information.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-other-silicates",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the listed specimens and comparison properties before testing the student, and all checkpoints are answerable from the lesson alone. The ordering is coherent and the checkpoint answers follow directly from the provided hardness, specific-gravity, ore-use, cleavage, and look-alike information.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Name the ore",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-intrusive-igneous",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches identification of the six listed intrusive igneous rocks, provides relevant comparison facts for neighboring rocks, and presents a coherent station-identification routine. All checkpoints are answerable from the lesson, and the selected answers follow directly from its stated properties.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-extrusive-igneous",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson is on topic, factually sound, and coherently presents the eight extrusive igneous specimens, diagnostic properties, look-alike tests, identification steps, and station practice. Every checkpoint is answerable from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Combine two clues",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-clastic-sedimentary",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches identification of the seven listed clastic sedimentary rocks, provides relevant comparisons and diagnostic properties, and all checkpoints are answerable from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-carbonate-rocks",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 3,
+     "mismatched": 0,
+     "keys": 3
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents identifying properties for all seven specimens, explains relevant look-alikes, and provides enough information to answer every checkpoint directly from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 3,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-evaporite-silica-iron",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 3,
+     "mismatched": 0,
+     "keys": 3
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays focused on the five listed specimens, presents distinguishing properties and comparison facts, and provides enough information to answer all three checkpoints directly. The sequence from specimen observation to properties, testing, station procedure, and worked comparison is coherent.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-coal-bauxite",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 4,
+     "mismatched": 0,
+     "keys": 4
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson clearly teaches identification of lignite, bituminous coal, anthracite, and bauxite, provides relevant comparison facts, and supports all checkpoint answers directly from the lesson.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Apply it",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 2,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-foliated-metamorphic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 5,
+     "mismatched": 0,
+     "keys": 5
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the seven specimens and their distinguishing properties, and coherently teaches the metamorphic grade sequence. All checkpoints are answerable from the lesson, with no clear factual errors.",
+    "checkpoint_answers": [
+     {
+      "heading": "Rank them",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Follow the rock into metamorphism",
+      "chosen_index": 2,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 1,
+      "from_lesson": true
+     },
+     {
+      "heading": "Split the look-alikes",
+      "chosen_index": 0,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   },
+   {
+    "lesson": "photo-lab-non-foliated-metamorphic",
+    "verdict": "approve",
+    "checks": {
+     "agreed": 4,
+     "mismatched": 0,
+     "keys": 4
+    },
+    "factual_errors": [],
+    "unanswerable_checkpoints": [],
+    "summary": "The lesson stays on topic, presents the defining properties and parent-rock relationships for marble, quartzite, and serpentinite, and provides sufficient information to answer all four checkpoints directly.",
+    "checkpoint_answers": [
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Which one fits the test?",
+      "chosen_index": 0,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 3,
+      "from_lesson": true
+     },
+     {
+      "heading": "Work backwards to the parent rock",
+      "chosen_index": 1,
+      "from_lesson": true
+     }
+    ],
+    "missed": []
+   }
+  ]
+ ]
+}

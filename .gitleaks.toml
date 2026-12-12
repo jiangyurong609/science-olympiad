@@ -1,0 +1,22 @@
+# Retain all default secret detectors. These exact fields are public document
+# hashes or internal content identifiers, not authentication credentials.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Verified document digest and educational content identifiers"
+regexTarget = "line"
+regexes = [
+  '''^\s*"key_sha256": "[a-f0-9]{64}",?$''',
+  '''^\s*"key_value": "coach-(?:groundwater|wetlands|paleohydrology)-\d+",?$''',
+  '''^FRESH_KEY = "rm-b086-fresh-exam-20261128-01"$''',
+  '''^ if key=='comet67p-primary':$''',
+]
+
+[[allowlists]]
+description = "Exact non-authentication release and source-image identifiers"
+regexTarget = "secret"
+regexes = [
+  '''^rm-b086-fresh-exam-20261128-01$''',
+  '''^comet67p-primary$''',
+]

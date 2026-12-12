@@ -8,6 +8,7 @@ __pycache__/
 .venv/
 data/
 docs/
+output/
 tests/
 .pytest_cache/
 .ruff_cache/

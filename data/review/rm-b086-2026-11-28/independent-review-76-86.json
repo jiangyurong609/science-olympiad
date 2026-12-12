@@ -1,0 +1,76 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "b79d2bdf5cc9a9c3c314ec98e4dcb15462c5ad4f6115c2bdbbf93ae9080b26f1",
+  "result": {
+    "reviewed_items": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "findings": [
+      {
+        "item": 78,
+        "severity": "medium",
+        "issue": "The key states that both specimens D and E can be found in granitic pegmatites. If D is intended to be emerald, gem-quality emerald is more characteristically associated with hydrothermal or metasomatic environments, whereas pegmatites commonly host beryl or tourmaline but not necessarily emerald.",
+        "recommendation": "Accept granitic pegmatite where appropriate for the pictured minerals, but also award credit for hydrothermal, metasomatic, schist-hosted, or other scientifically defensible emerald settings. Identify the intended minerals explicitly in the private rubric."
+      },
+      {
+        "item": 80,
+        "severity": "medium",
+        "issue": "“Best substitute ... in terms of color” has no stated comparison standard and does not have a unique scientific answer. Verdelite is a reasonable intended answer, but other green gems can match the color depending on hue, saturation, tone, and treatment.",
+        "recommendation": "Specify the color criterion or state that verdelite is the intended example. Award full credit for a defensible green-gem alternative with an appropriate explanation."
+      },
+      {
+        "item": 81,
+        "severity": "medium",
+        "issue": "The wording does not specify “precious gemstones” or identify what two varieties are being requested. Corundum is intended, but beryl, spodumene, and potentially other minerals also have recognized gem varieties, so the question is materially ambiguous.",
+        "recommendation": "Retain the broader acceptance in the private rubric, including corundum, beryl, and spodumene where the response identifies two valid gem varieties. A future version should name the required type of varieties."
+      },
+      {
+        "item": 82,
+        "severity": "low",
+        "issue": "The answer depends on the assumption that specimen B is a pink variety of beryl and that a change to blue would make it aquamarine. The image alone cannot establish mineral identity or whether color treatment or another cause is involved.",
+        "recommendation": "Accept aquamarine as the intended answer, but award credit for a response that correctly explains the beryl variety relationship without requiring color alone to establish species or treatment."
+      },
+      {
+        "item": 83,
+        "severity": "medium",
+        "issue": "The prompt asks for a rock type for each specimen, while the key gives the same specific occurrence—granitic pegmatite—for both. That is too restrictive for gem minerals whose occurrences vary, especially emerald.",
+        "recommendation": "Award credit for scientifically defensible host settings appropriate to each intended mineral, including pegmatitic, hydrothermal, and metasomatic settings where applicable. Do not require the identical answer for both specimens."
+      },
+      {
+        "item": 84,
+        "severity": "medium",
+        "issue": "The original key overstates the treatment claim: not every emerald is cedar-oiled, fillers may include oils or resins, and ultrasonic or steam cleaning is not universally safe for all emeralds or all filled stones. The image cannot establish the treatment.",
+        "recommendation": "Award credit for identifying emerald and explaining that fracture-filling treatment can be disturbed by ultrasonic, steam, heat, or solvent cleaning. Do not require cedar oil specifically or imply that every emerald has that treatment."
+      },
+      {
+        "item": 85,
+        "severity": "medium",
+        "issue": "The phrase “best substitute” is subjective and provides no criterion beyond color. A green tourmaline/verdelite is plausible, but the photograph cannot establish an exact color match or make it uniquely superior to other green gems.",
+        "recommendation": "Define the intended color comparison or accept any well-justified green gemstone. Keep verdelite as the intended example rather than an exclusive answer."
+      },
+      {
+        "item": 86,
+        "severity": "medium",
+        "issue": "“Sparkle and durability” conflates optical properties, scratch hardness, toughness, fracture filling, and intended use. Tsavorite is a defensible comparison, but it is not universally more durable or more brilliant than emerald under every criterion.",
+        "recommendation": "Separate brilliance or refractive behavior from hardness and toughness in the rubric. Accept justified comparisons involving tsavorite or other green gems, and do not require a claim that tsavorite is universally harder, tougher, or more brilliant."
+      },
+      {
+        "item": 86,
+        "severity": "high",
+        "issue": "The final identification plate contains 25 labeled photographs (A–Y), but the printed key supplies only 24 answers. Specimen S has no corresponding keyed identity, making the nominal 50-point scoring scheme incomplete and leaving at least one response without a defined grading target.",
+        "recommendation": "Provide a verified identity and two-point rubric for every label, especially S, or explicitly remove/relabel the unmatched photograph. Do not penalize students for answers to the currently unkeyed specimen."
+      }
+    ],
+    "summary": "Items 76–86 were reviewed against the supplied identification plates. The principal problems are ambiguity in the gem-substitution and variety questions, overgeneralized treatment and geological-occurrence claims, image-insufficient identification of treatments or provenance, and a high-impact missing answer for specimen S in the 25-specimen final plate. Items 87–90 were not included in the supplied numbered range for this review."
+  }
+}

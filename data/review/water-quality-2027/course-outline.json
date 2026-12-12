@@ -1,0 +1,301 @@
+{
+  "event_slug": "water-quality-b-2027",
+  "course_id": 12,
+  "event_id": 57,
+  "status": "outline_only_unpublished",
+  "rules": "docs/season_2027/manual_scope/water-quality-2027-effective.md",
+  "equipment": {
+    "team_max": 2,
+    "minutes": 50,
+    "class_II_calculators": 2,
+    "double_sided_reference_sheets": 1,
+    "category_C_eye_protection_for_device": true
+  },
+  "course_target": {
+    "lessons": 16,
+    "checks_per_lesson": 3,
+    "old_published_lessons": 30,
+    "preserve_versions_and_progress": true
+  },
+  "lessons": [
+    {
+      "slug": "estuary-pathways",
+      "title": "Trace watershed inputs through an estuary",
+      "prior": [
+        "marine-and-estuarine-ecology",
+        "why-estuaries-matter",
+        "how-estuaries-form-and-how-life-copes",
+        "the-water-cycle-in-aquatic-systems"
+      ],
+      "coverage": [
+        "watersheds and the water cycle",
+        "groundwater and runoff transport",
+        "density and mixing",
+        "salt-wedge, partially mixed and well-mixed profiles",
+        "residence time and habitat tolerance"
+      ]
+    },
+    {
+      "slug": "food-webs-nutrients",
+      "title": "Explain nutrient and food-web changes",
+      "prior": [
+        "nutrient-cycling-in-water",
+        "plankton-food-chains-and-trophic-levels",
+        "community-interactions-and-population-dynamics"
+      ],
+      "coverage": [
+        "nitrogen fixation versus direct uptake",
+        "ammonium, nitrate, phosphorus and sediment exchange",
+        "food webs and trophic transfer",
+        "community interactions and population dynamics",
+        "limitation inferred from enrichment data"
+      ]
+    },
+    {
+      "slug": "pollution-management",
+      "title": "Choose controls for coastal pollution",
+      "prior": [
+        "watersheds-and-their-management",
+        "sedimentation-and-nonpoint-source-pollution",
+        "nutrient-pollution-habs-and-harmful-species",
+        "emerging-contaminants-pfas-and-medicines",
+        "garbage-patches-and-marine-debris"
+      ],
+      "coverage": [
+        "point and nonpoint loads versus concentrations",
+        "sedimentation",
+        "harmful species and harmful algal blooms",
+        "PFAS and pharmaceuticals: occurrence, persistence and treatment limitations",
+        "five ocean garbage patches: dispersed gyre accumulations, not solid islands",
+        "management tradeoffs and evidence"
+      ]
+    },
+    {
+      "slug": "water-treatment",
+      "title": "Compare drinking-water and wastewater treatment",
+      "prior": [
+        "treating-drinking-water-and-wastewater"
+      ],
+      "coverage": [
+        "coagulation/flocculation, sedimentation, filtration, disinfection",
+        "biological wastewater treatment and nutrient removal",
+        "treatment purposes and remaining contaminants",
+        "potable quality is not inferred from clear appearance"
+      ]
+    },
+    {
+      "slug": "salinity-oxygen",
+      "title": "Read salinity, temperature and oxygen profiles",
+      "prior": [
+        "salinity-density-and-seawater",
+        "dissolved-oxygen-and-temperature"
+      ],
+      "coverage": [
+        "density and stratification",
+        "mass/volume percent versus other salinity conventions",
+        "dissolved oxygen concentration and percent saturation",
+        "production, respiration, mixing and oxygen demand",
+        "temperature and salinity effects under comparable conditions"
+      ]
+    },
+    {
+      "slug": "carbonate-chemistry",
+      "title": "Interpret pH and carbonate saturation",
+      "prior": [
+        "ph-carbonate-chemistry-and-aragonite-saturation"
+      ],
+      "coverage": [
+        "pH and carbonate-bicarbonate system",
+        "alkalinity and buffering",
+        "photosynthesis and respiration",
+        "aragonite saturation as thermodynamic tendency, not guaranteed biological outcome",
+        "conditional data interpretation"
+      ]
+    },
+    {
+      "slug": "monitoring-methods",
+      "title": "Match each water test to a monitoring question",
+      "prior": [
+        "core-water-quality-parameters",
+        "nitrates-solids-bod-and-bacteria"
+      ],
+      "coverage": [
+        "salinity",
+        "pH",
+        "phosphates",
+        "turbidity",
+        "dissolved oxygen",
+        "temperature",
+        "nitrates",
+        "fecal coliform",
+        "total solids versus suspended and dissolved fractions",
+        "biochemical oxygen demand",
+        "aragonite saturation",
+        "method, purpose, units, limitations; no participant lab tests for Part III"
+      ]
+    },
+    {
+      "slug": "monitoring-evidence",
+      "title": "Diagnose a water-quality pattern with controls",
+      "prior": [],
+      "coverage": [
+        "paired marine/estuary sample tables",
+        "tides, depth, season, timing and confounders",
+        "calibration, blanks, duplicates, detection limits",
+        "loads versus concentrations",
+        "correlation versus mechanism",
+        "uncertainty and discriminating follow-up"
+      ]
+    },
+    {
+      "slug": "reef-health",
+      "title": "Distinguish reef health, bleaching and mortality",
+      "prior": [
+        "coral-polyps-and-zooxanthellae",
+        "calcification-reef-types-and-where-reefs-grow",
+        "bleaching-disease-and-recently-killed-coral",
+        "what-harms-a-reef-and-how-reefs-are-managed",
+        "indicator-organisms-and-what-they-measure"
+      ],
+      "coverage": [
+        "coral anatomy and symbiosis",
+        "life cycles and feeding",
+        "reef formation and ecological constraints",
+        "bleached living coral versus recently killed coral versus algal cover",
+        "disease limitations and management",
+        "indicator abundance and sampling uncertainty"
+      ]
+    },
+    {
+      "slug": "reef-grazers",
+      "title": "Identify reef grazers and their ecological roles",
+      "prior": [
+        "grazers-urchins-and-fleshy-algae"
+      ],
+      "coverage": [
+        "fleshy algae",
+        "long-spined black sea urchins",
+        "pencil urchins",
+        "parrotfish >20 cm",
+        "bumphead parrotfish",
+        "common-name visual identification, life cycles, feeding, indicator context; supply scale for size thresholds"
+      ]
+    },
+    {
+      "slug": "reef-fishes",
+      "title": "Compare reef fishes, predators and fishing indicators",
+      "prior": [
+        "predatory-and-targeted-reef-fish",
+        "coral-eating-indicators-and-reef-predators"
+      ],
+      "coverage": [
+        "butterfly fish",
+        "grouper >30 cm",
+        "moray eel",
+        "snapper",
+        "sweetlips",
+        "common-name visual cues, feeding roles, representative life histories and sampling limits; measured fish length is needed for thresholds"
+      ]
+    },
+    {
+      "slug": "regional-reef-fishes",
+      "title": "Tell the listed regional reef fishes apart",
+      "prior": [
+        "predatory-and-targeted-reef-fish",
+        "global-indo-pacific-and-atlantic-distribution"
+      ],
+      "coverage": [
+        "barramundi cod / humpback grouper",
+        "humphead wrasse",
+        "Nassau grouper",
+        "compare most-specific common-name identity, visible cues, feeding and life phases",
+        "do not assume every grouper changes sex",
+        "competition-list groups versus actual species ranges; do not infer universal occurrence from a list heading"
+      ]
+    },
+    {
+      "slug": "reef-invertebrates",
+      "title": "Identify mobile reef invertebrates and their roles",
+      "prior": [
+        "hard-corals-sea-fans-and-sponges",
+        "clams-shrimp-lobsters-and-sea-cucumbers"
+      ],
+      "coverage": [
+        "banded coral shrimp",
+        "crown of thorns starfish",
+        "spiny lobsters (Palinuridae), per November 6 correction",
+        "sea cucumber",
+        "triton",
+        "common-name visual cues, feeding, representative life cycles and indicator interpretation; do not imply one predator alone controls all starfish outbreaks"
+      ]
+    },
+    {
+      "slug": "reef-colonies-clams",
+      "title": "Compare corals, sea fans, sponges, clams and snails",
+      "prior": [
+        "hard-corals-sea-fans-and-sponges",
+        "clams-shrimp-lobsters-and-sea-cucumbers"
+      ],
+      "coverage": [
+        "hard/stony corals",
+        "demosponges",
+        "giant clams",
+        "Gorgonia / sea fans",
+        "flamingo tongue snail",
+        "distinguish a coral colony, sponge, bivalve and mobile gastropod; feeding and life cycles; photosymbiosis where supported",
+        "flamingo-tongue mantle pattern is not a pattern permanently painted on the shell"
+      ]
+    },
+    {
+      "slug": "reef-survey",
+      "title": "Interpret a reef survey across regions",
+      "prior": [
+        "global-indo-pacific-and-atlantic-distribution"
+      ],
+      "coverage": [
+        "all 23 rule-listed common-name groups",
+        "manual global/Indo-Pacific/Atlantic grouping is the competition list, not an assertion of exclusive natural range for every taxon",
+        "transect counts and normalized sampling area",
+        "size thresholds with measured scales",
+        "population changes do not uniquely identify a stressor",
+        "ecological indicator synthesis"
+      ]
+    },
+    {
+      "slug": "salinometer",
+      "title": "Build, calibrate and check your salinometer",
+      "prior": [
+        "hydrometers-salinometers-and-percent-salinity"
+      ],
+      "coverage": [
+        "student-built nonprogrammable/noncommunicating device",
+        "400\u2013600 mL beaker with at least 400 mL solution",
+        "1\u201310% mass/volume NaCl calibration",
+        "nearest 0.1 percentage-point reporting",
+        "temperature, free-floating hydrometer and meniscus technique",
+        "replicates, interpolation and uncertainty",
+        "Regional \u00b11 percentage point; State/National \u00b10.5 percentage point",
+        "Category C eye protection",
+        "physical device credit requires real demonstration: 5% bring plus 5% accuracy; never online awarded"
+      ]
+    }
+  ],
+  "assessment_contract": {
+    "official_score_weights": {
+      "ecology": 30,
+      "reef_identification_and_ecology": 30,
+      "monitoring": 30,
+      "physical_salinometer": 10
+    },
+    "online_paper_basis": 90,
+    "physical_credit_not_awarded_online": 10,
+    "device_practice": "Separate calibration/data exercises, not a claimed physical result.",
+    "required": "Actual photos for visual ID, different training/exam stimuli, explicit scales where size matters, exact keys/partial criteria, 50-minute strict timer, source/image/science/workload/real-grading/rollback checks before publication."
+  },
+  "rule_overlays": [
+    "docs/season_2027/manual_scope/water-quality-corrections-2026-11-06.md"
+  ],
+  "official_correction_checked": "2026-11-30",
+  "rules_original": "docs/season_2027/manual_scope/water-quality.md",
+  "revision_reason": "Split two overly dense identification chapters into shorter comparison lessons; condense30original lessons into16with48sampling checkpoints. Preserve organism coverage and a single core path."
+}

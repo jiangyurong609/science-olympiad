@@ -2,6 +2,20 @@ import os
 os.environ["DATABASE_URL"] = "sqlite:///./test_science_olympiad.db"
 os.environ["ENVIRONMENT"] = "test"
 os.environ["ARTIFACT_STORE_PATH"] = "/tmp/science_olympiad_test_artifacts"
+# Pin every externally-backed setting so a developer's .env can never change what the suite
+# tests — e.g. ARTIFACT_STORE_BACKEND=gcs would send artifact writes to a real bucket.
+os.environ["ARTIFACT_STORE_BACKEND"] = "local"
+os.environ["ARTIFACT_STORE_BUCKET"] = ""
+os.environ["GCS_SIGNING_SERVICE_ACCOUNT"] = ""
+os.environ["VIDEO_RENDER_WORKER_URL"] = ""
+# Unset model credentials too: services branch on "is a provider configured", so a developer
+# with real keys would silently make live API calls during the suite (which then fails on
+# network variance rather than on the behaviour under test).
+os.environ["OPENAI_COMPATIBLE_BASE_URL"] = ""
+os.environ["OPENAI_API_KEY"] = ""
+os.environ["OPENAI_EMBEDDING_MODEL"] = ""
+os.environ["DEEPGRAM_API_KEY"] = ""
+os.environ["DEEPGRAM"] = ""
 
 import pytest
 import shutil

@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-30",
+  "official_manual": "docs/season_2027/manual_scope/water-quality.md",
+  "required_correction_overlay": "docs/season_2027/manual_scope/water-quality-corrections-2026-11-06.md",
+  "cautions": [
+    "The November 6 national correction replaces Nephropidae with spiny lobsters (Palinuridae), corrects taxonomy spelling and adds common-name aliases. Use the corrected list for every image and key.",
+    "The official training presentation explicitly says it was prepared from draft rules. It is supporting instruction, not an extension of the final rules.",
+    "The official sample tournament alternates blank and keyed pages. It has 37 numbered main prompts across three written sections with many subparts and an eight-image matching task, not 74 independent questions. No fixed question-count or timing equivalence is inferred.",
+    "The sample's food chain changes wording from third-order carnivore to third-order consumer between blank and keyed versions. Define trophic positions explicitly and do not adopt inconsistent labels.",
+    "The sample oxygen table's optimal/acceptable/fatal thresholds are not universal biological constants. Oxygen needs depend on species, life stage, exposure, temperature and salinity. Use supplied contextual criteria only when clearly defined.",
+    "Aragonite saturation is a dimensionless activity-product to solubility-product ratio, not simply an amount of dissolved calcium carbonate. Supersaturation is not a statement that a solution contains an impossible amount of dissolved material.",
+    "Old marine projections and archived coral-bleaching maps are dated model scenarios, not current measurements or unconditional predictions of reef survival.",
+    "Phytoplankton are important open-ocean producers, but do not teach them as the sole producers of every open-ocean ecosystem or combine light zones and depth zones as exact synonyms.",
+    "Do not copy source photos merely because a government or official-event website hosts them. Verify image-specific credits and open reuse terms; common-name answer leakage from attribution also requires a deliberate assessment design.",
+    "Published organism ranges and biology can differ from competition-list group labels. Teach the official list grouping for the event while describing actual species ranges accurately.",
+    "The physical salinometer's 10 percent of official event credit cannot be awarded by an online written task. Written mock scores use a 90-point basis with equal 30-point sections; device-data practice is separate."
+  ],
+  "human_expert_approval": false,
+  "publication_status": "Unpublished preparation; scientific, visual and grading checks still required."
+}

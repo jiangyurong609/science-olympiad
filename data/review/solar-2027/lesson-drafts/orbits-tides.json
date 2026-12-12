@@ -1,0 +1,130 @@
+{
+  "input_sha256": "0eff0f1317220e3fb8c6d8c7a33264f3a67d855b67448384e37c1fcaeae59052",
+  "draft": {
+    "summary": "Use gravity, orbital energy and tidal gradients to explain motion, heating limits and potential liquid stability.",
+    "estimated_minutes": 30,
+    "cards": [
+      {
+        "title": "Gravity and orbital motion",
+        "body": "For masses M and m separated by center-to-center distance r, F = GMm/r\u00b2. Doubling r makes ordinary gravity one-fourth; doubling one mass doubles F. For a circular orbit, gravity supplies centripetal force: GMm/r\u00b2 = mv\u00b2/r, so v = \u221a(GM/r). The orbiting mass cancels: at the same r, small and large spacecraft have the same ideal speed. Assumptions: spherical bodies or r outside their radii, one dominant primary, and negligible drag or other perturbations."
+      },
+      {
+        "title": "Kepler and energy",
+        "body": "Kepler 1: an orbit is an ellipse with the primary at one focus. Kepler 2: equal areas are swept in equal times, so an object moves faster near periapsis and slower near apoapsis. Kepler 3: for objects around the same primary, T\u00b2 \u221d a\u00b3, where a is semimajor axis, not instantaneous distance. Gravitational potential energy is U = \u2212GMm/r; nearer means more negative U. Kinetic energy is K = \u00bdmv\u00b2. For a circular orbit, K = GMm/(2r), U = \u2212GMm/r, and total E = \u2212GMm/(2r), so the object is bound. Escape requires E \u2265 0 and v_escape = \u221a(2GM/R), assuming no atmosphere or propulsion losses."
+      },
+      {
+        "title": "Tidal gradients and heating",
+        "body": "Tides are differential gravity: the near side and far side of an extended body feel different pulls. For a body of fixed size, the tidal gradient scales approximately as GM/r\u00b3, one extra power of distance beyond ordinary gravity. Thus a farther, more massive primary can have weaker tides than a nearer, less massive one. In an eccentric orbit, tides strengthen near periapsis; changing deformation creates internal friction that converts orbital or rotational energy into heat. Without continued forcing, dissipation tends to circularize the orbit and synchronize rotation. Resonances with other moons can maintain eccentricity and prolonged heating, relevant to Europa and Enceladus; Ganymede's low present eccentricity implies weaker current heating."
+      },
+      {
+        "title": "Habitability interpretation",
+        "body": "Tidal heat can help maintain a subsurface liquid reservoir, but heat alone is not habitability or life evidence. Interpret data as a chain: measured orbit or gravity pattern \u2192 inferred tidal gradient \u2192 modeled deformation and dissipation \u2192 possible liquid stability. Separate measured quantities from model-dependent conclusions, and state uncertainty. A small eccentricity does not prove strong heating: mass, distance, body structure, resonance, and dissipation efficiency also matter."
+      },
+      {
+        "title": "An orbit is a model with assumptions",
+        "body": "Distinguish force, acceleration and energy: force depends on both masses, gravitational acceleration is force per unit test mass, and tidal acceleration compares gravity across an extended body. Equal moon radius does not imply equal mass; state equal masses when ranking forces from M/r\u00b2 alone. For Kepler\u2019s simple same-primary ratio, take the orbiting masses as negligible relative to the primary. Orbital eccentricity can change tidal forcing through time, but heating requires a model of material deformation and dissipation; a tide calculation alone does not give a heat power."
+      }
+    ],
+    "worked_example": {
+      "prompt": "Three synthetic moon systems have primary masses M = 1, 8, and 27 units and center-to-center distances r = 1, 2, and 3 units, respectively. The moons have equal masses and equal radii. The mass and distance scales are arbitrary fixed references shared across the three rows. Rank ordinary gravitational force and tidal gradient, and explain whether these data determine a heating-power ranking.",
+      "steps": [
+        "Use F \u221d M/r\u00b2. System A: 1/1\u00b2 = 1. System B: 8/2\u00b2 = 8/4 = 2. System C: 27/3\u00b2 = 27/9 = 3. Ordinary gravity ranks C > B > A.",
+        "Use tidal gradient \u221d M/r\u00b3. A: 1/1\u00b3 = 1. B: 8/2\u00b3 = 8/8 = 1. C: 27/3\u00b3 = 27/27 = 1. Tidal gradients are equal.",
+        "Therefore, ordinary orbital pull differs even though the tidal forcing is equal. The data alone do not establish different heating powers because heating also depends on eccentricity, internal structure, and dissipation.",
+        "Equal gradients do not imply equal heating powers. For example, different orbital frequencies change how often deformation occurs. A dissipation model, internal structure and orbital evolution are also needed; do not rank heating power from this table."
+      ]
+    },
+    "reading": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+        "what_to_read": "Kepler's three laws and the ellipse discussion.",
+        "what_to_extract": "Which distance belongs in T\u00b2 \u221d a\u00b3 and why speed varies around an ellipse."
+      },
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces",
+        "what_to_read": "Definition, distance dependence, and energy-dissipation sections.",
+        "what_to_extract": "Difference between total gravity and tidal gradient, plus the mechanism of heating."
+      }
+    ],
+    "transfer": {
+      "prompt": "A moon's orbital distance changes from 4 units at apoapsis to 2 units at periapsis. Its primary mass is fixed. Explain how ordinary gravity, tidal forcing, potential energy, and heating change, without calculating a decimal.",
+      "criteria": [
+        "At periapsis, ordinary gravity is (4/2)\u00b2 = 4 times stronger.",
+        "For equal moon size, tidal forcing is approximately (4/2)\u00b3 = 8 times stronger.",
+        "U = \u2212GMm/r becomes more negative at periapsis; inward motion allows gravitational potential energy to become kinetic energy.",
+        "Changing deformation and internal friction can convert orbital or rotational energy into heat, but heating magnitude remains model-dependent.",
+        "A resonance or other perturber is needed to sustain eccentricity against circularization."
+      ]
+    },
+    "checks": [
+      {
+        "question": "In the supplied synthetic table, the moons have equal masses and radii. Which configuration has the largest gravitational force on its moon? Use F=GMm/r\u00b2 with the common units shown.",
+        "choices": [
+          "A: M = 1, r = 1",
+          "B: M = 8, r = 2",
+          "C: M = 27, r = 3",
+          "All are equal"
+        ],
+        "correct_index": 2,
+        "explanation": "F \u221d M/r\u00b2 gives A = 1, B = 2, and C = 3 in common units.",
+        "image_kinds": [
+          "tides"
+        ]
+      },
+      {
+        "question": "Two objects orbit the same primary. Object X has semimajor axis a, and object Y has semimajor axis 4a. What is the period ratio T_Y/T_X?",
+        "choices": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "correct_index": 2,
+        "explanation": "T\u00b2 \u221d a\u00b3, so T_Y/T_X = (4\u00b3)^(1/2) = \u221a64 = 8.",
+        "image_kinds": []
+      },
+      {
+        "question": "A moon moves inward from r = 6R to r = 3R, with the primary and moon masses fixed. Which statement is best supported?",
+        "choices": [
+          "Gravity becomes one-half as strong and U becomes less negative",
+          "Gravity becomes four times stronger and U becomes more negative",
+          "Gravity becomes two times stronger and U becomes zero",
+          "Gravity is unchanged because the same primary is involved"
+        ],
+        "correct_index": 1,
+        "explanation": "Halving r increases GMm/r\u00b2 by four, while U = \u2212GMm/r becomes more negative.",
+        "image_kinds": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+        "title": "3.1 The Laws of Planetary Motion - Astronomy 2e | OpenStax"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+        "title": "3.3 Newton\u2019s Universal Law of Gravitation - Astronomy 2e | OpenStax"
+      },
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+        "title": "13.3 Gravitational Potential Energy and Total Energy - OpenStax"
+      },
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces",
+        "title": "13.6 Tidal Forces - OpenStax"
+      }
+    ],
+    "scope_coverage": [
+      "Newton gravity and inverse-square scaling",
+      "Kepler laws and calculator-free ratios",
+      "Kinetic, potential, total, and escape energy",
+      "Tidal gradients, eccentricity, dissipation, and heating",
+      "Habitability interpretation and uncertainty"
+    ],
+    "limitations": [
+      "The supplied substantive text does not support mission-specific instrument assignments or detailed objectives for Galileo, Europa Clipper, JUICE, or Cassini-Huygens; those details are intentionally not asserted.",
+      "No numerical heating law, dissipation coefficient, spacecraft measurement uncertainty, or real mission dataset was supplied.",
+      "The figure data are explicitly synthetic, not real measurements or laboratory spectra."
+    ]
+  }
+}

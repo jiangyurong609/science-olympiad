@@ -1,0 +1,132 @@
+{
+  "input_sha256": "0a146df5d1ac01dc884d32c64d3285a1fd7e01b679b68626d23dd3603909c425",
+  "draft": {
+    "summary": "Use Venus\u2019s atmosphere, radiation, geology, and mission measurements to judge habitability without overstating uncertain evidence.",
+    "estimated_minutes": 30,
+    "cards": [
+      {
+        "title": "Venus evidence profile",
+        "body": "Venus has a mostly carbon-dioxide atmosphere (about 96%), roughly 90 bar surface pressure, sulfuric-acid clouds at about 30\u201360 km altitude, and a surface above 700 K. The surface is extremely dry and hot, so stable surface liquid water is not plausible under present conditions. Distinguish altitude: cloud-level temperature and pressure can be milder than surface conditions, but concentrated acid and unknown water activity remain major limits."
+      },
+      {
+        "title": "Greenhouse mechanism and water loss",
+        "body": "Absorbed sunlight is balanced by outgoing thermal radiation. A useful no-greenhouse model is T_eq = [(1\u2212A)S/(4\u03c3)]^(1/4), where A is albedo, S is solar flux in W m^-2, \u03c3 is the Stefan\u2013Boltzmann constant, and T is kelvin. A dense CO2 atmosphere absorbs outgoing infrared radiation, so the surface can be much hotter than T_eq. A runaway greenhouse is a feedback, not merely strong warming: warming increases evaporation and water vapor, which increases infrared opacity. Ultraviolet light can split high-altitude H2O; hydrogen escapes more readily than oxygen, helping explain water loss. This evolutionary history is modeled and inferred, not a direct movie of the past."
+      },
+      {
+        "title": "Read maps, spectra, and uncertainty",
+        "body": "Radar or topographic patterns can reveal volcanoes, deformation, roughness, or channels; morphology may support past liquid-water activity but is not proof by itself. Spectral absorption or emission features identify candidate gases or surface minerals only after considering temperature, pressure, clouds, calibration, and overlapping bands. A detected organic compound, water, chemical disequilibrium, or potentially habitable cloud layer is not proof of life. Report observations first, interpretation second, and confidence or alternative explanations third. The sulfuric-acid cloud composition is supported; biological cloud hypotheses remain uncertain."
+      },
+      {
+        "title": "Mission design: DAVINCI",
+        "body": "DAVINCI targets Venus\u2019s origin, evolution, and possible earlier wet state. Its flyby spacecraft observes cloud motion and surface composition; a descent probe measures atmospheric chemistry, temperature, pressure, and winds and images Alpha Regio below the clouds. The tradeoff is complementary access: a probe obtains vertical, in situ measurements but survives only a brief descent in a crushing, hot atmosphere, whereas orbital or flyby observations cover broader regions but infer conditions remotely."
+      },
+      {
+        "title": "Mission design: VERITAS",
+        "body": "VERITAS is an orbiter designed to study how Venus and Earth diverged. Its instrument classes include radar imaging, interferometric topography, spectroscopy/emissivity measurements, and radio-science gravity work. These provide global surface shape, composition, deformation, volcanism, and interior clues despite opaque clouds. The tradeoff is coverage versus direct sampling: orbiting instruments map globally and repeatedly but usually provide indirect evidence, with resolution, power, data volume, and orbital geometry limiting detail. Aerobraking can save propellant but adds atmospheric-interaction risk."
+      }
+    ],
+    "worked_example": {
+      "prompt": "A synthetic planet receives four times Earth\u2019s solar flux, has the same albedo, and no greenhouse atmosphere. Earth\u2019s equilibrium temperature is 255 K. Estimate its equilibrium temperature. Then explain why a measured surface temperature of 700 K would require another mechanism.",
+      "steps": [
+        "Use T_eq proportional to S^(1/4) when albedo and \u03c3 are unchanged.",
+        "Four times the flux gives T_eq = 255 \u00d7 4^(1/4) = 255 \u00d7 \u221a2, because the fourth root of 4 is \u221a2.",
+        "Since \u221a2 is between 1 and 2, the result is about 360 K; no calculator is needed for the comparison.",
+        "A 700 K surface is far above this no-greenhouse equilibrium estimate, so the assumptions are incomplete.",
+        "The simplest added mechanism is infrared trapping by an optically thick atmosphere; pressure, composition, clouds, and albedo would also need to be evaluated.",
+        "The conclusion is not \u2018life is impossible\u2019 from temperature alone; it is that stable present-day surface liquid water would be severely limited and requires evidence for a different environment."
+      ]
+    },
+    "reading": [
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+        "what_to_read": "Composition and Structure of the Atmosphere; Surface Temperature on Venus; runaway greenhouse discussion.",
+        "what_to_extract": "Link CO2, pressure, infrared trapping, evaporation, ultraviolet splitting, and hydrogen escape; note which statements are reconstructions."
+      },
+      {
+        "url": "https://science.nasa.gov/mission/veritas/",
+        "what_to_read": "About VERITAS and Seeking Answers.",
+        "what_to_extract": "Match radar, topography, spectroscopy, emissivity, and gravity measurements to surface and interior questions; identify indirect-evidence tradeoffs."
+      }
+    ],
+    "transfer": {
+      "prompt": "A synthetic Venus spectrum has a broad absorption band matching CO2, a weaker band matching SO2, and an unexplained shallow band. A radar map shows a circular depression with possible flow-like margins. Write a three-part interpretation.",
+      "criteria": [
+        "State observations separately: identified spectral bands and the mapped morphology.",
+        "Explain mechanisms cautiously: CO2 supports infrared opacity; SO2 may relate to volcanic chemistry; morphology may be consistent with flow but is not uniquely liquid water.",
+        "Treat the shallow band and morphology as uncertain until calibration, temperature-pressure effects, alternative minerals, impact processes, or volcanic flows are tested.",
+        "Conclude that the data constrain atmospheric and geologic conditions, not life; request repeat spectra, laboratory comparisons, or additional topography."
+      ]
+    },
+    "checks": [
+      {
+        "question": "One modeled planet receives half the stellar flux of another. They have identical Bond albedo, emissivity and global heat redistribution, negligible internal heating, and no greenhouse effect. What is T_half-flux / T_full-flux, using temperatures in kelvin?",
+        "choices": [
+          "It is multiplied by 1/2",
+          "(1/2)^(1/4), the fourth root of one-half",
+          "It is multiplied by 2",
+          "It is unchanged because albedo is identical"
+        ],
+        "correct_index": 1,
+        "explanation": "Radiative equilibrium gives T\u2074 proportional to absorbed flux under the stated assumptions. Half the flux therefore gives a temperature factor (1/2)^(1/4), not 1/2 or 1/\u221a2. No decimal evaluation is required.",
+        "image_kinds": []
+      },
+      {
+        "question": "A radar map shows channels, but no direct liquid is observed. Which conclusion is best justified?",
+        "choices": [
+          "The channels prove present-day water and life",
+          "The channels may record past flowing material, but alternatives and timing must be tested",
+          "Radar channels directly identify oxygen-producing organisms",
+          "The channels prove the atmosphere is currently Earth-like"
+        ],
+        "correct_index": 1,
+        "explanation": "Morphology is geologic evidence that can support a past-flow interpretation, but radar alone does not establish liquid identity, age, present conditions, or biology.",
+        "image_kinds": []
+      },
+      {
+        "question": "Which mission pairing best matches measurement capability to the stated tradeoff?",
+        "choices": [
+          "DAVINCI: brief in situ descent measurements; VERITAS: broad remote orbital mapping",
+          "DAVINCI: global gravity mapping only; VERITAS: one short atmospheric descent",
+          "DAVINCI: direct surface drilling; VERITAS: biological culture experiments",
+          "DAVINCI: transit detection of exoplanets; VERITAS: microlensing survey"
+        ],
+        "correct_index": 0,
+        "explanation": "DAVINCI combines flybys with a descending atmospheric probe, while VERITAS uses orbital radar, topography, spectroscopy/emissivity, and gravity investigations. Their access and coverage tradeoffs differ accordingly.",
+        "image_kinds": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://science.nasa.gov/venus/",
+        "title": "Venus"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+        "title": "10.3 The Massive Atmosphere of Venus"
+      },
+      {
+        "url": "https://science.nasa.gov/mission/davinci/",
+        "title": "NASA's DAVINCI Mission"
+      },
+      {
+        "url": "https://science.nasa.gov/mission/veritas/",
+        "title": "VERITAS - NASA Science"
+      }
+    ],
+    "scope_coverage": [
+      "Venus surface and atmospheric features",
+      "Greenhouse and runaway-greenhouse mechanisms",
+      "Temperature, pressure, atmospheric retention, and stable-liquid-water limits",
+      "Morphologic and spectral evidence with uncertainty",
+      "Cloud hypotheses versus evidence for life",
+      "DAVINCI and VERITAS objectives, instrument classes, and engineering tradeoffs",
+      "Equilibrium-temperature scaling and calculator-free interpretation"
+    ],
+    "limitations": [
+      "This lesson does not cover the other listed Solar System objects, extrasolar systems, or the remaining permitted missions.",
+      "Exact cloud-level habitability remains model-dependent; milder temperature and pressure do not establish a biological habitat.",
+      "The historical water-loss pathway and runaway-greenhouse transition are inferred from models and observations, not directly observed through Venus\u2019s entire history.",
+      "The synthetic numerical example and checks are instructional datasets, not real measurements or laboratory spectra."
+    ]
+  }
+}

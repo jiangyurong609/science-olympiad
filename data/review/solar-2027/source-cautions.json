@@ -1,0 +1,8 @@
+{
+ "catalog_pages_not_used_for_claims":[
+  {"url":"https://science.nasa.gov/exoplanet-catalog/lhs-1140-b/","reason":"Retrieved short page shows inconsistent mass/orbital-radius values between prose and table, with an unable-to-render message. Retain it as a rejected source; do not infer one value is correct without primary research."},
+  {"url":"https://science.nasa.gov/exoplanet-catalog/kepler-452-b/","reason":"Short catalog excerpt includes a mass estimate without measurement-context qualification. Do not teach this as a measured mass; seek original discovery/research evidence."},
+  {"url":"https://science.nasa.gov/exoplanet-catalog/trappist-1-e/","reason":"Short dynamic catalog excerpt is not sufficient to substantiate atmospheric or habitability conclusions. Use substantive primary research and explicit observation dates."}
+ ],
+ "authoring_constraints":["Do not memorize transient mission statuses or unqualified launch forecasts.","Date real observations and distinguish measured values from models or estimates.","Use explicitly synthetic consistent datasets for calculator-free worked and exam math.","A retained prior paper's image identity and key are not current-scope or scientific authority."]
+}

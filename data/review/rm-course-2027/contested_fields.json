@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "purpose": "Table fields that the blind verifier contested when a checkpoint was keyed on them. They are treated exactly like an entry in a row's `uncertain` list by the course builder and its tests: never stated, never keyed. The property table itself is not edited here; the owner of the table decides.",
+  "authored": "2026-10-17"
+ },
+ "fields": {
+  "barite": {
+   "cleavage_planes": "Table says 3 (perfect basal and prismatic). The independent verifier counted 2 directions for barite and rejected 'exactly 2 cleavage directions' as having two answers (Albite and Barite). References count the third direction differently."
+  },
+  "celestite-celestine": {
+   "cleavage_planes": "Table says 3 ('perfect basal, three directions'). The agentic lesson reviewer read this as three PERFECT cleavages and rejected the lesson: celestine has one perfect and other, lesser directions. Treated as uncertain."
+  },
+  "marble-metamorphic": {
+   "acid": "Table says 'strong'. The reviewer pointed out that dolomitic marble reacts weakly or only when powdered; the table's own composition for marble is 'calcite or dolomite'."
+  },
+  "serpentinite": {
+   "foliation": "Table axes say non_foliated while the table's texture reads 'massive to slightly schistose'. The reviewer rejected the lesson for the contradiction."
+  },
+  "goethite-limonite": {
+   "family": "Table says oxide. Goethite is an iron oxyhydroxide and limonite is a field name for a mixture of hydrated iron oxides, so the single class label is not asserted."
+  },
+  "sphalerite": {
+   "acid": "Table says 'none', yet the same row's diag line says it smells of rotten eggs when scratched with acid (hydrogen sulfide). The reviewer rejected the contradiction. The acid result and that diag line are both withheld."
+  },
+  "azurite": {
+   "cleavage_planes": "Table text says 'perfect in two directions'. The reviewer reads azurite as one perfect and one distinct direction and rejected the lesson. Treated as uncertain."
+  },
+  "sandstone-sedimentary": {
+   "composition": "Table composition is 'quartz sand grains'. Generic sandstone can carry substantial feldspar and rock fragments (arkose and greywacke are named varieties of it), so the composition line is withheld."
+  },
+  "tuff-breccia": {
+   "grain": "Table axes say glassy; tuff breccia is angular fragments in an ash matrix, a pyroclastic texture. The reviewer rejected 'grain: glassy' on the card. Withheld."
+  },
+  "lignite": {
+   "composition": "Table 'composition' for coal reads as appearance and rank ('black, banded, medium rank'), not what it is made of. The reviewer rejected it on the card. Withheld."
+  },
+  "bituminous-coal": {
+   "composition": "Table 'composition' for coal reads as appearance and rank ('black, banded, medium rank'), not what it is made of. The reviewer rejected it on the card. Withheld."
+  },
+  "anthracite": {
+   "composition": "Table 'composition' for coal reads as appearance and rank ('black, banded, medium rank'), not what it is made of. The reviewer rejected it on the card. Withheld."
+  },
+  "zincite": {
+   "acid": "Table says 'none'; zincite (ZnO) dissolves in hydrochloric acid, as the reviewer pointed out. Withheld."
+  }
+ }
+}

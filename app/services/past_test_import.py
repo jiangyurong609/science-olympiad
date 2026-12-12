@@ -14,10 +14,17 @@ import re
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.services.student_visibility import DISPOSITION_IMPORTED_PRACTICE
 from app.models.entities import (
-    Event, Exam, ExamItem, Question, QuestionStatus, Source, SourceSnapshot,
+    Event, EventSourceMap, Exam, ExamItem, Question, QuestionStatus, RawArtifact,
+    Source, SourceSnapshot,
 )
 from app.services.model_provider import ModelProviderError, OpenAICompatibleProvider
+from app.services.pdf_figures import (
+    RESOLVING_MATCHES, attach_figures_to_items, extract_figures,
+)
+from app.services.scoring import is_gradeable
+from app.services.season_status import HIDDEN_SEASON_STATUSES
 
 MAX_TEXT_CHARS = 30_000
 PROMPT_VERSION = "past-test-parse-v1"
@@ -113,6 +120,280 @@ def _answer_spec(item: dict) -> tuple[str, list, dict]:
     }
 
 
+_TEST_TOKENS = re.compile(r"\b(TEST|EXAM|QUESTIONS?)\b", re.I)
+_KEY_TOKENS = re.compile(r"\b(KEY|ANSWERS?|SOLUTIONS?)\b", re.I)
+_TRIM = re.compile(r"[^a-z0-9]+")
+
+
+def _stem_title(title: str) -> str:
+    """The part of a title that identifies the test, with the role word removed."""
+    without_role = _KEY_TOKENS.sub(" ", _TEST_TOKENS.sub(" ", title or ""))
+    return _TRIM.sub(" ", without_role.lower()).strip()
+
+
+def find_key_source(db: Session, exam_source: Source,
+                    event: "Event | None" = None) -> Source | None:
+    """Find the answer key that belongs to this test.
+
+    27 of 96 imports ran with no key at all — 1,226 items — while the matching key sat in the
+    database under a title differing by one word. `Astronomy … 2026 TEST` imported 55
+    multiple-choice items with an empty answer on every one, next to `Astronomy … 2026 KEY`
+    that nothing ever opened. The importer simply never looked.
+
+    Matching is on the title with the role word removed, and it must be exact after
+    normalisation. A fuzzy match here would attach one event's key to another event's test,
+    which produces confidently wrong grading — strictly worse than the missing key it
+    replaces. When two candidates tie, none is chosen.
+
+    Normalised titles are not unique across the catalog, so title alone is not enough:
+    adversarial review pointed out that two events can own identically-named files and the
+    sole match would then be another event's key. When the event is known, candidates are
+    restricted to sources mapped to it.
+    """
+    if not _TEST_TOKENS.search(exam_source.title or ""):
+        # not named as a test; there is no role word to swap, so nothing reliable to match on
+        return None
+    wanted = _stem_title(exam_source.title)
+    if not wanted:
+        return None
+    candidates = [
+        source for source in db.scalars(select(Source).where(
+            Source.id != exam_source.id)).all()
+        if _KEY_TOKENS.search(source.title or "") and _stem_title(source.title) == wanted
+    ]
+    if event is not None:
+        mapped = set(db.scalars(select(EventSourceMap.source_id).where(
+            EventSourceMap.event_id == event.id)).all())
+        if mapped:
+            scoped = [c for c in candidates if c.id in mapped]
+            # only narrow when the mapping actually knows about this event's sources; an
+            # empty intersection means the mapping is incomplete, not that the key is wrong
+            if scoped:
+                candidates = scoped
+        exam_mapped = db.scalar(select(EventSourceMap).where(
+            EventSourceMap.event_id == event.id,
+            EventSourceMap.source_id == exam_source.id))
+        if exam_mapped is not None and mapped:
+            # the test is mapped to this event, so a key that is not is a different event's
+            candidates = [c for c in candidates if c.id in mapped]
+    if len(candidates) != 1:
+        return None
+    return candidates[0]
+
+
+LOW_CONFIDENCE = 0.6
+
+# Some findings are not deductions, they are the absence of the thing being scored. Weighing
+# them alongside cosmetic signals put "no answer at all" at exactly 0.6 and an out-of-range
+# choice index at 0.65 — so the two most decisive defects cleared the bar on their own while
+# a missing label and a short stem together did not. Any of these disqualifies the parse
+# regardless of what the arithmetic says.
+DISQUALIFYING = {
+    "no_reference_answer",
+    "no_valid_correct_index",
+    "multiple_choice_without_choices",
+    "stem_too_short_to_be_a_question",
+}
+
+
+def is_trustworthy(score: float, reasons: list[str]) -> bool:
+    """Whether the parse established enough for its answer to be graded against."""
+    if any(reason in DISQUALIFYING for reason in reasons):
+        return False
+    return score >= LOW_CONFIDENCE
+
+
+def parse_confidence(item: dict) -> tuple[float, list[str]]:
+    """Score how much of an item the parser actually established, from observable facts.
+
+    The model is not asked to rate its own output. A parser confident enough to be wrong is
+    exactly the failure mode here, and self-reported confidence is the one signal that cannot
+    be checked. Every signal below is verifiable after the fact: whether the stem was found
+    in the source text, whether an answer exists, whether the choice structure is coherent.
+    """
+    reasons: list[str] = []
+    score = 1.0
+
+    # A stem that cannot be found in the source is a paraphrase at best, invented at worst.
+    if item.get("page") is None:
+        score -= 0.35
+        reasons.append("stem_not_found_in_source")
+
+    qtype = item.get("question_type") or "short_answer"
+    choices = [c for c in (item.get("choices") or []) if str(c).strip()]
+    correct_index = item.get("correct_index")
+    if qtype == "single_choice":
+        if len(choices) < 2:
+            score -= 0.4
+            reasons.append("multiple_choice_without_choices")
+        if not isinstance(correct_index, int) or not 0 <= correct_index < len(choices):
+            score -= 0.35
+            reasons.append("no_valid_correct_index")
+    else:
+        if not str(item.get("reference_answer") or "").strip():
+            score -= 0.4
+            reasons.append("no_reference_answer")
+        if choices:
+            score -= 0.1
+            reasons.append("choices_on_a_non_choice_item")
+
+    stem = str(item.get("stem") or "").strip()
+    if len(stem) < 15:
+        score -= 0.3
+        reasons.append("stem_too_short_to_be_a_question")
+    elif len(stem) > 1200:
+        # several printed items almost certainly ran together into one
+        score -= 0.2
+        reasons.append("stem_long_enough_to_be_merged_items")
+    if not str(item.get("label") or "").strip():
+        score -= 0.1
+        reasons.append("no_printed_label")
+    if item.get("image_dependent") and item.get("figure_match") != "unique":
+        score -= 0.2
+        reasons.append("needs_a_figure_that_is_not_pinned")
+
+    return max(0.0, round(score, 3)), reasons
+
+
+def answer_confidence(item: dict) -> tuple[float, list[str]]:
+    """Score only whether the *answer* was established — not whether the stem was.
+
+    These were one number, and adversarial review showed the conflation cut both ways: a
+    perfectly good official answer was erased because its stem could not be located in the
+    extracted text (a PDF-extraction artefact, not an answer problem), while a multiple-choice
+    item with equally poor signals kept a valid-looking index and stayed gradeable. So a
+    correct key was discarded and an unverified one was not.
+
+    Stem signals belong to segmentation and are scored by `parse_confidence`. This looks only
+    at answer provenance.
+    """
+    reasons: list[str] = []
+    score = 1.0
+    qtype = item.get("question_type") or "short_answer"
+    choices = [c for c in (item.get("choices") or []) if str(c).strip()]
+    correct_index = item.get("correct_index")
+
+    if qtype == "single_choice":
+        if len(choices) < 2:
+            score -= 0.6
+            reasons.append("multiple_choice_without_choices")
+        if not isinstance(correct_index, int) or not 0 <= correct_index < len(choices):
+            score -= 0.6
+            reasons.append("no_valid_correct_index")
+    else:
+        reference = str(item.get("reference_answer") or "").strip()
+        if not reference:
+            score -= 0.6
+            reasons.append("no_reference_answer")
+        elif len(reference) > 400:
+            # a paragraph is a passage the parser lifted, not an answer it isolated
+            score -= 0.3
+            reasons.append("reference_answer_looks_like_prose")
+    # Defaulting to True meant "assume an answer key was supplied" — the trusting direction,
+    # for a flag whose absence means nobody recorded whether one existed. Absence of evidence
+    # about provenance is a reason for less confidence, not more.
+    if not item.get("has_key_source", False):
+        # no answer key was supplied, so any answer came from the test paper itself
+        score -= 0.2
+        reasons.append("no_answer_key_supplied")
+    return max(0.0, round(score, 3)), reasons
+
+
+def _withhold_untrusted_answer(item: dict, spec: dict, qtype: str,
+                               reasons: list[str]) -> dict:
+    """Make an unestablished answer ungradeable, whatever the question type.
+
+    This used to blank short answers only, leaving a low-confidence multiple-choice item with
+    a plausible-looking index that scoring would happily use. Every type is now made
+    ungradeable, and the parsed value is kept in `withheld_answer` rather than destroyed —
+    an editor confirming the key needs to see what the parser proposed, and deleting it would
+    make review harder than it needs to be.
+    """
+    withheld = dict(spec)
+    withheld["withheld_reason"] = ", ".join(reasons) or "low_answer_confidence"
+    if qtype == "single_choice":
+        withheld["withheld_answer"] = spec.get("correct_index")
+        withheld.pop("correct_index", None)
+    else:
+        withheld["withheld_answer"] = spec.get("answer")
+        withheld["answer"] = ""
+        withheld["accepted"] = []
+    return withheld
+
+
+def attach_source_figures(db: Session, exam_source: Source, snapshot: SourceSnapshot,
+                          items: list[dict]) -> dict:
+    """Recover the PDF's figures and attach each to the items printed on its page.
+
+    Import has always read only `extract_text()`, so every diagram and specimen photo was
+    discarded and the items depending on one were dropped. The bytes are still retained, so
+    this re-reads them.
+
+    It fails soft on purpose: a source with no retained bytes, an unreadable PDF, or a
+    storage backend that is not configured must degrade to today's text-only behaviour rather
+    than fail the whole import. What it must never do is attach a figure it is not sure about
+    — that decision lives in `attach_figures_to_items`, which marks ambiguity instead of
+    guessing.
+    """
+    stats = {"figures_found": 0, "attached": 0, "status": "no_bytes"}
+    raw = _retained_bytes(db, exam_source, snapshot)
+    if not raw:
+        for item in items:
+            item.setdefault("figures", [])
+            item.setdefault("figure_match", "no_source_bytes")
+        return stats
+    try:
+        report = extract_figures(raw)
+    except Exception as exc:                       # a broken PDF is not a broken import
+        stats["status"] = f"extraction_failed:{type(exc).__name__}"
+        for item in items:
+            item.setdefault("figures", [])
+            item.setdefault("figure_match", "extraction_failed")
+        return stats
+
+    stats["figures_found"] = len(report.figures)
+    stats["rejected"] = report.rejected
+    for figure in report.figures:
+        figure.storage_key = _store_figure(exam_source, snapshot, figure)
+    stats.update(attach_figures_to_items(snapshot.extracted_text or "", items, report.figures))
+    stats["status"] = "ok"
+    stats["attached"] = stats.get("with_figures", 0)
+    return stats
+
+
+def _retained_bytes(db: Session, source: Source, snapshot: SourceSnapshot) -> bytes | None:
+    """Fetch the PDF bytes this snapshot was extracted from, if they were kept.
+
+    The first version looked only in `metadata_json["artifact_key"]`, which the *upload* path
+    sets. The crawler retains bytes too, but records them as a `RawArtifact` row against the
+    snapshot — so figure recovery reported "no retained bytes" for every crawled PDF in the
+    catalog and silently did nothing. The authoritative record is checked first.
+    """
+    artifact = db.scalar(select(RawArtifact).where(
+        RawArtifact.snapshot_id == snapshot.id).order_by(RawArtifact.id.desc()))
+    keys = [artifact.storage_key if artifact else None,
+            (snapshot.metadata_json or {}).get("artifact_key"),
+            (source.metadata_json or {}).get("artifact_key")]
+    for key in [k for k in keys if k]:
+        try:
+            from app.services import media_storage
+            return media_storage.download_media(key)
+        except Exception:
+            continue
+    return None
+
+
+def _store_figure(source: Source, snapshot: SourceSnapshot, figure) -> str:
+    key = f"figures/source-{source.id}/snapshot-{snapshot.id}/p{figure.page}-{figure.sha256[:12]}"
+    try:
+        from app.services import media_storage
+        stored = media_storage.upload_media(key, figure.content, figure.content_type)
+        return getattr(stored, "key", key)
+    except Exception:
+        # the descriptor still records page, size and hash, so an operator can find it later
+        return ""
+
+
 def build_questions(
     db: Session, event: Event, exam_source: Source, key_source: Source | None,
     items: list[dict], include_image_dependent: bool = False,
@@ -120,12 +401,36 @@ def build_questions(
     questions: list[Question] = []
     for item in items:
         image_dependent = bool(item.get("image_dependent"))
-        if image_dependent and not include_image_dependent:
+        figures = item.get("figures") or []
+        # An image-dependent item used to be dropped unconditionally, because the figure it
+        # referred to was never extracted. If a figure from its own page is now attached and
+        # the attachment is unambiguous, the item is answerable and belongs in the import.
+        # An `ambiguous` attachment does not qualify: several questions and several figures
+        # shared that page, and guessing which pairs with which would make an unanswerable
+        # item look answerable — the exact failure this is meant to end.
+        resolved = bool(figures) and item.get("figure_match") in RESOLVING_MATCHES
+        # Only a verified pairing reaches `Question.assets`, which is what the exam snapshot
+        # serves. Ambiguous candidates used to be copied there for *every* item on the page,
+        # including plain text items the model never flagged as image-dependent — so a
+        # question could be served a figure that belongs to its neighbour. Candidates are kept
+        # in provenance for review instead, where they inform an editor without being shown.
+        served_assets = list(figures) if resolved else []
+        candidate_figures = [] if resolved else list(figures)
+        if image_dependent and not resolved and not include_image_dependent:
             continue
         stem = str(item.get("stem") or "").strip()
         if not stem:
             continue
         qtype, choices, answer_spec = _answer_spec(item)
+        confidence, confidence_reasons = parse_confidence(item)
+        item.setdefault("has_key_source", key_source is not None)
+        ans_confidence, ans_reasons = answer_confidence(item)
+        # segmentation quality and answer quality are judged separately: an unlocated stem is
+        # a reason to review the item, not a reason to throw away a valid official key
+        trustworthy = is_trustworthy(ans_confidence, ans_reasons)
+        if not trustworthy:
+            answer_spec = _withhold_untrusted_answer(
+                item, answer_spec, qtype, ans_reasons)
         question = Question(
             event_id=event.id,
             source_id=exam_source.id,
@@ -133,6 +438,7 @@ def build_questions(
             question_type=qtype,
             stem=stem,
             choices=choices,
+            assets=served_assets,
             answer_spec=answer_spec,
             explanation=str(item.get("acceptance_notes") or item.get("reference_answer") or ""),
             citations=[{"source_id": exam_source.id}],
@@ -147,6 +453,15 @@ def build_questions(
                 "section": item.get("section"),
                 "label": item.get("label"),
                 "image_dependent": image_dependent,
+                "figure_match": item.get("figure_match", "none"),
+                "source_page": item.get("page"),
+                "figure_resolved": resolved,
+                "figure_candidates": candidate_figures,
+                "parse_confidence": confidence,
+                "parse_confidence_reasons": confidence_reasons,
+                "answer_confidence": ans_confidence,
+                "answer_confidence_reasons": ans_reasons,
+                "answer_withheld": not trustworthy,
                 "unverified_auto_import": True,
             },
         )
@@ -182,7 +497,15 @@ def build_exam(
         duration_minutes=duration_minutes,
         question_ids=[q.id for q in questions],
         published=True,
-        release_class="past_test",
+        # A freshly transcribed paper is `imported_practice`, not `unreviewed_practice`. Both
+        # mean "no expert has read this" and both are labelled as such, but the second one is
+        # for *historical* content of unknown provenance and refuses new attempts — so an exam
+        # imported through here published straight into a state no student could start, while
+        # the 47 already in production carry `imported_practice` and open normally. The bar for
+        # that disposition is that every item is answerable and keyed — callers owe this
+        # function only gradeable questions; `import_past_test` filters withheld answers out.
+        disposition=DISPOSITION_IMPORTED_PRACTICE,
+        release_class="imported_practice",
         blueprint={
             "import_kind": "past_test",
             "feedback_mode": feedback_mode,
@@ -207,14 +530,26 @@ def import_past_test(
     build: bool = True, commit: bool = True, min_questions: int = 1,
 ) -> dict:
     """Parse a past-test Source into Questions and (optionally) assemble a mock Exam."""
+    # A superseded event is invisible to every catalog view, so an exam built under it
+    # publishes into a place no student can find — which is how the 2026 Meteorology paper
+    # imported cleanly, verified cleanly, and then could not be found. Source mappings can
+    # go stale after a season consolidation; the import must refuse them, not follow them.
+    if getattr(event, "season_status", "") in HIDDEN_SEASON_STATUSES:
+        raise ValueError(
+            f"Event {event.slug!r} is superseded; repoint the source mapping to the live "
+            "event before importing, or the exam will publish where no catalog lists it")
     exam_snapshot = _latest_snapshot(db, exam_source.id)
     if not exam_snapshot or not (exam_snapshot.extracted_text or "").strip():
         raise ValueError(f"Source {exam_source.id} has no retained text to parse")
+    # the caller may not know a key exists; look for the obvious sibling before giving up on
+    # answers entirely, which is how 1,226 items were imported with an empty key
+    key_source = key_source or find_key_source(db, exam_source, event)
     key_snapshot = _latest_snapshot(db, key_source.id) if key_source else None
     key_text = (key_snapshot.extracted_text if key_snapshot else "") or ""
 
     items = parse_items(exam_snapshot.extracted_text, key_text, event)
     image_dependent = sum(1 for i in items if i.get("image_dependent"))
+    figure_stats = attach_source_figures(db, exam_source, exam_snapshot, items)
 
     questions = build_questions(
         db, event, exam_source, key_source, items, include_image_dependent,
@@ -224,8 +559,15 @@ def import_past_test(
         return {
             "parsed_items": len(items), "image_dependent_items": image_dependent,
             "questions_created": 0, "exam_id": None, "skipped": True, "items": items,
+            "figures": figure_stats,
         }
-    exam = build_exam(db, event, exam_source, questions, feedback_mode) if (build and questions) else None
+    # A question whose answer was withheld is kept as a draft for review, but it must not be
+    # served: `is_gradeable` is the scorer's own bar, and an item below it sits in an attempt
+    # as a question the student can answer but the platform can never mark. The 2014 Heredity
+    # paper is the concrete case — its key skips one question as "duplicate; omitted", and the
+    # exam built anyway with that item inside.
+    servable = [q for q in questions if is_gradeable(q.question_type, q.answer_spec)]
+    exam = build_exam(db, event, exam_source, servable, feedback_mode) if (build and servable) else None
     if commit:
         db.commit()
         if exam:
@@ -235,7 +577,19 @@ def import_past_test(
     return {
         "parsed_items": len(items),
         "image_dependent_items": image_dependent,
+        "low_confidence_items": sum(
+            1 for i in items if not is_trustworthy(*parse_confidence(i))),
+        "answers_withheld": sum(
+            1 for i in items if not is_trustworthy(*answer_confidence(i))),
+        # Counting only "unique" reported 0 recovered on an import that in fact recovered two
+        # items through their caption — the same set `build_questions` uses to decide whether an
+        # image-dependent item may be kept, so the report and the decision now agree.
+        "image_dependent_recovered": sum(
+            1 for i in items
+            if i.get("image_dependent") and i.get("figure_match") in RESOLVING_MATCHES),
         "questions_created": len(questions),
+        "withheld_from_exam": len(questions) - len(servable),
         "exam_id": exam.id if exam else None,
         "items": items,
+        "figures": figure_stats,
     }

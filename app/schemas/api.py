@@ -66,6 +66,21 @@ class QuestionReviewRequest(BaseModel):
     notes: str = Field(default="", max_length=4000)
 
 
+class LessonReviewRequest(BaseModel):
+    stage: str = Field(pattern="^(editor|sme)$")
+    decision: str = Field(pattern="^(approved|rewrite_required|rejected)$")
+    checklist: dict[str, bool] = Field(default_factory=dict)
+    notes: str = Field(default="", max_length=4000)
+
+
+class StudentContentFeedbackRequest(BaseModel):
+    entity_type: str = Field(pattern="^(lesson|assessment)$")
+    entity_id: int = Field(gt=0)
+    rating: int = Field(ge=1, le=5)
+    category: str = Field(default="general", pattern="^(general|clarity|accuracy|difficulty|technical)$")
+    feedback: str = Field(default="", max_length=2000)
+
+
 class QuestionCalibrationRequest(BaseModel):
     decision: str = Field(pattern="^(accepted|rejected)$")
     notes: str = Field(min_length=10, max_length=4000)
@@ -287,3 +302,15 @@ class AnswerKeyUpdate(BaseModel):
     accepted: list[Annotated[str, StringConstraints(max_length=200)]] = Field(
         default_factory=list, max_length=20)
     rubric: str | None = Field(default=None, max_length=2000)
+
+
+class VideoQaNote(BaseModel):
+    """A reviewer's note anchored to where the problem is, so the author can act on it."""
+    scene: int | None = None
+    at_seconds: float | None = None
+    note: str
+
+
+class VideoQaRequest(BaseModel):
+    decision: str          # approved | rejected
+    notes: list[VideoQaNote] = []

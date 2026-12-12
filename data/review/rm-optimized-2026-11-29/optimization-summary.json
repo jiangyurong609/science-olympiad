@@ -1,0 +1,26 @@
+{
+  "original_feedback": "../rm-repair-2026-11-29/coach-verdict.json",
+  "shared_photos_before": 36,
+  "shared_photos_after": 7,
+  "new_data_figure_tasks": [
+    14,
+    12
+  ],
+  "new_unique_data_figures": [
+    11,
+    11
+  ],
+  "points_each": 375,
+  "identification_share": 0.4,
+  "duration_minutes": 50,
+  "strict_timer": true,
+  "grading_method": "Independent binary semantic criterion judgments, points added in code; opt-in only for optimized mock answer specs",
+  "grading_calibration_cases": 70,
+  "grading_calibration_passed": true,
+  "student_timing_pilot": false,
+  "human_sme_reviewed": false,
+  "local_browser_partial": "Mock12 Q6: one of three criteria correctly awarded 2/6; complete submission 2/375, remaining answers blank",
+  "local_browser_partial_both_forms": "Mock11 Q23 and Mock12 Q6 each awarded 2/6 for one of three criteria; each full submission was 2/375 with all other questions blank",
+  "specimen_specificity_probes": "Bare garnet, apatite group and serpentine each correctly received zero for the more specific requested identities",
+  "human_timing_pilot_plan": "student-pilot-plan.json"
+}

@@ -1,0 +1,106 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "d4e77d1fbcc9e85072cfcbc5e4ddd71f1d46f0a4fabb2cc5207419efa36f86e5",
+  "result": {
+    "reviewed_items": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "findings": [
+      {
+        "item": 1,
+        "severity": "medium",
+        "issue": "The landscape photograph cannot establish the specific pair of rock types in the printed key. It also conflicts with the categorical premise in Item 4.",
+        "recommendation": "Provide geological context or revise the question to ask what rock types are documented in the range. If retained, award scientifically justified alternatives and do not require the printed pair solely from the photograph."
+      },
+      {
+        "item": 2,
+        "severity": "high",
+        "issue": "The key conflates the Never Summer Formation, the Never Summer Range, and Rocky Mountain National Park. Calling the formation exclusively igneous and the park a representative mix of all three rock types is overbroad and does not answer the geographic comparison precisely.",
+        "recommendation": "Define the geographic units and accept an answer distinguishing the young volcanic complex from the older granite, gneiss, and other bedrock of the broader park. Do not require equal representation or an exclusively igneous entire range."
+      },
+      {
+        "item": 4,
+        "severity": "high",
+        "issue": "The phrase \"would you NOT find at all in the Never Summer Range\" asserts an absolute geographic absence that is not supported by the photograph or the supplied context. Gneiss may represent older basement or other pre-existing material even if it was not produced by the volcanic episode.",
+        "recommendation": "Change the question to ask which specimen is not a product of the Never Summer volcanic episode, or explicitly limit the scope to rocks formed during that episode. Credit the distinction between origin during the eruption and occurrence anywhere in the range."
+      },
+      {
+        "item": 5,
+        "severity": "high",
+        "issue": "The printed rubric incorrectly describes intermediate-to-silicic lava as low-viscosity and rapidly flowing, and it conflates lava flows with pyroclastic density currents. Its slab-rollback explanation is also inaccurate or incomplete. The subpart brackets total 8 points while the item wrapper awards 7.",
+        "recommendation": "Grade for relatively viscous, volatile-bearing magma and potentially explosive eruptions; distinguish rapid pyroclastic currents from lava-flow mobility. For rollback, accept slab/trench retreat, mantle-wedge upwelling or decompression melting, extension, and sustained melt production. Reconcile the subpart point totals with the 7-point maximum."
+      },
+      {
+        "item": 8,
+        "severity": "high",
+        "issue": "The continuous plagioclase series is keyed with oligoclase as though it were the sodium-rich endmember. The appropriate endpoints are calcium-rich anorthite and sodium-rich albite; the diagram and rubric also appear to omit or ambiguously represent intermediate plagioclase compositions. The printed subpart values total 5 points for a 4-point item.",
+        "recommendation": "Use anorthite-to-albite terminology and specify which intermediate members, if any, are required by the displayed blanks. Reconcile the rubric total with the item maximum and accept equivalent correct series descriptions."
+      },
+      {
+        "item": 9,
+        "severity": "medium",
+        "issue": "The key presents an overly absolute inverse relationship between Bowen crystallization temperature and weathering resistance and gives a misleading explanation involving \"little chemical arrangement.\" Surface stability is a broad Goldich-style tendency affected by mineral structure, composition, fluids, climate, and exposure.",
+        "recommendation": "Accept the general high-temperature/low-temperature mineral stability trend only with a reasonable caveat, and do not require the inaccurate chemical-arrangement rationale."
+      },
+      {
+        "item": 10,
+        "severity": "medium",
+        "issue": "The phrase \"abrupt changes in crystal system of tetrahedra\" is scientifically imprecise and may imply a universal crystal-system change at every discontinuous transition.",
+        "recommendation": "Require or accept that an earlier mineral reacts with the residual melt to form a different mineral structure or silicate arrangement as cooling proceeds. Do not require a crystal-system change as a universal mechanism."
+      },
+      {
+        "item": 11,
+        "severity": "high",
+        "issue": "The supplied stem contains a clipped context sentence immediately before the question, leaving the specimen reference and scenario incomplete in the student-visible exam.",
+        "recommendation": "Restore the full context before scoring or provide the missing reference explicitly. Do not penalize students for ambiguity caused by the clipping."
+      },
+      {
+        "item": 12,
+        "severity": "high",
+        "issue": "The key forces mafic lava into aa and claims that lower viscosity and faster flow directly produce aa. Basaltic lava may form pahoehoe or aa; morphology depends on temperature, cooling and crystallization, discharge, slope, strain, and surface disruption, not composition alone.",
+        "recommendation": "Accept either morphology when supported by appropriate conditions. A conditional explanation involving cooling, increasing effective viscosity, shear, or disruption should receive credit; do not require aa as an unconditional answer."
+      },
+      {
+        "item": 14,
+        "severity": "medium",
+        "issue": "The supplied close-up photographs do not securely establish several exact mineral identities or specimen mappings without scale, petrography, or diagnostic testing. In particular, the keyed identification of a photographed phenocryst as biotite is not visually unambiguous. The wording also makes it unclear whether students must identify the phenocryst, the host specimen, or both.",
+        "recommendation": "Add diagnostic context or label the images as schematic/known specimens. Clarify the two required responses for each phenocryst and award justified mineral or host-rock alternatives where the photographs cannot distinguish them."
+      },
+      {
+        "item": 15,
+        "severity": "high",
+        "issue": "The printed answer says Ostwald ripening does not occur in extrusive rocks. Crystals can ripen in a magma reservoir before eruption and then be preserved as phenocrysts in an extrusive rock; only the final rapid quench limits subsequent growth. The source key also contains a stray item number and malformed text.",
+        "recommendation": "Grade the explanation of curvature-driven dissolution, transport, and growth, and accept yes with the pre-eruption reservoir qualification. Remove the categorical no and repair the malformed rubric."
+      },
+      {
+        "item": 16,
+        "severity": "high",
+        "issue": "The displayed QAPF chart is a plutonic-rock classification diagram, while Specimen A is keyed as andesite, a volcanic rock. A precise modal position cannot be inferred from the specimen photograph, and Specimen C is metamorphic rather than a QAPF-classified igneous rock.",
+        "recommendation": "Use the volcanic TAS or an appropriate volcanic classification for andesite, or provide modal data and explicitly ask for the closest compositional analogue. For gneiss, accept that QAPF is not applicable rather than treating a location on the chart as meaningful."
+      },
+      {
+        "item": 17,
+        "severity": "medium",
+        "issue": "A rock cannot be classified solely because it is \"primarily composed of Phenocryst D\"; phenocrysts are only part of the bulk rock mode, and the host groundmass is essential. The key's phrase \"ultramafic side of the diagram\" does not identify a classification system or explain the required modal threshold.",
+        "recommendation": "State that an olivine-dominated rock with appropriate modal proportions is classified using the ultramafic olivine-Opx-Cpx diagram, while a rock containing olivine phenocrysts in a basaltic groundmass is not automatically ultramafic. Provide modal data or make the question explicitly conceptual."
+      }
+    ],
+    "summary": "Items 5, 8, 12, 15, and 16 contain substantive scientific or classification problems requiring private rubric correction. Items 1, 2, 4, 9, 10, 14, and 17 need scope, evidence, or wording safeguards, and Item 11 has a student-visible clipped stem. Exact mineral and specimen identifications in the photographs are not all independently diagnostic. The draft also has unresolved global production defects: missing image material, malformed or clipped text, inconsistent subpart totals, section totals that do not match item totals, and unrelated or incomplete key content. These issues should be corrected before publication and should not be waived merely because a printed key exists."
+  }
+}

@@ -15,14 +15,17 @@ from __future__ import annotations
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
+from collections.abc import Callable
 
 from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
 from app.models.entities import (
-    Event, EventSourceMap, Lesson, LessonVersion, Source, SourceSnapshot,
+    Event, EventSourceMap, Lesson, LessonVersion, Source, SourcePassage, SourceSnapshot,
 )
 from app.services.model_provider import ModelProviderError, OpenAICompatibleProvider
+from app.services.source_passages import ensure_source_passages
+from app.services.lesson_media import compose_multimedia_blocks
 
 MATERIAL_CHARS = 24_000
 LESSON_MATERIAL_CHARS = 16_000
@@ -53,6 +56,27 @@ _LESSON_SYSTEM = (
     "- {\"type\":\"worked_example\",\"heading\":str,\"prompt\":str,\"steps\":[str]}  (a fully solved example; 4-7 steps)\n"
     "- {\"type\":\"checkpoint\",\"id\":str,\"heading\":str,\"question\":str,\"choices\":[str,str,str,str],\"correct_index\":int,\"explanation\":str}  (knowledge check)\n"
     "- {\"type\":\"summary\",\"heading\":str,\"points\":[str]}  (key takeaways; last block)\n"
+    "Media is composed server-side after authoring from approved, rights-cleared event assets; never invent image URLs, video IDs, or unsupported claims.\n"
+    # The prompt said "grounded in the provided source material" and never said the student
+    # cannot see it. So the model wrote for a reader holding the PDF: 155 blocks across the
+    # catalog say things like \"according to the source packet\", and 63 read from \"the
+    # diagram below\" in lessons that show no diagram. Both are caught after the fact by
+    # course_quality and block approval, which meant every generated course arrived with
+    # defects nobody could fix without re-authoring. Say it up front instead.
+    "SELF-CONTAINED: the student NEVER sees the source material — only your lesson text. "
+    "Never refer to it. Do not write 'the source', 'the source packet', 'according to the "
+    "source', 'in the source', 'the provided stations', or 'the source station'. Teach the "
+    "content directly instead of pointing at where it came from.\n"
+    "NO FIGURE REFERENCES: your lesson may be shown with no images at all, so never write a "
+    "phrase that depends on one. Avoid 'the figure/diagram/graph/chart/map/image above|below', "
+    "'shown above|below', 'pictured', 'depicted below', 'based on the diagram', and "
+    "'Specimen A' style labels. NEVER number a visual: no 'Figure 1', 'Graph 1', 'Map 1', "
+    "'Image 1', 'Illustration 1', 'Table 1', or any figure word followed by a number — "
+    "numbering promises a specific visual that does not exist. "
+    "Describe what a student must see in words, so the sentence "
+    "stands on its own if no image accompanies it. When you must discuss a kind of figure the "
+    "student will meet at competition, name it indefinitely — 'an H-R diagram', 'a light "
+    "curve' — never 'the diagram', which reads as a figure you are about to show.\n"
     "Requirements: exactly one `opening` first and one `summary` last; at least 5 teaching "
     "blocks (property_cards/steps/worked_example) covering ALL the subtopics; at least 3 "
     "`checkpoint` blocks spread through the lesson, each with one correct answer and "
@@ -71,6 +95,11 @@ def _course_material(db: Session, event: Event) -> tuple[Source, str] | None:
     """Combine the event's richest materials into one grounding corpus."""
     snaps: list[tuple[Source, str]] = []
     for mapping in db.scalars(select(EventSourceMap).where(EventSourceMap.event_id == event.id)).all():
+        source = db.get(Source, mapping.source_id)
+        if source is None:
+            continue
+        if (source.metadata_json or {}).get("origin_type") == "upload" and (not source.approved or not mapping.reviewed):
+            continue
         snap = db.scalar(select(SourceSnapshot).where(
             SourceSnapshot.source_id == mapping.source_id
         ).order_by(SourceSnapshot.id.desc()))
@@ -88,6 +117,49 @@ def _course_material(db: Session, event: Event) -> tuple[Source, str] | None:
         if total >= MATERIAL_CHARS:
             break
     return snaps[0][0], "\n\n".join(combined)
+
+
+def _attach_passage_citations(db: Session, source: Source, blocks: list[dict]) -> tuple[list[dict], list[dict]]:
+    passages = db.scalars(select(SourcePassage).where(
+        SourcePassage.source_id == source.id,
+    ).order_by(SourcePassage.sequence, SourcePassage.id)).all()
+    if not passages:
+        snapshot = db.scalar(select(SourceSnapshot).where(
+            SourceSnapshot.source_id == source.id,
+        ).order_by(SourceSnapshot.id.desc()))
+        if snapshot:
+            passages = ensure_source_passages(db, snapshot, commit=False)
+    if not passages:
+        return blocks, []
+    # A passage with no primary key cannot be cited: `source_passage_id: null` resolves to no
+    # evidence at all, so the lesson reads as ungrounded no matter how well it was written.
+    passages = [passage for passage in passages if passage.id is not None]
+    if not passages:
+        return blocks, []
+    citations = []
+    seen = set()
+    enriched = []
+    for block in blocks:
+        haystack = " ".join(str(value) for key, value in block.items() if key not in {"passage_ids", "choices"})
+        words = {word.lower() for word in re.findall(r"[A-Za-z]{4,}", haystack)}
+        scored = sorted(
+            passages,
+            key=lambda passage: len(words & {word.lower() for word in re.findall(r"[A-Za-z]{4,}", passage.text)}),
+            reverse=True,
+        )
+        selected = [passage for passage in scored[:2] if words & {word.lower() for word in re.findall(r"[A-Za-z]{4,}", passage.text)}] or [passages[0]]
+        ids = [passage.id for passage in selected]
+        enriched_block = {**block, "passage_ids": ids}
+        enriched.append(enriched_block)
+        for passage in selected:
+            if passage.id not in seen:
+                seen.add(passage.id)
+                citations.append({
+                    "source_id": source.id, "source_passage_id": passage.id,
+                    "locator": passage.locator, "title": source.title,
+                    "publisher": source.publisher or "", "url": source.url if source.url.startswith(("http://", "https://")) else "",
+                })
+    return enriched, citations
 
 
 def _valid_blocks(raw_blocks, lesson_index: int) -> list:
@@ -134,7 +206,10 @@ def _generate_lesson(provider, event: Event, entry: dict, material: str) -> dict
     return payload if isinstance(payload, dict) else None
 
 
-def generate_lessons_for_event(db: Session, event: Event, commit: bool = True) -> list[Lesson]:
+def generate_lessons_for_event(
+    db: Session, event: Event, commit: bool = True, *, publish: bool = False,
+    heartbeat: Callable[[], None] | None = None,
+) -> list[Lesson]:
     picked = _course_material(db, event)
     if not picked:
         raise ValueError(f"Event {event.slug} has no material with enough text for lessons")
@@ -143,13 +218,20 @@ def generate_lessons_for_event(db: Session, event: Event, commit: bool = True) -
     if not provider.configured:
         raise ModelProviderError("External model provider is not configured")
 
+    if heartbeat:
+        heartbeat()
     syllabus = _generate_syllabus(provider, event, material)
+    if heartbeat:
+        heartbeat()
     if not syllabus:
         raise ModelProviderError("Model returned no syllabus")
 
-    citations = [{"title": source.title, "publisher": source.publisher or "",
-                  "url": source.url if source.url.startswith(("http://", "https://")) else ""}]
-    # Regeneration replaces the prior auto-generated course.
+    # Regeneration replaces the prior auto-generated course. The replacement is staged: the
+    # delete happens here, but if generation then yields nothing usable the whole call raises
+    # and rolls back rather than committing an event with its course removed and nothing put
+    # back. `_safe_generate` swallows per-lesson failures and `_valid_blocks`/`citations` drop
+    # more, so "every lesson failed" is a reachable state, not a hypothetical — and a student
+    # would have seen an event that used to have lessons and now has none.
     old = db.scalars(select(Lesson.id).where(
         Lesson.event_id == event.id, Lesson.slug.like(f"{SLUG_PREFIX}%")
     )).all()
@@ -162,7 +244,12 @@ def generate_lessons_for_event(db: Session, event: Event, commit: bool = True) -
     # stay on this thread afterward since the SQLAlchemy session isn't thread-safe.
     def _safe_generate(entry):
         try:
-            return _generate_lesson(provider, event, entry, material)
+            if heartbeat:
+                heartbeat()
+            result = _generate_lesson(provider, event, entry, material)
+            if heartbeat:
+                heartbeat()
+            return result
         except Exception:  # noqa: BLE001 — one bad lesson shouldn't sink the course
             return None
 
@@ -178,6 +265,10 @@ def generate_lessons_for_event(db: Session, event: Event, commit: bool = True) -
         checkpoints = sum(1 for b in blocks if b.get("type") == "checkpoint")
         if len(blocks) < 6 or teaching < 2 or checkpoints < 1:
             continue
+        blocks = compose_multimedia_blocks(db, event, blocks)
+        blocks, citations = _attach_passage_citations(db, source, blocks)
+        if not citations:
+            continue
         title = str(raw.get("title") or entry.get("title") or f"{event.name} Lesson {index + 1}").strip()
         try:
             minutes = max(8, min(60, int(raw.get("estimated_minutes", 20))))
@@ -186,15 +277,24 @@ def generate_lessons_for_event(db: Session, event: Event, commit: bool = True) -
         lesson = Lesson(
             event_id=event.id, slug=f"{SLUG_PREFIX}{_slugify(title)}-{index + 1}",
             title=title, summary=str(raw.get("summary") or entry.get("focus") or ""),
-            status="published", current_version=1, sequence=index + 1, estimated_minutes=minutes,
+            # Phase 0: generation may not publish. A lesson becomes student-visible only
+            # through the review ladder; the old publish flag bypassed it.
+            status="draft", current_version=1, sequence=index + 1, estimated_minutes=minutes,
         )
         db.add(lesson)
         db.flush()
         db.add(LessonVersion(
             lesson_id=lesson.id, version=1, content=blocks,
-            citations=citations, review_status="published",
+            citations=citations, review_status="editor_review",
         ))
         lessons.append(lesson)
+    if old and not lessons:
+        # Deleting a working course and committing nothing in its place is worse than leaving
+        # the old one in service, defects and all. Raising rolls the delete back with it.
+        raise ModelProviderError(
+            f"Regeneration of {event.slug} produced no usable lesson; keeping the "
+            f"{len(old)} existing lesson(s) rather than replacing them with nothing"
+        )
     if commit:
         db.commit()
         for lesson in lessons:

@@ -141,13 +141,16 @@ p, li, label, input, select, textarea, button, td, th { letter-spacing: .004em; 
   transition: background-color .2s ease, color .2s ease, border-color .2s ease,
               transform .18s var(--ease-spring), box-shadow .25s var(--ease-spring);
 }
+/* This file loads after styles.css, so its gradient was quietly winning: the primary button
+   was recoloured to forest there and still rendered amber in production. Both places now
+   agree, and the amber gradient is gone rather than merely outranked. */
 .button-primary {
-  background: linear-gradient(180deg, #e2a854, var(--amber));
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .35) inset, 0 6px 16px rgba(181, 122, 36, .25);
+  background: linear-gradient(180deg, #2a6b53, var(--forest));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .12) inset, 0 6px 16px rgba(20, 59, 46, .22);
 }
 .button-primary:hover {
-  background: linear-gradient(180deg, #e8b264, #dea54c);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .4) inset, 0 9px 22px rgba(181, 122, 36, .32);
+  background: linear-gradient(180deg, #2f7a5e, var(--forest-dark));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .16) inset, 0 9px 22px rgba(20, 59, 46, .3);
 }
 .button-dark {
   background: linear-gradient(180deg, #276650, var(--forest));
@@ -198,14 +201,13 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 /* ---------- choreographed page reveal ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
-  .view > *, .auth-story > *, .auth-panel, .exam-mode > *, .review-mode > * {
+  .auth-story > *, .auth-panel, .exam-mode > *, .review-mode > * {
     animation: rise .55s var(--ease-spring) backwards;
   }
-  .view > :nth-child(2), .review-mode > :nth-child(2) { animation-delay: .06s; }
-  .view > :nth-child(3), .review-mode > :nth-child(3) { animation-delay: .12s; }
-  .view > :nth-child(4), .review-mode > :nth-child(4) { animation-delay: .18s; }
-  .view > :nth-child(5), .review-mode > :nth-child(5) { animation-delay: .24s; }
-  .view > :nth-child(6) { animation-delay: .3s; }
+  .review-mode > :nth-child(2) { animation-delay: .06s; }
+  .review-mode > :nth-child(3) { animation-delay: .12s; }
+  .review-mode > :nth-child(4) { animation-delay: .18s; }
+  .review-mode > :nth-child(5) { animation-delay: .24s; }
   .auth-story > :nth-child(2) { animation-delay: .08s; }
   .auth-story > :nth-child(3) { animation-delay: .16s; }
   .auth-story > :nth-child(4) { animation-delay: .24s; }
@@ -311,8 +313,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 .question-figure img {
   width: 100%;
-  max-width: 460px;
-  max-height: 360px;
+  max-width: 800px;
+  height: auto;
+  max-height: none;
   object-fit: contain;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -338,6 +341,13 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: #fbfaf5;
+}
+/* Scientific axes, legends, and data tables must remain readable in the lesson reader. */
+.lesson-block .image-gallery { grid-template-columns: 1fr; }
+.lesson-block .image-gallery img {
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 .image-gallery figcaption { margin-top: 8px; display: grid; gap: 3px; }
 .image-gallery figcaption strong { font-size: .9rem; }
@@ -460,6 +470,7 @@ details[open] summary { color: var(--forest); }
 .dashboard-hero { margin-bottom: 22px; }
 .dashboard-hero h1 { margin-bottom: 8px; }
 .dashboard-primary-action { min-width: 210px; }
+.dashboard-resource-action { min-width: 178px; }
 
 .dashboard-snapshot {
   margin: 0 0 18px;
@@ -522,6 +533,12 @@ details[open] summary { color: var(--forest); }
 .subject-card-meta span + span::before { content: "·"; margin-right: 6px; }
 #dashboard .subject-card footer { margin-top: 13px; justify-content: flex-start; gap: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
 #dashboard .subject-card footer button { min-height: 32px; padding: 2px 0; }
+/* 32px is a mouse target. On a phone this is the button that picks a subject, so it gets a
+   thumb-sized one — stated here, beside the rule it overrides, because this file loads last
+   and an equally specific rule in styles.css would silently lose the tie. */
+@media (max-width: 700px) {
+  #dashboard .subject-card footer button { min-height: 44px; padding: 6px 12px; }
+}
 #dashboard .subject-card footer .subject-action-primary::after { content: " →"; }
 
 .event-browser { overflow: hidden; box-shadow: none; }
@@ -561,4 +578,463 @@ details[open] summary { color: var(--forest); }
   .event-browser > summary { align-items: flex-start; }
   .event-browser-summary { max-width: 115px; text-align: right; }
   .event-browser-content { padding-inline: 14px; }
+}
+
+/* ---------- comprehensive event resource library ---------- */
+
+.resource-library {
+  padding: clamp(22px, 3vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 95% 0, rgba(217, 155, 63, .1), transparent 28%),
+    rgba(255, 255, 255, .52);
+  box-shadow: var(--shadow);
+}
+.resource-library .section-heading { margin-bottom: 15px; }
+.material-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-bottom: 22px; }
+.material-filters button {
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .72rem;
+  font-weight: 800;
+}
+.material-filters button:hover { border-color: var(--forest); color: var(--forest); }
+.material-filters button[aria-pressed="true"] {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: white;
+  box-shadow: 0 5px 13px rgba(20, 59, 46, .2);
+}
+#material-filter-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: .7rem;
+  font-variant-numeric: tabular-nums;
+}
+.materials-groups { display: grid; gap: 28px; }
+
+.lesson-video { margin-top: 1.5rem; border: 1px solid var(--line, #d8ded7); border-radius: 20px; overflow: hidden; background: #f4f6f1; }
+.lesson-video-frame { aspect-ratio: 16 / 9; background: #102f27; }
+.lesson-video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.lesson-video-meta { display: flex; flex-wrap: wrap; gap: .85rem; align-items: center; padding: .9rem 1.1rem 0; color: #50625c; font-size: .9rem; }
+.lesson-video-meta a { margin-left: auto; color: #14634e; font-weight: 700; }
+.lesson-video-note { padding: 0 1.1rem 1.1rem; color: #53645f; }
+.material-group > header {
+  margin-bottom: 11px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 11px;
+}
+.material-group-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #e5eee8;
+  color: var(--forest);
+  font-weight: 800;
+}
+.material-group > header h3 { margin: 0; font-family: var(--font-body); font-size: .9rem; }
+.material-group > header p { margin: 2px 0 0; color: var(--muted); font-size: .68rem; line-height: 1.4; }
+.material-group > header > strong {
+  min-width: 30px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: #6e4918;
+  font-size: .68rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.material-group .materials-grid {
+  margin: 0;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+.resource-library .material-card {
+  min-height: 190px;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(27, 43, 36, .045);
+}
+.material-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.material-format {
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: #edf1eb;
+  color: var(--muted);
+  font-size: .6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.resource-library .material-card h3 {
+  margin: 9px 0 4px;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+}
+.resource-library .material-card .material-actions { margin-top: auto; }
+.resource-library .material-card .button { text-decoration: none; }
+
+@media (max-width: 700px) {
+  .resource-library { padding: 19px 15px; }
+  .material-filters { display: grid; grid-template-columns: 1fr 1fr; }
+  .material-filters button { width: 100%; }
+  #material-filter-count { grid-column: 1 / -1; margin: 2px 0 0; }
+  .material-group .materials-grid { grid-template-columns: 1fr; }
+  .resource-library .material-card { min-height: 0; }
+}
+
+/* --- Generated video lessons ------------------------------------------------
+   Chapters are short clips, so the list is a compact index rather than a playlist
+   that competes with the player for attention. */
+.lesson-video { margin: 0 0 1.5rem; }
+.lesson-video-header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .6rem; }
+.lesson-video-header h3 { margin: 0; font-size: 1.05rem; }
+.lesson-video-count { font-size: .82rem; opacity: .7; }
+.lesson-video-player { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #0b1417; display: block; }
+.lesson-video-chapters { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .3rem; }
+.video-chapter { width: 100%; display: grid; grid-template-columns: auto 1fr auto auto; gap: .7rem; align-items: center;
+  text-align: left; font: inherit; font-size: .9rem; padding: .5rem .7rem; border-radius: 8px; cursor: pointer;
+  background: transparent; border: 1px solid rgba(128, 145, 140, .28); color: inherit; }
+.video-chapter:hover { border-color: rgba(52, 201, 138, .55); }
+.video-chapter[aria-pressed="true"] { border-color: rgba(52, 201, 138, .8); background: rgba(52, 201, 138, .1); }
+.video-chapter-index { font-variant-numeric: tabular-nums; opacity: .55; font-size: .78rem; }
+.video-chapter-time { font-variant-numeric: tabular-nums; opacity: .7; font-size: .82rem; }
+.video-chapter-flag { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; padding: .1rem .4rem;
+  border-radius: 4px; background: rgba(224, 82, 44, .16); color: #e0522c; }
+
+/* Staff review queue */
+.video-review-list { display: grid; gap: 1rem; }
+.video-review-card { padding: 1rem; border-radius: 12px; display: grid; gap: .7rem; }
+.video-review-card header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.video-review-card header h4 { margin: 0; font-size: 1rem; }
+.video-review-card header span { font-size: .8rem; opacity: .7; font-variant-numeric: tabular-nums; }
+.video-review-player { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #0b1417; }
+.video-review-note { display: grid; gap: .3rem; font-size: .84rem; }
+.video-review-note textarea { width: 100%; font: inherit; font-size: .88rem; padding: .5rem .6rem; border-radius: 8px;
+  border: 1px solid rgba(128, 145, 140, .35); background: transparent; color: inherit; resize: vertical; }
+.video-review-actions { display: flex; gap: .6rem; justify-content: flex-end; flex-wrap: wrap; }
+@media (max-width: 560px) { .video-chapter { grid-template-columns: auto 1fr auto; } .video-chapter-flag { display: none; } }
+
+/* Prior-season events still carry real practice content; label them rather than hide them. */
+.prior-season-badge { font-size: .64rem; text-transform: uppercase; letter-spacing: .07em;
+  padding: .12rem .42rem; border-radius: 4px; margin-left: .4rem; white-space: nowrap;
+  background: rgba(169, 118, 31, .16); color: #a9761f; border: 1px solid rgba(169, 118, 31, .35); }
+@media (prefers-color-scheme: dark) { .prior-season-badge { color: #d7a24a; } }
+
+/* The season the student is competing in, so it reads apart from the foundational library. */
+.season-badge { font-size: .64rem; text-transform: uppercase; letter-spacing: .07em;
+  padding: .12rem .42rem; border-radius: 4px; margin-left: auto; white-space: nowrap;
+  background: rgba(31, 106, 74, .14); color: #1f6a4a; border: 1px solid rgba(31, 106, 74, .34); }
+@media (prefers-color-scheme: dark) { .season-badge { color: #6fc79b; border-color: rgba(111, 199, 155, .4); } }
+
+/* Video belongs to the section it teaches, not to a second list of the lesson. */
+.outline-play { margin-left: auto; font-size: .7rem; font-variant-numeric: tabular-nums; white-space: nowrap;
+  padding: .1rem .38rem; border-radius: 5px; color: #1f8a5b; background: rgba(31, 138, 91, .12);
+  border: 1px solid rgba(31, 138, 91, .3); cursor: pointer; }
+.outline-play:hover { background: rgba(31, 138, 91, .22); }
+.lesson-outline-list li button { display: flex; align-items: center; gap: .5rem; width: 100%; }
+.lesson-inline-video { margin: 0 0 1rem; border: 1px solid rgba(128,145,140,.28); border-radius: 12px; padding: .7rem; }
+.inline-video-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }
+.inline-video-player { width: 100%; aspect-ratio: 16/9; border-radius: 8px; background: #0b1417; display: block; }
+.inline-video-note { font-size: .8rem; opacity: .7; margin: .45rem 0 0; }
+.lesson-video-hint { font-size: .82rem; opacity: .75; margin: .5rem 0 0; }
+@media (prefers-color-scheme: dark) { .outline-play { color: #3fb87e; } }
+
+/* The lesson must be visible when it opens: video is a slim offer, then it plays in flow
+   above the section it teaches — never a full-viewport player pushing the lesson below. */
+.lesson-video-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 0 0 1rem; }
+.watch-all { display: inline-flex; align-items: center; gap: .55rem; font: inherit; font-size: .9rem;
+  padding: .45rem .8rem; border-radius: 999px; cursor: pointer; color: #0f6d49;
+  background: rgba(31, 138, 91, .12); border: 1px solid rgba(31, 138, 91, .35); }
+.watch-all:hover { background: rgba(31, 138, 91, .2); }
+.watch-all-icon { font-size: .78rem; }
+.watch-all-meta { opacity: .75; font-variant-numeric: tabular-nums; font-size: .82rem; }
+.watch-all-hint { margin: 0; font-size: .8rem; opacity: .7; }
+/* Cap the player so the reading content stays on screen with it. */
+.inline-video-player { max-height: 46vh; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-color-scheme: dark) { .watch-all { color: #3fb87e; } }
+
+/* A video step is a full step in the lesson sequence, sized to sit with the Continue action. */
+.lesson-block-video { display: grid; gap: .6rem; }
+.lesson-step-video { width: 100%; max-height: 56vh; aspect-ratio: 16/9; border-radius: 10px;
+  background: #0b1417; display: block; }
+.lesson-step-note { margin: 0; font-size: .84rem; opacity: .72; }
+
+/* Automated review findings. These already existed in the API and were invisible on screen,
+   which made a triaged queue read as a flat one — the reviewer could not see which of 24
+   lessons or 67 items deserved attention first. */
+.review-flags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .2rem; }
+.review-flag {
+  font-size: .78rem; line-height: 1.3; padding: .22rem .55rem; border-radius: 999px;
+  background: rgba(120, 105, 70, .12); color: #5b4b28; border: 1px solid rgba(120, 105, 70, .28);
+}
+.review-flag-strong {
+  background: rgba(150, 60, 45, .12); color: #7d2f22; border-color: rgba(150, 60, 45, .34);
+  font-weight: 600;
+}
+.review-flag-clear {
+  background: rgba(45, 90, 60, .10); color: #245239; border-color: rgba(45, 90, 60, .26);
+}
+.lesson-review-findings { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .45rem; }
+.lesson-review-findings li {
+  padding: .45rem .6rem; border-left: 3px solid rgba(150, 60, 45, .38);
+  background: rgba(0, 0, 0, .025); border-radius: 0 6px 6px 0;
+}
+.lesson-review-findings strong { display: block; font-size: .9rem; }
+.lesson-review-findings small { color: #5a5346; }
+
+/* A review queue is a work list, not a document. Twenty-four expanded lesson cards is a page
+   a reviewer scrolls past rather than reads — which is exactly how the queue came to look
+   empty. Collapsed rows keep the whole queue on one screen; the findings stay visible so
+   triage does not require opening anything. */
+.lesson-review-shell > summary.lesson-review-summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  cursor: pointer; padding: .35rem 0; list-style: none;
+}
+.lesson-review-shell > summary::-webkit-details-marker { display: none; }
+.lesson-review-summary-main { display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.lesson-review-summary-main strong { font-size: 1.02rem; }
+.lesson-review-summary-main small { color: #5a5346; }
+.lesson-review-summary-flags { display: flex; align-items: center; gap: .45rem; flex-shrink: 0; }
+.lesson-review-shell[open] > summary.lesson-review-summary { margin-bottom: .6rem; border-bottom: 1px solid rgba(0,0,0,.08); }
+
+/* The reviewer's verdict belongs beside the reading. Sending them back to a queue card means
+   approving from memory, which is the opposite of walking the lesson. */
+.lesson-review-dock {
+  position: sticky; bottom: 0; margin-top: 1rem; padding: .9rem 1rem;
+  background: #f6f3ea; border: 1px solid rgba(0,0,0,.12); border-radius: 10px;
+  box-shadow: 0 -6px 18px rgba(0,0,0,.06); display: grid; gap: .6rem;
+}
+.lesson-review-dock-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.lesson-review-dock-stage { font-weight: 600; }
+.lesson-review-dock-findings { display: grid; gap: .35rem; }
+.lesson-review-dock-findings .review-flag { display: block; }
+.lesson-review-dock .review-notes textarea { width: 100%; }
+
+
+/* Machine-gated practice says so where the student is working, not only on the card they
+   clicked from. Deliberately not a subtle style: the claim it qualifies is a strong one. */
+.exam-ai-notice {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--warn-border, #d9a441);
+  border-left-width: 4px;
+  border-radius: 6px;
+  background: var(--warn-bg, #fdf6e6);
+  color: var(--warn-fg, #6b4e12);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.exam-ai-notice strong { font-weight: 650; }
+@media (prefers-color-scheme: dark) {
+  .exam-ai-notice { background: #3a2f14; color: #f0dfae; border-color: #8a6a22; }
+}
+
+/* ---------------------------------------------------------------- phone tap targets
+   A thumb is not a cursor. Everything a student taps to move through the app — pick a
+   subject, open a course, start a lab, filter the resource list — sat between 16px and
+   40px tall, so choosing "Start Course" on a phone meant aiming at it.
+
+   This block lives at the end of the last stylesheet the page loads on purpose. The sizes
+   it corrects are set in rules of equal or greater specificity across both files (one of
+   them `#dashboard .subject-card footer button`), and an equally specific rule in
+   styles.css silently loses the tie. Keeping the phone overrides together and last is what
+   makes them hold. */
+@media (max-width: 700px) {
+  :is(
+    .subject-card footer button, .subject-card footer a,
+    .catalog-actions button, .catalog-actions a, .catalog-event footer a,
+    .interest-chip, .catalog-chip, .button-compact,
+    .practice-set-actions .button, .practice-set-actions button,
+    .material-actions .button, [data-material-filter],
+    .lesson-outline ol button, .skip-link, .brand,
+    #notifications-button, #login-tab, #register-tab
+  ) { min-height: 44px; }
+
+  :is(.catalog-actions a, .catalog-event footer a, .interest-chip, .catalog-chip,
+      [data-material-filter], .subject-card footer button, .subject-card footer a) {
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  #notifications-button { width: 44px; }
+  .brand { justify-content: flex-start; }
+  .lesson-outline ol button { padding-block: 10px; }
+  .mission-item-action .button { min-height: 44px; }
+
+  /* The question map is a grid of thirty numbered squares; 28px each is a dartboard on a
+     phone. 40px still fits six across at 390px and is the difference between jumping to
+     question 17 and jumping to question 18 by accident, mid-exam. */
+  .map-button { min-width: 44px; min-height: 44px; font-size: .8rem; }
+  .question-map { gap: 7px; }
+}
+
+/* Searchable study references, after the exam choices. */
+.material-search-fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; margin: 18px 0; }
+.material-search-fields label { display: grid; gap: 7px; font-size: .82rem; font-weight: 700; }
+.material-search-fields input, .material-search-fields select { width: 100%; min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font: inherit; }
+.material-filter-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.material-filter-row .material-filters { margin: 0; }
+.material-filters button span { margin-left: 6px; opacity: .8; }
+.resource-library .materials-grid { display: grid; margin: 0; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.material-pagination { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 18px; margin-top: 22px; font-size: .85rem; }
+.material-no-results { padding: 25px 0; }
+#material-course-link p { margin: 0; font-size: .88rem; }
+#material-course-link a { color: var(--forest); font-weight: 700; }
+@media (max-width: 700px) {
+  .material-search-fields { grid-template-columns: 1fr; }
+  .resource-library .materials-grid { grid-template-columns: minmax(0, 1fr); }
+  .material-filter-row #material-filter-count { margin-left: 0; }
+}
+
+.guided-practice { padding: clamp(20px, 3vw, 30px); }
+.guided-practice > label { display: grid; gap: 7px; max-width: 540px; font-size: .85rem; font-weight: 700; }
+.guided-practice select { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font: inherit; }
+.guided-practice-lessons { list-style: none; padding: 0; margin: 18px 0 0; }
+.guided-practice-lessons li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px 0; border-top: 1px solid var(--line); }
+.guided-practice-lessons strong, .guided-practice-lessons span { display: block; }
+.guided-practice-lessons strong { font-size: .94rem; }
+.guided-practice-lessons span { margin-top: 4px; color: var(--muted); font-size: .78rem; }
+.guided-practice-lessons a { flex-shrink: 0; text-decoration: none; }
+@media (max-width: 700px) {
+  .guided-practice-lessons li { align-items: flex-start; flex-direction: column; gap: 10px; }
+}
+
+.practice-section-links { display: flex; flex-wrap: wrap; gap: 10px; margin: -10px 0 30px; }
+.practice-section-links button { min-height: 44px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--forest); font: inherit; font-size: .85rem; font-weight: 700; }
+.practice-section-links button:hover { border-color: var(--forest); }
+.practice-section-links button[aria-pressed="true"] { background: var(--forest); color: white; border-color: var(--forest); }
+
+/* Teaching evidence drilldowns */
+.insight-link { color: var(--green, #205b46); background: none; border: 0; text-decoration: underline; text-underline-offset: .2em; padding: 0; text-align: left; font: inherit; font-weight: 700; cursor: pointer; }
+.insight-link:focus-visible { outline: 3px solid #286eae; outline-offset: 4px; border-radius: 3px; }
+.insight-table-scroll { overflow-x: auto; margin-bottom: 1.5rem; }
+.insight-metrics { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 1.5rem 0; }
+.insight-metrics div { min-width: 9rem; }
+.insight-metrics dt { color: #63716c; font-size: .85em; }
+.insight-metrics dd { margin: .3rem 0; font-weight: 700; font-size: 1.2em; }
+.insight-question, .insight-assignment { border: 1px solid #d1d8cf; border-radius: 12px; padding: 1rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.insight-question > summary { cursor: pointer; font-weight: 650; line-height: 1.6; }
+.insight-question .question-figure img { height: auto; max-height: 650px; object-fit: contain; }
+.insight-prose { white-space: pre-wrap; }
+.insight-key { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85em; max-height: 24rem; overflow: auto; background: #f4f3ed; padding: 1rem; }
+.insight-builder { border: 2px solid #205b46; border-radius: 14px; padding: 1.5rem; margin-top: 2rem; }
+.insight-builder label { display: grid; gap: .5rem; margin: .8rem 0; }
+.insight-builder input, .insight-builder textarea { max-width: 100%; width: 100%; padding: .65rem; border: 1px solid #afbcb1; border-radius: 6px; }
+.insight-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.insight-select { display: flex; align-items: center; gap: .75rem; padding: 1rem 0; font-weight: 650; }
+.insight-select input { width: 1.3rem; height: 1.3rem; }
+#individual-assignment-preview { padding: 1rem; margin: 1rem 0; background: #f3f5ed; border-radius: 10px; }
+.insights-subtable td { vertical-align: top; }
+#insights-detail { scroll-margin-top: 110px; }
+#insights-detail h3:focus { outline: none; }
+.student-assignment-card { padding: 1.5rem; margin: 1.5rem 0; }
+.student-assignment-card > header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: start; }
+.student-assignment-card h2 { margin: .5rem 0; }
+.assignment-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+#student-assignments-filter { display: block; padding: .65rem; margin: .6rem 0 1rem; border-radius: 8px; }
+#answer-key-filter { display: block; margin: .5rem 0 1.5rem; padding: .6rem; border-radius: 8px; }
+.answer-key-item .question-figure img { height: auto; object-fit: contain; }
+
+/* Insights is a routed workspace: one section and one short page of results at a time. */
+.insight-breadcrumbs { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; background: var(--surface, #fffdf6); border-bottom: 1px solid var(--line, #d1d8cf); padding: .85rem 0; margin-bottom: 1rem; font-size: .85rem; }
+.insight-breadcrumbs a { color: var(--forest, #205b46); text-underline-offset: .2em; }
+.insight-back-link { margin-left: auto; font-weight: 700; padding: .4rem .6rem; }
+.insight-local-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.2rem 0; padding: .35rem; border: 1px solid var(--line, #d1d8cf); border-radius: 10px; }
+.insight-local-tabs a { display: block; color: var(--forest, #205b46); padding: .7rem 1rem; border-radius: 7px; text-decoration: none; font-weight: 650; }
+.insight-local-tabs a:hover { background: #e9eee6; }
+.insight-local-tabs a[aria-current] { background: var(--forest, #205b46); color: white; }
+.insight-local-tabs a:focus-visible, .insight-breadcrumbs a:focus-visible { outline: 3px solid #286eae; outline-offset: 3px; }
+.insight-tab-panel { min-height: 260px; }
+.insight-coaching-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
+.insight-coaching-card { min-width: 0; padding: 1rem; border: 1px solid var(--line, #d1d8cf); border-radius: 12px; }
+#insights-detail .insight-coaching-card h4 { margin-top: .2rem; text-transform: none; font-size: 1.05rem; letter-spacing: normal; color: var(--ink); }
+.insight-priority-list { list-style: none; padding: 0; margin: 0; }
+.insight-priority-list li { display: flex; align-items: start; flex-wrap: wrap; gap: .6rem; padding: .75rem 0; border-bottom: 1px solid var(--line, #d1d8cf); }
+.insight-priority-list li:last-child { border-bottom: 0; }
+.insight-priority-list li > div { flex: 1; min-width: 150px; }
+.insight-priority-list strong { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.insight-priority-list small, .insight-question-meta { display: block; color: var(--muted, #63716c); margin-top: .35rem; font-size: .8rem; font-weight: 400; }
+.insight-latest-result { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin: 1.2rem 0; padding: 1rem; border: 1px solid var(--line, #d1d8cf); border-radius: 12px; }
+.insight-data-note, .insight-method { font-size: .85rem; color: var(--muted, #63716c); margin: 1rem 0; }
+.insight-filters { display: flex; align-items: end; flex-wrap: wrap; gap: .8rem; margin: 1rem 0; }
+.insight-filters label { display: grid; gap: .35rem; flex: 1 1 180px; min-width: 0; font-size: .85rem; }
+.insight-filters input, .insight-filters select { max-width: 100%; min-width: 0; width: 100%; border: 1px solid var(--line, #afbcb1); border-radius: 7px; padding: .65rem; color: var(--ink, #1c2b23); background: var(--surface, #fffdf6); }
+.insight-question-filters label { flex-basis: 200px; }
+.insight-pagination, .insight-preview-pager { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .7rem; margin: 1.2rem 0; padding-top: .8rem; border-top: 1px solid var(--line, #d1d8cf); font-size: .85rem; }
+.insight-pagination > div, .insight-preview-pager > div { display: flex; align-items: center; gap: .8rem; }
+.insight-selection-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; padding: .8rem; background: #edf1e8; border-radius: 8px; margin: 1rem 0; }
+.insight-selection-bar > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.insight-question-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.insight-question[open] .insight-question-title { display: block; }
+.insights-subtable { font-variant-numeric: tabular-nums; }
+#insights-detail h3:focus-visible { outline: 3px solid #286eae; outline-offset: 3px; }
+@media (max-width: 800px) { .insight-coaching-grid { grid-template-columns: 1fr; } .insight-back-link { margin-left: 0; } .insight-pagination > div { gap: .5rem; } }
+#content.is-teaching-view > .dashboard-heading, #content.is-teaching-view > #content-tabs { display: none; }
+#insights-detail .insights-detail-head h1 { font-size: clamp(1.5rem,3vw,2.1rem); margin: .2rem 0; }
+#insights-overview > .section-heading h1 { font-size: clamp(1.6rem,3vw,2.3rem); }
+#insights-detail h2 { font-family: inherit; font-size: 1.08rem; letter-spacing: normal; text-transform: none; margin: 1rem 0 .7rem; color: var(--ink); }
+#insights-detail .insight-coaching-card h2 { margin-top: .2rem; }
+
+/* Functional pages should be ready to read and click as soon as they appear. */
+.auth-story > *, .auth-panel, .exam-mode > *, .review-mode > * { animation: none; }
+.insight-coaching-card { padding: 18px; }
+.insight-coaching-card p { margin-block: 12px; }
+.insight-priority-list { margin-block: 12px; }
+.review-practice { padding: 20px; margin-block: 20px; }
+#review > a:first-child { display: inline-flex; margin-bottom: 12px; }
+#answer-key-title { scroll-margin-top: 100px; }
+
+@media (max-width: 600px) {
+  #review-title { font-size: 1.65rem; line-height: 1.25; margin: 12px 0; }
+  .review-hero { padding: 18px; gap: 14px; }
+  .review-hero h2 { font-size: 1.4rem; }
+  .review-hero p { margin-block: 8px; }
+  .answer-key-panel { padding: 18px; }
+  .answer-key-panel .section-heading { margin-bottom: 12px; gap: 8px; }
+  .answer-key-panel h2 { font-size: 1.5rem; }
+}
+
+@media (max-width: 800px) {
+  .student-view-toggle { position: static; width: 100%; margin-top: 8px; box-shadow: none; }
+  .insight-local-tabs { gap: 2px; padding: 4px; }
+  .insight-local-tabs a { font-size: .82rem; padding: 9px 10px; }
+}
+@media (max-width: 700px) {
+  .sidebar { display: flex; flex-direction: row; align-items: center; gap: 6px; height: calc(72px + env(safe-area-inset-bottom)); }
+  .sidebar nav { display: flex; flex: 1; min-width: 0; gap: 2px; }
+  .sidebar nav a { flex: 1; min-width: 0; padding-inline: 1px; font-size: .58rem; white-space: nowrap; overflow-wrap: normal; }
+  .sidebar .student-view-toggle { position: static; width: auto; max-width: 112px; margin: 0; min-height: 44px; padding: 7px; font-size: .68rem; }
+  .workspace { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+}
+
+.insight-priority-list strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.insight-student-answer { margin-block: 16px; }
+.insight-student-answer > h2 { margin-top: 18px; }
+
+#course-reference-section { margin-top: 24px; padding: 20px; }
+#course-reference-section > summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.course-reference-tools { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; margin: 16px 0; }
+.course-reference-tools label { display: grid; gap: 6px; flex: 1 1 220px; }
+.course-reference-tools input, .course-reference-tools select { width: 100%; min-height: 44px; padding: 10px 12px; }
+#course-reference-list .lesson-catalog-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center; }
+.lesson-block .image-gallery.image-gallery-compare { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.lesson-block .image-gallery-compare img { aspect-ratio: 4 / 3; object-fit: contain; }
+@media (max-width: 900px) {
+  .lesson-block .image-gallery.image-gallery-compare { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  #course-reference-list .lesson-catalog-card { grid-template-columns: 1fr; }
+  .lesson-block .image-gallery.image-gallery-compare { grid-template-columns: 1fr; }
 }

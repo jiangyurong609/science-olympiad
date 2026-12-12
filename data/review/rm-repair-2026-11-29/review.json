@@ -1,0 +1,204 @@
+{
+  "checks": {
+    "rm-2027-b-mock-11/section-1": {
+      "input_sha256": "f1a4d9eebaf3f6cca77866ccfcc01c9a1d048866c0d15283742141503aa16dcd",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:03.313967+00:00"
+    },
+    "rm-2027-b-mock-11/section-2": {
+      "input_sha256": "8036708acb05e1671f9be93817ce523a4a6865b57571242cde60d4a4b7c8e7d4",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The composite A–E figure is correctly reused and paired with each identification item, but specimens C and D are not independently identifiable from the photographs alone; the visible diagnostic-observation stimulus is therefore essential and should remain attached to every related item.",
+          "The image attribution for specimen B states that the author was not machine-readable and was assumed; this is acceptable for practice use but should be verified before publication or replaced with a fully documented source.",
+          "Question 26's key and rubric correctly imply reduced sediment mobility through packing, pore-space reduction, and grain binding, but the rubric could state that mobility reduction explicitly to mirror the wording of the stem."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:06.900989+00:00"
+    },
+    "rm-2027-b-mock-11/section-3": {
+      "input_sha256": "c265dd786e4ab2552b72d43df328152b78865e022e5245d5b9a5d52142c1a105",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:26:19.489618+00:00"
+    },
+    "rm-2027-b-mock-11/section-4": {
+      "input_sha256": "5a873a46f1cf64440f8946d1e1ed3c3cde7a0e3212e83c618c05a09a7133935f",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:26:20.847168+00:00"
+    },
+    "rm-2027-b-mock-11/section-5": {
+      "input_sha256": "fa58d4b27c1ee549a77c5635c31d3d0a1806314eb2c79688f569a6cb951bd585",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:26:24.637602+00:00"
+    },
+    "rm-2027-b-mock-11/section-6": {
+      "input_sha256": "e57fb6542d75033a20fa687563adad868083cfe8afcd3a19276a1902bcdbd351",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 86: The Y diagnostic repeats “specific gravity 4.6–4.7” twice; remove the duplicate for cleaner presentation. Otherwise, the A–Y figure order matches the asset order, the observations support the keyed identities, the aliases are consistent, and the 25 independent 3-point labels correctly total 75 points."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:19:59.926716+00:00"
+    },
+    "rm-2027-b-mock-12/section-1": {
+      "input_sha256": "51677a00e08948cc6ee33c8826d9b73aaa8acee6b64e6c6897de3f7df3f333fd",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 13 has minor terminology ambiguity: the official scope names batholith as the permitted large underground igneous formation, while the key accepts only the generic term \"intrusion.\" Clarify the stem as asking for a lava flow and its contrast with a batholith, or explicitly accept \"batholith\" alongside \"intrusion.\"",
+          "Position 6 reports cooling rates as positive magnitudes. This is conventional for cooling-rate questions, but the rubric could state that rates are magnitudes; signed rates would be -50 °C/min and -10 °C/min.",
+          "The same composite A–E figure is attached to all five identification items, with each item's asset_slugs identifying only its target crop. This pairing is functionally sufficient because the letters and diagnostic observations are clear, but a separate cropped figure or explicit crop mapping would reduce possible renderer/scorer ambiguity.",
+          "The section contains 15 identification points out of 60 section points (25%), while the supplied whole-paper identification share is 40%. This is not a defect because the instructions state that balance is whole-paper rather than per section."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:25.314098+00:00"
+    },
+    "rm-2027-b-mock-12/section-2": {
+      "input_sha256": "6a59780c7caad69646c721c5e23f0b751b16dd929e1c0447b7fa89054624f2c7",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:23.586731+00:00"
+    },
+    "rm-2027-b-mock-12/section-3": {
+      "input_sha256": "2f7d2ba9885a90a905f4d02ec571e363f23f4a61f5d36b364a722156d0e66203",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "All 17 questions (positions 35–51) have sufficient stems, correctly paired section/grid imagery, scientifically consistent keys, and point allocations summing to the stated 60 points. Position 43 uses fractional scoring (4/3 point per criterion), which is mathematically valid but may be less convenient for manual grading.",
+          "The composite A–E figure is reused for each identification item, while each item’s asset_slug identifies only the target specimen; this is acceptable because the stems explicitly refer to the section grid, but the rendering system should preserve the shared figure pairing and letter labels."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:35.621061+00:00"
+    },
+    "rm-2027-b-mock-12/section-4": {
+      "input_sha256": "2bbaa014caba961f1ed901252453e730adc3fb0cd16359919169bf0fcf8cf3da",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:33.516372+00:00"
+    },
+    "rm-2027-b-mock-12/section-5": {
+      "input_sha256": "c928d6d83aff582c02eaa703e0c8a1bd4c6b681906fb665fdb679ae9a919dd74",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:22:44.676839+00:00"
+    },
+    "rm-2027-b-mock-12/section-6": {
+      "input_sha256": "083a411b9ea3d3002be7cd1d941b52d52d1edcd269b69d7050868515c41088e5",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Question 86 is a very large single response item: 25 labeled identifications worth 75 points. This is valid under the supplied section design, but it may be time-intensive in a strict 50-minute practice setting.",
+          "Several identifications rely on the supplied diagnostic observations rather than the photographs alone; this is permitted by the 2027 rules. The observations sufficiently distinguish the keyed specimens among the listed candidates.",
+          "The figure pairing and asset order are consistent: the A–Y montage matches the 25-item asset slug order and the diagnostic observations."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:20:19.443682+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-1": {
+      "input_sha256": "cb001dc1afcf10afe519cf41b8cecd078d9df3bd7247ed8508818b74d9224117",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:29:41.478522+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-38": {
+      "input_sha256": "df5a57d0ed0a0d1f02f83b97b8c3b7e48fff8c8394cde9a3d9f1a8df8482d315",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:32:18.164054+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-18": {
+      "input_sha256": "a45e23fdfca1c2d96ed76e1ae04c9b4a4cb1d4803b206638854bbd7714bfa7c9",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:37:22.459739+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-86": {
+      "input_sha256": "9a6922e33babb74e0854eb7c6483950df98026354d73f800396090ce688b65e6",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:29:54.272182+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-56": {
+      "input_sha256": "a175ce4c2b2d897620299dd4653b96654a75de7c8aaafbff858dd3174a7e4abd",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 70 is mildly underdetermined: several specimens (especially C, E, H, and J) contain inclusions, although I is the clearest match because it is explicitly described as inclusion-rich and impure microcrystalline silica. Clarify that the target is the impure silica-rich rock/aggregate rather than a gemstone variety."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:30:00.219687+00:00"
+    },
+    "rm-b086-corrected-20261129-v1/section-71": {
+      "input_sha256": "1dc85b156ba0da86a20b4754c0a66b35012e88c680c4112baf6aad279b45e33e",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T16:37:24.294115+00:00"
+    }
+  }
+}

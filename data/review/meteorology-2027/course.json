@@ -1,0 +1,2019 @@
+{
+ "revision": "meteorology-condensed-2027-v1",
+ "event_slug": "meteorology-b-2027",
+ "season": 2027,
+ "rules_path": "docs/season_2027/manual_scope/meteorology.md",
+ "units": [
+  {
+   "slug": "met-evidence-2027",
+   "title": "Read the observations",
+   "lessons": [
+    "met-core-2027-observations",
+    "met-core-2027-radar-satellite",
+    "met-core-2027-profiles"
+   ]
+  },
+  {
+   "slug": "met-mechanisms-2027",
+   "title": "Explain storm development",
+   "lessons": [
+    "met-core-2027-environment",
+    "met-core-2027-thunderstorms",
+    "met-core-2027-winds-tornadoes",
+    "met-core-2027-precipitation",
+    "met-core-2027-rain-impacts"
+   ]
+  },
+  {
+   "slug": "met-hazards-2027",
+   "title": "Interpret hazards and case evidence",
+   "lessons": [
+    "met-core-2027-tropical",
+    "met-core-2027-winter",
+    "met-core-2027-heat-drought",
+    "met-core-2027-lightning-safety",
+    "met-core-2027-cases"
+   ]
+  },
+  {
+   "slug": "met-advanced-2027",
+   "title": "State & Nationals extension",
+   "lessons": [
+    "met-core-2027-advanced"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "met-core-2027-observations",
+   "title": "Read observations, station models and METAR",
+   "summary": "ASOS and mesonets describe surface conditions; radiosondes sample vertical temperature, moisture and wind; buoys and aircraft add observations over water and aloft.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "observation-networks-and-instruments",
+    "station-models-and-metar"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Read observations, station models and METAR",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Choose the observation",
+       "detail": "ASOS and mesonets describe surface conditions; radiosondes sample vertical temperature, moisture and wind; buoys and aircraft add observations over water and aloft. Check location, height, time, units and instrument limitations before combining them."
+      },
+      {
+       "name": "Decode consistently",
+       "detail": "A standard U.S. surface model commonly plots temperature upper left and dew point lower left in Fahrenheit; sea-level pressure is coded upper right. Decode its last three digits as tenths of hPa and restore the leading 9 or 10 for a plausible sea-level value. A half barb is 5 kt, full barb 10 kt and pennant 50 kt; the staff extends toward the source of the wind."
+      },
+      {
+       "name": "Read the report",
+       "detail": "METAR 22020G35KT means wind from 220 degrees true at 20 kt, gusting 35 kt. TSRA identifies thunderstorm rain; BKN025CB describes broken cumulonimbus with a 2,500-ft cloud base above the aerodrome. METAR temperatures/dew points are Celsius; A2992 is altimeter setting in hundredths of inches of mercury, not coded sea-level pressure."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Decode SLP code 087 and a wind barb with one pennant, one full barb and one half barb.",
+     "steps": [
+      "087 represents 1008.7 hPa, using the conventional plausible sea-level prefix.",
+      "Wind speed = 50 + 10 + 5 = 65 kt.",
+      "The staff identifies where the wind comes from, not where a storm is travelling."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-surface-3a75e5b96f28.png",
+       "file": "app/static/media/meteorology-2027/training-v3-surface-3a75e5b96f28.png",
+       "sha256": "e4c6a3c6ffba4b88b2c604e0f5ed4b3c623266ccb0f34147505ad0ef7630aa03",
+       "alt": "surface figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 660
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the training surface table and METAR. Decode station A pressure, identify the warm/moist versus cool/drier groups, and state which observing system could test whether their contrast persists aloft."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Station A code 765 gives 976.5 hPa."
+      },
+      {
+       "label": "2",
+       "detail": "A/B are warmer and moister than C/D in the supplied simultaneous table."
+      },
+      {
+       "label": "3",
+       "detail": "Use paired radiosondes or a sounding network at representative sites in both groups; one local sounding cannot establish a spatial contrast aloft."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-observations-check-1",
+     "heading": "Check your understanding",
+     "question": "In the training METAR, what does 25025G40KT mean?",
+     "choices": [
+      "Wind toward 250 degrees at 40 kt",
+      "Temperature 25 C, gusts 40 mph",
+      "Wind from 250 degrees at 40 kt, gusts 25 kt",
+      "Wind from 250 degrees at 25 kt, gusts 40 kt"
+     ],
+     "correct_index": 3,
+     "explanation": "Wind from 250 degrees at 25 kt, gusts 40 kt. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-surface-3a75e5b96f28.png",
+       "file": "app/static/media/meteorology-2027/training-v3-surface-3a75e5b96f28.png",
+       "sha256": "e4c6a3c6ffba4b88b2c604e0f5ed4b3c623266ccb0f34147505ad0ef7630aa03",
+       "alt": "surface figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 660
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-observations-check-2",
+     "heading": "Check your understanding",
+     "question": "What is station A sea-level pressure from code 765?",
+     "choices": [
+      "76.5 hPa",
+      "976.5 hPa",
+      "765 hPa",
+      "1076.5 hPa"
+     ],
+     "correct_index": 1,
+     "explanation": "976.5 hPa. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.wpc.ncep.noaa.gov/html/stationplot.shtml",
+     "title": "Scientific reference: observations"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_observations",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-radar-satellite",
+   "title": "Read radar and satellite products together",
+   "summary": "Reflectivity measures returned energy and is influenced by particle size, number and phase; high dBZ does not by itself prove hail or a tornado.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "satellite-imagery-channels",
+    "reflectivity-and-radar-basics",
+    "velocity-and-rotation",
+    "dual-pol-and-radar-signatures"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Read radar and satellite products together",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Match product to question",
+       "detail": "Reflectivity measures returned energy and is influenced by particle size, number and phase; high dBZ does not by itself prove hail or a tornado. Base reflectivity samples one elevation; composite reflectivity takes maxima over elevations and may emphasize precipitation aloft. Radar beams broaden and rise with range."
+      },
+      {
+       "name": "Read motion and particle consistency",
+       "detail": "Doppler velocity is the component toward or away from the radar, not the full wind vector. An adjacent inbound/outbound couplet can indicate rotation, but geometry and storm context matter. Storm-relative motion removes estimated storm translation. Correlation coefficient describes similarity of returned signals; a local low value co-located with strong rotation and sufficient reflectivity can support a tornadic debris signature. Low CC alone can be non-weather material or mixed precipitation."
+      },
+      {
+       "name": "Use satellites carefully",
+       "detail": "Visible channels show reflected sunlight and are limited at night; thermal infrared senses emission day and night. Colder IR brightness temperatures often indicate higher cloud tops, with atmospheric and cloud-property caveats. Water-vapour channels mainly sample moisture in selected atmospheric layers, not a direct map of surface humidity. Compare channels and observation times."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "A strong velocity couplet and high reflectivity overlap a small low-CC area. A second low-CC area has weak reflectivity and uniform velocity. Compare the evidence.",
+     "steps": [
+      "The first co-located combination supports a possible debris signature in the appropriate storm context.",
+      "The second low-CC area alone is insufficient to identify a tornado.",
+      "Neither radar pattern supplies an EF damage rating; use damage indicators and a survey."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v4-radar-b53162e042a2.png",
+       "file": "app/static/media/meteorology-2027/training-v4-radar-b53162e042a2.png",
+       "sha256": "7049a09df61da0011a2caf3a68561f3d287d9a7760cf730866563e42e7a626bd",
+       "alt": "radar figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1800,
+       "height": 720
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-satellite-5a415d585bcc.png",
+       "file": "app/static/media/meteorology-2027/training-v3-satellite-5a415d585bcc.png",
+       "sha256": "f198a75971847e9b36ca374414e04268677878d540d7770941936198466315e1",
+       "alt": "satellite figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1500,
+       "height": 600
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Compare regions R and S in the training radar panels. Explain what each product adds and one uncertainty that remains."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "R has adjacent opposite-signed radial velocities and high reflectivity."
+      },
+      {
+       "label": "2",
+       "detail": "Low CC overlapping R strengthens a debris interpretation; S has low CC without the necessary supporting combination."
+      },
+      {
+       "label": "3",
+       "detail": "Confirm geometry/time/other reports; radar cannot assign an EF rating."
+      },
+      {
+       "label": "4",
+       "detail": "Use the satellite panels as complementary evidence: longwave IR provides cloud-top brightness temperature at night; the solar-reflection visible panel lacks sunlight. Neither supplies a tornado damage rating."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-radar-satellite-check-1",
+     "heading": "Check your understanding",
+     "question": "Which training region has the combined evidence supporting a debris signature?",
+     "choices": [
+      "Region R",
+      "Region S because CC alone is enough",
+      "Both regions solely because CC is below 1",
+      "Neither because velocity cannot indicate rotation"
+     ],
+     "correct_index": 0,
+     "explanation": "Region R. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v4-radar-b53162e042a2.png",
+       "file": "app/static/media/meteorology-2027/training-v4-radar-b53162e042a2.png",
+       "sha256": "7049a09df61da0011a2caf3a68561f3d287d9a7760cf730866563e42e7a626bd",
+       "alt": "radar figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1800,
+       "height": 720
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-satellite-5a415d585bcc.png",
+       "file": "app/static/media/meteorology-2027/training-v3-satellite-5a415d585bcc.png",
+       "sha256": "f198a75971847e9b36ca374414e04268677878d540d7770941936198466315e1",
+       "alt": "satellite figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1500,
+       "height": 600
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-radar-satellite-check-2",
+     "heading": "Check your understanding",
+     "question": "Which observation is available from thermal IR at night?",
+     "choices": [
+      "Exact surface humidity everywhere",
+      "Emitted radiation related to cloud-top brightness temperature",
+      "Reflected sunlight from clouds",
+      "A tornado EF rating"
+     ],
+     "correct_index": 1,
+     "explanation": "Emitted radiation related to cloud-top brightness temperature. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.weather.gov/jan/dualpolupgrade-applications",
+     "title": "Scientific reference: radar"
+    },
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+     "title": "Scientific reference: tornado"
+    },
+    {
+     "url": "https://www.weather.gov/mrx/sattype",
+     "title": "Scientific reference: satellite"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_radar_satellite",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-profiles",
+   "title": "Interpret vertical profiles and wind shear",
+   "summary": "A Stuve diagram uses temperature horizontally and a pressure-power vertical coordinate.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "stuve-and-skew-t-diagrams",
+    "cape-cin-and-stability",
+    "wind-shear-and-hodographs"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Interpret vertical profiles and wind shear",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Separate diagram geometry from measurements",
+       "detail": "A Stuve diagram uses temperature horizontally and a pressure-power vertical coordinate. A Skew-T uses slanted isotherms and logarithmic pressure. At regional level, practise Stuve reading; Skew-T, LCL and CAPE are State/Nationals extensions. Pressure normally decreases upward. Always read a temperature along the appropriate pressure level, not along a convenient grid line."
+      },
+      {
+       "name": "Infer moisture and stability",
+       "detail": "A small temperature–dew-point spread supports near saturation and possible cloud; it does not guarantee the same cloud at every nearby site. Temperature increasing with height is an inversion and a stable layer. A cap can inhibit initiation until sufficient lifting or heating overcomes it; instability by itself is not a storm forecast."
+      },
+      {
+       "name": "Read the hodograph",
+       "detail": "A hodograph joins wind-vector tips by height; it is not a storm track. Changes in speed and direction describe vertical wind shear. Bulk shear is the difference between endpoint wind vectors, not the difference between their scalar speeds. Shear can organize storms, but does not alone prove a tornado."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "At two levels wind components (east,north) are (4,3) and (16,19) kt. Find bulk shear.",
+     "steps": [
+      "Subtract vectors: (16−4,19−3) = (12,16) kt.",
+      "Magnitude = sqrt(12^2+16^2) = 20 kt.",
+      "This describes a layer wind change, not a unique storm motion or tornado prediction."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v4-profiles-5bb74349fdd6.png",
+       "file": "app/static/media/meteorology-2027/training-v4-profiles-5bb74349fdd6.png",
+       "sha256": "3940a20b201845f6e4e888cec885cd0cc43457435ebb7a56d89fe26da882c8d8",
+       "alt": "profiles figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 825
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the training sounding/hodograph: find an inversion, a near-saturated layer and the 0–6 km bulk shear. Explain what these observations cannot prove."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "The 900–850 hPa layer warms upward."
+      },
+      {
+       "label": "2",
+       "detail": "The 700–600 hPa observations have small T−Td spreads."
+      },
+      {
+       "label": "3",
+       "detail": "Shear components change by (21,28) kt, magnitude 35 kt."
+      },
+      {
+       "label": "4",
+       "detail": "These clues do not alone establish initiation or tornadogenesis."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-profiles-check-1",
+     "heading": "Check your understanding",
+     "question": "In the training sounding, where is an inversion?",
+     "choices": [
+      "At every level because pressure decreases upward",
+      "Only where dew point is below zero",
+      "Between 700 and 600 hPa",
+      "Between 900 and 850 hPa"
+     ],
+     "correct_index": 3,
+     "explanation": "Between 900 and 850 hPa. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v4-profiles-5bb74349fdd6.png",
+       "file": "app/static/media/meteorology-2027/training-v4-profiles-5bb74349fdd6.png",
+       "sha256": "3940a20b201845f6e4e888cec885cd0cc43457435ebb7a56d89fe26da882c8d8",
+       "alt": "profiles figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 825
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-profiles-check-2",
+     "heading": "Check your understanding",
+     "question": "What does a hodograph connect?",
+     "choices": [
+      "Surface pressure minima through time",
+      "Successive storm-center locations",
+      "Wind-vector tips at successive heights",
+      "Cloud-top temperatures through time"
+     ],
+     "correct_index": 2,
+     "explanation": "Wind-vector tips at successive heights. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.noaa.gov/jetstream/upperair/skew-t-plots",
+     "title": "Scientific reference: profiles"
+    },
+    {
+     "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+     "title": "Scientific reference: wind"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_profiles",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-environment",
+   "title": "Connect storm ingredients, fronts and terrain",
+   "summary": "Thunderstorms require moisture, instability and a lifting mechanism; vertical shear affects organization.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "air-masses-fronts-and-drylines",
+    "jet-streams-and-circulation",
+    "water-and-terrain-influence"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Connect storm ingredients, fronts and terrain",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Combine ingredients",
+       "detail": "Thunderstorms require moisture, instability and a lifting mechanism; vertical shear affects organization. A front, outflow boundary, dryline or terrain can supply lift. A dryline chiefly separates air of different moisture content; not every moisture boundary is a cold front."
+      },
+      {
+       "name": "Think beyond one map",
+       "detail": "Upper-level flow, jet-related divergence and pressure systems influence lifting and storm tracks, with important spatial and timing differences. An atmospheric river transports concentrated water vapour; heavy rain depends on ascent and duration, not the label alone. Models are forecasts conditioned on imperfect initial data and parameterizations."
+      },
+      {
+       "name": "Link water and land",
+       "detail": "Warm water and its heat content can supply energy and moisture; fetch and wind direction shape lake-effect snow. Storm mixing can leave a cooler ocean wake that affects later intensification. Mountains can lift moist air, enhance rainfall or snow, block flow and produce downslope warming/drying; location and flow direction matter."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Moist unstable air sits east of a dryline under a strong cap. Does the dryline ensure storms?",
+     "steps": [
+      "No: it is a possible lifting boundary, not proof parcels reach sustained buoyancy.",
+      "Assess the cap, moisture depth, convergence, upper-level forcing and timing.",
+      "Forecast uncertainty grows when initiation depends on a small change in these ingredients."
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Synthetic forecast/observations: a model gives 80 mm rain in 12 hours on a windward slope and 20 mm leeward. Upstream stations report persistent moist onshore winds; the mountain rises 1.5 km. Use these observations to explain two physical controls and propose an observation that would test the forecast."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Moisture transport supplies water; terrain-forced ascent can cool/saturate the air."
+      },
+      {
+       "label": "2",
+       "detail": "Persistence and wind orientation affect accumulated rain."
+      },
+      {
+       "label": "3",
+       "detail": "Use upstream moisture/wind observations and local radar/gauges; a model image alone is not verification."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-environment-check-1",
+     "heading": "Check your understanding",
+     "question": "Which boundary is defined primarily by a moisture contrast?",
+     "choices": [
+      "Every isobar",
+      "A hurricane eyewall",
+      "A dryline",
+      "Every cold front"
+     ],
+     "correct_index": 2,
+     "explanation": "A dryline. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-environment-check-2",
+     "heading": "Check your understanding",
+     "question": "Why can a stalled atmospheric river increase flood risk?",
+     "choices": [
+      "All the water must fall immediately at the coast",
+      "The term guarantees flooding regardless of rainfall",
+      "Persistent moisture transport and ascent can sustain heavy rain",
+      "Mountains prevent moist air from rising"
+     ],
+     "correct_index": 2,
+     "explanation": "Persistent moisture transport and ascent can sustain heavy rain. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+     "title": "Scientific reference: storms"
+    },
+    {
+     "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+     "title": "Scientific reference: wind"
+    },
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/floods/",
+     "title": "Scientific reference: flood"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_environment",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-thunderstorms",
+   "title": "Distinguish storm structure and life cycle",
+   "summary": "A single cell progresses from an updraft-dominated developing phase to a mature phase with updraft and downdraft and then downdraft-dominated decay.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "storm-types-and-organisation"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Distinguish storm structure and life cycle",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Define the structure",
+       "detail": "A single cell progresses from an updraft-dominated developing phase to a mature phase with updraft and downdraft and then downdraft-dominated decay. Multicells contain cells of differing ages; new development can sustain the system. A supercell has a persistent, deep rotating updraft (mesocyclone), rather than being defined by any one hazard. Growing towers indicate the developing updraft. Precipitation loading and evaporative cooling help generate downdrafts; mature cells can have heavy precipitation and outflow. Outflow can undercut warm inflow, leaving weakening convection and downdraft-dominated decay in a simple single cell."
+      },
+      {
+       "name": "Organized systems",
+       "detail": "A squall line is a line of thunderstorms; bowing segments can produce damaging winds. A mesoscale convective complex is a large long-lived organized cluster defined by satellite size, shape and duration criteria; not every cluster qualifies. System motion, backbuilding and training affect where rain accumulates. In the traditional satellite definition, a cold cloud shield at or below −32 C covers at least 100,000 km², with an interior at or below −52 C of at least 50,000 km²; the size criteria persist at least six hours, and minor/major-axis ratio is at least 0.7 at maximum extent. Use the stated convention and dataset, not a generic cluster label."
+      },
+      {
+       "name": "Severe is a threshold, not a visual adjective",
+       "detail": "NWS severe-thunderstorm criteria include wind gusts at least 58 mph or hail at least 1 inch; tornado occurrence is also severe weather. Lightning occurs in non-severe thunderstorms too. A large radar echo or threatening cloud alone does not establish every threshold or hazard."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Two storms produce 1.5-inch hail. Only one has a persistent, deep rotating updraft (mesocyclone). Which is necessarily a supercell?",
+     "steps": [
+      "The storm with the persistent deep rotating updraft fits the structural definition.",
+      "Hail size alone does not distinguish supercells from all other storm modes.",
+      "Check the motion field, storm evolution and other observations."
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Synthetic reports: at 20:00 UTC, cell A forms over town U and moves east; at 20:20, A is east of U and cell B forms over U; at 20:40, A is decaying farther east, B is raining on U and cell C forms just west of U. Explain how this sequence can concentrate rainfall near U without proving a supercell."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Repeated development/translation can train cells over the same area."
+      },
+      {
+       "label": "2",
+       "detail": "Accumulation depends on rainfall rates and residence/repetition times."
+      },
+      {
+       "label": "3",
+       "detail": "Classify updraft rotation separately; severe hazards do not define a supercell."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-thunderstorms-check-1",
+     "heading": "Check your understanding",
+     "question": "What distinguishes a supercell?",
+     "choices": [
+      "Any lightning flash",
+      "A persistent deep rotating updraft",
+      "Any occurrence of hail",
+      "A rain rate above a universal fixed threshold"
+     ],
+     "correct_index": 1,
+     "explanation": "A persistent deep rotating updraft. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-thunderstorms-check-2",
+     "heading": "Check your understanding",
+     "question": "Which observation independently meets the severe wind threshold?",
+     "choices": [
+      "Lightning with a gust of 20 mph",
+      "Dark clouds with no wind measurement",
+      "A measured gust of 63 mph",
+      "A gust of 43 mph"
+     ],
+     "correct_index": 2,
+     "explanation": "A measured gust of 63 mph. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+     "title": "Scientific reference: storms"
+    },
+    {
+     "url": "https://www.weather.gov/bmx/outreach_svr",
+     "title": "Scientific reference: severe"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    },
+    {
+     "url": "https://www.weather.gov/oun/spotterglossary",
+     "title": "NWS storm spotter glossary: MCC definition"
+    }
+   ],
+   "topic": "met_thunderstorms",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-winds-tornadoes",
+   "title": "Distinguish wind damage, rotation and tornado ratings",
+   "summary": "Downbursts spread outward as descending air reaches the surface.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "straight-line-winds-and-derechos",
+    "tornado-formation-and-life-cycle",
+    "rating-tornado-damage"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Distinguish wind damage, rotation and tornado ratings",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Do not label every gust a tornado",
+       "detail": "Downbursts spread outward as descending air reaches the surface. A microburst has a small outflow footprint (typically under 4 km); macrobursts are larger. Gust fronts are advancing outflow boundaries. Derechos are widespread sustained convective windstorms associated with organized storm systems, not an isolated strong gust."
+      },
+      {
+       "name": "Follow rotating flow through time",
+       "detail": "Supercell tornado formation involves the near-ground environment as well as storm-scale rotation; a mesocyclone does not guarantee a tornado. Waterspouts are vortices over water and can have different formation pathways. Tracks and preferred seasons/times are statistical patterns, not limits on when a tornado can occur."
+      },
+      {
+       "name": "Read damage scales honestly",
+       "detail": "The historical F scale predates the operational U.S. EF scale introduced in February 2007. EF ratings use damage indicators and degrees of damage to estimate wind ranges; construction quality and available indicators matter. Do not assign EF solely from radar velocity, cloud shape, casualties or a storm’s name. Unrated does not mean harmless."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Radar shows strong rotation, but the tornado crosses open land with few damage indicators. Can its maximum measured Doppler radial velocity establish an EF rating?",
+     "steps": [
+      "No: sampled radar motion and height differ from the near-ground damage-based estimate.",
+      "A damage survey and appropriate indicators are needed; limited evidence can constrain a rating.",
+      "Strong rotation still warrants attention to warnings without inventing a damage category."
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Two simplified damage reports are provided: at site A, trees fall outward away from a small central impact area; at site B, tree-fall directions tend to converge toward a narrow path. Compare downburst and tornado hypotheses and state one reason these descriptions alone cannot replace a complete survey."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Divergent damage supports a downburst hypothesis; a convergent/rotational path can support a tornado interpretation."
+      },
+      {
+       "label": "2",
+       "detail": "Inspect terrain, tree condition, structure and timing; simplified patterns alone are not a complete survey."
+      },
+      {
+       "label": "3",
+       "detail": "Rate damage with appropriate indicators, not merely the visual pattern."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-winds-tornadoes-check-1",
+     "heading": "Check your understanding",
+     "question": "Which observation is the basis for an EF rating?",
+     "choices": [
+      "A hook echo by itself",
+      "The highest radar pixel alone",
+      "Surveyed damage indicators and degrees of damage",
+      "The number of social-media posts"
+     ],
+     "correct_index": 2,
+     "explanation": "Surveyed damage indicators and degrees of damage. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-winds-tornadoes-check-2",
+     "heading": "Check your understanding",
+     "question": "A compact downburst outflow spreads in which basic pattern at the surface?",
+     "choices": [
+      "Only vertically upward",
+      "Divergently away from impact",
+      "Always convergently into a tornado core",
+      "Along every isobar with no outward component"
+     ],
+     "correct_index": 1,
+     "explanation": "Divergently away from impact. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+     "title": "Scientific reference: tornado"
+    },
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+     "title": "Scientific reference: storms"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_winds_tornadoes",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-precipitation",
+   "title": "Infer precipitation from cloud and temperature structure",
+   "summary": "Collision–coalescence grows liquid drops through collection.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "precipitation-formation",
+    "precipitation-type-and-hail"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Infer precipitation from cloud and temperature structure",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Grow particles through processes",
+       "detail": "Collision–coalescence grows liquid drops through collection. In mixed-phase clouds, ice can grow at the expense of supercooled droplets because saturation vapour pressure differs over ice and water (Bergeron process). Riming collects supercooled drops onto ice; aggregation joins ice crystals. Severe-weather clouds include cumulonimbus and features such as anvils; a shelf cloud is an outflow feature, not proof of a tornado."
+      },
+      {
+       "name": "Follow the whole path",
+       "detail": "Surface temperature alone cannot establish precipitation type. Snow can melt in a sufficiently warm/deep layer; a sufficiently deep subfreezing layer can refreeze drops into sleet. Supercooled liquid reaching subfreezing surfaces can produce freezing rain; freezing drizzle involves smaller droplets and often a shallow cloud process. Use the idealized assumptions specified with each profile."
+      },
+      {
+       "name": "Hail is not simply frozen rain",
+       "detail": "Hail grows in convective updrafts through accretion/riming of supercooled liquid, with growth history influenced by trajectories and cloud conditions. Large hail needs support and available liquid water; a universal hail size cannot be derived from reflectivity alone. Hail size, impact exposure and wind alter damage."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Snow fully melts aloft, then crosses a very shallow subfreezing surface layer that cannot refreeze the drops before landing. What is the likely result?",
+     "steps": [
+      "Liquid drops become supercooled and may freeze on contact: freezing rain.",
+      "If the cold layer were deep enough to refreeze drops in the air, sleet would be possible.",
+      "State the layer and melting assumptions rather than using surface temperature alone."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-precip-f58433e15213.png",
+       "file": "app/static/media/meteorology-2027/training-v3-precip-f58433e15213.png",
+       "sha256": "b0a70912e00babb644737f22d7980f744271c77b88eed63d94129be776703106",
+       "alt": "precip figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1800,
+       "height": 750
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+       "file": "app/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+       "width": 1812,
+       "height": 1188,
+       "content_type": "image/jpeg",
+       "sha256": "488d44dba2c1c01f2a684cbf7491757c382f60a0752e9fddaf28372baa863d8e",
+       "alt": "Cumulonimbus with anvil; a still photograph does not establish rotation.",
+       "attribution": "NOAA Photo Library / National Severe Storms Laboratory; nssl0035",
+       "license": "Public domain — U.S. NOAA official-duty photograph",
+       "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0035jpg"
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-wall-cloud.jpg",
+       "file": "app/static/media/meteorology-2027/training-wall-cloud.jpg",
+       "width": 1840,
+       "height": 1196,
+       "content_type": "image/jpeg",
+       "sha256": "13dc1821f0dc32804f3fe515819982c8acf899d00ceb53dda901a3b00902f3ca",
+       "alt": "Wall-cloud lowering with lightning; not all wall clouds produce tornadoes.",
+       "attribution": "NOAA Photo Library / National Severe Storms Laboratory; Brad Smull; nssl0092",
+       "license": "Public domain — U.S. NOAA official-duty photograph",
+       "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0092jpg"
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the four training temperature profiles under their stated assumptions. Classify each surface type and explain the difference between B and C. Compare the two NOAA cloud photographs: identify the spreading upper anvil and the localized lowering beneath the storm base. Explain why a still photo cannot prove rotation or an ongoing tornado."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "A: no above-freezing melting layer is present; the supplied training surface temperature is −2 C and snow survives. B: melted drops refreeze in a deep cold lower layer, giving sleet."
+      },
+      {
+       "label": "2",
+       "detail": "C: melted drops stay liquid in a shallow cold layer then freeze on contact. D: the surface layer stays above freezing, giving rain."
+      },
+      {
+       "label": "3",
+       "detail": "Use profile evidence and the stated idealizations; real forecasts need additional moisture and particle-history information. This written explanation is self-checked, not app-scored."
+      },
+      {
+       "label": "4",
+       "detail": "The first photo shows an anvil-spreading cumulonimbus; the second shows a wall-cloud lowering. Time-sequence motion evidence is needed to establish rotation, and not every wall cloud produces a tornado."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-precipitation-check-1",
+     "heading": "Check your understanding",
+     "question": "Under the training assumptions, which profile gives sleet?",
+     "choices": [
+      "Profile B",
+      "Profile A",
+      "Profile D",
+      "Profile C"
+     ],
+     "correct_index": 0,
+     "explanation": "Profile B. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-precip-f58433e15213.png",
+       "file": "app/static/media/meteorology-2027/training-v3-precip-f58433e15213.png",
+       "sha256": "b0a70912e00babb644737f22d7980f744271c77b88eed63d94129be776703106",
+       "alt": "precip figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1800,
+       "height": 750
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+       "file": "app/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+       "width": 1812,
+       "height": 1188,
+       "content_type": "image/jpeg",
+       "sha256": "488d44dba2c1c01f2a684cbf7491757c382f60a0752e9fddaf28372baa863d8e",
+       "alt": "Cumulonimbus with anvil; a still photograph does not establish rotation.",
+       "attribution": "NOAA Photo Library / National Severe Storms Laboratory; nssl0035",
+       "license": "Public domain — U.S. NOAA official-duty photograph",
+       "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0035jpg"
+      },
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-wall-cloud.jpg",
+       "file": "app/static/media/meteorology-2027/training-wall-cloud.jpg",
+       "width": 1840,
+       "height": 1196,
+       "content_type": "image/jpeg",
+       "sha256": "13dc1821f0dc32804f3fe515819982c8acf899d00ceb53dda901a3b00902f3ca",
+       "alt": "Wall-cloud lowering with lightning; not all wall clouds produce tornadoes.",
+       "attribution": "NOAA Photo Library / National Severe Storms Laboratory; Brad Smull; nssl0092",
+       "license": "Public domain — U.S. NOAA official-duty photograph",
+       "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0092jpg"
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-precipitation-check-2",
+     "heading": "Check your understanding",
+     "question": "Which process collects supercooled droplets onto an ice particle?",
+     "choices": [
+      "Dry sedimentation",
+      "Riming",
+      "Evaporation alone",
+      "Aggregation alone"
+     ],
+     "correct_index": 1,
+     "explanation": "Riming. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+     "title": "Scientific reference: precip"
+    },
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+     "title": "Scientific reference: storms"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_precipitation",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-rain-impacts",
+   "title": "Relate rainfall, runoff and impacts",
+   "summary": "Accumulated rainfall is rate integrated over time.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "flooding-and-precipitation-impacts"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Relate rainfall, runoff and impacts",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Rate and duration both matter",
+       "detail": "Accumulated rainfall is rate integrated over time. A rate in mm/hour applied for 30 minutes must be multiplied by 0.5 hour. Training/backbuilding storms can create large totals even without extreme winds. A point gauge, radar estimate and catchment-average rainfall measure different spatial supports."
+      },
+      {
+       "name": "Explain runoff and slope failures",
+       "detail": "Intense rain can exceed infiltration; saturated soils also limit storage. Impervious cover speeds runoff, while catchment size, drainage, terrain and antecedent moisture influence flash, river and urban flooding. Heavy rain on susceptible slopes can trigger debris flows; sediment availability and slope conditions matter."
+      },
+      {
+       "name": "Keep impacts separate from a single index",
+       "detail": "Snow loads stress roofs; ice and wind damage utilities; floodwater undermines roads/bridges and dams can fail or overtop. Exposure, construction and protective action change outcomes. Never infer a safe crossing from a low storm category or from an uncertain visual estimate of moving water."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Three consecutive 20-minute intervals receive 12, 18 and 6 mm. Find total rainfall and the highest interval-average hourly rate.",
+     "steps": [
+      "Total = 12+18+6 = 36 mm.",
+      "The highest interval is 18 mm in 1/3 hour, so the mean rate there is 54 mm/hour.",
+      "An interval-average rate is not proof the instantaneous rate stayed constant."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-storm-164cce280eaa.png",
+       "file": "app/static/media/meteorology-2027/training-v3-storm-164cce280eaa.png",
+       "sha256": "8e4754dd57c1290ac19edebfb0cd978807cd049c17b110e66904b595da7a4b44",
+       "alt": "storm figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 675
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the training storm chart. Calculate the highest half-hour mean rate and total depth; explain why the same total can cause different runoff in two catchments."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "The largest training interval is 48 mm in 0.5 hour, so interval-average rate = 96 mm/hour."
+      },
+      {
+       "label": "2",
+       "detail": "Total depth = 6+30+48+8 = 92 mm over the four non-overlapping intervals."
+      },
+      {
+       "label": "3",
+       "detail": "Explain infiltration/storage and routing controls using soil saturation, impervious cover, drainage, slope or basin geometry. This written key is self-checking only, not scored by the app."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-rain-impacts-check-1",
+     "heading": "Check your understanding",
+     "question": "A gauge records 18 mm in 30 minutes. What is its interval-average rate?",
+     "choices": [
+      "9 mm/hour",
+      "36 mm/hour",
+      "540 mm/hour",
+      "18 mm/hour"
+     ],
+     "correct_index": 1,
+     "explanation": "36 mm/hour. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-rain-impacts-check-2",
+     "heading": "Check your understanding",
+     "question": "Why can an urban catchment respond faster than a comparable vegetated one?",
+     "choices": [
+      "Every urban catchment has the same flood threshold",
+      "Concrete always absorbs more water than soil",
+      "Impervious surfaces and drainage can reduce infiltration and speed routing",
+      "Rainfall duration is irrelevant"
+     ],
+     "correct_index": 2,
+     "explanation": "Impervious surfaces and drainage can reduce infiltration and speed routing. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/floods/",
+     "title": "Scientific reference: flood"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_rain_impacts",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-tropical",
+   "title": "Read tropical cyclone structure and hazards",
+   "summary": "An organized tropical cyclone has a warm-core circulation.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "tropical-cyclone-structure-and-life-cycle",
+    "saffir-simpson-and-storm-surge"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Read tropical cyclone structure and hazards",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Read structure and environment",
+       "detail": "An organized tropical cyclone has a warm-core circulation. Strong systems can show an eye, an eyewall with deep convection and spiral rainbands. Warm/deep ocean heat, moist air and a suitable wind environment can support intensification; vertical shear, land interaction, dry air and a cool wake can weaken it. Steering flow and pressure patterns influence track. ENSO alters probabilities, not one guaranteed track."
+      },
+      {
+       "name": "Use the correct scale",
+       "detail": "The Saffir–Simpson scale is based on maximum 1-minute sustained wind, not central pressure, rainfall or storm surge. Categories in mph: 1=74–95; 2=96–110; 3=111–129; 4=130–156; 5=157+. Tropical storms have winds below hurricane strength. Regional names hurricane/typhoon/tropical cyclone refer to related systems in different basins."
+      },
+      {
+       "name": "Separate tide, surge and inland rain",
+       "detail": "Storm surge is the storm-driven water-level rise above the predicted astronomical tide; storm tide combines both relative to a common datum. Wind, storm size/speed, coastal shape and bathymetry influence surge. Category alone does not predict a site’s surge or inland flood risk; rain, slope and exposure can remain dangerous after wind weakens."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "A gauge uses one datum: predicted tide 0.6 m and storm surge 1.8 m. Find storm tide and explain why a wind category is insufficient for the site.",
+     "steps": [
+      "Storm tide = 0.6+1.8 = 2.4 m relative to that datum.",
+      "This is not 2.4 m of surge alone.",
+      "Coastal depth/shape, storm size/track and timing affect local water level independently of a single category."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-tropical-2335a0b870e9.png",
+       "file": "app/static/media/meteorology-2027/training-v3-tropical-2335a0b870e9.png",
+       "sha256": "af460268a0e66cead05033e60c028fb65e6db150ebe04763ba08fbae154bb0d2",
+       "alt": "tropical figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 675
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the training intensity and tide/surge table. Classify the final wind observation, compute maximum storm tide and explain a hazard the wind scale does not capture."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "115 mph corresponds to category 3 in the supplied scale."
+      },
+      {
+       "label": "2",
+       "detail": "At T+12 h storm tide = 1.1+1.4 = 2.5 m."
+      },
+      {
+       "label": "3",
+       "detail": "Explain storm surge or inland rainfall/flooding using their separate controls."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-tropical-check-1",
+     "heading": "Check your understanding",
+     "question": "What does Saffir–Simpson classify?",
+     "choices": [
+      "Maximum 1-minute sustained wind",
+      "Central pressure alone",
+      "The maximum storm-surge height",
+      "Every form of hurricane damage together"
+     ],
+     "correct_index": 0,
+     "explanation": "Maximum 1-minute sustained wind. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-tropical-check-2",
+     "heading": "Check your understanding",
+     "question": "In the training table at T+12 h, what is storm tide?",
+     "choices": [
+      "2.5 m",
+      "1.1 m",
+      "1.4 m",
+      "0.3 m"
+     ],
+     "correct_index": 0,
+     "explanation": "2.5 m. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-tropical-2335a0b870e9.png",
+       "file": "app/static/media/meteorology-2027/training-v3-tropical-2335a0b870e9.png",
+       "sha256": "af460268a0e66cead05033e60c028fb65e6db150ebe04763ba08fbae154bb0d2",
+       "alt": "tropical figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 675
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nhc.noaa.gov/aboutsshws.php",
+     "title": "Scientific reference: tropical"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_tropical",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-winter",
+   "title": "Interpret winter-storm evidence",
+   "summary": "A nor’easter is generally an extratropical cyclone affecting the northeastern U.S.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "winter-storms"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Interpret winter-storm evidence",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Name processes, not just seasons",
+       "detail": "A nor’easter is generally an extratropical cyclone affecting the northeastern U.S. coast, commonly producing strong winds from the northeast; snow, rain, coastal flooding and wind depend on track and thermal structure. Ice storms involve freezing rain producing significant ice accretion, with potential damage to trees, utilities and roads. Cold air or sleet alone does not establish either event."
+      },
+      {
+       "name": "Read blizzard evidence",
+       "detail": "Blizzard conditions require sustained winds or frequent gusts at least 35 mph plus falling/blowing snow that frequently reduces visibility below a quarter mile for at least three hours. Newly falling snow is not essential if existing snow is blowing. Use multiple observations and duration; a brief gust or low temperature alone is insufficient."
+      },
+      {
+       "name": "Trace lake-effect fetch",
+       "detail": "Cold air moving over unfrozen warmer water gains heat and moisture; lifting/convergence can organize snow downwind. Fetch is the over-water path in the wind direction. Longer fetch can enhance the opportunity for heat/moisture uptake, but wind shear, stability, water temperature, ice cover and terrain also matter."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "A rectangular unfrozen lake is 60 km east–west and 15 km north–south. Compare a west wind with a north wind.",
+     "steps": [
+      "A west wind moves air eastward along about 60 km of water; a north wind follows about 15 km southward.",
+      "The west-wind fetch is four times as long under this idealized geometry.",
+      "This comparison alone does not uniquely determine snowfall totals."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-winter-825f24804864.png",
+       "file": "app/static/media/meteorology-2027/training-v3-winter-825f24804864.png",
+       "sha256": "bc3f03429dc0c01bdb318929165cf28e73e6970471b7e088204c2703f4e287fe",
+       "alt": "winter figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 675
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the training lake and winter-observation table. Determine over-water fetch and whether the complete three-hour record meets the stated blizzard conditions."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Fetch = 170 km for a west wind."
+      },
+      {
+       "label": "2",
+       "detail": "Frequent gusts exceed 35 mph; visibility is below 0.25 mile with falling/blowing snow throughout the stated continuous three-hour record."
+      },
+      {
+       "label": "3",
+       "detail": "Use all conditions and duration; these are unscored written criteria, not an app-recorded grade."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-winter-check-1",
+     "heading": "Check your understanding",
+     "question": "For the training lake with a west wind, what is fetch?",
+     "choices": [
+      "6 km",
+      "38 km",
+      "208 km",
+      "170 km"
+     ],
+     "correct_index": 3,
+     "explanation": "170 km. Use the displayed training evidence and the stated convention.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-winter-825f24804864.png",
+       "file": "app/static/media/meteorology-2027/training-v3-winter-825f24804864.png",
+       "sha256": "bc3f03429dc0c01bdb318929165cf28e73e6970471b7e088204c2703f4e287fe",
+       "alt": "winter figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1650,
+       "height": 675
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-winter-check-2",
+     "heading": "Check your understanding",
+     "question": "Which is NOT required to define blizzard conditions?",
+     "choices": [
+      "Sufficient wind",
+      "A specified extremely low temperature",
+      "Sufficient duration",
+      "Falling or blowing snow with low visibility"
+     ],
+     "correct_index": 1,
+     "explanation": "A specified extremely low temperature. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.weather.gov/safety/winter-snow",
+     "title": "Scientific reference: winter"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_winter",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-heat-drought",
+   "title": "Explain heat waves and drought feedbacks",
+   "summary": "Meteorological drought concerns a precipitation shortfall relative to local conditions; agricultural and hydrological drought describe impacts on soil/crops and water systems.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "drought-and-heat-waves"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Explain heat waves and drought feedbacks",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Use a defined comparison",
+       "detail": "Meteorological drought concerns a precipitation shortfall relative to local conditions; agricultural and hydrological drought describe impacts on soil/crops and water systems. Specify the baseline, location and timescale. A hot afternoon or one dry week does not by itself establish every drought category. Drought is a prolonged relative deficit. A heat wave is a period of unusually high temperatures for the location/season; operational thresholds vary. Effects can include heat illness, crop stress, reduced streamflow, water-supply problems and increased wildfire risk."
+      },
+      {
+       "name": "Explain dry and humid heat",
+       "detail": "Persistent circulation can favor subsidence, clear skies and heating. Dry soil can reduce evaporative cooling and shift surface energy toward sensible heating, reinforcing heat. High atmospheric humidity instead impairs sweat evaporation and can increase heat stress at a lower air temperature. Do not infer high humidity merely from dry soil."
+      },
+      {
+       "name": "Read indices with limits",
+       "detail": "Heat index combines air temperature and humidity under stated assumptions; sun, exertion and local conditions can increase risk beyond that index. Wet-bulb temperature expresses a different evaporative-cooling limit. Use the supplied chart/conditions and official heat guidance, not a universal fixed heat-wave threshold for every climate."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "Two sites have the same incoming energy. The dry site evaporates much less water. Explain one reason its air can heat more rapidly.",
+     "steps": [
+      "Less energy used for latent heat can leave more for sensible heating under the stated simplified balance.",
+      "This mechanism does not establish the same humidity at both sites or eliminate other controls."
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Synthetic paired observations: site A has air temperature 35 C and relative humidity 25%; site B has 32 C and relative humidity 75%. Without calculating a heat index or claiming a categorical medical outcome, explain why air temperature alone cannot rank heat stress and name one additional exposure condition."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Humid air can reduce sweat evaporation, so the lower-temperature site may impose greater heat stress."
+      },
+      {
+       "label": "2",
+       "detail": "Use the supplied index/chart and account for sun, activity and individual exposure."
+      },
+      {
+       "label": "3",
+       "detail": "Do not make a categorical medical prediction from two temperatures."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-heat-drought-check-1",
+     "heading": "Check your understanding",
+     "question": "Why can dry soil reinforce a heat wave?",
+     "choices": [
+      "Soil moisture cannot influence surface energy",
+      "Dry soil always causes high humidity",
+      "Reduced evaporative cooling can favor sensible heating",
+      "Evaporation adds sensible heat with no energy cost"
+     ],
+     "correct_index": 2,
+     "explanation": "Reduced evaporative cooling can favor sensible heating. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-heat-drought-check-2",
+     "heading": "Check your understanding",
+     "question": "What comparison is essential to identifying a meteorological drought?",
+     "choices": [
+      "An EF rating",
+      "A universal wind speed",
+      "A single temperature from any distant city",
+      "A relevant local baseline and timescale"
+     ],
+     "correct_index": 3,
+     "explanation": "A relevant local baseline and timescale. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.weather.gov/safety/heat",
+     "title": "Scientific reference: heat"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_heat_drought",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-lightning-safety",
+   "title": "Connect lightning and warnings to protective action",
+   "summary": "Collisions among ice particles, graupel and supercooled water, with differential motion, help separate charge in storms.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "lightning-and-electrification",
+    "watches-warnings-and-safety"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Connect lightning and warnings to protective action",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Explain charge separation",
+       "detail": "Collisions among ice particles, graupel and supercooled water, with differential motion, help separate charge in storms. Electrical breakdown enables lightning; stepped leaders and return strokes describe part of cloud-to-ground development. Intracloud and cloud-to-cloud flashes also occur. Detection networks infer strike timing/location with finite accuracy."
+      },
+      {
+       "name": "Distinguish forecast products",
+       "detail": "A watch means conditions favor the specified hazard; a warning means it is occurring, imminent or indicated by suitable evidence. A warning need not be preceded by a watch. Read hazard, location, valid time and source; a social-media image without a date cannot establish the current situation."
+      },
+      {
+       "name": "Link hazard to action",
+       "detail": "Use current official NWS/NOAA and local emergency guidance in real situations. For tornado warnings seek a sturdy shelter’s lowest interior space away from windows; a vehicle/mobile home is not equivalent. Avoid floodwater crossings. For lightning, move into a substantial building or enclosed hard-topped vehicle; an isolated tree or open shelter is not equivalent. Hurricane evacuation decisions must follow official local guidance, not wind category alone."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "A dated official tornado warning includes a school, but the sky outside looks calm. Evaluate waiting for a visible funnel.",
+     "steps": [
+      "A warning can be based on radar or reliable observation; a visible funnel at the school is not required.",
+      "Use the school’s designated protective plan and appropriate shelter rather than waiting for visual confirmation."
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Training message ONLY, not a real alert: labelled issuer “NWS Demo Office”; issued 14 May 2026 at 20:00 UTC; valid until 20:30 UTC; hazard “tornado warning”; area “Demo Town, Training County”; source field “weather.gov”. List what you would verify against the current official message before using a repost in a real situation, and explain how this warning differs from a watch."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Check issuing authority, date/time, validity, hazard and exact affected area."
+      },
+      {
+       "label": "2",
+       "detail": "A watch describes favorable conditions; a warning addresses occurring/imminent/indicated hazardous weather."
+      },
+      {
+       "label": "3",
+       "detail": "Match action to hazard and current official/local guidance."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-lightning-safety-check-1",
+     "heading": "Check your understanding",
+     "question": "Which product can indicate the hazard is occurring, imminent or radar-indicated?",
+     "choices": [
+      "A historical storm photograph",
+      "An undated social post",
+      "Only a watch",
+      "A warning"
+     ],
+     "correct_index": 3,
+     "explanation": "A warning. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-lightning-safety-check-2",
+     "heading": "Check your understanding",
+     "question": "Which is a suitable lightning shelter?",
+     "choices": [
+      "An isolated tree",
+      "A pond or exposed ridge",
+      "A substantial building or enclosed hard-topped vehicle",
+      "An open-sided picnic shelter"
+     ],
+     "correct_index": 2,
+     "explanation": "A substantial building or enclosed hard-topped vehicle. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/",
+     "title": "Scientific reference: lightning"
+    },
+    {
+     "url": "https://www.weather.gov/safety/",
+     "title": "Scientific reference: safety"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_lightning_safety",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-cases",
+   "title": "Analyze supplied case data and forecast uncertainty",
+   "summary": "The manual lists historic hurricanes and events such as the Dust Bowl, the 1888 blizzard, Xenia 1974, April 2011 tornado outbreaks, the 1993 flood and March 1993 storm.",
+   "estimated_minutes": 20,
+   "source_lessons": [
+    "reading-severe-weather-data"
+   ],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "Analyze supplied case data and forecast uncertainty",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Read the supplied evidence",
+       "detail": "The manual lists historic hurricanes and events such as the Dust Bowl, the 1888 blizzard, Xenia 1974, April 2011 tornado outbreaks, the 1993 flood and March 1993 storm. You are not expected to memorize event measurements: read the supplied times, locations, definitions, sources and units. Prefer recent 2022–2027 storm data when available."
+      },
+      {
+       "name": "Keep quantities comparable",
+       "detail": "Distinguish lifetime peak from landfall intensity, sustained wind from gust, water level from surge, and observed data from a model forecast. NHC post-storm reports can revise operational estimates. A reconstruction used for practice must be labelled synthetic, not passed off as an observation."
+      },
+      {
+       "name": "Test a forecast honestly",
+       "detail": "Forecast ensembles describe a distribution of possible outcomes under modelling assumptions; a single member is not certainty. Verify against appropriate observations and time/space scales. A model can place a hazard well regionally yet miss its local timing; do not infer skill from one successful case or conflate climatological probability with an event-specific forecast."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "A fictional practice case peaks at 100 kt but reaches land at 80 kt. A headline uses the peak to describe landfall. Evaluate it.",
+     "steps": [
+      "The reported stages differ; using lifetime peak as landfall intensity misrepresents the supplied record.",
+      "A valid comparison uses the same sustained-wind definition, units and stated times.",
+      "Other hazards require their own observations."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-case-e76b3c7a8419.png",
+       "file": "app/static/media/meteorology-2027/training-v3-case-e76b3c7a8419.png",
+       "sha256": "f6895f2ac2610dc98d48d640dd01a76d0ec1c445e5371e51fdb9db2bf794f920",
+       "alt": "case figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1500,
+       "height": 450
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Use the clearly labelled training reconstruction. Calculate the wind change, distinguish the recorded stages and name evidence needed to compare flood impacts."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "95−75 = 20 kt reduction between the supplied times."
+      },
+      {
+       "label": "2",
+       "detail": "The table is a synthetic training reconstruction, not a factual measurement of a named hurricane."
+      },
+      {
+       "label": "3",
+       "detail": "Flood comparison needs rainfall, terrain, antecedent conditions/exposure, or water-level observations, not wind alone."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-cases-check-1",
+     "heading": "Check your understanding",
+     "question": "What is the principal problem in comparing a lifetime maximum wind with another storm’s landfall wind?",
+     "choices": [
+      "Knots can never be converted to mph",
+      "A model forecast is always more accurate than post-storm analysis",
+      "Both must be the same because both are hurricanes",
+      "They refer to different stages and times"
+     ],
+     "correct_index": 3,
+     "explanation": "They refer to different stages and times. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-cases-check-2",
+     "heading": "Check your understanding",
+     "question": "What does forecast-ensemble spread support?",
+     "choices": [
+      "Conditional uncertainty among modelled outcomes",
+      "Guaranteed location of every future tornado",
+      "A completed damage survey",
+      "Proof that every member is equally skillful"
+     ],
+     "correct_index": 0,
+     "explanation": "Conditional uncertainty among modelled outcomes. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.nhc.noaa.gov/data/tcr/AL092022_Ian.pdf",
+     "title": "Scientific reference: ian"
+    },
+    {
+     "url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
+     "title": "Scientific reference: helene"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_cases",
+   "level": "regional"
+  },
+  {
+   "slug": "met-core-2027-advanced",
+   "title": "State/Nationals: Skew-T, LCL, CAPE and IDF",
+   "summary": "The 2027 rules reserve Skew-T diagrams, LCL, CAPE and IDF/return-period assessment for States and Nationals.",
+   "estimated_minutes": 20,
+   "source_lessons": [],
+   "blocks": [
+    {
+     "type": "opening",
+     "heading": "State/Nationals: Skew-T, LCL, CAPE and IDF",
+     "body": "Read the essentials and worked reasoning, then answer the new evidence task on paper before comparing criteria. The two knowledge checks are scored; written self-checks are not saved or graded."
+    },
+    {
+     "type": "property_cards",
+     "heading": "The essentials",
+     "cards": [
+      {
+       "name": "Know the level restriction",
+       "detail": "The 2027 rules reserve Skew-T diagrams, LCL, CAPE and IDF/return-period assessment for States and Nationals. Use this labelled training chart to distinguish slanted temperature coordinates, environmental profiles and the supplied parcel path. The reference adiabats are omitted; no numerical CAPE integration from raw chart squares is requested."
+      },
+      {
+       "name": "Separate parcel quantities",
+       "detail": "LCL is the level where a lifted initially unsaturated parcel first reaches saturation under its specified lifting model; it is not every environmental crossing of T and Td. CAPE integrates positive parcel buoyancy over depth and has units J/kg; it is not simply an area counted in raw temperature-pressure graph squares. A cap/inhibition can prevent initiation despite available positive buoyancy."
+      },
+      {
+       "name": "Read recurrence probabilistically",
+       "detail": "An IDF curve associates a duration with an intensity for a stated annual exceedance probability/return period at a site. A 20-year threshold has a nominal 5% annual exceedance probability under the relevant model; it is not guaranteed exactly once in 20 years. Stationarity, record length and changing conditions affect interpretation."
+      }
+     ]
+    },
+    {
+     "type": "worked_example",
+     "heading": "Follow the reasoning",
+     "prompt": "An IDF table gives 30-minute intensities of 40, 60 and 80 mm/hour for 2-, 10- and 50-year levels. Interpret the 10-year level.",
+     "steps": [
+      "At 30 minutes the 10-year intensity is 60 mm/hour; implied depth is 60 × 0.5 = 30 mm.",
+      "Its nominal annual exceedance probability is 1/10 = 10% under the fitted model.",
+      "It does not specify a ten-year waiting schedule or rule out two exceedances in one decade."
+     ]
+    },
+    {
+     "type": "image_gallery",
+     "heading": "Independent practice evidence",
+     "body": "Training observations differ from the exam datasets. Read units and labels.",
+     "images": [
+      {
+       "kind": "figure",
+       "url": "/static/media/meteorology-2027/training-v3-advanced-6fc45479c20a.png",
+       "file": "app/static/media/meteorology-2027/training-v3-advanced-6fc45479c20a.png",
+       "sha256": "f949582238ecdf4bf8e2274f4289582cb9031281c1d0ee9fefce6421515c5f13",
+       "alt": "advanced figure with labelled axes, units and values. Original synthetic training data; not operational observations.",
+       "attribution": "Fieldstone Study Lab; original educational plot; synthetic data",
+       "license": "CC0 (original plot)",
+       "content_type": "image/png",
+       "width": 1800,
+       "height": 900
+      }
+     ]
+    },
+    {
+     "type": "opening",
+     "heading": "Write first — four minutes",
+     "body": "Supplied advanced training values: a lifted parcel first reaches saturation at 850 hPa; the environmental T/Td lines nearly meet at 700 hPa; a separate correctly integrated parcel-buoyancy calculation gives CAPE 850 J/kg. An IDF table gives 60 mm/hour for a 30-minute, 10-year threshold. Identify the parcel LCL, interpret CAPE and compute the rainfall depth and nominal annual exceedance probability."
+    },
+    {
+     "type": "steps",
+     "heading": "Written self-check criteria (not app-scored)",
+     "steps": [
+      {
+       "label": "1",
+       "detail": "Parcel LCL is 850 hPa, not the unrelated environmental near-saturation level. CAPE 850 J/kg measures integrated positive buoyancy per unit mass, not guaranteed initiation."
+      },
+      {
+       "label": "2",
+       "detail": "Rainfall depth = 60 × 0.5 = 30 mm; nominal annual exceedance probability = 10%."
+      },
+      {
+       "label": "3",
+       "detail": "Two events in consecutive years are possible; return period is not a fixed schedule."
+      }
+     ]
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-advanced-check-1",
+     "heading": "Check your understanding",
+     "question": "An environmental T/Td near-match is at 700 hPa, but the supplied lifted parcel first reaches saturation at 850 hPa. Which is the parcel LCL?",
+     "choices": [
+      "The storm’s sea-level pressure",
+      "850 hPa",
+      "700 hPa because environmental lines nearly meet",
+      "Every plotted pressure simultaneously"
+     ],
+     "correct_index": 1,
+     "explanation": "850 hPa. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "checkpoint",
+     "id": "met-core-2027-advanced-check-2",
+     "heading": "Check your understanding",
+     "question": "A nominal 20-year rainfall threshold corresponds to what annual exceedance probability?",
+     "choices": [
+      "5%",
+      "20%",
+      "Exactly one event every 20 years",
+      "0% for the next 19 years"
+     ],
+     "correct_index": 0,
+     "explanation": "5%. Use the stated observations, mechanisms and definitions in this lesson."
+    },
+    {
+     "type": "summary",
+     "heading": "Use this on an unfamiliar paper",
+     "body": "Check time, location, units and product before making an inference. Give evidence and a causal explanation; distinguish a missing response from a demonstrated misconception."
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.noaa.gov/jetstream/upperair/skew-t-plots",
+     "title": "Scientific reference: profiles"
+    },
+    {
+     "url": "https://www.soinc.org/meteorology-b",
+     "title": "2027 Meteorology Division B; official manual controls"
+    }
+   ],
+   "topic": "met_advanced",
+   "level": "state_nationals"
+  }
+ ],
+ "course_summary": "14 focused lessons for severe storms: observations, mechanisms, hazards and data interpretation. The last lesson is a clearly marked State/Nationals extension. Earlier lessons and saved work remain available outside core progress.",
+ "after": {
+  "lessons": 14,
+  "checks": 28,
+  "estimated_minutes": 280
+ },
+ "assurance": "Original condensed teaching; independent blind checkpoint solving and image-aware automated scientific critique. No human SME approval or empirical difficulty calibration claimed."
+}

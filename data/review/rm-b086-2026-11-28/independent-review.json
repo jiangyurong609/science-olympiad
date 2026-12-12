@@ -1,0 +1,622 @@
+[
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "d4e77d1fbcc9e85072cfcbc5e4ddd71f1d46f0a4fabb2cc5207419efa36f86e5",
+    "result": {
+      "reviewed_items": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "findings": [
+        {
+          "item": 1,
+          "severity": "medium",
+          "issue": "The landscape photograph cannot establish the specific pair of rock types in the printed key. It also conflicts with the categorical premise in Item 4.",
+          "recommendation": "Provide geological context or revise the question to ask what rock types are documented in the range. If retained, award scientifically justified alternatives and do not require the printed pair solely from the photograph."
+        },
+        {
+          "item": 2,
+          "severity": "high",
+          "issue": "The key conflates the Never Summer Formation, the Never Summer Range, and Rocky Mountain National Park. Calling the formation exclusively igneous and the park a representative mix of all three rock types is overbroad and does not answer the geographic comparison precisely.",
+          "recommendation": "Define the geographic units and accept an answer distinguishing the young volcanic complex from the older granite, gneiss, and other bedrock of the broader park. Do not require equal representation or an exclusively igneous entire range."
+        },
+        {
+          "item": 4,
+          "severity": "high",
+          "issue": "The phrase \"would you NOT find at all in the Never Summer Range\" asserts an absolute geographic absence that is not supported by the photograph or the supplied context. Gneiss may represent older basement or other pre-existing material even if it was not produced by the volcanic episode.",
+          "recommendation": "Change the question to ask which specimen is not a product of the Never Summer volcanic episode, or explicitly limit the scope to rocks formed during that episode. Credit the distinction between origin during the eruption and occurrence anywhere in the range."
+        },
+        {
+          "item": 5,
+          "severity": "high",
+          "issue": "The printed rubric incorrectly describes intermediate-to-silicic lava as low-viscosity and rapidly flowing, and it conflates lava flows with pyroclastic density currents. Its slab-rollback explanation is also inaccurate or incomplete. The subpart brackets total 8 points while the item wrapper awards 7.",
+          "recommendation": "Grade for relatively viscous, volatile-bearing magma and potentially explosive eruptions; distinguish rapid pyroclastic currents from lava-flow mobility. For rollback, accept slab/trench retreat, mantle-wedge upwelling or decompression melting, extension, and sustained melt production. Reconcile the subpart point totals with the 7-point maximum."
+        },
+        {
+          "item": 8,
+          "severity": "high",
+          "issue": "The continuous plagioclase series is keyed with oligoclase as though it were the sodium-rich endmember. The appropriate endpoints are calcium-rich anorthite and sodium-rich albite; the diagram and rubric also appear to omit or ambiguously represent intermediate plagioclase compositions. The printed subpart values total 5 points for a 4-point item.",
+          "recommendation": "Use anorthite-to-albite terminology and specify which intermediate members, if any, are required by the displayed blanks. Reconcile the rubric total with the item maximum and accept equivalent correct series descriptions."
+        },
+        {
+          "item": 9,
+          "severity": "medium",
+          "issue": "The key presents an overly absolute inverse relationship between Bowen crystallization temperature and weathering resistance and gives a misleading explanation involving \"little chemical arrangement.\" Surface stability is a broad Goldich-style tendency affected by mineral structure, composition, fluids, climate, and exposure.",
+          "recommendation": "Accept the general high-temperature/low-temperature mineral stability trend only with a reasonable caveat, and do not require the inaccurate chemical-arrangement rationale."
+        },
+        {
+          "item": 10,
+          "severity": "medium",
+          "issue": "The phrase \"abrupt changes in crystal system of tetrahedra\" is scientifically imprecise and may imply a universal crystal-system change at every discontinuous transition.",
+          "recommendation": "Require or accept that an earlier mineral reacts with the residual melt to form a different mineral structure or silicate arrangement as cooling proceeds. Do not require a crystal-system change as a universal mechanism."
+        },
+        {
+          "item": 11,
+          "severity": "high",
+          "issue": "The supplied stem contains a clipped context sentence immediately before the question, leaving the specimen reference and scenario incomplete in the student-visible exam.",
+          "recommendation": "Restore the full context before scoring or provide the missing reference explicitly. Do not penalize students for ambiguity caused by the clipping."
+        },
+        {
+          "item": 12,
+          "severity": "high",
+          "issue": "The key forces mafic lava into aa and claims that lower viscosity and faster flow directly produce aa. Basaltic lava may form pahoehoe or aa; morphology depends on temperature, cooling and crystallization, discharge, slope, strain, and surface disruption, not composition alone.",
+          "recommendation": "Accept either morphology when supported by appropriate conditions. A conditional explanation involving cooling, increasing effective viscosity, shear, or disruption should receive credit; do not require aa as an unconditional answer."
+        },
+        {
+          "item": 14,
+          "severity": "medium",
+          "issue": "The supplied close-up photographs do not securely establish several exact mineral identities or specimen mappings without scale, petrography, or diagnostic testing. In particular, the keyed identification of a photographed phenocryst as biotite is not visually unambiguous. The wording also makes it unclear whether students must identify the phenocryst, the host specimen, or both.",
+          "recommendation": "Add diagnostic context or label the images as schematic/known specimens. Clarify the two required responses for each phenocryst and award justified mineral or host-rock alternatives where the photographs cannot distinguish them."
+        },
+        {
+          "item": 15,
+          "severity": "high",
+          "issue": "The printed answer says Ostwald ripening does not occur in extrusive rocks. Crystals can ripen in a magma reservoir before eruption and then be preserved as phenocrysts in an extrusive rock; only the final rapid quench limits subsequent growth. The source key also contains a stray item number and malformed text.",
+          "recommendation": "Grade the explanation of curvature-driven dissolution, transport, and growth, and accept yes with the pre-eruption reservoir qualification. Remove the categorical no and repair the malformed rubric."
+        },
+        {
+          "item": 16,
+          "severity": "high",
+          "issue": "The displayed QAPF chart is a plutonic-rock classification diagram, while Specimen A is keyed as andesite, a volcanic rock. A precise modal position cannot be inferred from the specimen photograph, and Specimen C is metamorphic rather than a QAPF-classified igneous rock.",
+          "recommendation": "Use the volcanic TAS or an appropriate volcanic classification for andesite, or provide modal data and explicitly ask for the closest compositional analogue. For gneiss, accept that QAPF is not applicable rather than treating a location on the chart as meaningful."
+        },
+        {
+          "item": 17,
+          "severity": "medium",
+          "issue": "A rock cannot be classified solely because it is \"primarily composed of Phenocryst D\"; phenocrysts are only part of the bulk rock mode, and the host groundmass is essential. The key's phrase \"ultramafic side of the diagram\" does not identify a classification system or explain the required modal threshold.",
+          "recommendation": "State that an olivine-dominated rock with appropriate modal proportions is classified using the ultramafic olivine-Opx-Cpx diagram, while a rock containing olivine phenocrysts in a basaltic groundmass is not automatically ultramafic. Provide modal data or make the question explicitly conceptual."
+        }
+      ],
+      "summary": "Items 5, 8, 12, 15, and 16 contain substantive scientific or classification problems requiring private rubric correction. Items 1, 2, 4, 9, 10, 14, and 17 need scope, evidence, or wording safeguards, and Item 11 has a student-visible clipped stem. Exact mineral and specimen identifications in the photographs are not all independently diagnostic. The draft also has unresolved global production defects: missing image material, malformed or clipped text, inconsistent subpart totals, section totals that do not match item totals, and unrelated or incomplete key content. These issues should be corrected before publication and should not be waived merely because a printed key exists."
+    }
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "8b44fc20758cef520cc43a4e5e899e8ea7dc2e717fb37778a537af9d36e0c9ee",
+    "result": {
+      "reviewed_items": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "findings": [
+        {
+          "item": 20,
+          "severity": "high",
+          "issue": "The rubric says limestone reacts especially readily with HCl, although the question concerns natural cave formation by water. Hydrochloric acid is not the principal natural cave-forming agent and is not present in ordinary rainwater in the relevant sense.",
+          "recommendation": "Award the point for recognizing that acidic water dissolves carbonate rock, preferably carbonic-acid-bearing soil or rainwater. Do not require or reward HCl as the natural explanation; revise the key to emphasize carbonate dissolution by acidic water."
+        },
+        {
+          "item": 21,
+          "severity": "high",
+          "issue": "The supplied student-visible stem is clipped after '[2' and includes an image credit in place of the remainder of the prompt. The intended question cannot be reconstructed reliably from the student version.",
+          "recommendation": "Restore the complete prompt before grading or publication. If the clipped version was distributed, accept any scientifically valid surface-karst consequence supported by the available wording and do not penalize students for the missing text."
+        },
+        {
+          "item": 22,
+          "severity": "high",
+          "issue": "The stem incorrectly calls the overhead feature a stalagmite; an overhead dripstone is a stalactite. The source rubric also describes stalactites as decreasing in diameter, which is not a general formation requirement and omits the key precipitation process.",
+          "recommendation": "Explicitly accept answers that correct the stem. Grade for calcite or carbonate precipitation from dripwater, with stalactites growing from ceilings and stalagmites from floors. Do not require the inaccurate 'decrease in diameter' description."
+        },
+        {
+          "item": 23,
+          "severity": "high",
+          "issue": "The source rubric does not clearly map bacon, eggs, and popcorn to their respective cave features. Its description of a curtain/stalactite appears to address bacon, but its proposed explanation of eggs as a sheared stalagmite is not a standard definition of cave pearls, and its popcorn explanation incorrectly makes wind-driven evaporation central.",
+          "recommendation": "Provide separate, unambiguous criteria: bacon is a banded curtain or drapery formed by thin flowing films; cave eggs generally refer to cave pearls formed by concentric mineral growth around grains in agitated pools; popcorn is knobby or coralloid calcite deposited on cave surfaces, commonly from seepage and evaporation/degassing. Accept scientifically equivalent local terminology if the formation process is correct."
+        },
+        {
+          "item": 24,
+          "severity": "medium",
+          "issue": "The four photograph-only identifications are not reliably diagnostic from appearance alone, especially for fluorapatite versus other pale minerals, pyromorphite, and copper sulfide/carbonate specimens. Color and habit are insufficient to establish identity without the original station specimens or diagnostic data.",
+          "recommendation": "Supply diagnostic labels, tests, locality information, or the physical specimens. If only these images were available to students, accept defensible alternatives and do not require exact species identification solely from color or general habit."
+        },
+        {
+          "item": 25,
+          "severity": "high",
+          "issue": "The stem presupposes that all four minerals are secondary, but fluorapatite and bornite commonly occur as primary minerals as well. Mineral name alone does not determine its paragenesis, and the requested source mineral and formation setting are underdetermined from the photographs.",
+          "recommendation": "State that the question concerns possible occurrences or intended specimens, not universal genesis. Grade the proposed rubric: fluorapatite requires a phosphorus source; pyromorphite is commonly a secondary lead phosphate in oxidized lead deposits; bornite is commonly primary hydrothermal but may participate in enrichment; malachite is a secondary copper carbonate in oxidized copper deposits. Do not require every occurrence to be secondary."
+        },
+        {
+          "item": 26,
+          "severity": "medium",
+          "issue": "The key presents hydrothermal-vein precipitation as fluids simply cooling and neutralizing. Cooling is common, but pressure changes, boiling, fluid mixing, wall-rock reaction, oxidation-reduction, and saturation changes can also control precipitation; neutralization is not universal.",
+          "recommendation": "Award credit for any accurate mechanism that changes solubility or fluid chemistry and causes minerals to precipitate in fractures. Revise the key to use 'may cool, boil, mix, or react with wall rock' rather than requiring neutralization."
+        },
+        {
+          "item": 27,
+          "severity": "high",
+          "issue": "Hydrothermal veins do not themselves issue black smoke. The intended phenomenon is a seafloor hydrothermal vent plume, and 'freezing water' in the source key is scientifically wrong; the relevant contrast is hot vent fluid mixing with cold seawater.",
+          "recommendation": "Correct the student-visible terminology or explicitly state that hydrothermal vents are intended. Accept answers describing finely precipitated dark metal sulfides produced when hot, metal-rich fluid mixes with cold seawater. Do not require freezing water or combustion-like smoke."
+        },
+        {
+          "item": 28,
+          "severity": "medium",
+          "issue": "A flow speed greater than 1 m/s does not select one grain size. The graph supports a range of transported or eroded sizes depending on the exact velocity and the distinction between erosion and transport.",
+          "recommendation": "Treat 10 mm gravel as one possible graph-consistent answer, not the unique answer. Award any justified grain-size range or example that correctly uses the plotted erosion and settling curves."
+        },
+        {
+          "item": 29,
+          "severity": "medium",
+          "issue": "The condition 'sand' and speed greater than 20 cm/s still does not uniquely determine a 1 mm grain or whether the grain is eroded, transported, or deposited. Exact grain diameter and the chosen velocity are needed.",
+          "recommendation": "Accept a range of sand sizes with a correct explanation based on the chart. Distinguish transport from entrainment and deposition, and do not require exactly 1 mm."
+        },
+        {
+          "item": 30,
+          "severity": "medium",
+          "issue": "‘Primarily a low-energy system’ is undefined, and low flow does not simply imply that clay and silt are deposited. Fine sediment can remain suspended, while cohesive clay has a different erosion threshold from the settling behavior shown on the chart.",
+          "recommendation": "Grade for a qualified answer linking lower bed shear to less transport or deposition of coarse grains, while recognizing suspension and cohesive-sediment effects. Require students to use the chart only for the plotted transport, erosion, and settling regions."
+        },
+        {
+          "item": 32,
+          "severity": "medium",
+          "issue": "The claim that barchan dunes are the most common dunes in the Sahara is not a well-defined, universally supported inference without specifying whether frequency, area, or a particular subregion is meant. Linear and transverse dune systems are also extensive.",
+          "recommendation": "Define the intended metric or ask which dune type is associated with limited sand supply and predominantly unidirectional winds. Accept barchan where that is the intended context, but do not treat it as an unconditional Sahara-wide fact."
+        },
+        {
+          "item": 33,
+          "severity": "low",
+          "issue": "The listed maturity indicators are useful, but sandstone maturity is not determined by a universal checklist alone; provenance, recycling, weathering regime, and depositional setting can affect quartz content, sorting, rounding, and matrix.",
+          "recommendation": "Accept the listed characteristics with appropriate comparative wording such as 'more mature' or 'generally indicates greater maturity.' Avoid implying that any single characteristic proves maturity."
+        },
+        {
+          "item": 34,
+          "severity": "medium",
+          "issue": "The source key treats a high ZTR value as evidence of a 'much longer time.' ZTR is an indicator of mineralogical maturity based on resistant heavy minerals, not a direct time scale, and it is affected by provenance, recycling, hydraulic sorting, and sampling.",
+          "recommendation": "Use the proposed qualified rubric: define ZTR as the proportion of zircon, tourmaline, and rutile among appropriate transparent heavy minerals, and award credit for linking higher values to possible mineralogical maturity while recognizing the listed limitations."
+        },
+        {
+          "item": 35,
+          "severity": "high",
+          "issue": "The source key for eight markers is malformed and appears to omit or concatenate the answer for Marker 8: 'MarImbricated Conglom.' This creates a direct grading ambiguity even though the image visibly contains eight labeled panels.",
+          "recommendation": "Rewrite the key as eight separately numbered answers, including Marker 8 as imbricated conglomerate if that is the intended identification. Verify each image-to-answer mapping and assign one clearly defined point per marker."
+        },
+        {
+          "item": 37,
+          "severity": "high",
+          "issue": "Exact QFL modal points and even some hand-sample identities cannot be established reliably from the three low-resolution photographs. Greywacke is not a unique QFL point, and visual estimates of quartz, feldspar, and lithics from these images are not sufficiently constrained.",
+          "recommendation": "Provide measured modal compositions or clearly labeled petrographic data if exact QFL points are required. Otherwise grade broad compositional placement and accept nearby or scientifically defensible classifications rather than requiring the printed A/F, B/D, and C/E pairings."
+        }
+      ],
+      "summary": "The imported set contains several substantive scientific and grading problems beyond transcription defects. The most serious are the clipped Item 21 prompt, the stalactite/stalagmite reversal and flawed rubric in Item 22, the ambiguous cave-food rubric in Item 23, the unsupported blanket secondary-mineral premise in Items 24–25, the vein-versus-vent error in Item 27, the malformed eight-marker key in Item 35, and the photograph-only demand for exact QFL classifications in Item 37. Items 28–30 and 32–34 require qualified rubrics because their printed answers overstate what the supplied graph or geological information uniquely determines."
+    }
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "8589a668fff3590962dcaec545aa3ad9d12cfc11a27ef89be851d6d5c45d359c",
+    "result": {
+      "reviewed_items": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "findings": [
+        {
+          "item": 38,
+          "severity": "low",
+          "issue": "The answer implies that metamorphic rocks require uniformly high pressure and temperature before melting. Partial melting depends on bulk composition, fluid activity, pressure-temperature path, and decompression as well as heating.",
+          "recommendation": "Award credit for explaining partial melting, magma formation, and subsequent crystallization. Avoid requiring a specific claim that both pressure and temperature must be exceptionally high."
+        },
+        {
+          "item": 39,
+          "severity": "high",
+          "issue": "The printed key confuses high-grade metamorphic rocks, especially granulite, with material crystallized from the partial melt. Granulite is generally a high-grade metamorphic residue or rock, whereas melt may crystallize as granitic or leucogranitic material and form leucosome in migmatite.",
+          "recommendation": "Key melt-derived granitic/leucogranitic material or leucosome, and accept migmatite when the student explains that it contains melt-derived and residual metamorphic components. Do not require granulite as the melt product."
+        },
+        {
+          "item": 40,
+          "severity": "medium",
+          "issue": "The key presents a broad numerical pressure-temperature range as though granulite occurrence uniquely establishes it. Granulite facies is principally a high-temperature facies, and the assemblage depends on bulk composition, fluid activity, and pressure.",
+          "recommendation": "Award the point for identifying granulite facies and high-temperature metamorphism. Do not require a single numerical P-T range or treat granulite as uniquely specifying pressure."
+        },
+        {
+          "item": 41,
+          "severity": "high",
+          "issue": "Printed question 44 is visibly corrupted and incomplete: the isotope identity, comparison, and likely requested explanation are absent, followed by 'Ex[2]'. The supplied Barrovian/Buchan answer is for an unrelated question and cannot fairly grade this stem.",
+          "recommendation": "Restore the complete question and specify the isotope or measurement being compared. Until restored, hold the item or accept scientifically defensible answers about fluid transport, mineral redistribution, partial melting, protolith composition, and isotopic resetting without imposing a unique yes/no conclusion."
+        },
+        {
+          "item": 42,
+          "severity": "high",
+          "issue": "Printed question 47 ends mid-sentence ('what effects would this have produce'), so the requested response is not fully recoverable from the supplied exam.",
+          "recommendation": "Restore the complete stem before scoring. If the intended question concerns collision effects, define the requested processes and accept crustal thickening, deformation, melting/melt segregation, and lateral extrusion where scientifically supported."
+        },
+        {
+          "item": 43,
+          "severity": "high",
+          "issue": "Printed question 48 is corrupted ('does this suppreject') and the supplied inference that one post-tectonic granite age rejects a prior collision hypothesis is not scientifically justified. A post-tectonic intrusion constrains the relative timing of deformation but does not by itself disprove an earlier collision.",
+          "recommendation": "Restore the stem and key it as a timing constraint. Require independent structural or geochronological evidence before accepting rejection of the collision hypothesis."
+        },
+        {
+          "item": 44,
+          "severity": "high",
+          "issue": "The photograph does not provide a sufficiently clear, oriented kinematic indicator to establish dextral shear confidently. Foliation or lineation alone cannot determine shear sense without reliable offset markers, porphyroclast geometry, or viewing/orientation information.",
+          "recommendation": "Provide a diagnostic, oriented image or add an explicit diagram/orientation. Accept only a ductile shear-zone interpretation if that is all the image supports; do not require dextral sense unless the image contains a defensible shear-sense indicator."
+        },
+        {
+          "item": 45,
+          "severity": "medium",
+          "issue": "The photograph appears to show a foliated banded rock with a contrasting vein or mineral, but the image alone does not uniquely establish gneiss and native gold. Color and a bright vein are insufficient to identify gold or its provenance.",
+          "recommendation": "Provide scale, diagnostic mineralogical information, or a clearer specimen image. Accept a gneiss-like metamorphic rock and a gold-bearing vein only when supported by stated context; do not grade visual gold identification as uniquely certain."
+        },
+        {
+          "item": 46,
+          "severity": "medium",
+          "issue": "Several low-resolution specimen photographs are not uniquely diagnostic. In particular, amphibolite, phyllite, serpentinite, hornblende, and some mica-bearing specimens can require texture, composition, scale, or testing information beyond these images.",
+          "recommendation": "Add diagnostic descriptions or clearer, labeled specimen views and publish an explicit accepted-equivalents rubric. Do not rely on color alone or require species-level identifications that the photographs cannot support."
+        },
+        {
+          "item": 47,
+          "severity": "high",
+          "issue": "The prompt says there may be multiple correct matches, but the key assigns exactly one mineral to each rock. Rock compositions are not fixed: amphibolite, schist, slate, phyllite, and serpentinite can each contain multiple common minerals, and 'most common' cannot be established from the photographs.",
+          "recommendation": "Either provide a constrained mineral list and composition data or revise the task to ask for a representative/diagnostic mineral. Publish all accepted matches and grade each relation independently rather than requiring the single printed pairing."
+        },
+        {
+          "item": 48,
+          "severity": "medium",
+          "issue": "Garnet and biotite can function as index minerals in suitable assemblages, but their significance is not universal. Muscovite generally spans a broad range and is not, by itself, a unique metamorphic-grade indicator.",
+          "recommendation": "Accept garnet and biotite only with appropriate assemblage/context qualification, and award the explanation point for recognizing that index minerals constrain conditions rather than uniquely fixing grade or P-T."
+        },
+        {
+          "item": 49,
+          "severity": "high",
+          "issue": "The key assumes a particular progressive sequence in which phyllite is the protolith of garnet schist and slate is the protolith of phyllite. Protoliths are not uniquely determined by the present rock name, and garnet schist may derive from varied pelitic or other compositions.",
+          "recommendation": "Ask for likely protoliths and explicitly permit alternatives. Award credit for shale/mudstone or other appropriate pelitic protoliths for slate, phyllite, and garnet schist, and do not require the displayed specimen-to-specimen sequence unless it is explicitly supplied as an assumption."
+        },
+        {
+          "item": 50,
+          "severity": "medium",
+          "issue": "The listed metamorphism types are plausible generalizations but are not uniquely determined for every specimen. Amphibolite, garnet schist, slate, and phyllite can form in more than one setting, while serpentinite commonly involves hydrothermal alteration but is not identifiable or genetically constrained by the photograph alone.",
+          "recommendation": "Use 'common setting' rather than an exclusive formation mechanism, provide the intended tectonic context, and accept contact, regional, or hydrothermal alternatives when scientifically justified."
+        },
+        {
+          "item": 51,
+          "severity": "medium",
+          "issue": "The printed key categorically states that regional metamorphism has higher pressure and lower temperature than contact metamorphism. Regional and contact are setting/process categories, not universal P-T rankings; regional metamorphism can attain high temperatures and contact aureoles can have variable pressures and thermal gradients.",
+          "recommendation": "Key broad-area burial/orogenic metamorphism versus localized heating adjacent to an intrusion. Do not require a categorical temperature or pressure comparison."
+        },
+        {
+          "item": 52,
+          "severity": "high",
+          "issue": "Retrograde metamorphism is not restricted to the seafloor. It can occur during cooling, decompression, exhumation, uplift, or fluid infiltration in many tectonic settings.",
+          "recommendation": "Award credit for lower-temperature re-equilibration, commonly aided by hydration or fluids, and accept any appropriate setting. Do not require seafloor occurrence."
+        },
+        {
+          "item": 53,
+          "severity": "medium",
+          "issue": "The key identifies directed pressure and crushing, but omits the characteristic shallow-crustal, brittle-to-brittle-ductile deformation context and may imply that flattened fragments are required in every case. Cataclastic rocks can show variable grain crushing, rotation, and comminution.",
+          "recommendation": "Accept differential stress or tectonic fault-zone deformation at relatively low temperature and pressure, with crushing/grinding as the resulting process. Treat angular fragments and flattened grains as examples rather than mandatory features."
+        },
+        {
+          "item": 54,
+          "severity": "medium",
+          "issue": "Shock lamellae, more precisely planar deformation features, are crystallographic lattice defects produced by extreme transient shock pressures and strain rates. They are not simply ordinary small fractures caused by an impact.",
+          "recommendation": "Require shock-induced crystallographic deformation or planar deformation features and distinguish them from ordinary fractures. Accept fracture language only when the student clearly connects it to shock-produced lattice deformation."
+        },
+        {
+          "item": 55,
+          "severity": "low",
+          "issue": "The printed answer uses 'transformation' instead of the standard tectonic term 'transform' boundary.",
+          "recommendation": "Use 'transform boundary' in the key, while accepting an obvious wording variant if the intended boundary type is clear."
+        }
+      ],
+      "summary": "The supplied set contains multiple high-impact problems: clipped or corrupted stems, an unrelated key for printed question 44, unsupported inferences about collision history, and image-based identifications or shear-sense claims that are not uniquely defensible from the native photographs. Several metamorphic keys also overstate universal P-T relationships, uniquely assign protoliths or minerals, or restrict retrograde metamorphism and shock deformation incorrectly. Items 41-43 should not be scored until their stems and intended questions are restored; image-dependent items require clearer diagnostics or broader accepted rubrics."
+    }
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "580f5aa851d5850bf958d34aeda5fffc31003dbda55ec636ffcfa2970e340fe8",
+    "result": {
+      "reviewed_items": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "findings": [
+        {
+          "item": 56,
+          "severity": "low",
+          "issue": "The answer attributes the mineral diversity mainly to mixing of primary and secondary minerals based on the original sulfide assemblage. This is directionally correct but incomplete: oxidation-zone mineral diversity also depends on changing fluid chemistry, pH, redox conditions, permeability, host-rock composition, and multiple alteration stages.",
+          "recommendation": "Accept the printed answer, but award full credit for scientifically equivalent explanations that mention variable oxidation conditions, fluid pathways, host rocks, or formation of secondary minerals. Do not require the exact primary/secondary wording."
+        },
+        {
+          "item": 57,
+          "severity": "high",
+          "issue": "The question refers to Image 4.1, but the supplied native image is only a surface photograph of the Tsumeb mine and contains no depth scale or dark-dolomite-breccia diagram. The requested depth cannot be determined from the supplied material.",
+          "recommendation": "Restore the intended Image 4.1 or remove/rewrite the question. Until restored, do not grade a numerical depth as a student-identifiable answer; if retained, award credit for the keyed approximate range only when it is provided as external rubric information."
+        },
+        {
+          "item": 58,
+          "severity": "high",
+          "issue": "The question asks students to infer speleogenesis from a missing pipe diagram. The supplied mine photograph does not show the pipe geometry, collapse structure, or fluid history needed to support the requested explanation.",
+          "recommendation": "Restore the pipe diagram and provide enough geological context to distinguish carbonate dissolution, collapse, and subsequent hydrothermal filling. Otherwise, rewrite the stem as a general question and accept a qualified karst-collapse/hydrothermal-overprint explanation."
+        },
+        {
+          "item": 59,
+          "severity": "high",
+          "issue": "The stem presupposes that the bottom of a steep Tsumeb pipe hosts a richer mineral assemblage, but steepness or depth alone does not establish greater mineral diversity. Diversity depends on host lithology, structural permeability, fluid chemistry, redox gradients, and supergene or hydrothermal history. The referenced pipe diagram is also missing.",
+          "recommendation": "Remove the unsupported depth-diversity premise or ask which geological factors could produce greater diversity at depth. Restore the diagram if a location-specific inference is intended, and accept answers that reject depth alone as sufficient."
+        },
+        {
+          "item": 60,
+          "severity": "medium",
+          "issue": "The four-stage presentation implies a simple universal sequence and uses imprecise wording: oxidation is not synonymous with supergene enrichment, and secondary-mineral formation need not be described as occurring only after erosion. The stem also contains visible clipping/typos ('therepresent' and 'variometal').",
+          "recommendation": "Describe the stages as an oversimplified educational model rather than a uniquely ordered process. Distinguish oxidation from downward supergene redistribution and accept overlapping or alternative paragenetic sequences. Repair the clipped wording before use."
+        },
+        {
+          "item": 61,
+          "severity": "medium",
+          "issue": "The photograph provides no scale, locality label, diagnostic close-ups, or nonvisual confirmation. Several assignments, especially D (keyed as sphalerite) and the two iridescent sulfide specimens A and I, are not uniquely established by appearance alone; color and tarnish can be misleading.",
+          "recommendation": "Add diagnostic descriptions, specimen labels, scale, or answer choices with relevant properties. If the photographs are retained, accept defensible alternatives where the image does not uniquely distinguish species and do not use color alone as the determining criterion."
+        },
+        {
+          "item": 62,
+          "severity": "medium",
+          "issue": "Primary and secondary are paragenetic descriptions, not immutable properties of calcite or dolomite. The fixed source classification of G and J as primary can be wrong for specimens formed during later carbonate alteration, and even sulfide species may occur in more than one generation.",
+          "recommendation": "Use the proposed occurrence-based rubric: accept a justified classification of calcite and dolomite as host, primary, or later secondary generations. Require students to classify the pictured occurrence only if the image or context supplies paragenetic evidence."
+        },
+        {
+          "item": 63,
+          "severity": "low",
+          "issue": "The term 'same family' is undefined and could mean mineral class, chemical group, or structural family. The proposed transformations are condition-dependent: azurite-to-malachite alteration and calcite-to-dolomite replacement are possible processes, not inevitable relationships, and neither should be inferred solely from visual similarity.",
+          "recommendation": "Define 'family' as mineral class or chemical group in the stem. Award credit for the carbonate and sulfide groupings and for qualified descriptions of possible alteration/replacement, including appropriate fluid or chemical conditions."
+        },
+        {
+          "item": 64,
+          "severity": "high",
+          "issue": "The keyed explanation treats intense pressure-temperature conditions, greater primary sulfide abundance, and fault interactions as established reasons for greater mineral variety at the bottom. The supplied context and photograph do not establish those conditions, and high pressure-temperature conditions do not automatically generate more mineral species.",
+          "recommendation": "Replace the premise with a question about possible controls on mineral diversity. Accept host-rock variation, multiple hydrothermal and supergene events, changing fluid chemistry, redox gradients, and structural pathways; do not require a claim that the bottom is inherently richer."
+        },
+        {
+          "item": 65,
+          "severity": "medium",
+          "issue": "The answer presents shallow-marine deposition, tectonism, hydrothermal alteration, and oxidation as a complete, strictly ordered four-fold explanation. The broad history is plausible, but the stem and key overstate certainty about timing and sequence, and 'supergene enrichment' is not simply equivalent to oxidation producing all secondary minerals.",
+          "recommendation": "State that these are major components of a simplified geological history and allow overlapping or more nuanced descriptions. Require the mechanism of carbonate deposition, structural fluid access, hydrothermal replacement, and later oxidation/secondary alteration rather than exact chronology. Correct the clipped wording."
+        },
+        {
+          "item": 69,
+          "severity": "medium",
+          "issue": "The source key is incomplete ('while chalcopyrite uses'), leaving part of a four-point response undefined. In addition, iridescent color in bornite and chalcopyrite can result from natural tarnish or artificial treatment, and the image cannot establish the film's composition, formation history, or provenance.",
+          "recommendation": "Complete the private rubric and award credit for thin-film interference with variable film thickness and chemistry. Accept answers that identify natural oxidation/tarnish or possible artificial treatment when appropriately qualified; do not require an unsupported universal thiosulfate-film explanation."
+        },
+        {
+          "item": 70,
+          "severity": "high",
+          "issue": "The keyed explanation is chemically misleading in treating azurite-to-malachite color change as oxidation and as a simple distortion of an octahedron. Both minerals contain Cu2+; their different colors primarily reflect different structures, coordination environments, bonding, and electronic absorption. Their copper coordination is also more nuanced than the key's blanket 'octahedral' description.",
+          "recommendation": "Use the proposed rubric: identify Cu2+ in C, E, and F, distinguish dioptase as a ring silicate from the basic copper carbonates, and credit differences in coordination and electronic environment. Do not require a copper oxidation-state change for azurite and malachite."
+        }
+      ],
+      "summary": "Items 57-59 and 64 are not fairly answerable from the supplied native material because the referenced pipe/depth diagram is absent and some stems assert unsupported geological relationships. Items 61-63 and 69-70 need image-aware, occurrence-aware rubrics because mineral identity, paragenesis, tarnish, and color cannot be established reliably from these photographs alone. Items 60 and 65 contain oversimplified or imprecise geological sequencing and visible clipped wording. The most important corrections are to restore the missing figure, remove unsupported depth-based premises, complete the truncated item 69 key, and use chemically accurate Cu2+/coordination explanations for items 63 and 70."
+    }
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "6e25483d391849550ab321e158bd9feb38da1e3ebcfb2ee8a5ceacbae9e6f657",
+    "result": {
+      "reviewed_items": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "findings": [
+        {
+          "item": 66,
+          "severity": "high",
+          "issue": "The stem calls all ten specimens varieties of quartz, but opal is a hydrated silica mineraloid rather than quartz, and jasper is a silica-rich rock rather than a quartz mineral variety. Agate and tiger's eye also require broader gemological usage rather than a strict mineral-species interpretation. Several photographed materials are visually atypical, so color alone cannot securely establish every identification.",
+          "recommendation": "Revise the stem to refer to quartz and related silica gem materials, or state the intended broad gemological classification. Provide a verified specimen map and accept scientifically equivalent classifications such as chalcedony/agate where appropriate. Do not require a treatment or provenance inference from appearance alone."
+        },
+        {
+          "item": 67,
+          "severity": "high",
+          "issue": "The printed color-origin key contains substantive scientific errors and corrupted text. Amethyst color is not adequately described as trace iron plus specific K-40/U/Th radiation; irradiation and iron-related color centers should be the central mechanism. Agate color is not normally assigned to tiny iron and magnesium crystals as a general rule. Citrine may be natural or heat-treated, and 'non-radiated' is not a reliable general definition. Tiger's-eye color is principally associated with iron oxides or hydroxides in a quartz pseudomorph after crocidolite, not simply 'unoxidized croc.' Opal play-of-color applies only to suitable ordered structures, not to opal generally.",
+          "recommendation": "Replace the key with mechanism-based, non-exclusive answers. Accept iron oxides/hydroxides, manganese, inclusions, irradiation-induced color centers, fluid inclusions, and heat treatment where scientifically applicable. Separate intrinsic color from treatment and from optical effects, and repair the clipped phrases and mineral names."
+        },
+        {
+          "item": 68,
+          "severity": "high",
+          "issue": "The phrase 'do not have their normal colors' is undefined, and the proposed explanations for specimens C, D, and E cannot be established from photographs alone. A yellow color does not prove iron inclusions, an orange/yellow color does not prove heat treatment, and blue tiger's-eye/hawk's-eye does not by itself prove a particular oxidation state or unoxidized crocidolite. The item also appears to depend on the unverified Q66 specimen mapping.",
+          "recommendation": "Define the reference color and provide documented specimen identities or treatment information. If the intended lesson is color variation, grade descriptions of plausible mechanisms rather than one asserted cause. Accept heat treatment, inclusions, oxidation state, and other supported alternatives only when the specimen metadata establishes them."
+        },
+        {
+          "item": 69,
+          "severity": "medium",
+          "issue": "The proposed rubric appropriately avoids requiring fuchsite in yellow aventurine and crystallinity in opal, but the photographed optical effects still cannot be confirmed with certainty from a single image. In particular, opal's play-of-color should not be treated as generic iridescence, and the mechanism requires an ordered silica-sphere structure rather than merely 'opal.'",
+          "recommendation": "Use the more precise terms aventurescence, chatoyancy, and play-of-color, while accepting equivalent descriptions of reflection, scattering, or diffraction. State that the rubric concerns the pictured effect and does not require a particular inclusion species unless independently documented."
+        },
+        {
+          "item": 70,
+          "severity": "medium",
+          "issue": "Jasper is a silica-rich rock, not a mineral, and the phrase 'a high proportion of outside minerals inside it' is scientifically vague. Jasper may contain abundant iron oxides, clay, volcanic material, or other inclusions, but the BIF relationship is not universal: jasper commonly occurs as jasper-rich bands or interbeds in BIF/jaspilite.",
+          "recommendation": "Ask for a specimen containing abundant non-quartz inclusions or foreign material and identify BIF/jaspilite as an example occurrence. Do not imply that every jasper has the same inclusion proportion or that every BIF contains jasper."
+        },
+        {
+          "item": 72,
+          "severity": "medium",
+          "issue": "The wording 'Which of these gemstones have a variety?' is ambiguous because it does not specify whether students should name mineral varieties, gem varieties, or the variety represented by each specimen. The key effectively expects the named gem varieties of spodumene, beryl, corundum, and olivine, but this intent is not stated.",
+          "recommendation": "Rewrite the stem as 'Identify the gem variety represented by each specimen' or explicitly ask which mineral species and variety are shown. Accept both mineral-species and accepted variety names where the requested level is clear."
+        },
+        {
+          "item": 73,
+          "severity": "low",
+          "issue": "Precious gemstone is a historical and trade classification, not a scientific category, and its membership is not completely universal. The key identifies five specimens while awarding any four, which is potentially fair but should be explicit because C is a sapphire variety and D is emerald.",
+          "recommendation": "State that the question uses the conventional trade list of diamond, ruby, sapphire, and emerald. Keep the any-four rule, or award one point for each of the five correct specimens with a four-point cap."
+        },
+        {
+          "item": 74,
+          "severity": "medium",
+          "issue": "The stem's phrase 'odd optical varieties' is imprecise. The effect in specimen F is more specifically opal play-of-color, which is conventionally distinguished from generic iridescence. A photograph alone also cannot prove the proposed microscopic structure, although it can support a description of the observed effect.",
+          "recommendation": "Ask for the optical effect and its structural basis, using 'play-of-color' for suitable opal. Accept diffraction/interference from ordered silica-sphere arrays and equivalent scientifically accurate descriptions; do not require the material to be crystalline quartz."
+        },
+        {
+          "item": 75,
+          "severity": "medium",
+          "issue": "The item calls jasper a mineral even though it is a rock or rock-like aggregate, and 'outside minerals inside it' is not standard terminology. Although jasper can occur in BIF, the answer 'BIF' alone is broader than the relevant jasper-rich association.",
+          "recommendation": "Use 'rock or silica-rich aggregate' and define the expected concept as abundant inclusions or clasts. Accept BIF, jaspilite, or jasper-rich BIF, while not requiring all BIF to contain jasper."
+        },
+        {
+          "item": 76,
+          "severity": "high",
+          "issue": "The printed key's explanation for specimen C is scientifically oversimplified and partly malformed. Padparadscha is a color variety of sapphire, and its orange-pink color cannot be reliably diagnosed from a photograph or reduced to a simple threshold of iron and chromium that prevents ruby classification. Specimen J's yellow sapphire color may involve Fe3+ substitution and related charge-transfer/color-center effects, but this also should not be required solely from visual color.",
+          "recommendation": "Verify the specimen identities and any treatment or analytical data before assigning a chromophore mechanism. Grade C primarily on identifying padparadscha sapphire and accept appropriately qualified explanations involving Fe, Cr, and/or V contributions. For J, accept Fe-related color-center or charge-transfer explanations without requiring an unsupported exact oxidation-state model. Clarify that specimen I is the intended typical blue sapphire reference."
+        }
+      ],
+      "summary": "The supplied items contain several substantive taxonomy and color-mechanism problems, especially the treatment of opal and jasper as quartz varieties and the overconfident Q67, Q68, and Q76 explanations. The photographs can support broad identification and visible optical effects but cannot by themselves establish heat treatment, oxidation state, inclusion chemistry, provenance, or exact chromophore mechanisms. Revise the stems for mineralogical precision, verify the image-to-key mappings, and use broad scientifically defensible private rubrics with partial credit and explicit acceptance of equivalent explanations."
+    }
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "input_sha256": "b79d2bdf5cc9a9c3c314ec98e4dcb15462c5ad4f6115c2bdbbf93ae9080b26f1",
+    "result": {
+      "reviewed_items": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "findings": [
+        {
+          "item": 78,
+          "severity": "medium",
+          "issue": "The key states that both specimens D and E can be found in granitic pegmatites. If D is intended to be emerald, gem-quality emerald is more characteristically associated with hydrothermal or metasomatic environments, whereas pegmatites commonly host beryl or tourmaline but not necessarily emerald.",
+          "recommendation": "Accept granitic pegmatite where appropriate for the pictured minerals, but also award credit for hydrothermal, metasomatic, schist-hosted, or other scientifically defensible emerald settings. Identify the intended minerals explicitly in the private rubric."
+        },
+        {
+          "item": 80,
+          "severity": "medium",
+          "issue": "“Best substitute ... in terms of color” has no stated comparison standard and does not have a unique scientific answer. Verdelite is a reasonable intended answer, but other green gems can match the color depending on hue, saturation, tone, and treatment.",
+          "recommendation": "Specify the color criterion or state that verdelite is the intended example. Award full credit for a defensible green-gem alternative with an appropriate explanation."
+        },
+        {
+          "item": 81,
+          "severity": "medium",
+          "issue": "The wording does not specify “precious gemstones” or identify what two varieties are being requested. Corundum is intended, but beryl, spodumene, and potentially other minerals also have recognized gem varieties, so the question is materially ambiguous.",
+          "recommendation": "Retain the broader acceptance in the private rubric, including corundum, beryl, and spodumene where the response identifies two valid gem varieties. A future version should name the required type of varieties."
+        },
+        {
+          "item": 82,
+          "severity": "low",
+          "issue": "The answer depends on the assumption that specimen B is a pink variety of beryl and that a change to blue would make it aquamarine. The image alone cannot establish mineral identity or whether color treatment or another cause is involved.",
+          "recommendation": "Accept aquamarine as the intended answer, but award credit for a response that correctly explains the beryl variety relationship without requiring color alone to establish species or treatment."
+        },
+        {
+          "item": 83,
+          "severity": "medium",
+          "issue": "The prompt asks for a rock type for each specimen, while the key gives the same specific occurrence—granitic pegmatite—for both. That is too restrictive for gem minerals whose occurrences vary, especially emerald.",
+          "recommendation": "Award credit for scientifically defensible host settings appropriate to each intended mineral, including pegmatitic, hydrothermal, and metasomatic settings where applicable. Do not require the identical answer for both specimens."
+        },
+        {
+          "item": 84,
+          "severity": "medium",
+          "issue": "The original key overstates the treatment claim: not every emerald is cedar-oiled, fillers may include oils or resins, and ultrasonic or steam cleaning is not universally safe for all emeralds or all filled stones. The image cannot establish the treatment.",
+          "recommendation": "Award credit for identifying emerald and explaining that fracture-filling treatment can be disturbed by ultrasonic, steam, heat, or solvent cleaning. Do not require cedar oil specifically or imply that every emerald has that treatment."
+        },
+        {
+          "item": 85,
+          "severity": "medium",
+          "issue": "The phrase “best substitute” is subjective and provides no criterion beyond color. A green tourmaline/verdelite is plausible, but the photograph cannot establish an exact color match or make it uniquely superior to other green gems.",
+          "recommendation": "Define the intended color comparison or accept any well-justified green gemstone. Keep verdelite as the intended example rather than an exclusive answer."
+        },
+        {
+          "item": 86,
+          "severity": "medium",
+          "issue": "“Sparkle and durability” conflates optical properties, scratch hardness, toughness, fracture filling, and intended use. Tsavorite is a defensible comparison, but it is not universally more durable or more brilliant than emerald under every criterion.",
+          "recommendation": "Separate brilliance or refractive behavior from hardness and toughness in the rubric. Accept justified comparisons involving tsavorite or other green gems, and do not require a claim that tsavorite is universally harder, tougher, or more brilliant."
+        },
+        {
+          "item": 86,
+          "severity": "high",
+          "issue": "The final identification plate contains 25 labeled photographs (A–Y), but the printed key supplies only 24 answers. Specimen S has no corresponding keyed identity, making the nominal 50-point scoring scheme incomplete and leaving at least one response without a defined grading target.",
+          "recommendation": "Provide a verified identity and two-point rubric for every label, especially S, or explicitly remove/relabel the unmatched photograph. Do not penalize students for answers to the currently unkeyed specimen."
+        }
+      ],
+      "summary": "Items 76–86 were reviewed against the supplied identification plates. The principal problems are ambiguity in the gem-substitution and variety questions, overgeneralized treatment and geological-occurrence claims, image-insufficient identification of treatments or provenance, and a high-impact missing answer for specimen S in the 25-specimen final plate. Items 87–90 were not included in the supplied numbered range for this review."
+    }
+  }
+]
