@@ -1,0 +1,357 @@
+{
+  "checks": {
+    "wave-properties": {
+      "input_sha256": "4911b6a20606dfce54c28cd83be84e37eae362ef5440dcc0cf03974e857a8b95",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "Readable three-part schematic showing sinusoidal waves with contrasting wavelength and frequency. The top wave has a long wavelength, the middle wave has a shorter wavelength and many more cycles, and the bottom wave has a much longer wavelength with a low-amplitude appearance.",
+        "visible_values_or_labels": [
+          "wavelength (300 pixels)",
+          "1/10 wavelength, 10\u00d7 frequency",
+          "10\u00d7 wavelength, 1/10 frequency"
+        ],
+        "metadata_limits": [
+          "This is a conceptual wave diagram, not satellite imagery or a remotely sensed scene.",
+          "The visible '300 pixels' label is a diagram/image-scale annotation, not a physical wavelength measurement with stated units.",
+          "The source supports the concept that wavelength is the distance from one peak to the next and represents one wave cycle.",
+          "No satellite, sensor, acquisition date, geographic location, channel assignment, or surface identity is established.",
+          "A single diagram does not establish temporal change or a measured change rate."
+        ],
+        "errors": [],
+        "warnings": [
+          "Appropriate for course teaching material, but not by itself a formal exam answer key.",
+          "Use the source credit 'NASA Earth Observatory image by Robert Simmon' and do not imply NASA endorsement or specific permission beyond the cited educational/editorial media guidance.",
+          "Rights support is based on the retained NASA source attribution and educational-use guidance; this review is not legal approval or a publication clearance."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "atmospheric-windows": {
+      "input_sha256": "073ad870ceac7a5f2163c59baf665d8090d66918470dd92bc23bf3532ba57b28",
+      "passed": false,
+      "review": {
+        "passed": false,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": false,
+        "visible_description": "A blue filled plot of atmospheric transmission versus wavelength, with transmission percentage on the vertical axis and wavelength in micrometers on the horizontal axis. Arrows identify broad atmospheric-window regions across visible, near-infrared, shortwave-infrared, and thermal-infrared portions of the spectrum.",
+        "visible_values_or_labels": [
+          "Atmospheric Transmission",
+          "100%",
+          "0%",
+          "atmospheric windows",
+          "visible",
+          "near IR",
+          "shortwave IR",
+          "thermal IR",
+          "Wavelength (\u00b5m)",
+          "0.5",
+          "1.0",
+          "2.0",
+          "5.0",
+          "10.0"
+        ],
+        "metadata_limits": [
+          "The source caption supports an atmospheric-transmission illustration and describes atmospheric windows broadly.",
+          "The figure is identified as adapted from Casey et al. (2012); the retained evidence does not establish an exact underlying publication license or image-specific rights status.",
+          "The figure should not be treated as an instrument bandpass table or as establishing exact sensor channels, satellite, date, or instrument identity.",
+          "The plot does not represent a geographic scene, temporal change, or measured change rate.",
+          "The visible labels and axes do not justify extracting precise transmission values or exact window boundaries beyond the approximate illustrated regions."
+        ],
+        "errors": [
+          "Rights are not fully supported for this selected image because the caption identifies it as adapted from Casey et al. (2012), and NASA hosting does not transfer third-party rights."
+        ],
+        "warnings": [
+          "Use NASA Earth Observatory attribution together with review of the Casey et al. source and any applicable third-party permissions before publication or formal distribution.",
+          "Suitable as course teaching material explaining the concept of atmospheric windows, but not as evidence for exact instrument specifications."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "algeria-nir": {
+      "input_sha256": "379060205d8d1235394ca3b965cfa41ccfa2f28f3af37d760108a22d42887373",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "A readable false-color satellite scene of arid Algerian terrain, with extensive reddish land surfaces, dark rugged mountain ridges, pale sedimentary or sandy areas, several turquoise-blue water bodies, and geometric agricultural-looking patterns in the lower-left area. A north arrow and a 5 km scale bar are visible.",
+        "visible_values_or_labels": [
+          "North arrow",
+          "5 km scale bar"
+        ],
+        "metadata_limits": [
+          "The retained caption supports a near-infrared, red, and green false-color composite and identifies Algeria.",
+          "The caption supports plant-covered land appearing red and sediment-laden water appearing blue.",
+          "The source supports Landsat 8 data, but no exact acquisition date is established by the retained caption.",
+          "The image alone does not establish the identities of individual lakes, mountains, or other surface features.",
+          "The scene does not establish temporal change or a measured change rate.",
+          "False-color appearances should not be treated as the surfaces' natural visible colors.",
+          "The visible 5 km scale bar supports approximate spatial reference only; no additional measurements are established."
+        ],
+        "errors": [],
+        "warnings": [
+          "Use the selected-image credit specifically: NASA image by Robert Simmon with Landsat 8 data from the USGS Earth Explorer.",
+          "The NASA media guidance supports educational/editorial reuse under its stated conditions, but this review is not a legal permission grant or formal legal approval.",
+          "Do not infer an exact acquisition date, individual channel assignments beyond the supported composite description, or named surface identities from the image alone."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "florida-natural": {
+      "input_sha256": "318b321d5b62b453b2704b56b9b46213379a917712375eb5246a59c85a854eea",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "Readable natural-color overhead satellite image of southeast Florida, showing a dense coastal urban corridor along the Atlantic, agricultural fields inland, darker wetland areas, and surrounding land-water patterns. The image includes an instructional scale bar and orientation symbol.",
+        "visible_values_or_labels": [
+          "fields",
+          "wetlands",
+          "city",
+          "10 km scale bar"
+        ],
+        "metadata_limits": [
+          "The retained caption supports a natural-color image using red, green, and blue light and identifies it as NASA imagery by Matt Radcliff with Landsat 5 data from USGS Earth Explorer.",
+          "Do not infer an exact acquisition date from the retained record.",
+          "The filename containing ETM is not sufficient to establish Landsat 7 or any exact sensor/channel mapping; the exact satellite and channel details should not be assessed beyond the caption-supported Landsat 5/natural-color description.",
+          "The single scene cannot establish temporal change or a measured change rate.",
+          "The visible labels are stimulus information and are not independently a keyed answer."
+        ],
+        "errors": [],
+        "warnings": [
+          "Educational reuse is supported under the supplied NASA media guidance with NASA/Matt Radcliff/USGS attribution and no endorsement implication, but this automated review is not a legal permission grant or publication approval.",
+          "USGS data attribution does not by itself transfer rights in any separately copyright-protected material; no such separate restriction is identified for this selected image in the retained caption."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "florida-swir": {
+      "input_sha256": "81849557a2f60be33bf312112efce98079f8eaaa3a1915a65b846a02cb552e4a",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "Readable false-color satellite image of a Florida coastal landscape, showing patterned agricultural fields, dark and green wetland areas, a dense urban corridor along the coast, offshore dark water, and visible map annotations. The image includes labels for \"fields,\" \"wetlands,\" and \"city,\" plus a 10 km scale bar and north arrow.",
+        "visible_values_or_labels": [
+          "fields",
+          "wetlands",
+          "city",
+          "10 km scale bar",
+          "north arrow"
+        ],
+        "metadata_limits": [
+          "The retained caption supports a false-color composition using shortwave infrared, near infrared, and green light.",
+          "The source caption attributes the image to NASA image-maker Matt Radcliff with Landsat 5 data from the USGS Earth Explorer.",
+          "The exact acquisition date is not established by the retained evidence.",
+          "The filename contains \"ETM,\" but that is not sufficient to establish the exact satellite or sensor; do not treat it as decisive metadata.",
+          "A single scene supports interpretation of spatial patterns, not a measured change rate or temporal change.",
+          "Visible labels are stimulus information and do not by themselves establish a keyed scientific answer."
+        ],
+        "errors": [],
+        "warnings": [
+          "Use the named attribution: NASA image by Matt Radcliff with Landsat data from the USGS Earth Explorer.",
+          "Educational/editorial reuse is supported under the retained NASA media guidance when used factually, without implying NASA endorsement; this review is not a separate permission or legal approval.",
+          "Any third-party rights associated with data or components should not be assumed to transfer solely because the image is hosted by NASA."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "algeria-swir": {
+      "input_sha256": "0343c5a3208aadc46b345ed3db5edfdfbd13aef6b83663e468603f589297c3eb",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "Readable false-color satellite image of an arid landscape with several prominent blue to cyan water or wet-soil areas, tan and pink exposed terrain, green vegetation patches, mountainous terrain, and visible agricultural or rectilinear land patterns. A white scale bar labeled 5 km appears at the lower left.",
+        "visible_values_or_labels": [
+          "5 km scale bar"
+        ],
+        "metadata_limits": [
+          "The retained source caption supports a shortwave-infrared, near-infrared, and green-light composite, but does not establish a more specific channel-number assignment.",
+          "The source identifies Landsat 8 data and Robert Simmon as the NASA image author, but the exact acquisition date is not established by the retained evidence.",
+          "The image alone does not establish exact surface identities, geographic coordinates, water depth, or measured temporal change.",
+          "The scene is a false-color composite; displayed colors should not be treated as natural-color appearance.",
+          "The source caption supports interpretation of water and wet soil in an otherwise dry landscape, not a change rate or before-and-after comparison."
+        ],
+        "errors": [],
+        "warnings": [
+          "Use the image-specific credit: NASA image by Robert Simmon with Landsat 8 data from the USGS Earth Explorer.",
+          "Educational editorial reuse is supported by the supplied NASA media guidance, but this review is not a permission grant or legal approval.",
+          "Any original course or exam question still requires a separate check that its answer key is supported by the image and source."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "bangor-bands": {
+      "input_sha256": "7bb296a9415b8aac097b33906abbf36395c586b616bea666014d556aa3adf54e",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "A readable three-panel grayscale remote-sensing image of the same mountainous or valley terrain. The panels are labeled \"Red,\" \"Shortwave Infrared,\" and \"Thermal Infrared.\" Bright and dark patterns differ among the panels. A 5 km scale bar and north arrow are visible at lower right.",
+        "visible_values_or_labels": [
+          "Red",
+          "Shortwave Infrared",
+          "Thermal Infrared",
+          "5 km",
+          "North arrow"
+        ],
+        "metadata_limits": [
+          "The retained source explains multispectral imagery and supports interpretation of red, shortwave-infrared, and thermal-infrared data.",
+          "The nearby retained caption identifies a NASA image by Robert Simmon using Landsat 8 data from the USGS Earth Explorer, but it is generic and does not provide a dedicated caption for every detail of this exact three-panel image.",
+          "The exact acquisition date, exact Landsat band numbers, processing method, and scene identity are not established solely by the visible image and retained caption.",
+          "The panels show different spectral responses; they do not by themselves establish a temporal change, change rate, or measured physical quantity.",
+          "Visible labels are stimulus information and should not be treated as an answer key."
+        ],
+        "errors": [],
+        "warnings": [
+          "Use the source credit as NASA Earth Observatory image by Robert Simmon, with Landsat 8 data from the USGS Earth Explorer, unless more image-specific metadata is retained.",
+          "Educational/editorial reuse is supported under the supplied NASA media guidance, subject to factual use, NASA credit, and no endorsement implication. This review does not constitute formal permission or legal approval.",
+          "Do not assert exact satellite date, band assignments, surface identities, or temporal changes unless separately documented."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "ural-flood": {
+      "input_sha256": "b452407798ede5fa3a0a8081f026b558458892100c0f9462cb8155beb755c6e3",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "Readable enhanced-color overhead satellite image showing an urban area, extensive agricultural fields, cloud cover, and broad winding and floodplain water features. Vegetated areas appear predominantly red, while water appears blue-green, consistent with the retained source caption.",
+        "visible_values_or_labels": [],
+        "metadata_limits": [
+          "No scale bar, north arrow, coordinates, legend, or on-image labels are visible.",
+          "The image alone does not establish exact surface identities, water depth, flood area, or quantitative measurements.",
+          "The image is a single scene and cannot establish a measured temporal change or change rate.",
+          "The precise band combination or processing parameters are not specified beyond the source's description as enhanced color.",
+          "The source metadata identifies OLI-2 on Landsat 9 and April 13, 2024, but these details are not independently measurable from the image itself."
+        ],
+        "errors": [],
+        "warnings": [
+          "Use the retained attribution 'NASA/Michala Garrison, USGS'; 'NASA Earth Observatory \u00b7 Landsat9 data' alone is incomplete.",
+          "The source supports use as an educational visual stimulus, but does not supply or validate any original exam question or answer key.",
+          "Rights support is limited to the stated NASA educational/editorial guidance and the retained source evidence; it is not a separate permission or legal approval."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "yakutat-glacier": {
+      "input_sha256": "a32a96608f8efd307504de70530c6f469540e14006db52fc8b03bf859b655123",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "High-resolution overhead satellite image of a mountainous, heavily glaciated landscape. Multiple bright ice and snow-covered glaciers surround a large gray proglacial lake with floating ice fragments; dark green vegetated terrain and exposed rock are also visible. The image contains no embedded map, scale bar, legend, or text labels.",
+        "visible_values_or_labels": [],
+        "metadata_limits": [
+          "The retained source caption identifies the scene as Alaska\u2019s Yakutat Glacier area and states that it was captured on September 21, 2018 by Landsat 8 OLI.",
+          "The source credits NASA Earth Observatory image authors Lauren Dauphin and Robert Simmon, using Landsat data from the U.S. Geological Survey.",
+          "This single-date image cannot establish a measured glacier-retreat rate, a before-and-after change, or uniquely attribute observed conditions to climate change.",
+          "No scale, coordinates, acquisition geometry, band combination, or quantitative measurements are supplied in the image itself.",
+          "The caption's broader statements about Harlequin Lake, historical growth, climate interpretation, and possible future disappearance require the cited source context and are not independently demonstrated by this single frame."
+        ],
+        "errors": [],
+        "warnings": [
+          "Suitable as an exam visual stimulus for identifying broad observable features or discussing the limits of single-date remote sensing, but questions must not treat unsupported exact measurements, temporal rates, channels, or causal conclusions as visible facts.",
+          "Educational/editorial reuse is supported under the retained NASA media guidance, with NASA and the named Earth Observatory authors credited and the USGS Landsat data contribution retained. This review does not constitute legal permission or human legal approval.",
+          "The image contains no visible answer labels; any keyed response must come from the original question and validated scientific context, not from assumed labels."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "camp-fire": {
+      "input_sha256": "384916faea0b4d1f3ee81c7daf5024dd07a18dd41b7473339ebba7fd890e6c04",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "A clear, high-resolution satellite image shows an active wildfire with extensive bright fire fronts and large smoke plumes across a forested and partly developed landscape. Roads, drainage or water features, and contrasting vegetated and sparsely vegetated areas are visible. No people, NASA logos, legend, scale bar, or multi-panel layout are visible.",
+        "visible_values_or_labels": [],
+        "metadata_limits": [
+          "The retained caption supports November 8, 2018, Landsat 8 OLI imagery using visible and shortwave-infrared information, with credits also referencing MODIS data.",
+          "The image does not provide a scale bar, north arrow, coordinate grid, quantitative values, or a band-combination legend.",
+          "The exact spectral channels or processing steps cannot be established beyond the source statement about visible and shortwave-infrared information.",
+          "A single scene cannot establish wildfire growth, a temporal change, or a measured change rate.",
+          "No panel labels are present in the supplied image, so labels cannot be read or assessed.",
+          "The image can support a visual-stimulus question, but the original exam question and answer-key fidelity were not supplied."
+        ],
+        "errors": [],
+        "warnings": [
+          "The source caption credits a NASA Earth Observatory image by Joshua Stevens using USGS Landsat data and NASA MODIS data; underlying third-party data attribution should be retained.",
+          "Rights support is limited to the stated educational/editorial NASA media guidance and does not constitute a separate permission or legal clearance.",
+          "Use must not imply NASA endorsement, and any visible NASA branding added in the surrounding exam layout should be avoided."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    },
+    "padma-river": {
+      "input_sha256": "873af5bf07acb6663c1e93395fdd4fec26e748d7866bf08a00ecb9a357223479",
+      "passed": true,
+      "review": {
+        "passed": true,
+        "source_supported": true,
+        "readable": true,
+        "role_appropriate": true,
+        "rights_supported": true,
+        "visible_description": "A clear, high-resolution false-color satellite scene showing a broad, branching river system with numerous channels, islands or sandbars, floodplain patterns, and surrounding green and brown land surfaces. No people or prominent NASA logos are visible.",
+        "visible_values_or_labels": [],
+        "metadata_limits": [
+          "The retained caption supports identification as Bangladesh's Padma River, acquired on January 20, 2018, by Landsat 8 OLI.",
+          "The source supports use of shortwave infrared, near-infrared, and visible light, but does not establish the exact displayed RGB band assignment.",
+          "The image has no visible scale bar, north arrow, coordinate grid, or measurement annotations.",
+          "A single scene can illustrate channel form and provide a snapshot for comparison, but cannot establish a historical bank-movement rate or measured temporal change by itself.",
+          "The source discusses year-to-year monitoring and river erosion broadly; those claims should not be treated as measurements derived from this image alone."
+        ],
+        "errors": [],
+        "warnings": [
+          "The image is credited to NASA Earth Observatory image by Joshua Stevens, using Landsat data from the U.S. Geological Survey; NASA hosting does not independently transfer any third-party rights.",
+          "Educational/editorial reuse is supported under the retained NASA media guidance when used factually with appropriate credit and without implying NASA endorsement, but this is not a legal clearance or publication approval.",
+          "Suitability as an exam stimulus is supported; question wording and answer-key fidelity require a separate review."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "human_approval": false
+    }
+  }
+}

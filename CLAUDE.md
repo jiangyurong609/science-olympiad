@@ -28,10 +28,12 @@ Students practise Science Olympiad events here. Real students use it, so a mista
 
 ## LLM calls
 
-- Azure OpenAI `gpt-5.6-luna`, key in `.env`. The shell's `OPENAI_API_KEY` shadows `.env`, so scripts must load `OPENAI_API_KEY`, `OPENAI_COMPATIBLE_BASE_URL` and `OPENAI_MODEL` from `.env` explicitly. A 401 usually means the wrong key.
-- Short answers are graded by the LLM with a deterministic fallback, for exams and for remediation checks.
+- Azure OpenAI `gpt-5.6-luna` runs on resource `scienceolympiad` (eastus), subscription `f48f5b93-064f-408c-aad9-ac25d2e07d20` for `jiangyurong609@gmail.com`. Production uses Secret Manager `AZURE_OPENAI_SCIENCEOLYMPIAD_KEY` and `https://scienceolympiad.openai.azure.com/openai/v1`; local credentials are in `.env`. The old `soplat-llm` subscription was disabled on 2026-12-03; do not restore its endpoint/key in a deploy. The shell's `OPENAI_API_KEY` shadows `.env`, so scripts must load `OPENAI_API_KEY`, `OPENAI_COMPATIBLE_BASE_URL` and `OPENAI_MODEL` from `.env` explicitly. A 401 usually means the wrong key.
+- Exam short answers use rubric-based semantic grading. Exact normalized accepted-key equality may establish positive credit without a model; a nonmatch must never establish a finalized zero during an outage. Save submitted prose as grading-pending, show that status, and permit retry without changing the immutable submission. Remediation checks have a separate grading path.
 
 ## Real past papers
+
+- Every multipart answer field must include its shared parent setup, measurements and tables. Compare all written parts directly with the source, and open a calculation as a student before release; a complete question count and a correct key do not establish answerability.
 
 - The old text-only importer dropped specimen-photo and visually-keyed items (Kraemer 2018 served 6 of 48). Use `scripts/vision_import_past_test.py` (`--target prod-unpublished`). Papers go in unpublished.
 - Take the division from the paper's own cover page, not the folder. The BullSO "Division B" folder holds byte-identical Division C papers. Pair keys by division.
@@ -39,8 +41,20 @@ Students practise Science Olympiad events here. Real students use it, so a mista
 - Rocks and Minerals specimen photos: `app/static/media/rocks-and-minerals/`, all 150 on the 2027 list. Only open licences (no NC or ND). CC BY and CC BY-SA need visible credit.
 - Docs: `docs/season_2027/real_paper_import_report.md`, `real_paper_prod_import.md`, `specimen-image-audit.md`.
 
+## Course and assessment authoring
+
+- Start from the current official rules for the exact division and season. Map every required topic to teaching and assessment. Past papers inform task structure and difficulty; they do not establish the syllabus or scientific truth.
+- Check the current official Rules Corrections and event clarifications as well as the downloaded manual. Retain dated source evidence and apply corrections as explicit overlays; do not silently rewrite the original manual excerpt. Event handouts and sample keys can contain simplifications or errors and still require scientific verification.
+- Ground explanations in named scientific sources, preferably primary agencies or disciplinary references. Teach mechanisms, assumptions, uncertainty, and common misconceptions; a keyword match or a citation alone does not demonstrate adequate teaching.
+- Use one clear core learning path. Give specific reading assignments, worked reasoning, and unfamiliar transfer tasks. Archive overlapping lesson sets reversibly and retain saved versions and student work.
+- For visual questions, supply the actual readable figure beside the question. Learning exercises and exams must use different data. Independently rederive computed keys and check the rendered figure, units, labels, and rounding.
+- Match original exams to measured, topic-appropriate real-paper structure: shared-figure clusters, identification, calculations, and explanation. Follow the current manual's time and equipment parameters. Give explicit partial-credit criteria and accept scientifically equivalent answers; test actual grading behavior.
+- Inspect past-paper cover pages and actual figure pages when comparing formats. Oceanography archives inform form only. Keep points, shared-figure labels, readable natural image proportions, and text/data explanation tasks visible. Operational grading must receive the verified figure data needed to judge any promised method credit.
+- Record automated critiques and every rejected input. Repair substantive findings before release. Model review is not human expertise: never manufacture editor/SME approval, approve claims merely to pass a gate, or label machine-checked content expert-reviewed.
+- Dynamic Planet revision workflow: `scripts/build_fw_revision.py`, `scripts/review_fw_revision.py`, and `scripts/release_dp_2027_revision.py`. The release refuses stale or failed review, checks live asset bytes, and writes an exact rollback manifest. Publish exams individually with student-browser checks before and after.
+
 ## Student-facing behaviour worth knowing
 
 - The Submit button is shared by every exam in a page session. Release its busy state on success as well as on failure (`tests/frontend/submit_button.test.mjs`).
 - Browser breadcrumbs go to `POST /api/client-events` and appear in Cloud Run logs as `client_event`. Search for them when a student says something "didn't work" but the server log is silent.
-- `GET /api/me/attempts` lists submitted attempts only. The Results tab and the exam cards' "View your submission" button read from it. An expired, unsubmitted attempt is never graded until someone finalizes it.
+- `GET /api/me/attempts` lists submitted attempts only. The Results tab and the exam cards' "View your submission" button read from it. The `soplat-deadlines` Cloud Run Job runs through `soplat-deadline-schedule` every minute, freezes expired unpaused active-account attempts from saved responses, and grades/retries pending prose without an open browser. Server deadlines still reject late edits immediately. Automatic submissions use the deadline as their finish time. Disabled QA accounts and genuinely paused clocks are excluded. Keep the worker image aligned with each web deploy; `scripts/configure_deadline_job.py` copies the verified web image/configuration without exposing credentials. Pause the schedule to roll back the automation; retain immutable submissions.

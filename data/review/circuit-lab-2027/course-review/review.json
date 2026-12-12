@@ -1,0 +1,539 @@
+{
+  "checks": {
+    "circuit-lab-core-2027-charge-fields": {
+      "input_sha256": "6130bfb43c9fbbdc448422b90baf9eea2fa66c14e78951ac9c888a53654c180e",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-charge-fields-check-1",
+            "index": 1,
+            "reason": "Rubbing transfers electrons to the rod; because the system is isolated, an equal positive charge remains on the cloth."
+          },
+          {
+            "id": "circuit-lab-core-2027-charge-fields-check-2",
+            "index": 0,
+            "reason": "By Coulomb's law, force varies inversely with the square of separation distance. Increasing the distance from r to 3r makes the force F/(3^2) = F/9."
+          },
+          {
+            "id": "circuit-lab-core-2027-charge-fields-check-3",
+            "index": 1,
+            "reason": "A positively charged rod attracts mobile electrons in the neutral metal sphere, making the near side negative and causing electrostatic attraction."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The phrase \"nodes of charge\" is nonstandard and undefined in this context. Replace it with \"regions of charge\" or \"nearer and farther charge distributions\" to avoid confusion.",
+          "The induction explanation should explicitly state that the two connected conductors are insulated from ground or the surroundings before separation; otherwise the stated retained charges are not guaranteed.",
+          "The final credit statement refers to original figures and visible reuse credits, but figure_order is empty and the lesson contains no diagrams. Either add the referenced diagrams and credits or revise the statement to say that no figures are included.",
+          "The lesson is scientifically and scope appropriate, but the lack of a diagram leaves the near/far charge-distribution explanation less concrete. A simple labeled polarization or induction diagram would improve usability, though it is not required for correctness."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-resistors": {
+      "input_sha256": "b67ffd58d3e0fee69a79d6ab2626a0a55568acfa6631df5a9da5c2e71b438a32",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-resistors-check-1",
+            "index": 1,
+            "reason": "With material and cross-sectional area unchanged, resistance is directly proportional to length in R = \u03c1L/A. Doubling the length doubles the resistance."
+          },
+          {
+            "id": "circuit-lab-core-2027-resistors-check-2",
+            "index": 0,
+            "reason": "A 2.00 k\u03a9 resistor with \u00b15% tolerance has an interval of 1.90\u20132.10 k\u03a9. The measured value 1.91 k\u03a9 is within this interval."
+          },
+          {
+            "id": "circuit-lab-core-2027-resistors-check-3",
+            "index": 2,
+            "reason": "An isolated resistor should be measured with power off and disconnected from other branches, with the probes placed across its two terminals."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "For maximum scientific precision, \u201cresistivity is a material property\u201d could be qualified as \u201cat a specified temperature and other specified conditions,\u201d although the lesson\u2019s stated uniform-conductor and approximately constant-condition limits are adequate for this scope."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-current-voltage": {
+      "input_sha256": "21f41f0e3b6c1f38053ed6acdbb0491a71e3362031c34dbe738c4339a7cb8fa6",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-current-voltage-check-1",
+            "index": 0,
+            "reason": "Using Ohm\u2019s law, I = V/R = 12 V / 4000 \u03a9 = 0.0030 A."
+          },
+          {
+            "id": "circuit-lab-core-2027-current-voltage-check-2",
+            "index": 2,
+            "reason": "In an ideal single-loop series circuit, current is conserved throughout the closed path; the resistor transfers electrical energy via a voltage drop rather than consuming current."
+          },
+          {
+            "id": "circuit-lab-core-2027-current-voltage-check-3",
+            "index": 3,
+            "reason": "A maximum-current rating specifies the greatest current the device can safely carry under the stated conditions; the actual current is determined by the circuit."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "For maximum scientific precision, distinguish signed potential-energy change from the positive energy transferred or dissipated in the worked example. State that 2.2 J is the magnitude of energy transferred to the resistor.",
+          "The phrase \u201cvoltage is not consumed\u201d is acceptable in context but could be clarified as: voltage is a potential difference between nodes; a resistor has a voltage drop while transferring energy, rather than consuming voltage itself."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-series-schematics": {
+      "input_sha256": "45f4b47b55824568aff89538ac731299ad3edc1abe8bf0134893837462005c5a",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-series-schematics-check-1",
+            "index": 3,
+            "reason": "Using the question text, the series current is 10.0 V/(100 \u03a9 + 400 \u03a9), so the voltage across the 400 \u03a9 resistor is 8.0 V. The supplied image shows different values (12 V, 100 \u03a9, and 200 \u03a9), creating a figure-text mismatch; the answer follows the explicit question text."
+          },
+          {
+            "id": "circuit-lab-core-2027-series-schematics-check-2",
+            "index": 2,
+            "reason": "An open switch breaks the series path, so no current flows through any resistor."
+          },
+          {
+            "id": "circuit-lab-core-2027-series-schematics-check-3",
+            "index": 3,
+            "reason": "Using the question\u2019s stated 6.0 V source: R_total = 300 \u03a9, so I = 0.020 A; total power is 0.120 W and R2 power is I\u00b2(200 \u03a9) = 0.080 W. The image labels the source as 12 V, which would instead yield 0.480 W total and 0.320 W in R2, so the text and image are inconsistent; the selected answer follows the explicit question text."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The diagram labels the source as \u201c12 V,\u201d while the worked example uses \u201c12.0 V.\u201d Make the precision consistent, preferably by labeling the diagram \u201c12.0 V\u201d or by using \u201c12 V\u201d throughout.",
+          "The optional OpenStax reading includes parallel-circuit material beyond this lesson\u2019s stated scope. Keep the link, but direct students specifically to the series-resistor subsection and clarify that parallel-circuit content is not assessed here."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-dc-ac-safety": {
+      "input_sha256": "88a9e699239cc39f22935386f146fac20e768ae44715cdd5f211dd36503c4239",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-dc-ac-safety-check-1",
+            "index": 1,
+            "reason": "AC periodically reverses the direction of charge flow, whereas DC flows in one direction."
+          },
+          {
+            "id": "circuit-lab-core-2027-dc-ac-safety-check-2",
+            "index": 0,
+            "reason": "By Ohm\u2019s law, 6.0 V / 600 \u03a9 = 0.010 A, while 6.0 V / 0.60 \u03a9 = 10 A. The lower-resistance path therefore creates the greater thermal concern."
+          },
+          {
+            "id": "circuit-lab-core-2027-dc-ac-safety-check-3",
+            "index": 0,
+            "reason": "Shock effects vary with factors such as current path, duration, body condition, and the source, so a table cannot serve as a universal harmless-current rule."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The optional OpenStax readings contain excluded AC topics such as frequency, RMS, peak values, waveforms, and transmission theory. The lesson does instruct students to skip these sections, so this is not a scope failure; keep the skip guidance prominent in the learner interface.",
+          "The lesson discusses supervised safety decisions but does not assess physical breadboard or multimeter operation, consistent with the stated limitations."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-switches-relays": {
+      "input_sha256": "8be2141505cd6931beb10b59a5cce2b275d6ddfb11114e8d85699a2128ffeb7c",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-switches-relays-check-1",
+            "index": 0,
+            "reason": "In the ideal three-way circuit, both switches selecting the same traveler creates a continuous path through that traveler, so the load is connected."
+          },
+          {
+            "id": "circuit-lab-core-2027-switches-relays-check-2",
+            "index": 3,
+            "reason": "In the de-energized normal state, COM-NC should be closed and COM-NO should be open. The stated behavior is opposite, so the relay contacts or wiring should be checked."
+          },
+          {
+            "id": "circuit-lab-core-2027-switches-relays-check-3",
+            "index": 0,
+            "reason": "The load operates at 24 V and 0.50 A, both below the relay contact maximum ratings of 30 V DC and 2.00 A."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The phrase \u201can ideal short connects nodes with approximately zero resistance\u201d could be made more precise: an ideal short has exactly zero resistance, while a real short has approximately zero resistance.",
+          "The relay diagnosis self-check is appropriately labeled unscored, but students should use the stated isolated low-voltage setup and supervised procedures rather than attempt unsupervised physical measurements."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-power-energy": {
+      "input_sha256": "5e2ef59a167e4e44b71aa28fc316bdb5826dc754a83d1b36c2b25ea8b03b874f",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-power-energy-check-1",
+            "index": 1,
+            "reason": "Using P = V\u00b2/R, P = (6.0 V)\u00b2/(12 \u03a9) = 3.0 W."
+          },
+          {
+            "id": "circuit-lab-core-2027-power-energy-check-2",
+            "index": 3,
+            "reason": "Energy is approximately voltage \u00d7 capacity = 3.0 V \u00d7 4.0 Ah = 12 Wh."
+          },
+          {
+            "id": "circuit-lab-core-2027-power-energy-check-3",
+            "index": 0,
+            "reason": "Power is calculated as P = V\u00d7I. The selectable 5 V, 2 A mode provides up to 10 W, while the 9 V, 2 A mode provides up to 18 W; the modes are not added together."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately limits claims to idealized or explicitly stated assumptions; real charger/battery behavior is acknowledged as more complex.",
+          "The OpenStax references cover broader material than the assigned event scope, but the lesson explicitly states that the 2027 rules control and does not assess excluded topics.",
+          "The written charger-time transfer is a self-check and is correctly identified as unsaved and unscored; only the three MC checkpoints are scored.",
+          "The source/load discussion uses a simplified internal-resistance model. This is suitable for the stated scope, provided students continue to treat it as a model rather than a universal battery behavior."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-parallel-networks": {
+      "input_sha256": "c80723798073c14df4ccf808796ee4e7f8f543f51a6f9e0937aa7690e7f32a14",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-parallel-networks-check-1",
+            "index": 0,
+            "reason": "Using the question's stated values, parallel resistance is (100\u00d7300)/(100+300)=75 \u03a9. The supplied image labels the resistors as 200 \u03a9 and 300 \u03a9, which conflicts with the text and would give 120 \u03a9 (not an available choice); therefore the text was used."
+          },
+          {
+            "id": "circuit-lab-core-2027-parallel-networks-check-2",
+            "index": 1,
+            "reason": "R2 and R3 are parallel: their equivalent resistance is (200\u00d7300)/(200+300)=120 \u03a9. In series with R1, total resistance is 220 \u03a9, so total current is 12/220 A. The parallel-network voltage is (12/220)\u00d7120\u22486.545 V, giving I_R2=6.545/200\u22480.0327 A."
+          },
+          {
+            "id": "circuit-lab-core-2027-parallel-networks-check-3",
+            "index": 1,
+            "reason": "Opening one parallel branch removes a current path, increasing the network's equivalent resistance. With fixed voltage, source current decreases by Ohm's law."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The diagram metadata provides attribution, but the figures themselves do not visibly display a reuse credit; ensure the interface renders the stated attribution where learners can see it.",
+          "Checkpoint 2 depends on the learner understanding the phrase \u201cworked mixed model.\u201d The accompanying mixed-circuit diagram supplies the needed values and connections, so this is usable, but referring explicitly to the diagram would make the prompt more self-contained."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-diodes-leds": {
+      "input_sha256": "92908b52e13940c4798e8cffe2a182cf9c0e80845a47f9d91369152b4f2a8703",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-diodes-leds-check-1",
+            "index": 1,
+            "reason": "The cathode is at a higher potential than the anode, so an ordinary diode is reverse-biased. Below its breakdown rating, only small leakage current is expected."
+          },
+          {
+            "id": "circuit-lab-core-2027-diodes-leds-check-2",
+            "index": 2,
+            "reason": "The resistor voltage is 6.00 V \u2212 2.00 V = 4.00 V, so I = 4.00 V / 1.00 k\u03a9 = 4.00 mA."
+          },
+          {
+            "id": "circuit-lab-core-2027-diodes-leds-check-3",
+            "index": 2,
+            "reason": "Giving each LED its own series resistor limits and balances its branch current, reducing brightness imbalance caused by small forward-voltage differences."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The cited excerpts directly support general diode behavior and Ohm\u2019s law, but do not explicitly document the LED-specific claims about branch-current imbalance, brightness, or separate series resistors; add an LED-specific technical source if formal citation completeness is required.",
+          "The study-time metadata is mathematically consistent, but compressed text such as \u201cIncludes240s\u201d and \u201c20.0mA\u201d reduces readability; add spaces and consistent unit formatting.",
+          "The closing statement about visible reuse credits is unnecessary because no figures are included in figure_order; remove it or provide the referenced diagrams and credits."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-protection": {
+      "input_sha256": "853a6df7749e9d22242575a55ac58c9a9ac0a986505cbf5f95868ee50d09767c",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-protection-check-1",
+            "index": 3,
+            "reason": "A 1.00 A fuse is rated to carry up to about 1.00 A under specified conditions before opening; it does not force current, measure power, or detect every shock."
+          },
+          {
+            "id": "circuit-lab-core-2027-protection-check-2",
+            "index": 3,
+            "reason": "Equal outgoing and returning currents show no residual-current imbalance, so a GFCI would not trip based on leakage; the load's overcurrent can still operate its breaker."
+          },
+          {
+            "id": "circuit-lab-core-2027-protection-check-3",
+            "index": 0,
+            "reason": "A fuse opening indicates possible overcurrent, so check for a short or excessive load and replace it only with the specified rating."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The phrase \u201ca current rating is a maximum safe value\u201d is a useful simplified model but could be read as universally true; ratings are specified under device, wiring, and time-current conditions. The lesson later provides appropriate qualifications.",
+          "No diagrams are included. This is acceptable for the stated conceptual scope, but it does not provide schematic-reading practice for the event\u2019s broader circuit-schematic objectives.",
+          "The lesson appropriately explains that online work does not demonstrate hands-on breadboard, multimeter, or construction mastery; those skills remain unassessed."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-binary-gates": {
+      "input_sha256": "ce22b12cc27596dd2b6834c8070386ba07754cf651c983971003097b67d411c3",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-binary-gates-check-1",
+            "index": 2,
+            "reason": "A two-input XOR outputs 1 when the inputs differ: rows 00, 01, 10, 11 produce 0, 1, 1, 0, respectively, giving 0110."
+          },
+          {
+            "id": "circuit-lab-core-2027-binary-gates-check-2",
+            "index": 3,
+            "reason": "For a standard 2:1 multiplexer, S=0 selects D0. Since D0=1100\u2082, Y=1100\u2082."
+          },
+          {
+            "id": "circuit-lab-core-2027-binary-gates-check-3",
+            "index": 2,
+            "reason": "A full-adder computes 1 + 0 + 1 = 2, which is binary 10: Sum=0 and Carry-out=1."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The diagram alt text is generic and does not provide a text-equivalent description of the actual signal path (A and B into AND, then NOT to Y). Consider improving it for accessibility and screen-reader usability."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-boolean": {
+      "input_sha256": "3a00ba05d3696611e9bdc64d5c1ef588a4ee2d80938974ea5f19a8584037e1c5",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-boolean-check-1",
+            "index": 2,
+            "reason": "By De Morgan's law, the complement of A+B is A'B'."
+          },
+          {
+            "id": "circuit-lab-core-2027-boolean-check-2",
+            "index": 3,
+            "reason": "By De Morgan's law, the complement of a product is the sum of the complements: (AB)' = A' + B'."
+          },
+          {
+            "id": "circuit-lab-core-2027-boolean-check-3",
+            "index": 2,
+            "reason": "Using Y=S'D0+SD1 with S=0 gives S'=1, so Y=(1)(0)+(0)(1)=0."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate and aligned with the assigned Boolean-logic scope. The diagram is clear and sufficient for identifying Y=NOT(AB), although its alt text could be more descriptive for accessibility.",
+          "The estimated duration is internally consistent as an editorial estimate: 852 words at 160 words/minute plus 735 seconds of practice is about 17.6 minutes, rounded to 20.",
+          "The three saved MC checkpoints have unambiguous keys and adequate stimuli. Written exercises and self-checks are correctly identified as unsaved and unscored.",
+          "The external references support the Boolean-logic claims but are not authoritative for event scope; the lesson appropriately relies on the supplied 2027 rules scope rather than claiming broader coverage."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-meters-breadboards": {
+      "input_sha256": "ca26f83de7e97de8a77fb40061f137d3b92c5d4e8a36e0a7188a05078bd43477",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-meters-breadboards-check-1",
+            "index": 1,
+            "reason": "A voltmeter measures voltage between two nodes, so it must be connected in parallel across R1."
+          },
+          {
+            "id": "circuit-lab-core-2027-meters-breadboards-check-2",
+            "index": 2,
+            "reason": "Using the voltage-divider relation, 2.00/10.0 = R_X/(1.00 k\u03a9 + R_X), giving R_X = 0.250 k\u03a9."
+          },
+          {
+            "id": "circuit-lab-core-2027-meters-breadboards-check-3",
+            "index": 1,
+            "reason": "The map shows each horizontal group of five holes connected, with a gap between columns e and f. Thus a4 and e4 share one node, while e4 and f4 are separated."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The image alt text \u201call values and connections shown\u201d is somewhat generic and may not fully describe the node relationships for accessibility; consider adding a concise text description of the meter\u2019s parallel placement and the breadboard\u2019s connected groups.",
+          "The lesson appropriately states that online checks do not certify practical meter, breadboard, construction, or troubleshooting proficiency; retain this limitation wherever the lesson is displayed."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-combinational": {
+      "input_sha256": "ad6b0626c9c27410f6535098fabc4a5095020064422dc1d4b19eb6be4ad1877d",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-combinational-check-1",
+            "index": 3,
+            "reason": "For a standard 2:1 mux, S=0 selects D0 and S=1 selects D1. Since S=1 and D1=1, Y=1."
+          },
+          {
+            "id": "circuit-lab-core-2027-combinational-check-2",
+            "index": 3,
+            "reason": "A half-adder adds the two input bits: 1 XOR 1 gives sum 0, and 1 AND 1 gives carry 1."
+          },
+          {
+            "id": "circuit-lab-core-2027-combinational-check-3",
+            "index": 2,
+            "reason": "The prompt states that G=1 forces the standard output Y=0 regardless of select and data inputs; the high strobe disables selection."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Minor editorial spacing/typography issues appear in phrases such as \u201cideal2:1,\u201d \u201cfor2027DivisionB,\u201d and \u201cfocused2027DivisionBCircuitLab\u201d; add spaces for polish.",
+          "The phrase \u201chigh strobe disables selection\u201d is understandable, but \u201ca high strobe forces Y low and W high, overriding selection\u201d would more precisely match the cited datasheet."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-history": {
+      "input_sha256": "bafe827c80afdfe25e5bfb0bf541f59f148a0770cef453463c6f5917918639d0",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-history-check-1",
+            "index": 0,
+            "reason": "By Coulomb\u2019s inverse-square law, doubling separation changes force by a factor of 1/(2\u00b2) = 1/4."
+          },
+          {
+            "id": "circuit-lab-core-2027-history-check-2",
+            "index": 3,
+            "reason": "Gustav Kirchhoff is most closely associated with Kirchhoff's current and voltage laws: conservation-based relationships for currents at junctions and potential changes around circuits."
+          },
+          {
+            "id": "circuit-lab-core-2027-history-check-3",
+            "index": 0,
+            "reason": "By De Morgan's law, NOT(A AND B) is equivalent to (NOT A) OR (NOT B)."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Assessment is intentionally narrow: the three saved MC checkpoints cover Coulomb, Kirchhoff attribution, and Boole, while Amp\u00e8re, Volta, Ohm, and Hertz are taught but not directly tested by scored checks. This is acceptable because the lesson explicitly labels written practice as unsaved and does not claim complete mastery.",
+          "The historical descriptions use appropriate textbook-level simplifications and stay within the assigned Division B scope. No diagrams or hands-on claims require review because none are supplied and physical construction/measurement is explicitly unassessed.",
+          "The study-time arithmetic is internally consistent: 1077/160 minutes plus 735 active-practice seconds is about 1139 seconds, which rounds to 20 minutes."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-core-2027-kirchhoff-extension": {
+      "input_sha256": "e4bbcb74e93c3883e316fd3b1308df620c0ce47b9c1f8db4f73d9b1595dd8efb",
+      "blind": {
+        "answers": [
+          {
+            "id": "circuit-lab-core-2027-kirchhoff-extension-check-1",
+            "index": 0,
+            "reason": "A negative solved current means the actual current flows opposite the assumed direction, so 0.40 A leaves the junction along that branch."
+          },
+          {
+            "id": "circuit-lab-core-2027-kirchhoff-extension-check-2",
+            "index": 1,
+            "reason": "Applying Kirchhoff\u2019s loop rule: +9.0 V \u2212 4.5 V + \u0394V = 0, so \u0394V = \u22124.5 V."
+          },
+          {
+            "id": "circuit-lab-core-2027-kirchhoff-extension-check-3",
+            "index": 0,
+            "reason": "Kirchhoff\u2019s junction rule requires total outgoing current to equal 2.4 A. The measured currents total 1.1 + 0.9 = 2.0 A, so an unmeasured branch must carry 0.4 A."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 2 has cramped typography in several places (for example, \u201cits1.5 A,\u201d \u201ccontributes+9.0 V,\u201d and \u201ccontributes\u22124.5 V\u201d); add spaces for readability.",
+          "The lesson correctly limits Kirchhoff analysis to the explicitly marked State/Nationals extension and does not claim physical or written mastery."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

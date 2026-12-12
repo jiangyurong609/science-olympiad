@@ -1,0 +1,4163 @@
+{
+  "spec_hashes": {
+    "b086-corrected.json": "8ffb304d152e91eb7e9860ab45f9704bfc93d60575ee4c68a571ea5bf818dff8",
+    "mocks.json": "4b54434094c0661ad93c591bc98130c1675350f283e050d6d8e56a810c8dbefb"
+  },
+  "grader_sha256": "7394755aa8e4cac6c2cfbf1e8e054d9e6c01d5016cfe222a694dff4c36b0c1ff",
+  "cases": [
+    {
+      "name": "b086 all25",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify specimens A-Y from the original grid using the supplementary corrected-practice diagnostic records. Write one labeled answer per specimen (A: \u2026; B: \u2026). The records govern any ambiguous photograph; source S had no printed answer.",
+        "answer_spec": {
+          "answer": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+          "accepted": [
+            "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+          ],
+          "points": 50.0,
+          "rubric": "50 points total. 2 points for each independently correct labeled identity. Scientifically equivalent wording accepted.",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Rhodochrosite",
+                "rhodochrosite"
+              ],
+              "B": [
+                "Stibnite",
+                "stibnite"
+              ],
+              "C": [
+                "Tremolite",
+                "tremolite"
+              ],
+              "D": [
+                "Kaolinite",
+                "kaolinite"
+              ],
+              "E": [
+                "Zincite",
+                "zincite"
+              ],
+              "F": [
+                "Beryl",
+                "beryl"
+              ],
+              "G": [
+                "Agate/Chalcedony",
+                "agate",
+                "agate/chalcedony",
+                "chalcedony",
+                "Agate",
+                "Chalcedony"
+              ],
+              "H": [
+                "Celestite/Celestine",
+                "celestine",
+                "celestite",
+                "celestite/celestine"
+              ],
+              "I": [
+                "Graphite",
+                "graphite"
+              ],
+              "J": [
+                "Siderite",
+                "siderite"
+              ],
+              "K": [
+                "Rutile",
+                "rutile"
+              ],
+              "L": [
+                "Dioptase",
+                "dioptase"
+              ],
+              "M": [
+                "Fluorapatite",
+                "apatite",
+                "fluorapatite"
+              ],
+              "N": [
+                "Rhodonite",
+                "rhodonite"
+              ],
+              "O": [
+                "Orthoclase/Microcline",
+                "k-feldspar",
+                "microcline",
+                "orthoclase",
+                "orthoclase feldspar",
+                "orthoclase/microcline",
+                "potassium feldspar",
+                "Orthoclase",
+                "Microcline",
+                "Potassium feldspar",
+                "K-feldspar"
+              ],
+              "P": [
+                "Goethite"
+              ],
+              "Q": [
+                "Stilbite",
+                "stilbite"
+              ],
+              "R": [
+                "Dolomite",
+                "dolomite"
+              ],
+              "S": [
+                "Chalcopyrite",
+                "chalcopyrite"
+              ],
+              "T": [
+                "Actinolite",
+                "actinolite"
+              ],
+              "U": [
+                "Satin Spar (fibrous gypsum)",
+                "fibrous gypsum",
+                "satin spar",
+                "Satin spar",
+                "Fibrous gypsum"
+              ],
+              "V": [
+                "Ulexite",
+                "ulexite"
+              ],
+              "W": [
+                "Prehnite",
+                "prehnite"
+              ],
+              "X": [
+                "Lepidolite",
+                "lepidolite"
+              ],
+              "Y": [
+                "Grossular",
+                "grossular",
+                "Grossular garnet"
+              ]
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary corrected-practice diagnostic records. These are illustrative supplied observations, not recovered measurements from the original export. In particular, S is defined here by CuFeS2 composition and associated diagnostic properties; its original intended identity remains unconfirmed.\nA \u2014 Mohs hardness 3.5-4; specific gravity 3.4-3.7; streak white; supplied composition MnCO3; rose-pink to red banded or rhombs; fizzes in warm HCl\nB \u2014 Mohs hardness 2; specific gravity 4.6-4.63; streak lead-gray; supplied composition Sb2S3; long bladed or needle-like crystals; cleavage plates bend easily\nC \u2014 white calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.98; cleavage near 56 and 124 degrees; specific gravity 2.9-3.1; streak white; supplied composition Ca2Mg5Si8O22(OH)2; white to pale gray bladed or fibrous; Mg end member of the tremolite-actinolite series\nD \u2014 Mohs hardness 2-2.5; streak white; supplied composition Al2Si2O5(OH)4; white earthy clay; forms by weathering of feldspar\nE \u2014 Mohs hardness 4-4.5; specific gravity 5.4-5.7; streak orange-yellow; supplied composition ZnO; orange-red masses, rare crystals; orange-yellow streak\nF \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white; supplied composition Be3Al2Si6O18; hexagonal prisms with flat ends; harder than quartz\nG \u2014 specific gravity 2.58-2.64; streak white; supplied composition SiO2; microcrystalline quartz; agate shows concentric color bands\nH \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white; supplied composition SrSO4; pale sky-blue tabular crystals; gives a crimson flame test\nI \u2014 Mohs hardness 1-2; specific gravity 2.09-2.23; streak black to gray-black; supplied composition C; marks paper; greasy feel\nJ \u2014 specific gravity 3.96; streak white to pale yellow-brown; supplied composition FeCO3; tan to brown rhombs; fizzes in hot HCl\nK \u2014 Mohs hardness 6-6.5; streak pale brown to yellowish; supplied composition TiO2; golden needles in quartz ('rutilated quartz'); striated prisms, often twinned\nL \u2014 Mohs hardness 5; specific gravity 3.28-3.35; streak green; supplied composition CuSiO3\u00b7H2O; emerald-green crystals on matrix; copper silicate\nM \u2014 Mohs hardness 5; specific gravity 3.1-3.2; streak white; supplied composition Ca5(PO4)3F; fluorine end member of apatite\nN \u2014 specific gravity 3.4-3.76; streak white; supplied composition (Mn,Fe,Mg,Ca)SiO3; pink with black manganese-oxide veins; harder than rhodochrosite and does not fizz\nO \u2014 pink/tan mineral; hardness 6; two cleavage directions near 90 degrees; KAlSi3O8\nP \u2014 streak yellow-brown; supplied composition FeO(OH); yellowish-brown streak is diagnostic; rust and yellow ochre\nQ \u2014 Mohs hardness 3.5-4; specific gravity 2.1-2.2; streak white; supplied composition NaCa4(Si27Al9)O72\u00b728H2O; sheaf-like or bow-tie clusters of zeolite crystals; forms in cavities in basalt\nR \u2014 Mohs hardness 3.5-4; specific gravity 2.84-2.86; streak white; supplied composition CaMg(CO3)2; fizzes weakly in cold dilute HCl unless powdered; often curved saddle-shaped crystal faces\nS \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black; supplied composition CuFeS2; brassy yellow, often tarnished iridescent; softer than pyrite (can be scratched with a knife)\nT \u2014 green calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.70; cleavage near 56 and 124 degrees; specific gravity 3.0-3.44; streak white; supplied composition Ca2(Mg,Fe)5Si8O22(OH)2; green bladed to fibrous prisms; fibrous (asbestiform) varieties are an inhalation hazard\nU \u2014 Mohs hardness 2; specific gravity 2.3; streak white; supplied composition CaSO4\u00b72H2O; parallel silky fibers; fingernail scratches it\nV \u2014 specific gravity 1.95-1.96; streak white; supplied composition NaCaB5O6(OH)6\u00b75H2O; parallel fibers carry light like fiber optics ('TV rock'); very soft, low density\nW \u2014 Mohs hardness 6-6.5; specific gravity 2.8-2.95; streak white; supplied composition Ca2Al(AlSi3O10)(OH)2; pale green botryoidal masses; forms in cavities in basalt\nX \u2014 Mohs hardness 2.5-3; streak white; supplied composition K(Li,Al)3(Al,Si)4O10(F,OH)2; lilac to pink scaly mica; lithium-bearing; found in pegmatite\nY \u2014 Mohs hardness 6.5-7; specific gravity 3.57-3.73; streak white; supplied composition Ca3Al2(SiO4)3; green to orange-brown calcium garnet; forms in metamorphosed limestone (skarn)",
+            "source_reference": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+      },
+      "expected_points": 50.0
+    },
+    {
+      "name": "b086 first10",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify specimens A-Y from the original grid using the supplementary corrected-practice diagnostic records. Write one labeled answer per specimen (A: \u2026; B: \u2026). The records govern any ambiguous photograph; source S had no printed answer.",
+        "answer_spec": {
+          "answer": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+          "accepted": [
+            "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+          ],
+          "points": 50.0,
+          "rubric": "50 points total. 2 points for each independently correct labeled identity. Scientifically equivalent wording accepted.",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Rhodochrosite",
+                "rhodochrosite"
+              ],
+              "B": [
+                "Stibnite",
+                "stibnite"
+              ],
+              "C": [
+                "Tremolite",
+                "tremolite"
+              ],
+              "D": [
+                "Kaolinite",
+                "kaolinite"
+              ],
+              "E": [
+                "Zincite",
+                "zincite"
+              ],
+              "F": [
+                "Beryl",
+                "beryl"
+              ],
+              "G": [
+                "Agate/Chalcedony",
+                "agate",
+                "agate/chalcedony",
+                "chalcedony",
+                "Agate",
+                "Chalcedony"
+              ],
+              "H": [
+                "Celestite/Celestine",
+                "celestine",
+                "celestite",
+                "celestite/celestine"
+              ],
+              "I": [
+                "Graphite",
+                "graphite"
+              ],
+              "J": [
+                "Siderite",
+                "siderite"
+              ],
+              "K": [
+                "Rutile",
+                "rutile"
+              ],
+              "L": [
+                "Dioptase",
+                "dioptase"
+              ],
+              "M": [
+                "Fluorapatite",
+                "apatite",
+                "fluorapatite"
+              ],
+              "N": [
+                "Rhodonite",
+                "rhodonite"
+              ],
+              "O": [
+                "Orthoclase/Microcline",
+                "k-feldspar",
+                "microcline",
+                "orthoclase",
+                "orthoclase feldspar",
+                "orthoclase/microcline",
+                "potassium feldspar",
+                "Orthoclase",
+                "Microcline",
+                "Potassium feldspar",
+                "K-feldspar"
+              ],
+              "P": [
+                "Goethite"
+              ],
+              "Q": [
+                "Stilbite",
+                "stilbite"
+              ],
+              "R": [
+                "Dolomite",
+                "dolomite"
+              ],
+              "S": [
+                "Chalcopyrite",
+                "chalcopyrite"
+              ],
+              "T": [
+                "Actinolite",
+                "actinolite"
+              ],
+              "U": [
+                "Satin Spar (fibrous gypsum)",
+                "fibrous gypsum",
+                "satin spar",
+                "Satin spar",
+                "Fibrous gypsum"
+              ],
+              "V": [
+                "Ulexite",
+                "ulexite"
+              ],
+              "W": [
+                "Prehnite",
+                "prehnite"
+              ],
+              "X": [
+                "Lepidolite",
+                "lepidolite"
+              ],
+              "Y": [
+                "Grossular",
+                "grossular",
+                "Grossular garnet"
+              ]
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary corrected-practice diagnostic records. These are illustrative supplied observations, not recovered measurements from the original export. In particular, S is defined here by CuFeS2 composition and associated diagnostic properties; its original intended identity remains unconfirmed.\nA \u2014 Mohs hardness 3.5-4; specific gravity 3.4-3.7; streak white; supplied composition MnCO3; rose-pink to red banded or rhombs; fizzes in warm HCl\nB \u2014 Mohs hardness 2; specific gravity 4.6-4.63; streak lead-gray; supplied composition Sb2S3; long bladed or needle-like crystals; cleavage plates bend easily\nC \u2014 white calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.98; cleavage near 56 and 124 degrees; specific gravity 2.9-3.1; streak white; supplied composition Ca2Mg5Si8O22(OH)2; white to pale gray bladed or fibrous; Mg end member of the tremolite-actinolite series\nD \u2014 Mohs hardness 2-2.5; streak white; supplied composition Al2Si2O5(OH)4; white earthy clay; forms by weathering of feldspar\nE \u2014 Mohs hardness 4-4.5; specific gravity 5.4-5.7; streak orange-yellow; supplied composition ZnO; orange-red masses, rare crystals; orange-yellow streak\nF \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white; supplied composition Be3Al2Si6O18; hexagonal prisms with flat ends; harder than quartz\nG \u2014 specific gravity 2.58-2.64; streak white; supplied composition SiO2; microcrystalline quartz; agate shows concentric color bands\nH \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white; supplied composition SrSO4; pale sky-blue tabular crystals; gives a crimson flame test\nI \u2014 Mohs hardness 1-2; specific gravity 2.09-2.23; streak black to gray-black; supplied composition C; marks paper; greasy feel\nJ \u2014 specific gravity 3.96; streak white to pale yellow-brown; supplied composition FeCO3; tan to brown rhombs; fizzes in hot HCl\nK \u2014 Mohs hardness 6-6.5; streak pale brown to yellowish; supplied composition TiO2; golden needles in quartz ('rutilated quartz'); striated prisms, often twinned\nL \u2014 Mohs hardness 5; specific gravity 3.28-3.35; streak green; supplied composition CuSiO3\u00b7H2O; emerald-green crystals on matrix; copper silicate\nM \u2014 Mohs hardness 5; specific gravity 3.1-3.2; streak white; supplied composition Ca5(PO4)3F; fluorine end member of apatite\nN \u2014 specific gravity 3.4-3.76; streak white; supplied composition (Mn,Fe,Mg,Ca)SiO3; pink with black manganese-oxide veins; harder than rhodochrosite and does not fizz\nO \u2014 pink/tan mineral; hardness 6; two cleavage directions near 90 degrees; KAlSi3O8\nP \u2014 streak yellow-brown; supplied composition FeO(OH); yellowish-brown streak is diagnostic; rust and yellow ochre\nQ \u2014 Mohs hardness 3.5-4; specific gravity 2.1-2.2; streak white; supplied composition NaCa4(Si27Al9)O72\u00b728H2O; sheaf-like or bow-tie clusters of zeolite crystals; forms in cavities in basalt\nR \u2014 Mohs hardness 3.5-4; specific gravity 2.84-2.86; streak white; supplied composition CaMg(CO3)2; fizzes weakly in cold dilute HCl unless powdered; often curved saddle-shaped crystal faces\nS \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black; supplied composition CuFeS2; brassy yellow, often tarnished iridescent; softer than pyrite (can be scratched with a knife)\nT \u2014 green calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.70; cleavage near 56 and 124 degrees; specific gravity 3.0-3.44; streak white; supplied composition Ca2(Mg,Fe)5Si8O22(OH)2; green bladed to fibrous prisms; fibrous (asbestiform) varieties are an inhalation hazard\nU \u2014 Mohs hardness 2; specific gravity 2.3; streak white; supplied composition CaSO4\u00b72H2O; parallel silky fibers; fingernail scratches it\nV \u2014 specific gravity 1.95-1.96; streak white; supplied composition NaCaB5O6(OH)6\u00b75H2O; parallel fibers carry light like fiber optics ('TV rock'); very soft, low density\nW \u2014 Mohs hardness 6-6.5; specific gravity 2.8-2.95; streak white; supplied composition Ca2Al(AlSi3O10)(OH)2; pale green botryoidal masses; forms in cavities in basalt\nX \u2014 Mohs hardness 2.5-3; streak white; supplied composition K(Li,Al)3(Al,Si)4O10(F,OH)2; lilac to pink scaly mica; lithium-bearing; found in pegmatite\nY \u2014 Mohs hardness 6.5-7; specific gravity 3.57-3.73; streak white; supplied composition Ca3Al2(SiO4)3; green to orange-brown calcium garnet; forms in metamorphosed limestone (skarn)",
+            "source_reference": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite"
+      },
+      "expected_points": 20.0
+    },
+    {
+      "name": "b086 two swapped",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify specimens A-Y from the original grid using the supplementary corrected-practice diagnostic records. Write one labeled answer per specimen (A: \u2026; B: \u2026). The records govern any ambiguous photograph; source S had no printed answer.",
+        "answer_spec": {
+          "answer": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+          "accepted": [
+            "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+          ],
+          "points": 50.0,
+          "rubric": "50 points total. 2 points for each independently correct labeled identity. Scientifically equivalent wording accepted.",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Rhodochrosite",
+                "rhodochrosite"
+              ],
+              "B": [
+                "Stibnite",
+                "stibnite"
+              ],
+              "C": [
+                "Tremolite",
+                "tremolite"
+              ],
+              "D": [
+                "Kaolinite",
+                "kaolinite"
+              ],
+              "E": [
+                "Zincite",
+                "zincite"
+              ],
+              "F": [
+                "Beryl",
+                "beryl"
+              ],
+              "G": [
+                "Agate/Chalcedony",
+                "agate",
+                "agate/chalcedony",
+                "chalcedony",
+                "Agate",
+                "Chalcedony"
+              ],
+              "H": [
+                "Celestite/Celestine",
+                "celestine",
+                "celestite",
+                "celestite/celestine"
+              ],
+              "I": [
+                "Graphite",
+                "graphite"
+              ],
+              "J": [
+                "Siderite",
+                "siderite"
+              ],
+              "K": [
+                "Rutile",
+                "rutile"
+              ],
+              "L": [
+                "Dioptase",
+                "dioptase"
+              ],
+              "M": [
+                "Fluorapatite",
+                "apatite",
+                "fluorapatite"
+              ],
+              "N": [
+                "Rhodonite",
+                "rhodonite"
+              ],
+              "O": [
+                "Orthoclase/Microcline",
+                "k-feldspar",
+                "microcline",
+                "orthoclase",
+                "orthoclase feldspar",
+                "orthoclase/microcline",
+                "potassium feldspar",
+                "Orthoclase",
+                "Microcline",
+                "Potassium feldspar",
+                "K-feldspar"
+              ],
+              "P": [
+                "Goethite"
+              ],
+              "Q": [
+                "Stilbite",
+                "stilbite"
+              ],
+              "R": [
+                "Dolomite",
+                "dolomite"
+              ],
+              "S": [
+                "Chalcopyrite",
+                "chalcopyrite"
+              ],
+              "T": [
+                "Actinolite",
+                "actinolite"
+              ],
+              "U": [
+                "Satin Spar (fibrous gypsum)",
+                "fibrous gypsum",
+                "satin spar",
+                "Satin spar",
+                "Fibrous gypsum"
+              ],
+              "V": [
+                "Ulexite",
+                "ulexite"
+              ],
+              "W": [
+                "Prehnite",
+                "prehnite"
+              ],
+              "X": [
+                "Lepidolite",
+                "lepidolite"
+              ],
+              "Y": [
+                "Grossular",
+                "grossular",
+                "Grossular garnet"
+              ]
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary corrected-practice diagnostic records. These are illustrative supplied observations, not recovered measurements from the original export. In particular, S is defined here by CuFeS2 composition and associated diagnostic properties; its original intended identity remains unconfirmed.\nA \u2014 Mohs hardness 3.5-4; specific gravity 3.4-3.7; streak white; supplied composition MnCO3; rose-pink to red banded or rhombs; fizzes in warm HCl\nB \u2014 Mohs hardness 2; specific gravity 4.6-4.63; streak lead-gray; supplied composition Sb2S3; long bladed or needle-like crystals; cleavage plates bend easily\nC \u2014 white calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.98; cleavage near 56 and 124 degrees; specific gravity 2.9-3.1; streak white; supplied composition Ca2Mg5Si8O22(OH)2; white to pale gray bladed or fibrous; Mg end member of the tremolite-actinolite series\nD \u2014 Mohs hardness 2-2.5; streak white; supplied composition Al2Si2O5(OH)4; white earthy clay; forms by weathering of feldspar\nE \u2014 Mohs hardness 4-4.5; specific gravity 5.4-5.7; streak orange-yellow; supplied composition ZnO; orange-red masses, rare crystals; orange-yellow streak\nF \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white; supplied composition Be3Al2Si6O18; hexagonal prisms with flat ends; harder than quartz\nG \u2014 specific gravity 2.58-2.64; streak white; supplied composition SiO2; microcrystalline quartz; agate shows concentric color bands\nH \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white; supplied composition SrSO4; pale sky-blue tabular crystals; gives a crimson flame test\nI \u2014 Mohs hardness 1-2; specific gravity 2.09-2.23; streak black to gray-black; supplied composition C; marks paper; greasy feel\nJ \u2014 specific gravity 3.96; streak white to pale yellow-brown; supplied composition FeCO3; tan to brown rhombs; fizzes in hot HCl\nK \u2014 Mohs hardness 6-6.5; streak pale brown to yellowish; supplied composition TiO2; golden needles in quartz ('rutilated quartz'); striated prisms, often twinned\nL \u2014 Mohs hardness 5; specific gravity 3.28-3.35; streak green; supplied composition CuSiO3\u00b7H2O; emerald-green crystals on matrix; copper silicate\nM \u2014 Mohs hardness 5; specific gravity 3.1-3.2; streak white; supplied composition Ca5(PO4)3F; fluorine end member of apatite\nN \u2014 specific gravity 3.4-3.76; streak white; supplied composition (Mn,Fe,Mg,Ca)SiO3; pink with black manganese-oxide veins; harder than rhodochrosite and does not fizz\nO \u2014 pink/tan mineral; hardness 6; two cleavage directions near 90 degrees; KAlSi3O8\nP \u2014 streak yellow-brown; supplied composition FeO(OH); yellowish-brown streak is diagnostic; rust and yellow ochre\nQ \u2014 Mohs hardness 3.5-4; specific gravity 2.1-2.2; streak white; supplied composition NaCa4(Si27Al9)O72\u00b728H2O; sheaf-like or bow-tie clusters of zeolite crystals; forms in cavities in basalt\nR \u2014 Mohs hardness 3.5-4; specific gravity 2.84-2.86; streak white; supplied composition CaMg(CO3)2; fizzes weakly in cold dilute HCl unless powdered; often curved saddle-shaped crystal faces\nS \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black; supplied composition CuFeS2; brassy yellow, often tarnished iridescent; softer than pyrite (can be scratched with a knife)\nT \u2014 green calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.70; cleavage near 56 and 124 degrees; specific gravity 3.0-3.44; streak white; supplied composition Ca2(Mg,Fe)5Si8O22(OH)2; green bladed to fibrous prisms; fibrous (asbestiform) varieties are an inhalation hazard\nU \u2014 Mohs hardness 2; specific gravity 2.3; streak white; supplied composition CaSO4\u00b72H2O; parallel silky fibers; fingernail scratches it\nV \u2014 specific gravity 1.95-1.96; streak white; supplied composition NaCaB5O6(OH)6\u00b75H2O; parallel fibers carry light like fiber optics ('TV rock'); very soft, low density\nW \u2014 Mohs hardness 6-6.5; specific gravity 2.8-2.95; streak white; supplied composition Ca2Al(AlSi3O10)(OH)2; pale green botryoidal masses; forms in cavities in basalt\nX \u2014 Mohs hardness 2.5-3; streak white; supplied composition K(Li,Al)3(Al,Si)4O10(F,OH)2; lilac to pink scaly mica; lithium-bearing; found in pegmatite\nY \u2014 Mohs hardness 6.5-7; specific gravity 3.57-3.73; streak white; supplied composition Ca3Al2(SiO4)3; green to orange-brown calcium garnet; forms in metamorphosed limestone (skarn)",
+            "source_reference": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Stibnite; B: Rhodochrosite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+      },
+      "expected_points": 46.0
+    },
+    {
+      "name": "b086 blank",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify specimens A-Y from the original grid using the supplementary corrected-practice diagnostic records. Write one labeled answer per specimen (A: \u2026; B: \u2026). The records govern any ambiguous photograph; source S had no printed answer.",
+        "answer_spec": {
+          "answer": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+          "accepted": [
+            "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+          ],
+          "points": 50.0,
+          "rubric": "50 points total. 2 points for each independently correct labeled identity. Scientifically equivalent wording accepted.",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Rhodochrosite",
+                "rhodochrosite"
+              ],
+              "B": [
+                "Stibnite",
+                "stibnite"
+              ],
+              "C": [
+                "Tremolite",
+                "tremolite"
+              ],
+              "D": [
+                "Kaolinite",
+                "kaolinite"
+              ],
+              "E": [
+                "Zincite",
+                "zincite"
+              ],
+              "F": [
+                "Beryl",
+                "beryl"
+              ],
+              "G": [
+                "Agate/Chalcedony",
+                "agate",
+                "agate/chalcedony",
+                "chalcedony",
+                "Agate",
+                "Chalcedony"
+              ],
+              "H": [
+                "Celestite/Celestine",
+                "celestine",
+                "celestite",
+                "celestite/celestine"
+              ],
+              "I": [
+                "Graphite",
+                "graphite"
+              ],
+              "J": [
+                "Siderite",
+                "siderite"
+              ],
+              "K": [
+                "Rutile",
+                "rutile"
+              ],
+              "L": [
+                "Dioptase",
+                "dioptase"
+              ],
+              "M": [
+                "Fluorapatite",
+                "apatite",
+                "fluorapatite"
+              ],
+              "N": [
+                "Rhodonite",
+                "rhodonite"
+              ],
+              "O": [
+                "Orthoclase/Microcline",
+                "k-feldspar",
+                "microcline",
+                "orthoclase",
+                "orthoclase feldspar",
+                "orthoclase/microcline",
+                "potassium feldspar",
+                "Orthoclase",
+                "Microcline",
+                "Potassium feldspar",
+                "K-feldspar"
+              ],
+              "P": [
+                "Goethite"
+              ],
+              "Q": [
+                "Stilbite",
+                "stilbite"
+              ],
+              "R": [
+                "Dolomite",
+                "dolomite"
+              ],
+              "S": [
+                "Chalcopyrite",
+                "chalcopyrite"
+              ],
+              "T": [
+                "Actinolite",
+                "actinolite"
+              ],
+              "U": [
+                "Satin Spar (fibrous gypsum)",
+                "fibrous gypsum",
+                "satin spar",
+                "Satin spar",
+                "Fibrous gypsum"
+              ],
+              "V": [
+                "Ulexite",
+                "ulexite"
+              ],
+              "W": [
+                "Prehnite",
+                "prehnite"
+              ],
+              "X": [
+                "Lepidolite",
+                "lepidolite"
+              ],
+              "Y": [
+                "Grossular",
+                "grossular",
+                "Grossular garnet"
+              ]
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary corrected-practice diagnostic records. These are illustrative supplied observations, not recovered measurements from the original export. In particular, S is defined here by CuFeS2 composition and associated diagnostic properties; its original intended identity remains unconfirmed.\nA \u2014 Mohs hardness 3.5-4; specific gravity 3.4-3.7; streak white; supplied composition MnCO3; rose-pink to red banded or rhombs; fizzes in warm HCl\nB \u2014 Mohs hardness 2; specific gravity 4.6-4.63; streak lead-gray; supplied composition Sb2S3; long bladed or needle-like crystals; cleavage plates bend easily\nC \u2014 white calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.98; cleavage near 56 and 124 degrees; specific gravity 2.9-3.1; streak white; supplied composition Ca2Mg5Si8O22(OH)2; white to pale gray bladed or fibrous; Mg end member of the tremolite-actinolite series\nD \u2014 Mohs hardness 2-2.5; streak white; supplied composition Al2Si2O5(OH)4; white earthy clay; forms by weathering of feldspar\nE \u2014 Mohs hardness 4-4.5; specific gravity 5.4-5.7; streak orange-yellow; supplied composition ZnO; orange-red masses, rare crystals; orange-yellow streak\nF \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white; supplied composition Be3Al2Si6O18; hexagonal prisms with flat ends; harder than quartz\nG \u2014 specific gravity 2.58-2.64; streak white; supplied composition SiO2; microcrystalline quartz; agate shows concentric color bands\nH \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white; supplied composition SrSO4; pale sky-blue tabular crystals; gives a crimson flame test\nI \u2014 Mohs hardness 1-2; specific gravity 2.09-2.23; streak black to gray-black; supplied composition C; marks paper; greasy feel\nJ \u2014 specific gravity 3.96; streak white to pale yellow-brown; supplied composition FeCO3; tan to brown rhombs; fizzes in hot HCl\nK \u2014 Mohs hardness 6-6.5; streak pale brown to yellowish; supplied composition TiO2; golden needles in quartz ('rutilated quartz'); striated prisms, often twinned\nL \u2014 Mohs hardness 5; specific gravity 3.28-3.35; streak green; supplied composition CuSiO3\u00b7H2O; emerald-green crystals on matrix; copper silicate\nM \u2014 Mohs hardness 5; specific gravity 3.1-3.2; streak white; supplied composition Ca5(PO4)3F; fluorine end member of apatite\nN \u2014 specific gravity 3.4-3.76; streak white; supplied composition (Mn,Fe,Mg,Ca)SiO3; pink with black manganese-oxide veins; harder than rhodochrosite and does not fizz\nO \u2014 pink/tan mineral; hardness 6; two cleavage directions near 90 degrees; KAlSi3O8\nP \u2014 streak yellow-brown; supplied composition FeO(OH); yellowish-brown streak is diagnostic; rust and yellow ochre\nQ \u2014 Mohs hardness 3.5-4; specific gravity 2.1-2.2; streak white; supplied composition NaCa4(Si27Al9)O72\u00b728H2O; sheaf-like or bow-tie clusters of zeolite crystals; forms in cavities in basalt\nR \u2014 Mohs hardness 3.5-4; specific gravity 2.84-2.86; streak white; supplied composition CaMg(CO3)2; fizzes weakly in cold dilute HCl unless powdered; often curved saddle-shaped crystal faces\nS \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black; supplied composition CuFeS2; brassy yellow, often tarnished iridescent; softer than pyrite (can be scratched with a knife)\nT \u2014 green calcium amphibole with negligible aluminum and Mg/(Mg+Fe2+) = 0.70; cleavage near 56 and 124 degrees; specific gravity 3.0-3.44; streak white; supplied composition Ca2(Mg,Fe)5Si8O22(OH)2; green bladed to fibrous prisms; fibrous (asbestiform) varieties are an inhalation hazard\nU \u2014 Mohs hardness 2; specific gravity 2.3; streak white; supplied composition CaSO4\u00b72H2O; parallel silky fibers; fingernail scratches it\nV \u2014 specific gravity 1.95-1.96; streak white; supplied composition NaCaB5O6(OH)6\u00b75H2O; parallel fibers carry light like fiber optics ('TV rock'); very soft, low density\nW \u2014 Mohs hardness 6-6.5; specific gravity 2.8-2.95; streak white; supplied composition Ca2Al(AlSi3O10)(OH)2; pale green botryoidal masses; forms in cavities in basalt\nX \u2014 Mohs hardness 2.5-3; streak white; supplied composition K(Li,Al)3(Al,Si)4O10(F,OH)2; lilac to pink scaly mica; lithium-bearing; found in pegmatite\nY \u2014 Mohs hardness 6.5-7; specific gravity 3.57-3.73; streak white; supplied composition Ca3Al2(SiO4)3; green to orange-brown calcium garnet; forms in metamorphosed limestone (skarn)",
+            "source_reference": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": ""
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "rm-2027-b-mock-11 all25",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "accepted": [
+            "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "diorite-igneous",
+              "andesite-igneous",
+              "peridotite",
+              "pegmatite",
+              "fossil-limestone",
+              "fluorite",
+              "calcite",
+              "gypsum",
+              "halite",
+              "muscovite-mica",
+              "biotite",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite",
+              "hornblende",
+              "augite",
+              "talc",
+              "sulfur",
+              "barite",
+              "celestite-celestine",
+              "quartz",
+              "kyanite",
+              "staurolite",
+              "spodumene",
+              "zircon"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      },
+      "expected_points": 75
+    },
+    {
+      "name": "rm-2027-b-mock-11 first10",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "accepted": [
+            "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "diorite-igneous",
+              "andesite-igneous",
+              "peridotite",
+              "pegmatite",
+              "fossil-limestone",
+              "fluorite",
+              "calcite",
+              "gypsum",
+              "halite",
+              "muscovite-mica",
+              "biotite",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite",
+              "hornblende",
+              "augite",
+              "talc",
+              "sulfur",
+              "barite",
+              "celestite-celestine",
+              "quartz",
+              "kyanite",
+              "staurolite",
+              "spodumene",
+              "zircon"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite"
+      },
+      "expected_points": 30.0
+    },
+    {
+      "name": "rm-2027-b-mock-11 two swapped",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "accepted": [
+            "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "diorite-igneous",
+              "andesite-igneous",
+              "peridotite",
+              "pegmatite",
+              "fossil-limestone",
+              "fluorite",
+              "calcite",
+              "gypsum",
+              "halite",
+              "muscovite-mica",
+              "biotite",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite",
+              "hornblende",
+              "augite",
+              "talc",
+              "sulfur",
+              "barite",
+              "celestite-celestine",
+              "quartz",
+              "kyanite",
+              "staurolite",
+              "spodumene",
+              "zircon"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Andesite; B: Diorite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      },
+      "expected_points": 69.0
+    },
+    {
+      "name": "rm-2027-b-mock-11 blank",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "accepted": [
+            "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "diorite-igneous",
+              "andesite-igneous",
+              "peridotite",
+              "pegmatite",
+              "fossil-limestone",
+              "fluorite",
+              "calcite",
+              "gypsum",
+              "halite",
+              "muscovite-mica",
+              "biotite",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite",
+              "hornblende",
+              "augite",
+              "talc",
+              "sulfur",
+              "barite",
+              "celestite-celestine",
+              "quartz",
+              "kyanite",
+              "staurolite",
+              "spodumene",
+              "zircon"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Diorite"
+              ],
+              "B": [
+                "Andesite"
+              ],
+              "C": [
+                "Peridotite"
+              ],
+              "D": [
+                "Pegmatite"
+              ],
+              "E": [
+                "Fossil Limestone"
+              ],
+              "F": [
+                "Fluorite"
+              ],
+              "G": [
+                "Calcite"
+              ],
+              "H": [
+                "Gypsum"
+              ],
+              "I": [
+                "Halite"
+              ],
+              "J": [
+                "Muscovite"
+              ],
+              "K": [
+                "Biotite"
+              ],
+              "L": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "M": [
+                "Albite"
+              ],
+              "N": [
+                "Labradorite"
+              ],
+              "O": [
+                "Hornblende"
+              ],
+              "P": [
+                "Augite"
+              ],
+              "Q": [
+                "Talc"
+              ],
+              "R": [
+                "Sulfur"
+              ],
+              "S": [
+                "Barite"
+              ],
+              "T": [
+                "Celestite/Celestine"
+              ],
+              "U": [
+                "Quartz"
+              ],
+              "V": [
+                "Kyanite"
+              ],
+              "W": [
+                "Staurolite"
+              ],
+              "X": [
+                "Spodumene"
+              ],
+              "Y": [
+                "Zircon"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": ""
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "rm-2027-b-mock-11 complete calculation",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "A melt cools from 1180 to 860 degrees C in 8 minutes. Calculate its mean cooling rate, with units, and explain why this average alone cannot establish its final crystal size.",
+        "answer_spec": {
+          "answer": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition",
+          "accepted": [
+            "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: 40 degrees C per minute | Cooling rate is temperature change divided by elapsed time | Final crystal size also depends on the full cooling history or nucleation/composition",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "40 degrees C per minute",
+              "Cooling rate is temperature change divided by elapsed time",
+              "Final crystal size also depends on the full cooling history or nucleation/composition"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+      },
+      "expected_points": 6
+    },
+    {
+      "name": "rm-2027-b-mock-11 one calculation criterion",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "A melt cools from 1180 to 860 degrees C in 8 minutes. Calculate its mean cooling rate, with units, and explain why this average alone cannot establish its final crystal size.",
+        "answer_spec": {
+          "answer": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition",
+          "accepted": [
+            "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: 40 degrees C per minute | Cooling rate is temperature change divided by elapsed time | Final crystal size also depends on the full cooling history or nucleation/composition",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "40 degrees C per minute",
+              "Cooling rate is temperature change divided by elapsed time",
+              "Final crystal size also depends on the full cooling history or nucleation/composition"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "40 degrees C per minute"
+      },
+      "expected_points": 2.0
+    },
+    {
+      "name": "rm-2027-b-mock-11 wrong value/units",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "A melt cools from 1180 to 860 degrees C in 8 minutes. Calculate its mean cooling rate, with units, and explain why this average alone cannot establish its final crystal size.",
+        "answer_spec": {
+          "answer": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition",
+          "accepted": [
+            "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: 40 degrees C per minute | Cooling rate is temperature change divided by elapsed time | Final crystal size also depends on the full cooling history or nucleation/composition",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "40 degrees C per minute",
+              "Cooling rate is temperature change divided by elapsed time",
+              "Final crystal size also depends on the full cooling history or nucleation/composition"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "The result is 7000 kilograms per second."
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "rm-2027-b-mock-12 all25",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "accepted": [
+            "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "granite-igneous",
+              "basalt-igneous",
+              "pumice-igneous",
+              "coquina",
+              "breccia-sedimentary",
+              "bornite",
+              "galena",
+              "pyrite",
+              "chalcopyrite",
+              "celestite-celestine",
+              "barite",
+              "hematite",
+              "magnetite",
+              "calcite",
+              "fluorite",
+              "topaz",
+              "olivine",
+              "quartz",
+              "beryl",
+              "corundum",
+              "halite",
+              "gypsum",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      },
+      "expected_points": 75
+    },
+    {
+      "name": "rm-2027-b-mock-12 first10",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "accepted": [
+            "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "granite-igneous",
+              "basalt-igneous",
+              "pumice-igneous",
+              "coquina",
+              "breccia-sedimentary",
+              "bornite",
+              "galena",
+              "pyrite",
+              "chalcopyrite",
+              "celestite-celestine",
+              "barite",
+              "hematite",
+              "magnetite",
+              "calcite",
+              "fluorite",
+              "topaz",
+              "olivine",
+              "quartz",
+              "beryl",
+              "corundum",
+              "halite",
+              "gypsum",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine"
+      },
+      "expected_points": 30.0
+    },
+    {
+      "name": "rm-2027-b-mock-12 two swapped",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "accepted": [
+            "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "granite-igneous",
+              "basalt-igneous",
+              "pumice-igneous",
+              "coquina",
+              "breccia-sedimentary",
+              "bornite",
+              "galena",
+              "pyrite",
+              "chalcopyrite",
+              "celestite-celestine",
+              "barite",
+              "hematite",
+              "magnetite",
+              "calcite",
+              "fluorite",
+              "topaz",
+              "olivine",
+              "quartz",
+              "beryl",
+              "corundum",
+              "halite",
+              "gypsum",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: Basalt; B: Granite; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      },
+      "expected_points": 69.0
+    },
+    {
+      "name": "rm-2027-b-mock-12 blank",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+        "answer_spec": {
+          "answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "accepted": [
+            "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+          ],
+          "points": 75,
+          "rubric": "Award exactly 3 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+          "specimen_grid": {
+            "aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            }
+          },
+          "grading_context": {
+            "source": "https://msaweb.org/mineral-id-key/",
+            "specimens": [
+              "granite-igneous",
+              "basalt-igneous",
+              "pumice-igneous",
+              "coquina",
+              "breccia-sedimentary",
+              "bornite",
+              "galena",
+              "pyrite",
+              "chalcopyrite",
+              "celestite-celestine",
+              "barite",
+              "hematite",
+              "magnetite",
+              "calcite",
+              "fluorite",
+              "topaz",
+              "olivine",
+              "quartz",
+              "beryl",
+              "corundum",
+              "halite",
+              "gypsum",
+              "orthoclase-feldspar",
+              "albite",
+              "labradorite"
+            ],
+            "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+            "identity_aliases": {
+              "A": [
+                "Granite"
+              ],
+              "B": [
+                "Basalt"
+              ],
+              "C": [
+                "Pumice"
+              ],
+              "D": [
+                "Coquina"
+              ],
+              "E": [
+                "Breccia"
+              ],
+              "F": [
+                "Bornite"
+              ],
+              "G": [
+                "Galena"
+              ],
+              "H": [
+                "Pyrite"
+              ],
+              "I": [
+                "Chalcopyrite"
+              ],
+              "J": [
+                "Celestite/Celestine"
+              ],
+              "K": [
+                "Barite"
+              ],
+              "L": [
+                "Hematite"
+              ],
+              "M": [
+                "Magnetite"
+              ],
+              "N": [
+                "Calcite"
+              ],
+              "O": [
+                "Fluorite"
+              ],
+              "P": [
+                "Topaz"
+              ],
+              "Q": [
+                "Olivine"
+              ],
+              "R": [
+                "Quartz"
+              ],
+              "S": [
+                "Beryl"
+              ],
+              "T": [
+                "Corundum"
+              ],
+              "U": [
+                "Halite"
+              ],
+              "V": [
+                "Gypsum"
+              ],
+              "W": [
+                "Orthoclase/Microcline",
+                "orthoclase",
+                "microcline",
+                "potassium feldspar",
+                "K-feldspar"
+              ],
+              "X": [
+                "Albite"
+              ],
+              "Y": [
+                "Labradorite"
+              ]
+            },
+            "key_basis": "2027 official-list identities and independently documented specimen image records"
+          }
+        }
+      },
+      "student_answer": {
+        "text": ""
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "rm-2027-b-mock-12 complete calculation",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Two melts cool from 1200 to 900 degrees C: X takes 6 minutes and Y takes 30 minutes. Calculate both mean cooling rates and predict which generally develops larger crystals if all other conditions are equal.",
+        "answer_spec": {
+          "answer": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth",
+          "accepted": [
+            "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: X: 50 degrees C per minute | Y: 10 degrees C per minute | Y generally develops larger crystals because it has more time for growth",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "X: 50 degrees C per minute",
+              "Y: 10 degrees C per minute",
+              "Y generally develops larger crystals because it has more time for growth"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+      },
+      "expected_points": 6
+    },
+    {
+      "name": "rm-2027-b-mock-12 one calculation criterion",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Two melts cool from 1200 to 900 degrees C: X takes 6 minutes and Y takes 30 minutes. Calculate both mean cooling rates and predict which generally develops larger crystals if all other conditions are equal.",
+        "answer_spec": {
+          "answer": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth",
+          "accepted": [
+            "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: X: 50 degrees C per minute | Y: 10 degrees C per minute | Y generally develops larger crystals because it has more time for growth",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "X: 50 degrees C per minute",
+              "Y: 10 degrees C per minute",
+              "Y generally develops larger crystals because it has more time for growth"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "X: 50 degrees C per minute"
+      },
+      "expected_points": 2.0
+    },
+    {
+      "name": "rm-2027-b-mock-12 wrong value/units",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Two melts cool from 1200 to 900 degrees C: X takes 6 minutes and Y takes 30 minutes. Calculate both mean cooling rates and predict which generally develops larger crystals if all other conditions are equal.",
+        "answer_spec": {
+          "answer": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth",
+          "accepted": [
+            "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+          ],
+          "points": 6,
+          "rubric": "6 points total. Exactly 3 independent criteria, 2 points each; all 3 criteria sum to 6 points. Accept equivalent scientifically accurate wording. Treat named examples as examples, not an exhaustive list. Criteria: X: 50 degrees C per minute | Y: 10 degrees C per minute | Y generally develops larger crystals because it has more time for growth",
+          "criterion_count": 3,
+          "grading_context": {
+            "source": "https://www.nps.gov/subjects/geology/igneous.htm",
+            "criteria": [
+              "X: 50 degrees C per minute",
+              "Y: 10 degrees C per minute",
+              "Y generally develops larger crystals because it has more time for growth"
+            ],
+            "points_per_criterion": 2.0,
+            "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+          }
+        }
+      },
+      "student_answer": {
+        "text": "The result is 7000 kilograms per second."
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "b086 first question partial",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Use the supplied field notes as well as the landscape photograph. Name the two broad rock classes represented by young volcanic rocks and older gneiss basement.",
+        "answer_spec": {
+          "answer": "Igneous and metamorphic",
+          "accepted": [
+            "Igneous and metamorphic"
+          ],
+          "points": 2.0,
+          "rubric": "2 points total. 1 point for igneous | 1 point for metamorphic. Scientifically equivalent wording accepted.",
+          "grading_context": {
+            "supplementary_records": "Supplementary practice field notes: young volcanic rocks occur in the igneous complex; older gneiss basement is also represented. A landscape photograph alone cannot establish these rock classes.",
+            "source_reference": "Igneous and metamorphic",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "Igneous rocks."
+      },
+      "expected_points": 1
+    },
+    {
+      "name": "b086 labeled phenocrysts partial",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "For crystal panels A-D, name the mineral and select a compatible host from andesite, rhyolite, basalt, or more than one of these. Use the provided mineral observations; hosts are not unique to one rock type.",
+        "answer_spec": {
+          "answer": "A: Quartz; rhyolite or a quartz-bearing andesite; B: Biotite; andesite or rhyolite; C: Plagioclase; basalt, andesite or rhyolite; D: Olivine; basalt or a justified olivine-bearing andesite",
+          "accepted": [
+            "A: Quartz; rhyolite or a quartz-bearing andesite; B: Biotite; andesite or rhyolite; C: Plagioclase; basalt, andesite or rhyolite; D: Olivine; basalt or a justified olivine-bearing andesite"
+          ],
+          "points": 8.0,
+          "rubric": "8 points total. For each panel: 1 point for mineral and 1 for a compatible listed host; multiple scientifically appropriate hosts accepted. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "Quartz; rhyolite or a quartz-bearing andesite",
+              "rubric": "Half credit for quartz, half for rhyolite or a justified quartz-bearing andesite as compatible host.",
+              "criterion_count": 2
+            },
+            "B": {
+              "answer": "Biotite; andesite or rhyolite",
+              "rubric": "Half for biotite; half for andesite or rhyolite as a compatible host.",
+              "criterion_count": 2
+            },
+            "C": {
+              "answer": "Plagioclase; basalt, andesite or rhyolite",
+              "rubric": "Half for plagioclase feldspar; half for any of the listed compatible igneous hosts.",
+              "criterion_count": 2
+            },
+            "D": {
+              "answer": "Olivine; basalt or a justified olivine-bearing andesite",
+              "rubric": "Half for olivine; half for basalt or a justified olivine-bearing andesite as compatible host.",
+              "criterion_count": 2
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary practice observations: A is SiO2, hardness 7, no cleavage; B forms dark elastic sheets; C is a feldspar with fine striations and near-right-angle cleavage; D is a green Fe-Mg silicate with isolated tetrahedra and no prominent cleavage. The source does not establish unique host matches from photographs alone.",
+            "source_reference": "A: Quartz; rhyolite or a quartz-bearing andesite; B: Biotite; andesite or rhyolite; C: Plagioclase; basalt, andesite or rhyolite; D: Olivine; basalt or a justified olivine-bearing andesite",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: quartz; B: biotite, rhyolite; C: calcite; D: not answered"
+      },
+      "expected_points": 3
+    },
+    {
+      "name": "b086 QFL partial",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Use the supplied thin-section records and the QFL figure. For practice rocks A-C, name the appropriate sandstone type and select the matching labeled modal point A-F on the triangle. Answer as A: rock type, point; B: \u2026; C: \u2026. Practice-rock letters A-C identify rows in the data table; diagram-point letters A-F identify positions on the QFL triangle and are a separate label set.",
+        "answer_spec": {
+          "answer": "A: Lithic greywacke; F; B: Feldspathic greywacke; D; C: Arkose; E",
+          "accepted": [
+            "A: Lithic greywacke; F; B: Feldspathic greywacke; D; C: Arkose; E"
+          ],
+          "points": 6.0,
+          "rubric": "6 points total. A: 2 points, B: 2 points, C: 2 points. Within each row, 1 point for sandstone type and 1 point for matching diagram point; total 6 points. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "Lithic greywacke; F",
+              "rubric": "Half for greywacke/lithic wacke, half for point F.",
+              "criterion_count": 2
+            },
+            "B": {
+              "answer": "Feldspathic greywacke; D",
+              "rubric": "Half for greywacke/feldspathic wacke, half for point D.",
+              "criterion_count": 2
+            },
+            "C": {
+              "answer": "Arkose; E",
+              "rubric": "Half for arkose/arkosic arenite, half for point E.",
+              "criterion_count": 2
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary practice thin-section records (framework Q/F/L percentages exclude matrix): A: Q5/F9/L86 with 25% fine matrix; B: Q20/F40/L40 with 20% fine matrix; C: Q10/F80/L10 with 3% matrix. Matrix-rich A/B are wackes; matrix-poor C is feldspar-rich arenite.",
+            "source_reference": "A: Lithic greywacke; F; B: Feldspathic greywacke; D; C: Arkose; E",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: lithic greywacke, E; B: feldspathic greywacke, D"
+      },
+      "expected_points": 3
+    },
+    {
+      "name": "b086 primary-secondary first five",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Classify each mineral A-J as primary/host-stage or secondary relative to the supplied paragenetic record. Write one labeled classification per panel; the classification concerns this occurrence, not all occurrences of a species.",
+        "answer_spec": {
+          "answer": "A: primary; B: primary; C: secondary; D: primary; E: secondary; F: secondary; G: primary; H: primary; I: primary; J: secondary",
+          "accepted": [
+            "A: primary; B: primary; C: secondary; D: primary; E: secondary; F: secondary; G: primary; H: primary; I: primary; J: secondary"
+          ],
+          "points": 5.0,
+          "rubric": "5 points total. 0.5 point for each of ten classifications. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "B": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "C": {
+              "answer": "secondary",
+              "accepted": [
+                "secondary",
+                "secondary mineral"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "D": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "E": {
+              "answer": "secondary",
+              "accepted": [
+                "secondary",
+                "secondary mineral"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "F": {
+              "answer": "secondary",
+              "accepted": [
+                "secondary",
+                "secondary mineral"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "G": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "H": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "I": {
+              "answer": "primary",
+              "accepted": [
+                "primary",
+                "primary/host-stage"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            },
+            "J": {
+              "answer": "secondary",
+              "accepted": [
+                "secondary",
+                "secondary mineral"
+              ],
+              "rubric": "Full credit for the classification appropriate to the supplied stage; no credit for the opposite classification."
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Illustrative paragenetic record: G belongs to original carbonate host rock. A, B, D, H and I precipitated during the primary hydrothermal ore stage. C, E and F formed during later oxidation/alteration. J was deposited by later weathering-associated groundwater.",
+            "source_reference": "A: primary; B: primary; C: secondary; D: primary; E: secondary; F: secondary; G: primary; H: primary; I: primary; J: secondary",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: primary; B: primary; C: secondary; D: primary; E: secondary"
+      },
+      "expected_points": 2.5
+    },
+    {
+      "name": "b086 optical names without mechanisms",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "For panels C, E and F, name the optical effect and explain the responsible structure. Each labeled part is worth one third of the 4-point total; half of that part is for the effect and half for its cause.",
+        "answer_spec": {
+          "answer": "C: Aventurescence from reflective/scattering platy inclusions; E: Chatoyancy from aligned fibrous structure; F: Play of color from diffraction/interference by ordered silica spheres",
+          "accepted": [
+            "C: Aventurescence from reflective/scattering platy inclusions; E: Chatoyancy from aligned fibrous structure; F: Play of color from diffraction/interference by ordered silica spheres"
+          ],
+          "points": 4.0,
+          "rubric": "4 points total. Each of three labeled parts earns one third of 4 points; the effect and structural cause divide that part equally. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "C": {
+              "answer": "Aventurescence from reflective/scattering platy inclusions",
+              "rubric": "Half for aventurescence, half for platy inclusions reflecting/scattering light.",
+              "criterion_count": 2
+            },
+            "E": {
+              "answer": "Chatoyancy from aligned fibrous structure",
+              "rubric": "Half for chatoyancy/cat-eye band, half for aligned fibers.",
+              "criterion_count": 2
+            },
+            "F": {
+              "answer": "Play of color from diffraction/interference by ordered silica spheres",
+              "rubric": "Half for play of color, half for ordered-sphere diffraction/interference.",
+              "criterion_count": 2
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "Supplementary practice records: A is transparent yellow Fe-bearing crystalline silica; B is smoky brown crystalline silica with irradiation-related Al defects; C is translucent quartz with yellow Fe-bearing reflective plate-like inclusions; D was originally purple Fe-bearing quartz before heating to orange/yellow; E contains parallel fibrous silica with iron-bearing material and displays a moving band of light; F is hydrated amorphous silica with ordered spheres and play-of-color; G is banded microcrystalline silica; H is white quartz with abundant microscopic fluid/gas inclusions; I is opaque inclusion-rich microcrystalline silica; J is massive pale pink quartz with microscopic fibrous inclusions. For D, identify the recorded parent variety, not its post-treatment color variety; for E, either the tiger-eye/hawk-eye family name is accepted.",
+            "source_reference": "C: Aventurescence from reflective/scattering platy inclusions; E: Chatoyancy from aligned fibrous structure; F: Play of color from diffraction/interference by ordered silica spheres",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "C: aventurescence; E: chatoyancy; F: play of color"
+      },
+      "expected_points": 2
+    },
+    {
+      "name": "b086 depth correct",
+      "snapshot": {
+        "question_type": "numeric",
+        "stem": "In the illustrative replacement depth log, the first dark-dolomite-breccia interval extends from 1100 to 1200 m. Calculate the midpoint depth in kilometers. Give a number in km.",
+        "answer_spec": {
+          "answer": 1.15,
+          "points": 1.0,
+          "tolerance": 0.01,
+          "grading_context": {
+            "supplementary_records": "Illustrative replacement for missing source Image 4.1. The 1100-1200 m keyed interval is used to construct this practice log; this is not a recovered original diagram or an independently verified Tsumeb survey.",
+            "source_reference": "1.15",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "1.15"
+      },
+      "expected_points": 1
+    },
+    {
+      "name": "b086 depth tolerance boundary",
+      "snapshot": {
+        "question_type": "numeric",
+        "stem": "In the illustrative replacement depth log, the first dark-dolomite-breccia interval extends from 1100 to 1200 m. Calculate the midpoint depth in kilometers. Give a number in km.",
+        "answer_spec": {
+          "answer": 1.15,
+          "points": 1.0,
+          "tolerance": 0.01,
+          "grading_context": {
+            "supplementary_records": "Illustrative replacement for missing source Image 4.1. The 1100-1200 m keyed interval is used to construct this practice log; this is not a recovered original diagram or an independently verified Tsumeb survey.",
+            "source_reference": "1.15",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "1.16"
+      },
+      "expected_points": 1
+    },
+    {
+      "name": "b086 depth wrong units scale",
+      "snapshot": {
+        "question_type": "numeric",
+        "stem": "In the illustrative replacement depth log, the first dark-dolomite-breccia interval extends from 1100 to 1200 m. Calculate the midpoint depth in kilometers. Give a number in km.",
+        "answer_spec": {
+          "answer": 1.15,
+          "points": 1.0,
+          "tolerance": 0.01,
+          "grading_context": {
+            "supplementary_records": "Illustrative replacement for missing source Image 4.1. The 1100-1200 m keyed interval is used to construct this practice log; this is not a recovered original diagram or an independently verified Tsumeb survey.",
+            "source_reference": "1.15",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "1150"
+      },
+      "expected_points": 0
+    },
+    {
+      "name": "b086 Bowen partial sequence",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "Complete the Bowen diagram as four labeled answer groups: A: discontinuous minerals from high to low temperature; B: high- and low-temperature continuous-series endmembers; C: three residual low-temperature minerals; D: upward versus downward compositional enrichment. Each group is worth 1 point.",
+        "answer_spec": {
+          "answer": "A: Olivine, pyroxene, amphibole, biotite; B: Calcium-rich anorthite to sodium-rich albite; C: Potassium feldspar, muscovite, quartz; D: Mg/Fe upward; Na/K/Si downward",
+          "accepted": [
+            "A: Olivine, pyroxene, amphibole, biotite; B: Calcium-rich anorthite to sodium-rich albite; C: Potassium feldspar, muscovite, quartz; D: Mg/Fe upward; Na/K/Si downward"
+          ],
+          "points": 4.0,
+          "rubric": "4 points total. A: 0.25 per correctly ordered mineral: olivine, pyroxene, amphibole, biotite | B: 0.5 each for Ca-rich anorthite and Na-rich albite endpoints | C: one third of a point each for potassium feldspar, muscovite and quartz | D: 0.5 each for Mg/Fe upward and Na/K/Si downward. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "Olivine, pyroxene, amphibole, biotite",
+              "rubric": "One quarter credit per mineral in the correct position in this high-to-low-temperature order.",
+              "criterion_count": 4
+            },
+            "B": {
+              "answer": "Calcium-rich anorthite to sodium-rich albite",
+              "rubric": "Half credit for each correct continuous-series endpoint and direction.",
+              "criterion_count": 2
+            },
+            "C": {
+              "answer": "Potassium feldspar, muscovite, quartz",
+              "rubric": "One third credit per correct residual mineral; order is not required.",
+              "criterion_count": 3
+            },
+            "D": {
+              "answer": "Mg/Fe upward; Na/K/Si downward",
+              "rubric": "Half credit for each correct enrichment direction; do not require Al.",
+              "criterion_count": 2
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "",
+            "source_reference": "A: Olivine, pyroxene, amphibole, biotite; B: Calcium-rich anorthite to sodium-rich albite; C: Potassium feldspar, muscovite, quartz; D: Mg/Fe upward; Na/K/Si downward",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: olivine, pyroxene, amphibole"
+      },
+      "expected_points": 0.75
+    },
+    {
+      "name": "b086 weighted pearl formation partial",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "For organic specimen A, explain pearl formation (3 points). Then B: name one marine cultured pearl group (1 point); C: name one freshwater-origin or non-bead-nucleated cultured pearl category (1 point). Label your answers A-C.",
+        "answer_spec": {
+          "answer": "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl",
+          "accepted": [
+            "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl"
+          ],
+          "points": 5.0,
+          "rubric": "5 points total. A: 1 point each for pearl sac/mantle epithelial cells, calcium-carbonate nacre, and organic matrix deposition around an irritant/implant | B: 1 point for Akoya, South Sea or Tahitian marine cultured pearls; C: 1 point for freshwater cultured or keshi pearls; do not require a grain-of-sand nucleus. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant",
+              "points": 3,
+              "rubric": "One third each for pearl sac/mantle epithelium, calcium-carbonate nacre, and organic matrix deposition around an irritant/implant.",
+              "criterion_count": 3
+            },
+            "B": {
+              "answer": "Akoya",
+              "accepted": [
+                "South Sea",
+                "Tahitian",
+                "Akoya pearl",
+                "South Sea pearl",
+                "Tahitian pearl"
+              ],
+              "points": 1,
+              "rubric": "Full for a valid marine cultured pearl group such as Akoya, South Sea or Tahitian."
+            },
+            "C": {
+              "answer": "Freshwater cultured pearl",
+              "accepted": [
+                "Freshwater",
+                "Keshi",
+                "Keshi pearl",
+                "Freshwater pearl"
+              ],
+              "points": 1,
+              "rubric": "Full for freshwater cultured pearls or non-bead-nucleated keshi pearls."
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "",
+            "source_reference": "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "A: A pearl sac forms from mantle epithelial cells.; B: Akoya"
+      },
+      "expected_points": 2
+    },
+    {
+      "name": "b086 pearl duplicate category rejected",
+      "snapshot": {
+        "question_type": "short_answer",
+        "stem": "For organic specimen A, explain pearl formation (3 points). Then B: name one marine cultured pearl group (1 point); C: name one freshwater-origin or non-bead-nucleated cultured pearl category (1 point). Label your answers A-C.",
+        "answer_spec": {
+          "answer": "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl",
+          "accepted": [
+            "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl"
+          ],
+          "points": 5.0,
+          "rubric": "5 points total. A: 1 point each for pearl sac/mantle epithelial cells, calcium-carbonate nacre, and organic matrix deposition around an irritant/implant | B: 1 point for Akoya, South Sea or Tahitian marine cultured pearls; C: 1 point for freshwater cultured or keshi pearls; do not require a grain-of-sand nucleus. Scientifically equivalent wording accepted.",
+          "labeled_parts": {
+            "A": {
+              "answer": "Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant",
+              "points": 3,
+              "rubric": "One third each for pearl sac/mantle epithelium, calcium-carbonate nacre, and organic matrix deposition around an irritant/implant.",
+              "criterion_count": 3
+            },
+            "B": {
+              "answer": "Akoya",
+              "accepted": [
+                "South Sea",
+                "Tahitian",
+                "Akoya pearl",
+                "South Sea pearl",
+                "Tahitian pearl"
+              ],
+              "points": 1,
+              "rubric": "Full for a valid marine cultured pearl group such as Akoya, South Sea or Tahitian."
+            },
+            "C": {
+              "answer": "Freshwater cultured pearl",
+              "accepted": [
+                "Freshwater",
+                "Keshi",
+                "Keshi pearl",
+                "Freshwater pearl"
+              ],
+              "points": 1,
+              "rubric": "Full for freshwater cultured pearls or non-bead-nucleated keshi pearls."
+            }
+          },
+          "grading_context": {
+            "supplementary_records": "",
+            "source_reference": "A: Mantle epithelial cells form a pearl sac and deposit calcium-carbonate nacre with an organic matrix around an irritant or implant; B: Akoya; C: Freshwater cultured pearl",
+            "corrected_edition": true
+          }
+        }
+      },
+      "student_answer": {
+        "text": "B: Akoya; C: Akoya"
+      },
+      "expected_points": 1
+    }
+  ],
+  "results": {
+    "4": {
+      "points": 75.0,
+      "expected_points": 75,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "rationale": "25 of 25 labeled units credited."
+      }
+    },
+    "1": {
+      "points": 20.0,
+      "expected_points": 20.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
+        },
+        "label_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "rationale": "10 of 25 labeled units credited."
+      }
+    },
+    "0": {
+      "points": 50.0,
+      "expected_points": 50.0,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
+        },
+        "label_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
+        },
+        "rationale": "25 of 25 labeled units credited."
+      }
+    },
+    "3": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: Rhodochrosite; B: Stibnite; C: Tremolite; D: Kaolinite; E: Zincite; F: Beryl; G: Agate/Chalcedony; H: Celestite/Celestine; I: Graphite; J: Siderite; K: Rutile; L: Dioptase; M: Fluorapatite; N: Rhodonite; O: Orthoclase/Microcline; P: Goethite; Q: Stilbite; R: Dolomite; S: Chalcopyrite; T: Actinolite; U: Satin Spar (fibrous gypsum); V: Ulexite; W: Prehnite; X: Lepidolite; Y: Grossular"
+      }
+    },
+    "5": {
+      "points": 30.0,
+      "expected_points": 30.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "rationale": "10 of 25 labeled units credited."
+      }
+    },
+    "7": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      }
+    },
+    "8": {
+      "points": 6.0,
+      "expected_points": 6,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "accepted_key"
+      }
+    },
+    "9": {
+      "points": 2.0,
+      "expected_points": 2.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "partial",
+        "rationale": "The mean cooling rate is correct, but the answer omits the calculation basis and why average cooling rate alone cannot establish final crystal size.",
+        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+      }
+    },
+    "2": {
+      "points": 46.0,
+      "expected_points": 46.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0,
+          "A": 0.0,
+          "B": 0.0
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
+        },
+        "label_points": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
+        },
+        "rationale": "23 of 25 labeled units credited."
+      }
+    },
+    "11": {
+      "points": 75.0,
+      "expected_points": 75,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "rationale": "25 of 25 labeled units credited."
+      }
+    },
+    "12": {
+      "points": 30.0,
+      "expected_points": 30.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "rationale": "10 of 25 labeled units credited."
+      }
+    },
+    "6": {
+      "points": 69.0,
+      "expected_points": 69.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0,
+          "A": 0.0,
+          "B": 0.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "rationale": "23 of 25 labeled units credited."
+      }
+    },
+    "14": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      }
+    },
+    "15": {
+      "points": 6.0,
+      "expected_points": 6,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "accepted_key"
+      }
+    },
+    "13": {
+      "points": 69.0,
+      "expected_points": 69.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0,
+          "A": 0.0,
+          "B": 0.0
+        },
+        "points_per_label": 3.0,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 3.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "label_points": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 3.0,
+          "D": 3.0,
+          "E": 3.0,
+          "F": 3.0,
+          "G": 3.0,
+          "H": 3.0,
+          "I": 3.0,
+          "J": 3.0,
+          "K": 3.0,
+          "L": 3.0,
+          "M": 3.0,
+          "N": 3.0,
+          "O": 3.0,
+          "P": 3.0,
+          "Q": 3.0,
+          "R": 3.0,
+          "S": 3.0,
+          "T": 3.0,
+          "U": 3.0,
+          "V": 3.0,
+          "W": 3.0,
+          "X": 3.0,
+          "Y": 3.0
+        },
+        "rationale": "23 of 25 labeled units credited."
+      }
+    },
+    "10": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "incorrect",
+        "rationale": "The response gives an unrelated mass-flow value and does not provide the cooling rate, units, calculation basis, or explanation about crystal size.",
+        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+      }
+    },
+    "16": {
+      "points": 2.0,
+      "expected_points": 2.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "partial",
+        "rationale": "Correctly gives X's cooling rate as 50 \u00b0C per minute, but omits Y's rate and the crystal-size prediction.",
+        "expected": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+      }
+    },
+    "17": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "incorrect",
+        "rationale": "The answer gives an unrelated value and does not provide either cooling rate or the crystal-size prediction.",
+        "expected": "X: 50 degrees C per minute; Y: 10 degrees C per minute; Y generally develops larger crystals because it has more time for growth"
+      }
+    },
+    "18": {
+      "points": 1.0,
+      "expected_points": 1,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "partial",
+        "rationale": "Igneous is correct for one rock class, but the answer omits metamorphic.",
+        "expected": "Igneous and metamorphic"
+      }
+    },
+    "21": {
+      "points": 2.5,
+      "expected_points": 2.5,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0
+        },
+        "points_per_label": 0.5,
+        "label_max_points": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.5,
+          "E": 0.5,
+          "F": 0.5,
+          "G": 0.5,
+          "H": 0.5,
+          "I": 0.5,
+          "J": 0.5
+        },
+        "label_points": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.5,
+          "E": 0.5,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0
+        },
+        "rationale": "5 of 10 labeled units credited."
+      }
+    },
+    "19": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 0.5,
+          "B": 1.0,
+          "C": 0.0,
+          "D": 0.0
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0
+        },
+        "label_points": {
+          "A": 1.0,
+          "B": 2.0,
+          "C": 0.0,
+          "D": 0.0
+        },
+        "rationale": "1.5 of 4 labeled units credited."
+      }
+    },
+    "23": {
+      "points": 1.0,
+      "expected_points": 1,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "error_type": null,
+        "expected": 1.15,
+        "actual": 1.15,
+        "tolerance": 0.01
+      }
+    },
+    "24": {
+      "points": 1.0,
+      "expected_points": 1,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "error_type": null,
+        "expected": 1.15,
+        "actual": 1.16,
+        "tolerance": 0.01
+      }
+    },
+    "25": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "calculation_or_unit",
+        "expected": 1.15,
+        "actual": 1150.0,
+        "tolerance": 0.01
+      }
+    },
+    "20": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "C": 0.0,
+          "A": 0.5,
+          "B": 1.0
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0
+        },
+        "label_points": {
+          "A": 1.0,
+          "B": 2.0,
+          "C": 0.0
+        },
+        "rationale": "1.5 of 3 labeled units credited."
+      }
+    },
+    "22": {
+      "points": 2.0,
+      "expected_points": 2,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "C": 0.5,
+          "E": 0.5,
+          "F": 0.5
+        },
+        "points_per_label": 1.3333333333333333,
+        "label_max_points": {
+          "C": 1.3333333333333333,
+          "E": 1.3333333333333333,
+          "F": 1.3333333333333333
+        },
+        "label_points": {
+          "C": 0.667,
+          "E": 0.667,
+          "F": 0.667
+        },
+        "rationale": "1.5 of 3 labeled units credited."
+      }
+    },
+    "26": {
+      "points": 0.75,
+      "expected_points": 0.75,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "B": 0.0,
+          "C": 0.0,
+          "D": 0.0,
+          "A": 0.75
+        },
+        "points_per_label": 1.0,
+        "label_max_points": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0
+        },
+        "label_points": {
+          "A": 0.75,
+          "B": 0.0,
+          "C": 0.0,
+          "D": 0.0
+        },
+        "rationale": "0.75 of 4 labeled units credited."
+      }
+    },
+    "28": {
+      "points": 1.0,
+      "expected_points": 1,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 0.0,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "points_per_label": null,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 1.0,
+          "C": 1.0
+        },
+        "label_points": {
+          "A": 0.0,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "rationale": "1 of 3 labeled units credited."
+      }
+    },
+    "27": {
+      "points": 2.0,
+      "expected_points": 2,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "B": 1.0,
+          "C": 0.0,
+          "A": 0.3333333333333333
+        },
+        "points_per_label": null,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 1.0,
+          "C": 1.0
+        },
+        "label_points": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "rationale": "1.33333 of 3 labeled units credited."
+      }
+    }
+  },
+  "passed": true
+}

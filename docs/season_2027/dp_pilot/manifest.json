@@ -1,0 +1,1729 @@
+{
+  "pilot_id": "dp-freshwater-2027-timing-v1",
+  "target": "prod",
+  "created_at": "2026-10-23T20:10:15.996001+00:00",
+  "status": "awaiting_students",
+  "policy": {
+    "minimum_pairs_per_paper": 3,
+    "minimum_prepared_pairs_per_paper": 2,
+    "item_omission_review_fraction": 0.25,
+    "item_dwell_review_seconds": 180,
+    "prepared_omission_review_fraction": 0.1,
+    "duration_seconds": 3000
+  },
+  "policy_note": "Local screening heuristics, not official Science Olympiad calibration standards.",
+  "forms": [
+    {
+      "paper": "1",
+      "exam_id": 454,
+      "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 1",
+      "duration_minutes": 50,
+      "spec_sha256": "55495589d6c0bbd3df701cdeea5435dba52e3d8ed54542b029f6b3294c2f80c6",
+      "total_points": 129.0,
+      "items": [
+        {
+          "position": 1,
+          "question_id": 24989,
+          "question_version": 1,
+          "snapshot_sha256": "574aea09c93a63216a99a47a5bf7c70adcad50d80360d2ab0dd13a3556d2d955",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 2,
+          "question_id": 24990,
+          "question_version": 1,
+          "snapshot_sha256": "ba2e0a19e59a1099d2c627119c22ded7bf1de59c7a9995af84afcc6d7acde5d8",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 3,
+          "question_id": 24991,
+          "question_version": 1,
+          "snapshot_sha256": "0328e2ff4009ec745ccf2ae6fcb67774b38116c3885e8074df5ddf12e7d154b4",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 4,
+          "question_id": 24992,
+          "question_version": 1,
+          "snapshot_sha256": "18f085a05e9922eac53ed5a956dc1d7ce028f16383795654ef75ba081fbbe719",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 5,
+          "question_id": 24993,
+          "question_version": 1,
+          "snapshot_sha256": "8d3d2c241b6f4629225e4eb10a6ec94357921d7943451bfb193016d0b9277d64",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 6,
+          "question_id": 24994,
+          "question_version": 1,
+          "snapshot_sha256": "7b3982ab56381d0199d3869b01a02e62ad65bed55e4ae385add11a7f5c665ae1",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 7,
+          "question_id": 24995,
+          "question_version": 1,
+          "snapshot_sha256": "3ec790f9b863dce4dd1f3de64202cfa675879fa4e14434cf8ccedad3c90065a8",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Climatic controls (3.b)",
+          "figure_no": null
+        },
+        {
+          "position": 8,
+          "question_id": 24996,
+          "question_version": 1,
+          "snapshot_sha256": "626d9f9a6a21c8701e0f0d6342bad0ccfd2027166ccb5f5d1b8812c4058d9720",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": 2
+        },
+        {
+          "position": 9,
+          "question_id": 24997,
+          "question_version": 1,
+          "snapshot_sha256": "fe0f7278c5289082760576932058694a9742981edaff6246101d41cbe19bec91",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": 2
+        },
+        {
+          "position": 10,
+          "question_id": 24998,
+          "question_version": 1,
+          "snapshot_sha256": "b75d27cfa6517c5264119af5ccf98d4d74fd72e4dab53e7f6047e8b82075442b",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": 2
+        },
+        {
+          "position": 11,
+          "question_id": 24999,
+          "question_version": 1,
+          "snapshot_sha256": "454b2652930766e2a7c88022bb076f43a2326585ac78f1e173fd9445518036f7",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 12,
+          "question_id": 25000,
+          "question_version": 1,
+          "snapshot_sha256": "650d6bf9ccd23d5c6ce78c152fb934e481190b80512266059d858f934f85d8ad",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 13,
+          "question_id": 25001,
+          "question_version": 1,
+          "snapshot_sha256": "b43b4351a9a73779431eef2d8748732004041fca2508bccbaccdfa12f099b67a",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 14,
+          "question_id": 25002,
+          "question_version": 1,
+          "snapshot_sha256": "6dd75603265711954038fb3d185af5f465a35847c7e4261f093c8cb7b8c9798b",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 15,
+          "question_id": 25003,
+          "question_version": 1,
+          "snapshot_sha256": "ac8d549873d05438991d0cdbd54c29bca56879a88564ee6224618996227092f8",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 16,
+          "question_id": 25004,
+          "question_version": 1,
+          "snapshot_sha256": "295d73f2afc1d28704348b12292a61ffcc70e99b61b9b0caa813202da92b7da5",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 17,
+          "question_id": 25005,
+          "question_version": 1,
+          "snapshot_sha256": "186360d44eb722d3b32d6aad1176268fa7ed416452b6eaa0e75ec40430dd6191",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 18,
+          "question_id": 25006,
+          "question_version": 1,
+          "snapshot_sha256": "0b03297ec8b45bf2874423b05cc600693c7ff678214a6867773b49e39c7086bb",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 19,
+          "question_id": 25007,
+          "question_version": 1,
+          "snapshot_sha256": "4a38a0474ecbb2137729e18186d78a1c36919c362df73ee98adec78523496529",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 20,
+          "question_id": 25008,
+          "question_version": 1,
+          "snapshot_sha256": "5ee4a94d95c7c2e350e6ebe52e51e7d2ad411198fe94f3372aff224f76dbf04d",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 21,
+          "question_id": 25009,
+          "question_version": 1,
+          "snapshot_sha256": "f30143c2ff2abcdf8a543e4d136617bc260f896611be04ae081adec6f1e59b5f",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 22,
+          "question_id": 25010,
+          "question_version": 1,
+          "snapshot_sha256": "c180737081c36ac11ffa7b065e6e205da945336a946e5c3ceef15d7bf31ed5be",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 23,
+          "question_id": 25011,
+          "question_version": 1,
+          "snapshot_sha256": "69f83ab0cadc07107d9dd74d8772797dc98ab4aabffe06901f6f36760f3de9f8",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 24,
+          "question_id": 25012,
+          "question_version": 1,
+          "snapshot_sha256": "f85cc0c60f2d062673d5c52e7ca47a852743080e5b36396c3c0144c2512758f4",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 25,
+          "question_id": 25013,
+          "question_version": 1,
+          "snapshot_sha256": "62bb26015f0e7d36d13e10411c73f5a68128cd7e625fd8e2cbcf85d062bb98dd",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 26,
+          "question_id": 25014,
+          "question_version": 1,
+          "snapshot_sha256": "2b18b6aafb8104e2a520dd24614190c9e2e8fa9a6d0259d5f571bed8751eeb58",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 27,
+          "question_id": 25015,
+          "question_version": 1,
+          "snapshot_sha256": "bd303f3d5e3ba219340ada696bc0b748fa07ef2f9475a625bc3f49c8e80d07ea",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 28,
+          "question_id": 25016,
+          "question_version": 1,
+          "snapshot_sha256": "81e0253cbf4af6a6c708c077cce325c2f1ec1b5f0cbd8e4cffb4287d16aefdb0",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 29,
+          "question_id": 25017,
+          "question_version": 1,
+          "snapshot_sha256": "03c818322c6100bfdf13f9d54c4504bec21a3bdd5ef550c41381bfd2430c3380",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 30,
+          "question_id": 25018,
+          "question_version": 1,
+          "snapshot_sha256": "883b6c9c51f50a3e25077e759f1131871269beda35bd49296da394edcaae303d",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 31,
+          "question_id": 25019,
+          "question_version": 1,
+          "snapshot_sha256": "4013cfb6dd345ab25a9db5c2d30e3dfcc872e197bf4b17dffdcbef2233813123",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 32,
+          "question_id": 25020,
+          "question_version": 1,
+          "snapshot_sha256": "2bd0ecf12dce5cecfd09e1c659b7069f982eca733f3dbd11372a0b92ac7d8ac4",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 5
+        },
+        {
+          "position": 33,
+          "question_id": 25021,
+          "question_version": 1,
+          "snapshot_sha256": "ad90a41901026b85f1414c6eaed8e5870c3bd4cc79c57d95902ddfb2ed119a77",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 5
+        },
+        {
+          "position": 34,
+          "question_id": 25022,
+          "question_version": 1,
+          "snapshot_sha256": "0f5a03bb6ec8375663d9b95593de1eb14f27d682b4d312bb192cf2322e800f95",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Karst (3.g.vi)",
+          "figure_no": null
+        },
+        {
+          "position": 35,
+          "question_id": 25023,
+          "question_version": 1,
+          "snapshot_sha256": "a80c72dd8061be0b47b95e0967322cd42e29b3e9efcde0190ae744ece5f00db5",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": 6
+        },
+        {
+          "position": 36,
+          "question_id": 25024,
+          "question_version": 1,
+          "snapshot_sha256": "beb4b915627c8beb2ff3de6a59b3ef895a57c50a1630b2d215e61f48edad09c4",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 6
+        },
+        {
+          "position": 37,
+          "question_id": 25025,
+          "question_version": 1,
+          "snapshot_sha256": "a47159280b42bc5a2904db1cbcfcae17ee4ebb13bb7c8e5ce699a6e78a61c339",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 6
+        },
+        {
+          "position": 38,
+          "question_id": 25026,
+          "question_version": 1,
+          "snapshot_sha256": "7c80e8604f63f5e239c4caa81310df45cb55dfd4e2ff2d0157895d4a1bd5e523",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": 6
+        },
+        {
+          "position": 39,
+          "question_id": 25027,
+          "question_version": 1,
+          "snapshot_sha256": "c51c803ee413a8b736b3403a2960df7ed9f424a08ca5551ee56c24adf448560a",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 40,
+          "question_id": 25028,
+          "question_version": 1,
+          "snapshot_sha256": "f97c603e10c04ed7aee8dca56a3c7b1c199e380276d5552b3efa220f08a7a54c",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 41,
+          "question_id": 25029,
+          "question_version": 1,
+          "snapshot_sha256": "fcf9989e1cb0f27a90d8bf53da7657da4f43493314e9a388daad73c04bb25a79",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 7
+        },
+        {
+          "position": 42,
+          "question_id": 25030,
+          "question_version": 1,
+          "snapshot_sha256": "5411fd375d9b1377a81d6eef33b430a781a9624285d0eadfcea48ab1eecd02b1",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 7
+        },
+        {
+          "position": 43,
+          "question_id": 25031,
+          "question_version": 1,
+          "snapshot_sha256": "7dbc574e1d12529026f12d59ef32ba64ecc652795faf761841a3b8ec286377b1",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 7
+        },
+        {
+          "position": 44,
+          "question_id": 25032,
+          "question_version": 1,
+          "snapshot_sha256": "f6345db2af1c10e847df76378a5cb77e37278338782a4e25cfd7a724acb25362",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": null
+        },
+        {
+          "position": 45,
+          "question_id": 25033,
+          "question_version": 1,
+          "snapshot_sha256": "2a179a7c88f450daea85330b5509d1341c50678a642322113b3a0ca97386faa0",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 8
+        },
+        {
+          "position": 46,
+          "question_id": 25034,
+          "question_version": 1,
+          "snapshot_sha256": "92edc847712737a5362f9597e3c9e2994895b84b673e170899dfe7aa53183d49",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 8
+        },
+        {
+          "position": 47,
+          "question_id": 25035,
+          "question_version": 1,
+          "snapshot_sha256": "53ffa187517eb5e45c6ce9780b3d1aedd49c9198f3002c85e47cf484198b91b3",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": null
+        },
+        {
+          "position": 48,
+          "question_id": 25036,
+          "question_version": 1,
+          "snapshot_sha256": "7b46dbb93fd5e6c6261bb94ebc9f9e83202d567102cff916c4d227ad68d0868a",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": 9
+        },
+        {
+          "position": 49,
+          "question_id": 25037,
+          "question_version": 1,
+          "snapshot_sha256": "e2dc167d55a4b45f0642fd8511a733f722e9184d6b1976035982cff6fc75aec3",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": 9
+        },
+        {
+          "position": 50,
+          "question_id": 25038,
+          "question_version": 1,
+          "snapshot_sha256": "e31e732eba7d098f532eafefb676d82d0e05dbb9bb197eab211a2aed7bd65546",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": null
+        },
+        {
+          "position": 51,
+          "question_id": 25039,
+          "question_version": 1,
+          "snapshot_sha256": "0049faa190a10287f389aea0f5f2cfdb4372f7eed13da3327308bd72b36f3689",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 10
+        },
+        {
+          "position": 52,
+          "question_id": 25040,
+          "question_version": 1,
+          "snapshot_sha256": "c39060ab235c273da17ee99bccc69257696e60f4bb1454d0f46dc0dc82f120e5",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 10
+        },
+        {
+          "position": 53,
+          "question_id": 25041,
+          "question_version": 1,
+          "snapshot_sha256": "9afcfc02c2a5c33ccf92216462a63744c88b399c3335d96faa2dae2ad6e2845f",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 54,
+          "question_id": 25042,
+          "question_version": 1,
+          "snapshot_sha256": "6840f86024fbdc6c3375694163e8341dc435753dcb09a717f26a25af542211ef",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 55,
+          "question_id": 25043,
+          "question_version": 1,
+          "snapshot_sha256": "2a47faf64b6d64e261a39a96cc42ae17529a9d5ed6d88c89f88a1ca3ee9aa693",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 56,
+          "question_id": 25044,
+          "question_version": 1,
+          "snapshot_sha256": "6b19d498f0533658f26c0232af63c8986ceb22de7c2de75f0026ed7d9462b30d",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": null
+        }
+      ]
+    },
+    {
+      "paper": "2",
+      "exam_id": 455,
+      "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 2",
+      "duration_minutes": 50,
+      "spec_sha256": "42591d06d37e5b8d49473fcd3b7bcb1349452bd0648cae05347ce88f389665fd",
+      "total_points": 126.0,
+      "items": [
+        {
+          "position": 1,
+          "question_id": 25045,
+          "question_version": 1,
+          "snapshot_sha256": "0acae3c78769f3d6746d0efeae83fad5bb0fd2b6278349cbac39a1ce18dc9d79",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": 1
+        },
+        {
+          "position": 2,
+          "question_id": 25046,
+          "question_version": 1,
+          "snapshot_sha256": "423ad3e6021279862ed0397c905d062441085895db6e492066279dd5e4499433",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": 1
+        },
+        {
+          "position": 3,
+          "question_id": 25047,
+          "question_version": 1,
+          "snapshot_sha256": "40f895e744e595b267ab35f4118bde84c9f000563503250b9cc972394163e074",
+          "points": 4.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": 1
+        },
+        {
+          "position": 4,
+          "question_id": 25048,
+          "question_version": 1,
+          "snapshot_sha256": "e12380d7d8922fe684b4a795ceb38cf0c4dde256abf2e63e6a21fe37966da138",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": 1
+        },
+        {
+          "position": 5,
+          "question_id": 25049,
+          "question_version": 1,
+          "snapshot_sha256": "ffcdbb7f703b867c2360ba5a15381b8e2826aea2e72526afd13c14377b8b8bff",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 6,
+          "question_id": 25050,
+          "question_version": 1,
+          "snapshot_sha256": "e75421cad5b0941aa2c8c41e5c23c88995cf70a715bdb9baae471a3f072aad6e",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 7,
+          "question_id": 25051,
+          "question_version": 1,
+          "snapshot_sha256": "16cdad60a1ab8ad28cb43e3328fd15cb816ddf6bd859d65010608e594f9ac2ab",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 8,
+          "question_id": 25052,
+          "question_version": 1,
+          "snapshot_sha256": "95e34b37a3d4af7a676dfe31653a5c89befff875f7d4ea160efedad513b0d1b5",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 2
+        },
+        {
+          "position": 9,
+          "question_id": 25053,
+          "question_version": 1,
+          "snapshot_sha256": "5101583f79105f78b8bac252c195c744540804bbe1a55e3445ee307f14f2d27f",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 2
+        },
+        {
+          "position": 10,
+          "question_id": 25054,
+          "question_version": 1,
+          "snapshot_sha256": "e6b012fd956476acfb536b3f0d43bd826410f066678b34e5475b7af26fbb7657",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 2
+        },
+        {
+          "position": 11,
+          "question_id": 25055,
+          "question_version": 1,
+          "snapshot_sha256": "216819c46d90c1ee872e2803dc38430234bd71f3743cc91aecfa44079602e7f4",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Climatic controls (3.b)",
+          "figure_no": null
+        },
+        {
+          "position": 12,
+          "question_id": 25056,
+          "question_version": 1,
+          "snapshot_sha256": "c44c07797457c3570d9686dca3d3db3ae2f5ef034791af73cad262648ac1e70a",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 13,
+          "question_id": 25057,
+          "question_version": 1,
+          "snapshot_sha256": "8e642cda67e01efe614e4fc7afd271b79cad9a2feb25354a9912776fef6ad0f6",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 14,
+          "question_id": 25058,
+          "question_version": 1,
+          "snapshot_sha256": "35afac4ee848f8d10891a8f97283735db238fa9803defbabaa1a03244701da3c",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 15,
+          "question_id": 25059,
+          "question_version": 1,
+          "snapshot_sha256": "faf51701b39924f12a6c5cb13f0a6d831a126d46d65e13578dd860d990eee936",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 16,
+          "question_id": 25060,
+          "question_version": 1,
+          "snapshot_sha256": "d113fef054d9f3561f7d741b326af00522c548b4f6f20e3289da006c5c1e78e6",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 17,
+          "question_id": 25061,
+          "question_version": 1,
+          "snapshot_sha256": "87152dd1b3f3e3d45248bbad3b4b3ea1743ca3731a00c8925253f89b30f0b5c5",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 18,
+          "question_id": 25062,
+          "question_version": 1,
+          "snapshot_sha256": "0f844dae6352cb5bce4ec9c439c9a7c8cfa9ebdabfd83545ea13b0904556dee6",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 19,
+          "question_id": 25063,
+          "question_version": 1,
+          "snapshot_sha256": "32be17ffd14244631e740cb52f0fccb50afd7f78d81806c7b0c859adab24686f",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 20,
+          "question_id": 25064,
+          "question_version": 1,
+          "snapshot_sha256": "c1b1de9fb7d4ebae003fffa00a6cbf4d2a165103721e477772c60a1231174204",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 21,
+          "question_id": 25065,
+          "question_version": 1,
+          "snapshot_sha256": "aeea79e5b020efb2525824ab5cafdeb306828c5eb973078498d975be6cebcdb5",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 22,
+          "question_id": 25066,
+          "question_version": 1,
+          "snapshot_sha256": "97e3ca15f0b1ad5e57a92b1bb6af868b1b68b334bbce01059e05b1aaf27bf669",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 23,
+          "question_id": 25067,
+          "question_version": 1,
+          "snapshot_sha256": "ec979aa280b3000b2111937b5860dae23c547f4cd377d333a5e2e584953eb34e",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 24,
+          "question_id": 25068,
+          "question_version": 1,
+          "snapshot_sha256": "758720314886d4d23c04382898caec241d8c4dc1482e59588e46b09067ec26da",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 25,
+          "question_id": 25069,
+          "question_version": 1,
+          "snapshot_sha256": "b6db7f683c0f37fb6124dcad48741aa5297f938a6abb8c961c99ef9d716e992c",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 26,
+          "question_id": 25070,
+          "question_version": 1,
+          "snapshot_sha256": "29dfa296eb0196bc3a8b4517450981da9e1e1fb9ce18139d2cc2a347e81c9ab4",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 27,
+          "question_id": 25071,
+          "question_version": 1,
+          "snapshot_sha256": "cc7429d6f14690ebf0a8e69195430d7a07a8a3d2d12e112d9d78c36661d3645e",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 28,
+          "question_id": 25072,
+          "question_version": 1,
+          "snapshot_sha256": "ccb078ca5e76af11963a552f2d49c0415c8a82249676e5e30a4fce03a7e24e6f",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 29,
+          "question_id": 25073,
+          "question_version": 1,
+          "snapshot_sha256": "cd9ccb302fb80bf4568518dda4a4e1d929113f52d7d551a5174c8b7aaa18cafc",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 30,
+          "question_id": 25074,
+          "question_version": 1,
+          "snapshot_sha256": "83ea87fb435a4b13c25b48395916c76012eb2af542f3b07988421ec408a14150",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 31,
+          "question_id": 25075,
+          "question_version": 1,
+          "snapshot_sha256": "8d1b28c7fdc01141d0c22ad3810e4eb22475e7dddffaebfdb5cc88354ca4fe4c",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 32,
+          "question_id": 25076,
+          "question_version": 1,
+          "snapshot_sha256": "0b365b6d1a6cafa4c736a7ea6a156eb4028c294c4d58bfc00dd88d387bf9a0ef",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 33,
+          "question_id": 25077,
+          "question_version": 1,
+          "snapshot_sha256": "5a3e68f95087b427c0db684b80dc62355754ca2d2faedb850ae6515bc67a6255",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 34,
+          "question_id": 25078,
+          "question_version": 1,
+          "snapshot_sha256": "372442f11cc4d485f418c2bb362556aa04f9f24b540420724976ddc400b3bd25",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 35,
+          "question_id": 25079,
+          "question_version": 1,
+          "snapshot_sha256": "26a280df167c3f360d78721fffc66df6ee7611e188b097ed09c2fa4bc5dd4874",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 36,
+          "question_id": 25080,
+          "question_version": 1,
+          "snapshot_sha256": "e5ada82b3ad9b61d2d63fbeff18c8a80d605d0784cf76472f87561246ea928a2",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Karst (3.g.vi)",
+          "figure_no": null
+        },
+        {
+          "position": 37,
+          "question_id": 25081,
+          "question_version": 1,
+          "snapshot_sha256": "734564470ad58879daf7d4da8da368a36595282cfaca13ee686ed88bd0a5cfa4",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 38,
+          "question_id": 25082,
+          "question_version": 1,
+          "snapshot_sha256": "1306741368bafa1d11d550bdf87b2f6491015739c8ba4eb6af93442ccaf7275f",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 39,
+          "question_id": 25083,
+          "question_version": 1,
+          "snapshot_sha256": "dc7bad269451dd91e7969f7bf63fb87af664f81048f81d75b0d60a93855c2bf6",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 40,
+          "question_id": 25084,
+          "question_version": 1,
+          "snapshot_sha256": "23a44332a6519702164b44c30ca635b5e0572630264d97a660c0d5aa5720a58c",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 41,
+          "question_id": 25085,
+          "question_version": 1,
+          "snapshot_sha256": "b11b8b3e8516daa1c036fbb915a73834adc2d11bc1b15f1de6b4fdb230a75bb6",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 42,
+          "question_id": 25086,
+          "question_version": 1,
+          "snapshot_sha256": "b74e729fba4ddd0781a06b4581eadd74ad4685c0e4817e8e2a7a6c90a1d3900d",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 43,
+          "question_id": 25087,
+          "question_version": 1,
+          "snapshot_sha256": "65e4f568d8071382694b81bc1850bc2451d65a41f658468c72601af0db5d9f9c",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 44,
+          "question_id": 25088,
+          "question_version": 1,
+          "snapshot_sha256": "298028ee47ca5ae07366f6258088e2e81200544ba22ec421cda8ea1630531489",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 45,
+          "question_id": 25089,
+          "question_version": 1,
+          "snapshot_sha256": "eddd141303c7414e1e928ec33f3cff444858ceb182f4faa6ac941561280799ed",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": null
+        },
+        {
+          "position": 46,
+          "question_id": 25090,
+          "question_version": 1,
+          "snapshot_sha256": "31d9cc5863d7830a687436edf9ff74164405166db2bb2d3f0924fe25b7c687d5",
+          "points": 3.0,
+          "type": "single_choice",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 9
+        },
+        {
+          "position": 47,
+          "question_id": 25091,
+          "question_version": 1,
+          "snapshot_sha256": "1efdfefb2407548d54abecec15ce554a96a7201fad35856b6db37bf990825d97",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 9
+        },
+        {
+          "position": 48,
+          "question_id": 25092,
+          "question_version": 1,
+          "snapshot_sha256": "248b8713ddd3bf54a32c10161169d938f67766a41d88e125dae54d2a46e448a7",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": null
+        },
+        {
+          "position": 49,
+          "question_id": 25093,
+          "question_version": 1,
+          "snapshot_sha256": "a1dbfb9e37138c975519d288657ef7c0fe99234fa9eea96ab8f790d6b58e197e",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": null
+        },
+        {
+          "position": 50,
+          "question_id": 25094,
+          "question_version": 1,
+          "snapshot_sha256": "47ea5ec69449a471e2dddc120b5cc146effc69bf719d21e5676b0a013420b97f",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": null
+        },
+        {
+          "position": 51,
+          "question_id": 25095,
+          "question_version": 1,
+          "snapshot_sha256": "0a3f694053fa080580190fe7bacd922f3d89f5758b092d7a88b148e6c32ed2ce",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": null
+        },
+        {
+          "position": 52,
+          "question_id": 25096,
+          "question_version": 1,
+          "snapshot_sha256": "476925d9b272bd3d0c1c19ec06ec705c6dec10231c8e4136b675963cd6c31d24",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 10
+        },
+        {
+          "position": 53,
+          "question_id": 25097,
+          "question_version": 1,
+          "snapshot_sha256": "4e1c79de31450d08c40812c851360a84daa7653ab87112f7f479f6b054982575",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 10
+        },
+        {
+          "position": 54,
+          "question_id": 25098,
+          "question_version": 1,
+          "snapshot_sha256": "e5439ef3cd8e4a18522f3ece18f23adb8353e1a21531240b2b05d157e0ddd286",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 10
+        },
+        {
+          "position": 55,
+          "question_id": 25099,
+          "question_version": 1,
+          "snapshot_sha256": "b1ad15756e449205c71f9ee0bbcc89ca4bc20632232f5385ad6491acd89cc8ef",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": null
+        }
+      ]
+    },
+    {
+      "paper": "3",
+      "exam_id": 456,
+      "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 3",
+      "duration_minutes": 50,
+      "spec_sha256": "4fd06624d3bd861447e4952389dc5411caf4419d9276b7a2c8855f3265eed863",
+      "total_points": 129.0,
+      "items": [
+        {
+          "position": 1,
+          "question_id": 25100,
+          "question_version": 1,
+          "snapshot_sha256": "35538608800358648cc81788b75bf6416130c8119f47912ed309773da9b9d4ee",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 2,
+          "question_id": 25101,
+          "question_version": 1,
+          "snapshot_sha256": "bcb58da4407260f4e90bee135c8974545a85db63bf9638108a93f9c09e799624",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 3,
+          "question_id": 25102,
+          "question_version": 1,
+          "snapshot_sha256": "df3b4e1e52e93c33c477cf8c0cf58f0db63e3607dcb92e57d10b7b7159cd8b06",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Hydrologic cycle, water budgets (3.a)",
+          "figure_no": null
+        },
+        {
+          "position": 4,
+          "question_id": 25103,
+          "question_version": 1,
+          "snapshot_sha256": "440890e11a23160c217a5847b6eea3c12cf6004a2826bff2c643ddb483b819fe",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 5,
+          "question_id": 25104,
+          "question_version": 1,
+          "snapshot_sha256": "921b22f7b90efbd3cf99c6d92ce9f0e79ca13da901d0be80900ed1a088ddc988",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 6,
+          "question_id": 25105,
+          "question_version": 1,
+          "snapshot_sha256": "c196d2d8ae36d7186c0fde1a800a0711f49fd6dba247859498d9eb14463323cc",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Climatic controls (3.b)",
+          "figure_no": 1
+        },
+        {
+          "position": 7,
+          "question_id": 25106,
+          "question_version": 1,
+          "snapshot_sha256": "29ab83455c422b54b48ef13dae8ca03eb9cae5da6b2efcfb1b81dc25bd7e2097",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Climatic controls (3.b)",
+          "figure_no": null
+        },
+        {
+          "position": 8,
+          "question_id": 25107,
+          "question_version": 1,
+          "snapshot_sha256": "1bc7faed02e11533ceb9e063f7f82b67168f64e647d5779dfc98a040bd3cdcc7",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Climatic controls (3.b)",
+          "figure_no": null
+        },
+        {
+          "position": 9,
+          "question_id": 25108,
+          "question_version": 1,
+          "snapshot_sha256": "3966d8b8b1fac85ab40761c2f263fca45037f38bf3fa5ff459e045c4093d6d25",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": 2
+        },
+        {
+          "position": 10,
+          "question_id": 25109,
+          "question_version": 1,
+          "snapshot_sha256": "27f47d6d74d00a7efd7f7cd8f79ddba5a882fabfd99420979082bb5297878669",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": 2
+        },
+        {
+          "position": 11,
+          "question_id": 25110,
+          "question_version": 1,
+          "snapshot_sha256": "31cbec936e0e391d4833c23200abd30a1dee25e346f3f1f6b419404fb8331f6f",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Drainage basins and stream networks (3.c)",
+          "figure_no": null
+        },
+        {
+          "position": 12,
+          "question_id": 25111,
+          "question_version": 1,
+          "snapshot_sha256": "31c906681ad163ce8676d603eeddb8ba5c42e68ba4450aa891e816faf09d3524",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 13,
+          "question_id": 25112,
+          "question_version": 1,
+          "snapshot_sha256": "34b637164833575cfc4c7ccd913b817b258fff9f3db2a006b4e7158041b8e671",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": 3
+        },
+        {
+          "position": 14,
+          "question_id": 25113,
+          "question_version": 1,
+          "snapshot_sha256": "851bea8ec7112f6c9006ff46210a83ce4ac698c34a5ce32a4c35803f9828a0fa",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 15,
+          "question_id": 25114,
+          "question_version": 1,
+          "snapshot_sha256": "a3198eba15dc9ad22f0cd87575d145b025a46d934cea908c550e4efe67ae9890",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 16,
+          "question_id": 25115,
+          "question_version": 1,
+          "snapshot_sha256": "90edbdc0387d13118f64b1f8403834580329f3e072d217e778298c5fb315b431",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
+          "figure_no": null
+        },
+        {
+          "position": 17,
+          "question_id": 25116,
+          "question_version": 1,
+          "snapshot_sha256": "332fa4b1cfa8a000d4ad5f79c7b7a09f66a3d55e16140a9ba442f5f9ae99208c",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 18,
+          "question_id": 25117,
+          "question_version": 1,
+          "snapshot_sha256": "2a405171767a48adb5f030d4dd5b5e5d5c6066130d8d3135b842a064ff1da551",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 19,
+          "question_id": 25118,
+          "question_version": 1,
+          "snapshot_sha256": "97a2c6ff1344113926f019099605611dd62aeb665a19a25360d6e4a7c64aa984",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": 4
+        },
+        {
+          "position": 20,
+          "question_id": 25119,
+          "question_version": 1,
+          "snapshot_sha256": "7c0639c508517391f0ad295cb392db2b3c39cc086f120ff7d00cb200549647ff",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 21,
+          "question_id": 25120,
+          "question_version": 1,
+          "snapshot_sha256": "af3babd777967777fe278bcdbb9e592ae078732a134d063840e638187d527c8e",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 22,
+          "question_id": 25121,
+          "question_version": 1,
+          "snapshot_sha256": "6cda64b02d91827971bc5d3f49d2c39f0fe05cbc80dff8dec91564632cbf5b6e",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
+          "figure_no": null
+        },
+        {
+          "position": 23,
+          "question_id": 25122,
+          "question_version": 1,
+          "snapshot_sha256": "737904fe0640e5c5945d9bca625f2a123a3f46a63efa00231294f60f8aa96e5d",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 24,
+          "question_id": 25123,
+          "question_version": 1,
+          "snapshot_sha256": "c45167592df548638543bbd968bf2fc240d80cc0b18e9ed95003e1d61ba44d5a",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 25,
+          "question_id": 25124,
+          "question_version": 1,
+          "snapshot_sha256": "881221b2b2d97b0d3fbe1c5796931cd8654f5850f724ab72e3d73becc8a28f8e",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": 5
+        },
+        {
+          "position": 26,
+          "question_id": 25125,
+          "question_version": 1,
+          "snapshot_sha256": "0b1feaff774693dcbcc189cb8e2b3b6b9bda23ae052aa7eddcd7f6ca78c8562d",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 27,
+          "question_id": 25126,
+          "question_version": 1,
+          "snapshot_sha256": "78fdd3a1aec822bb3d2f6059cdac32a480d1fd20a04c546a8815580c5a56eb61",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 28,
+          "question_id": 25127,
+          "question_version": 1,
+          "snapshot_sha256": "ae78a33a21f0654a6e311b72b861ad37ca7671d83a6aaae5c13ab2a9d9c6da79",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 29,
+          "question_id": 25128,
+          "question_version": 1,
+          "snapshot_sha256": "bc3b3dba571c22a82571222702816787c12b202adac0265db0619116d167f1c9",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 30,
+          "question_id": 25129,
+          "question_version": 1,
+          "snapshot_sha256": "928754197537597ab79f87185663d92626be0fbc781ffa1d204122cc363c9e7d",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 31,
+          "question_id": 25130,
+          "question_version": 1,
+          "snapshot_sha256": "e145a6681bf1df42bf1e723c7552f9ad68b196b2e693f818db3aa2c526a7806b",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 32,
+          "question_id": 25131,
+          "question_version": 1,
+          "snapshot_sha256": "4cef185ecaf13125f0707dbb5de065c5700ebe54202e40d1b5dce72e324e64c5",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Groundwater and aquifers (3.g)",
+          "figure_no": null
+        },
+        {
+          "position": 33,
+          "question_id": 25132,
+          "question_version": 1,
+          "snapshot_sha256": "cea88b6e1593c9a150df48dc0c8d0df3cef4ea15d4b8707d4fc1509ead453665",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 34,
+          "question_id": 25133,
+          "question_version": 1,
+          "snapshot_sha256": "c88bbbb6dbbe1bc7250d36dbed8f174c7a0923a3a70534350ec57ef660f20da4",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 35,
+          "question_id": 25134,
+          "question_version": 1,
+          "snapshot_sha256": "3e35d50d45fb9bf773ab4eb930921260542e0629180066d257d2fee334e5d04b",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": 6
+        },
+        {
+          "position": 36,
+          "question_id": 25135,
+          "question_version": 1,
+          "snapshot_sha256": "9670d677f2e8fa8031f7bef662c3a086643a74e9645b24fed7c2deb9ac8b8b49",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Karst (3.g.vi)",
+          "figure_no": null
+        },
+        {
+          "position": 37,
+          "question_id": 25136,
+          "question_version": 1,
+          "snapshot_sha256": "08999c741e01d1dc8fc89a23efd521e74d207eac51fd70b4c9bf4d917590b161",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 38,
+          "question_id": 25137,
+          "question_version": 1,
+          "snapshot_sha256": "c07c1102cc0c4eca052e840151614933e44971e2ffbf13be2966dda1d9824d1b",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 39,
+          "question_id": 25138,
+          "question_version": 1,
+          "snapshot_sha256": "d3bf528b147aae1e3417e6b9572b453c3461f3cbbc64d3ce39cf64a7a09c822d",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": 7
+        },
+        {
+          "position": 40,
+          "question_id": 25139,
+          "question_version": 1,
+          "snapshot_sha256": "154a569037cec9f52b4e4d97e3365d0bc6265db77e465f5085782d63a7ee4e76",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 41,
+          "question_id": 25140,
+          "question_version": 1,
+          "snapshot_sha256": "9dc97b34cad7087808bc10bcae94839318b7278e053319c2cb9b248ff95265b9",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Lakes (3.h)",
+          "figure_no": null
+        },
+        {
+          "position": 42,
+          "question_id": 25141,
+          "question_version": 1,
+          "snapshot_sha256": "3c6eaa98cff8929e4ee996eac2eef79711e44405abffaa921f96ddb17b42f635",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 43,
+          "question_id": 25142,
+          "question_version": 1,
+          "snapshot_sha256": "4f22508c2ee734661c219f0db71412e7c5108f0a10772113f58946e3aede6c43",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 44,
+          "question_id": 25143,
+          "question_version": 1,
+          "snapshot_sha256": "f095ee73693c1f9cef27c712227abce76a302d4482408b83c78ca4c7b4008234",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": 8
+        },
+        {
+          "position": 45,
+          "question_id": 25144,
+          "question_version": 1,
+          "snapshot_sha256": "3151e9ebf32a897751e67220fb85245676afb0bc23a5f20f030fb9f7765f96c5",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Wetlands (3.h.v)",
+          "figure_no": null
+        },
+        {
+          "position": 46,
+          "question_id": 25145,
+          "question_version": 1,
+          "snapshot_sha256": "7af6b1acc4ee46ae6bdd8d16e1ccd8bf417a16fda198378029bf77f9ce03707a",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 9
+        },
+        {
+          "position": 47,
+          "question_id": 25146,
+          "question_version": 1,
+          "snapshot_sha256": "6dbb5f48cefe4e0590b6f06619b69c81fc845d9d7b990fc6e78b037abe8851c6",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 9
+        },
+        {
+          "position": 48,
+          "question_id": 25147,
+          "question_version": 1,
+          "snapshot_sha256": "868b8e3bcbdc54415a701b58a5b4ddd327fc150136498615035914639dfc336f",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": 9
+        },
+        {
+          "position": 49,
+          "question_id": 25148,
+          "question_version": 1,
+          "snapshot_sha256": "545d9bc2df65a26953a129879d18e532cdab6b3be9cbeb893e494b963d71b42e",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Paleohydrology and sedimentary structures (3.i)",
+          "figure_no": null
+        },
+        {
+          "position": 50,
+          "question_id": 25149,
+          "question_version": 1,
+          "snapshot_sha256": "0ec07de4a75a470ecf1221b5b51b1a866353c294ca36a62fb4f3c99119036a8a",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": 10
+        },
+        {
+          "position": 51,
+          "question_id": 25150,
+          "question_version": 1,
+          "snapshot_sha256": "03f4701326c05af1a46634000ce6ce1dbc059f5c602456846d74a3682ee82788",
+          "points": 3.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": 10
+        },
+        {
+          "position": 52,
+          "question_id": 25151,
+          "question_version": 1,
+          "snapshot_sha256": "33600c26742873ad1abc02c1c1f5648aeb63a8d03d27fad5e3687f4edc75e73c",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Human impacts and water quality (3.j)",
+          "figure_no": null
+        },
+        {
+          "position": 53,
+          "question_id": 25152,
+          "question_version": 1,
+          "snapshot_sha256": "f7499b8ace6eeac9860517fb6ae5e8a39fcb2fb7ca52ceee878999264f0036d6",
+          "points": 2.0,
+          "type": "short_answer",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 54,
+          "question_id": 25153,
+          "question_version": 1,
+          "snapshot_sha256": "9af512d3496a4812a8318684efed6bc41593bda01d39d24ce562b9e817e0e55d",
+          "points": 2.0,
+          "type": "single_choice",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 55,
+          "question_id": 25154,
+          "question_version": 1,
+          "snapshot_sha256": "05dba1c57b6f8fc10477cb9198e7b5c0eb9b0a2d78d7f3af923a30cc2eb07956",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 11
+        },
+        {
+          "position": 56,
+          "question_id": 25155,
+          "question_version": 1,
+          "snapshot_sha256": "c2a51c167044aff93ad876a5655e762083ce8bdd550521410f5f9a0598f38bd2",
+          "points": 2.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 12
+        },
+        {
+          "position": 57,
+          "question_id": 25156,
+          "question_version": 1,
+          "snapshot_sha256": "c64d5d60f71a097b0cd91e5b40f74a06b2a976026c07d3049838c21ecb8ab2ce",
+          "points": 3.0,
+          "type": "numeric",
+          "section": "Measuring and monitoring: maps, gauging (3.k)",
+          "figure_no": 12
+        }
+      ]
+    }
+  ],
+  "formal_item_calibration": "Separate individual-student evidence and independent acceptance required.",
+  "pilot_integrity_sha256": "e7fcbdb01a7811ad19f56437ffd024a5fbf3077069b779f4c84c6183852ab154"
+}

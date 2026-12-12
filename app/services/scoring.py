@@ -1,5 +1,6 @@
 import hashlib
 import json
+import math
 import re
 from datetime import datetime, timezone
 from types import SimpleNamespace
@@ -73,6 +74,13 @@ def normalize_answer(value) -> str:
     whitespace, drop a leading article, and trim trailing punctuation."""
     text = re.sub(r"\s+", " ", str(value or "").strip().lower())
     return _ARTICLE_RE.sub("", text).strip(" .,;:!?")
+
+
+def has_answer(answer: dict | None) -> bool:
+    """Empty text used to save dwell time is an omission, not a misconception."""
+    answer = answer or {}
+    return (answer.get("selected_index") is not None or answer.get("value") is not None
+            or bool(str(answer.get("text") or "").strip()))
 
 
 def answer_key_set(answer_spec: dict) -> set[str]:
@@ -156,7 +164,8 @@ def score_response(question, answer: dict) -> tuple[bool, float, dict]:
             actual = parse_typed_number(answer.get("value") if answer.get("value") is not None else answer.get("text"))
         except (TypeError, ValueError):
             return False, 0.0, {"error_type": "numeric_format", "expected": expected}
-        correct = abs(actual - expected) <= tolerance
+        difference = abs(actual - expected)
+        correct = difference <= tolerance or (tolerance > 0 and math.isclose(difference, tolerance, rel_tol=1e-12, abs_tol=0.0))
         return correct, points if correct else 0.0, {
             "error_type": None if correct else "calculation_or_unit",
             "expected": expected, "actual": actual, "tolerance": tolerance,
@@ -196,6 +205,7 @@ def _question_from_snapshot(item: ExamItem):
 def finalize_attempt(
     db: Session, attempt: Attempt, submission_kind: str = "system",
     overrides: dict | None = None,
+    defer_ungraded_short: bool = False,
 ) -> Attempt:
     items = db.scalars(
         select(ExamItem).where(ExamItem.exam_id == attempt.exam_id).order_by(ExamItem.position)
@@ -233,6 +243,7 @@ def finalize_attempt(
     score = 0.0
     max_score = 0.0
     incorrect = 0
+    pending = False
     for item in items:
         q = _question_from_snapshot(item)
         response = response_by_q.get(q.id)
@@ -256,6 +267,17 @@ def finalize_attempt(
             response.diagnostic = {**diagnostic, "figure_missing": True} if figure_missing else diagnostic
             continue
         max_score += float(q.answer_spec.get("points", 1))
+        if (defer_ungraded_short and q.question_type == "short_answer"
+                and normalize_answer((response.answer or {}).get("text"))
+                and (not overrides or q.id not in overrides)):
+            # Submission is immutable, but semantic grading can be retried. Never
+            # convert a provider outage or omitted grade into an exact-match zero.
+            pending = True
+            response.is_correct = None
+            response.points_awarded = None
+            response.diagnostic = {"grader": "pending", "grading_pending": True,
+                                   "rationale": "Written answer saved; grading is pending. Retry grading from your results."}
+            continue
         response.is_correct = correct
         response.points_awarded = points
         response.diagnostic = diagnostic
@@ -265,7 +287,7 @@ def finalize_attempt(
             # A blank/unanswered question is a skip, not a misconception to
             # remediate — don't flood the Error Notebook when a student submits
             # an exam with questions left empty.
-            if not response.answer:
+            if not has_answer(response.answer):
                 continue
             existing = db.scalar(
                 select(RemediationCase).where(
@@ -305,11 +327,21 @@ def finalize_attempt(
                     )
                 )
     now = datetime.now(timezone.utc)
-    attempt.score = score
+    attempt.score = None if pending else score
     attempt.max_score = max_score
-    attempt.submitted_at = now
-    attempt.time_spent_seconds = max(0, int((now - _aware(attempt.started_at)).total_seconds()))
-    attempt.status = AttemptStatus.REMEDIATION_OPEN.value if incorrect else AttemptStatus.REMEDIATION_COMPLETE.value
+    if attempt.submitted_at is None:
+        # A server sweep may discover expiry after the browser has closed.
+        # The exam ended at its deadline, not when the worker noticed it.
+        expired_at = (_aware(attempt.deadline_at) if submission_kind == "deadline_expired"
+                      and attempt.deadline_at and attempt.paused_at is None
+                      and _aware(attempt.deadline_at) <= now else now)
+        attempt.submitted_at = expired_at
+        attempt.time_spent_seconds = max(0, int((expired_at - _aware(attempt.started_at)).total_seconds()))
+        if submission_kind == "deadline_expired" and attempt.exam:
+            attempt.time_spent_seconds = min(attempt.time_spent_seconds,
+                int(attempt.exam.duration_minutes * attempt.time_multiplier * 60))
+    attempt.status = (AttemptStatus.SUBMITTED.value if pending else
+                      AttemptStatus.REMEDIATION_OPEN.value if incorrect else AttemptStatus.REMEDIATION_COMPLETE.value)
     db.add(attempt)
     db.commit()
     db.refresh(attempt)

@@ -7,13 +7,14 @@
        insets; without this they were all no-ops and the nav sat under the home indicator. -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f1e8">
-  <meta name="description" content="Science Olympiad learning, competition practice, and guided error review.">
+  <meta name="description" content="Prepare for Science Olympiad with focused courses, timed practice exams, and feedback on your answers. Explore 2027 Division B study events at Fieldstone.">
   <title>Fieldstone — Science Olympiad Study Lab</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f5a45'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38' fill='white'%3EF%3C/text%3E%3C/svg%3E">
   <link rel="preload" href="/static/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/AtkinsonHyperlegibleNext.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/styles.css?v=64">
-  <link rel="stylesheet" href="/static/theme.css?v=63">
+  <link rel="stylesheet" href="/static/styles.css?v=71">
+  <link rel="stylesheet" href="/static/theme.css?v=73">
+  <link rel="stylesheet" href="/static/landing.css?v=1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to Main Content</a>
@@ -37,21 +38,36 @@
 
   <main id="main-content">
     <section id="auth" class="auth-shell" aria-labelledby="auth-heading">
-      <div class="auth-story">
-        <p class="kicker">Built for the season ahead</p>
-        <h1 id="auth-heading">Turn every mistake into an advantage.</h1>
-        <p class="auth-lede">Learn the science, practice under competition conditions, and keep working until the idea sticks.</p>
-        <div class="subject-preview" aria-label="Initial subjects">
-          <!-- Named subjects date fast: Ecology and Entomology were advertised here after both
-               rotated off the 2027 roster and moved to prior-season practice, so the first thing
-               a prospective student read was two events they cannot compete in. -->
-          <article><span aria-hidden="true">◆</span><strong>Rocks &amp; Minerals</strong><small>Identification under station timing</small></article>
-          <article><span aria-hidden="true">⌁</span><strong>Dynamic Planet</strong><small>Earth&rsquo;s fresh waters</small></article>
-          <article><span aria-hidden="true">✦</span><strong>Roller Coaster</strong><small>Build to a target time</small></article>
+      <nav class="public-nav" aria-label="Explore Fieldstone"><a href="#public-events">Courses</a><a href="#public-teachers">For teachers</a><a href="#account" data-public-login>Log in <span aria-hidden="true">↗</span></a></nav>
+      <div class="public-hero">
+        <div class="public-intro">
+          <p class="kicker" id="public-kicker">2027 Science Olympiad · Division B</p>
+          <h1 id="auth-heading">Learn the science.<br><em>Put it to the test.</em></h1>
+          <p class="public-lede" id="public-description">Focused courses, timed practice, and feedback that helps you understand what to work on next.</p>
+          <div class="public-actions"><a class="button button-primary" href="#public-events" id="public-primary">Find your event <span aria-hidden="true">→</span></a><a class="public-text-link" href="#public-how">See how it works <span aria-hidden="true">↘</span></a></div>
+          <p class="public-proof">Current-season topics <span aria-hidden="true">/</span> Timed exams <span aria-hidden="true">/</span> Saved answers</p>
         </div>
-        <p class="trust-note"><span aria-hidden="true">✓</span> Source-grounded lessons · Reviewed answer keys · Guided error follow-through</p>
+        <aside class="public-fieldbook" aria-labelledby="public-sample-heading">
+          <header><span class="public-book-mark" aria-hidden="true">F / FIELD NOTES</span><span class="public-book-label" id="public-sample-label">A practice sample</span></header>
+          <div id="public-demo">
+            <p class="kicker">Dynamic Planet · Freshwater</p><h2 id="public-sample-heading">Follow the water.</h2>
+            <svg class="public-stream" viewBox="0 0 460 164" role="img" aria-labelledby="stream-title stream-description" width="460" height="164"><title id="stream-title">Idealized stream cross-section</title><desc id="stream-description">A rectangular stream is 2 metres wide and 0.5 metre deep, with uniform mean velocity 0.8 metre per second.</desc><path d="M37 35V123H423V35" fill="#dcece9" stroke="#476b60" stroke-width="2"/><path d="M37 58Q68 44 99 58T161 58T223 58T285 58T347 58T423 58" fill="none" stroke="#6b9b91" stroke-width="2"/><path d="M37 144H423M37 138V150M423 138V150" fill="none" stroke="#688078"/><text x="230" y="160" text-anchor="middle">width 2 m</text><path d="M20 58V123M15 58H25M15 123H25" fill="none" stroke="#688078"/><text x="230" y="94" text-anchor="middle">mean velocity 0.8 m/s →</text><text x="30" y="21">depth 0.5 m</text></svg>
+            <p class="public-sample-question">Using the uniform-flow approximation, what is the discharge?</p>
+            <form id="public-demo-form"><fieldset><legend class="sr-only">Choose the stream discharge</legend><label><input type="radio" name="sample-discharge" value="0.4" required>0.4 m³/s</label><label><input type="radio" name="sample-discharge" value="0.8">0.8 m³/s</label><label><input type="radio" name="sample-discharge" value="1.6">1.6 m³/s</label></fieldset><button class="public-check" type="submit">Check your reasoning <span aria-hidden="true">→</span></button></form>
+            <p id="public-demo-feedback" class="public-demo-feedback" role="status" hidden></p>
+          </div>
+          <div id="public-course-preview" hidden><p class="kicker">Inside this course</p><h2 id="public-course-preview-title">A clear route through your event.</h2><ol id="public-preview-list"></ol><a href="#account" data-public-register class="public-text-link">Start studying <span aria-hidden="true">→</span></a></div>
+          <footer>Learn the method. Check your answer. Try again.</footer>
+        </aside>
       </div>
-
+      <section class="public-how public-section" id="public-how" aria-labelledby="public-how-heading"><div class="public-section-heading"><p class="kicker">A useful study session</p><h2 id="public-how-heading">Make the next step clear.</h2></div><ol><li><span>01</span><div><h3>Understand the science</h3><p>Work through lessons and examples, then check what you understand.</p></div></li><li><span>02</span><div><h3>Practice under the clock</h3><p>Use timed papers to practice applying ideas, explaining answers, and pacing.</p></div></li><li><span>03</span><div><h3>Learn from the misses</h3><p>Compare your answer with the scoring criteria and return to the skills you need.</p></div></li></ol></section>
+      <section class="public-events public-section" id="public-events" aria-labelledby="public-events-heading"><div class="public-section-heading"><p class="kicker">Choose your event</p><h2 id="public-events-heading">Start with your event.</h2><p>Explore the course before you sign in.</p></div><div class="public-event-grid">
+        <a class="public-event public-event-rocks" href="/courses/2027/rocks-and-minerals-b-2027"><span class="public-event-no">01 / EARTH SCIENCE</span><svg viewBox="0 0 160 110" width="160" height="110" aria-hidden="true"><path d="M42 80L39 32L64 10L85 32L87 80L65 102Z" fill="#dfe7df" stroke="#547263" stroke-width="2"/><path d="M39 32L64 42L85 32M64 10V42L65 102M87 80L112 88L132 67L130 38L112 20L94 40L96 83M112 20V50L132 67M94 40L112 50L112 88" fill="none" stroke="#547263" stroke-width="2"/></svg><h3>Rocks &amp; Minerals</h3><p>Identify specimens. Compare properties. Explain how they formed.</p><span class="public-event-link">Explore the course <span aria-hidden="true">↗</span></span></a>
+        <a class="public-event public-event-water" href="/courses/2027/dynamic-planet-b-2027"><span class="public-event-no">02 / EARTH SCIENCE</span><svg viewBox="0 0 160 110" width="160" height="110" aria-hidden="true"><path d="M10 18C86 4 56 51 114 35S156 63 102 65S46 80 149 100M0 29C64 15 38 61 101 49S149 57 92 79S83 109 147 110" fill="none" stroke="#477e84" stroke-width="3"/><path d="M55 0C52 22 67 24 80 27M160 26L119 33" fill="none" stroke="#77a1a3" stroke-width="2"/></svg><h3>Dynamic Planet</h3><p>Trace freshwater through rivers, lakes, groundwater, and changing landscapes.</p><span class="public-event-link">Explore the course <span aria-hidden="true">↗</span></span></a>
+        <a class="public-event public-event-weather" href="/courses/2027/meteorology-b-2027"><span class="public-event-no">03 / EARTH SCIENCE</span><svg viewBox="0 0 160 110" width="160" height="110" aria-hidden="true"><path d="M20 67C-2 58 9 31 31 35C28 10 67 9 72 30C86 2 123 18 117 40C148 26 162 64 135 72H40" fill="none" stroke="#826941" stroke-width="2"/><path d="M69 59L57 81H75L65 104L99 72H81L91 59M27 82L18 97M43 84L34 99M123 84L114 99" fill="none" stroke="#826941" stroke-width="2"/></svg><h3>Meteorology</h3><p>Read storm data, connect the evidence, and explain severe weather.</p><span class="public-event-link">Explore the course <span aria-hidden="true">↗</span></span></a>
+      </div><details class="public-more-events"><summary>More 2027 study events <span aria-hidden="true">+</span></summary><p>Additional courses are available as labelled practice. Content and review status vary by event.</p><div id="public-other-events"></div></details></section>
+      <section class="public-teachers public-section" id="public-teachers" aria-labelledby="public-teachers-heading"><div><p class="kicker">For teachers &amp; coaches</p><h2 id="public-teachers-heading">Give feedback<br>they can act on.</h2><p>See which questions a student missed, inspect their answers, and build a focused assignment from those questions.</p><ul><li>Student, course, and exam progress in one place</li><li>Question-level scores and explanations</li><li>Private assignments for the right student</li></ul><a href="#account" class="public-text-link" data-public-login>Log in to teaching tools <span aria-hidden="true">→</span></a><p class="public-access-note">Staff access is enabled by your administrator.</p></div><aside class="public-feedback-example" aria-label="Example of question-level grading"><p class="kicker">Useful feedback, not just a score</p><h3>Right method.<br>One arithmetic slip.</h3><p class="public-working">34 mm ÷ 0.5 h = <s>64</s> <strong>68 mm/h</strong></p><dl><div><dt>Set up the calculation</dt><dd>1 / 1</dd></div><div><dt>Give the correct result</dt><dd>0 / 1</dd></div></dl><p>Keep the method credit. Practice the calculation.</p><span class="public-example-caption">Illustrative practice feedback</span></aside></section>
+      <section class="public-account public-section" id="account" aria-labelledby="public-account-heading"><div class="public-account-intro"><p class="kicker">Your next study session</p><h2 id="public-account-heading">Save your progress.<br>Build on what you learn.</h2><p>Create a student account to save your course progress, exam submissions, and review work. Already studying here? Log in.</p><p id="public-selected-event" hidden></p></div>
       <div class="auth-panel surface">
         <div class="tabs" role="tablist" aria-label="Account access">
           <button id="login-tab" role="tab" aria-selected="true" aria-controls="login-form" data-tab="login" type="button">Log In</button>
@@ -109,6 +125,9 @@
         <p id="auth-error" class="form-message error" role="alert" tabindex="-1"></p>
         <button id="resend-verification" class="text-button" type="button" hidden>Resend Verification Email</button>
       </div>
+      </section>
+      <section class="public-faq public-section" aria-labelledby="public-faq-heading"><h2 id="public-faq-heading">Before you begin.</h2><div><details><summary>Can I review an exam after submitting?</summary><p>Yes. Open your saved submission to compare your answers, scoring criteria, and explanations. A later attempt starts with fresh answers.</p></details><details><summary>How is the content reviewed?</summary><p>Review labels appear on courses and exams. Machine-checked practice is labelled; not all content has subject-expert approval. Your tournament’s official rules remain the authority.</p></details><details><summary>Does this replace hands-on preparation?</summary><p>No. Lab and practical events still require real equipment and supervised practice. Courses and written tests support that preparation.</p></details></div></section>
+      <footer class="public-footer"><p>Fieldstone <span>Independent Science Olympiad study &amp; practice.</span></p><a href="https://www.soinc.org/events/2027-division-b-events" target="_blank" rel="noopener noreferrer">Official event rules <span aria-hidden="true">↗</span></a></footer>
     </section>
 
     <section id="app-shell" class="app-shell" hidden>
@@ -118,6 +137,7 @@
           <a href="#overview" data-view-link="dashboard" data-student-nav class="active"><span aria-hidden="true">⌂</span>Home</a>
           <a href="#learn" data-view-link="learn" data-student-nav><span aria-hidden="true">◇</span>Courses</a>
           <a href="#practice" data-view-link="practice" data-student-nav><span aria-hidden="true">◎</span>Practice</a>
+          <a href="#assignments" data-view-link="assignments" data-student-nav><span aria-hidden="true">◷</span>Assignments <span id="nav-assignment-count" class="nav-count">0</span></a>
           <a href="#results" data-view-link="results" data-student-nav><span aria-hidden="true">✓</span>Results</a>
           <a href="#errors" data-view-link="errors" data-student-nav><span aria-hidden="true">↻</span>Review <span id="nav-error-count" class="nav-count">0</span></a>
           <a href="#coach" data-view-link="coach" data-coach-nav hidden><span aria-hidden="true">⌂</span>Coach Overview</a>
@@ -150,8 +170,8 @@
         <div id="app-error" class="app-error surface" role="alert" hidden><div><strong>We couldn’t load your workspace.</strong><span id="app-error-detail"> Check your connection and try again.</span></div><button id="app-error-retry" class="button button-primary" type="button">Retry</button></div>
         <section id="dashboard" class="view" aria-labelledby="welcome">
           <div class="dashboard-heading dashboard-hero">
-            <div><p class="kicker">Today at Fieldstone</p><h1 id="welcome" tabindex="-1">Ready for the next discovery?</h1><p id="today-copy" class="lede">One focused step at a time.</p></div>
-            <div class="dashboard-hero-actions"><button id="continue-button" class="button button-primary dashboard-primary-action" type="button">Start Today’s Mission <span aria-hidden="true">→</span></button><button id="dashboard-resources-button" class="button button-secondary dashboard-resource-action" type="button" hidden>Browse Resources <span id="dashboard-resource-count">0</span> <span aria-hidden="true">→</span></button></div>
+            <div><p class="kicker">Today at Fieldstone</p><h1 id="welcome" tabindex="-1">Your study plan</h1><p id="today-copy" class="lede">Continue a course or start assigned practice.</p></div>
+            <div class="dashboard-hero-actions"><button id="continue-button" class="button button-primary dashboard-primary-action" type="button">Start Your Next Step <span aria-hidden="true">→</span></button><button id="dashboard-resources-button" class="button button-secondary dashboard-resource-action" type="button" hidden>Browse Resources <span id="dashboard-resource-count">0</span> <span aria-hidden="true">→</span></button></div>
           </div>
 
           <!-- A brand-new student used to be dropped into an arbitrary auto-picked course.
@@ -161,25 +181,25 @@
             <ol class="onboarding-steps surface">
               <li class="onboarding-step"><span class="onboarding-step-num" aria-hidden="true">1</span><div><h3>Pick a subject</h3><p>Choose an area of science you like below. Everything else is built around that choice, and you can switch or add more any time.</p></div></li>
               <li class="onboarding-step"><span class="onboarding-step-num" aria-hidden="true">2</span><div><h3>Learn</h3><p>Work through short lessons with built-in checks under <strong>Courses</strong>.</p></div></li>
-              <li class="onboarding-step"><span class="onboarding-step-num" aria-hidden="true">3</span><div><h3>Practice &amp; review</h3><p>Try skill labs and mock exams under <strong>Practice</strong>. Anything you miss becomes a review card under <strong>Review</strong>.</p></div></li>
+              <li class="onboarding-step"><span class="onboarding-step-num" aria-hidden="true">3</span><div><h3>Practice &amp; review</h3><p>Try topic drills and mock exams under <strong>Practice</strong>. Anything you miss becomes a review card under <strong>Review</strong>.</p></div></li>
             </ol>
           </section>
 
           <div id="student-guide" class="student-guide surface" hidden role="note" aria-label="How to get around">
             <span class="student-guide-lead" aria-hidden="true">✦</span>
-            <p><strong>Getting around:</strong> <a href="#learn">Courses</a> holds your lessons, <a href="#practice">Practice</a> has skill labs, mock exams, and official resources, and <a href="#errors">Review</a> turns your mistakes into mastery. Your plan below always shows the best next step.</p>
+            <p><strong>Getting around:</strong> <a href="#learn">Courses</a> holds your lessons, <a href="#practice">Practice</a> has topic drills, mock exams, and official resources, and <a href="#errors">Review</a> lists questions to revisit. Your plan below suggests where to start.</p>
             <button id="student-guide-dismiss" class="button button-secondary button-compact" type="button">Got it</button>
           </div>
 
           <dl id="dashboard-snapshot" class="dashboard-snapshot" aria-label="Learning snapshot">
-            <div><dt>Today</dt><dd><strong id="assignment-count">0</strong><span>focused steps</span></dd></div>
+            <div><dt>Today</dt><dd><strong id="assignment-count">0</strong><span>suggested steps</span></dd></div>
             <div><dt>Mastery</dt><dd><strong id="mastery-count">0</strong><span>skills practiced</span></dd></div>
             <div><dt>Review</dt><dd><strong id="open-error-count">0</strong><span>open corrections</span></dd></div>
           </dl>
 
           <section id="daily-mission-block" class="daily-mission surface" aria-labelledby="daily-mission-title">
             <div class="mission-compass" aria-hidden="true"><span>✦</span><small>Your Plan</small></div>
-            <div class="mission-content"><header><div><p class="kicker">Recommended Next</p><h2 id="daily-mission-title">Your Focused Study Plan</h2><p id="mission-summary">Loading the highest-value next steps…</p></div><div class="mission-workload"><strong id="mission-minutes">0</strong><span>steps</span></div></header><ol id="daily-plan-list" class="daily-plan-list" aria-live="polite"></ol><div id="daily-plan-empty" class="mission-empty" hidden><strong>You’re caught up.</strong><p>Choose an event below to learn something new or sharpen a competition skill.</p></div><footer><span><strong id="mission-active-days">0</strong> active days this week</span><span><strong id="mission-due-reviews">0</strong> reviews due</span><span><strong id="mission-pending-assignments">0</strong> assignments waiting</span></footer></div>
+            <div class="mission-content"><header><div><p class="kicker">Recommended Next</p><h2 id="daily-mission-title">Your Next Steps</h2><p id="mission-summary">Loading your next steps…</p></div><div class="mission-workload"><strong id="mission-minutes">0</strong><span>steps</span></div></header><ol id="daily-plan-list" class="daily-plan-list" aria-live="polite"></ol><div id="daily-plan-empty" class="mission-empty" hidden><strong>You’re caught up.</strong><p>Choose an event below to learn something new or sharpen a competition skill.</p></div><footer><span><strong id="mission-active-days">0</strong> active days this week</span><span><strong id="mission-due-reviews">0</strong> reviews due</span><span><strong id="mission-pending-assignments">0</strong> assignments waiting</span></footer></div>
           </section>
 
           <!-- Khan Academy's logged-in home leads with "My courses" — the learner's own set,
@@ -187,14 +207,14 @@
                Same shape here: your subjects first, then the detail card for the one in
                focus, then the always-present explorer for adding another. -->
           <section id="subject-library-block" class="section-block" aria-labelledby="subjects-title">
-            <div class="section-heading"><div><p class="kicker">My Subjects</p><h2 id="subjects-title">Your Subjects</h2></div><p>Pick up where you left off, or add another event to your rotation.</p></div>
+            <div class="section-heading"><div><p class="kicker">My Subjects</p><h2 id="subjects-title">Your Subjects</h2></div><p>Continue a subject or add another event.</p></div>
             <div id="subject-list" class="subject-grid" aria-live="polite"></div>
           </section>
 
           <section id="current-event-block" class="current-event surface" aria-labelledby="current-event-title">
             <div class="current-event-header">
               <div id="overview-event-icon" class="current-event-icon" aria-hidden="true">◇</div>
-              <div class="current-event-identity"><p id="overview-event-category" class="kicker">Current Event</p><h2 id="current-event-title">Choose an Event</h2><p id="overview-event-focus">Your learning path, practice, and progress stay together.</p></div>
+              <div class="current-event-identity"><p id="overview-event-category" class="kicker">Current Event</p><h2 id="current-event-title">Choose an Event</h2><p id="overview-event-focus">Courses, practice, and results for your selected event.</p></div>
               <label class="event-picker overview-event-picker" for="overview-event-select"><span>Switch Event</span><select id="overview-event-select" name="overview_event" autocomplete="off" aria-label="Choose your current event"></select></label>
             </div>
             <div class="current-event-body">
@@ -204,7 +224,7 @@
           </section>
 
           <section id="subject-explorer" class="section-block subject-explorer" aria-labelledby="explorer-title">
-            <div class="section-heading"><div><p id="explorer-kicker" class="kicker">Explore</p><h2 id="explorer-title">What kind of science excites you?</h2></div><p id="explorer-copy">Pick an interest to see matching events, or browse everything.</p></div>
+            <div class="section-heading"><div><p id="explorer-kicker" class="kicker">Explore</p><h2 id="explorer-title">Choose a Subject</h2></div><p id="explorer-copy">Pick an interest to see matching events, or browse everything.</p></div>
             <div id="interest-chips" class="interest-chips" role="group" aria-label="Filter events by interest"></div>
             <div id="onboarding-event-list" class="onboarding-event-grid" aria-live="polite"></div>
           </section>
@@ -240,7 +260,7 @@
           <div class="course-overview">
             <div class="course-overview-main">
               <p id="learn-kicker" class="kicker">Your course</p>
-              <h1 id="learn-title" tabindex="-1">Learn Your Event</h1>
+              <h1 id="learn-title" tabindex="-1">Courses</h1>
               <p id="learn-lede" class="lede">Choose an event to load its current lessons and progress.</p>
               <dl class="course-metrics" aria-label="Course summary">
                 <div><dt>Units</dt><dd id="learn-module-count">0</dd></div>
@@ -261,6 +281,17 @@
             <div class="section-heading"><div><p class="kicker">Course map</p><h2 id="learning-path-title">Units and Skills</h2></div><p id="course-scope" class="queue-count"></p></div>
             <div id="course-unit-list" class="course-unit-list" aria-live="polite"></div>
             <div id="lesson-list" class="lesson-list" aria-live="polite"></div>
+            <details id="course-reference-section" class="surface" hidden>
+              <summary id="course-reference-title">Specimen reference &amp; earlier lessons</summary>
+              <p id="course-reference-description">Look up a specimen or return to saved work. This optional material is outside core course progress.</p>
+              <div class="course-reference-tools">
+                <label>Show <select id="course-reference-kind"><option value="specimens">Specimen references</option><option value="history">My earlier lessons</option></select></label>
+                <label>Find a reference <input id="course-reference-search" type="search" placeholder="Search a mineral, rock or topic"></label>
+              </div>
+              <p id="course-reference-status" role="status"></p>
+              <div id="course-reference-list" class="lesson-list"></div>
+              <div class="course-reference-tools"><button id="course-reference-prev" class="button button-secondary" type="button">Previous</button><button id="course-reference-next" class="button button-secondary" type="button">Next</button><button id="course-reference-retry" class="button button-secondary" type="button" hidden>Try again</button></div>
+            </details>
             <div id="lessons-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h3>Lessons Are in Review</h3><p>This event is available, but its learning path has not been published yet.</p><button id="learn-resources-button" class="button button-secondary" type="button">Browse Official Resources <span aria-hidden="true">→</span></button></div>
           </section>
           <section id="concepts-block" class="section-block" aria-labelledby="concepts-title" hidden><div class="section-heading"><div><p class="kicker">Mastery Map</p><h2 id="concepts-title">Skills You’re Building</h2></div></div><div id="concept-list" class="concept-list"></div></section>
@@ -271,6 +302,7 @@
               <button id="close-lesson" class="button button-quiet" type="button"><span aria-hidden="true">←</span> Course</button>
               <div class="lesson-reader-meta"><button id="open-lesson-tutor" class="button button-secondary button-compact" type="button">Ask Grounded Tutor</button><span id="lesson-save-state" aria-live="polite">Progress saved</span><strong id="lesson-position">1 of 1</strong></div>
             </header>
+            <p id="lesson-reference-note" class="lesson-step-note" hidden>Optional reference or earlier lesson. Your saved work is preserved; this is outside core course progress.</p>
             <div class="lesson-progress" aria-hidden="true"><span id="lesson-progress-bar"></span></div>
             <section id="lesson-video" class="lesson-video-bar" hidden aria-labelledby="lesson-video-title">
               <h3 id="lesson-video-title" class="visually-hidden">Lesson video</h3>
@@ -318,6 +350,14 @@
           </article>
         </section>
 
+        <section id="assignments" class="view" aria-labelledby="assignments-title" hidden>
+          <div class="section-heading"><div><p class="kicker">Your teacher’s plan</p><h1 id="assignments-title" tabindex="-1">Assignments</h1><p id="student-assignments-summary">Individual reviews and team assignments.</p></div><button id="student-assignments-refresh" type="button" class="button button-secondary">Refresh assignments</button></div>
+          <label for="student-assignments-filter">Show assignments</label>
+          <select id="student-assignments-filter"><option value="all">All assignments</option><option value="pending">Pending</option><option value="completed">Completed</option></select>
+          <p id="student-assignments-status" role="status"></p>
+          <p id="student-assignments-empty" class="empty-state" hidden>No assignments yet.</p>
+          <div id="student-assignments-list"></div>
+        </section>
         <section id="practice" class="view" aria-labelledby="practice-title" hidden>
           <div id="practice-catalog" class="student-catalog">
           <header class="event-context surface">
@@ -327,26 +367,34 @@
             <a id="practice-official-link" class="event-source-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Official Event <span aria-hidden="true">↗</span></a>
           </header>
 
-          <div class="practice-heading"><div><p class="kicker">Event Workspace</p><h1 id="practice-title" tabindex="-1">Practice Your Event</h1><p id="practice-lede" class="lede">Use official resources, build accuracy, then add competition pressure.</p></div><dl class="practice-metrics" aria-label="Available event content"><div><dt>Resources</dt><dd id="practice-material-count">0</dd></div><div><dt>Skill Labs</dt><dd id="practice-set-count">0</dd></div><div><dt>Mock Exams</dt><dd id="practice-exam-count">0</dd></div></dl></div>
+          <div class="practice-heading"><div><p class="kicker">Your selected event</p><h1 id="practice-title" tabindex="-1">Practice</h1><p id="practice-lede" class="lede">Take a full mock exam, practice one topic, or look up the rules.</p></div><dl class="practice-metrics" aria-label="Available event content"><div><dt>Mock Exams</dt><dd id="practice-exam-count">0</dd></div><div><dt>References</dt><dd id="practice-material-count">0</dd></div><div id="practice-labs-metric"><dt>Topic Drills</dt><dd id="practice-set-count">0</dd></div></dl></div>
 
-          <section class="section-block resource-library" id="materials-block" aria-labelledby="materials-title" hidden>
-            <div class="section-heading"><div><p class="kicker">Official Resource Library</p><h2 id="materials-title">Learn From the Source</h2></div><p>Videos, workshop slides, handouts, tests, and official references for this event.</p></div>
-            <div id="materials-controls" class="material-filters" role="group" aria-label="Filter event materials">
-              <button type="button" data-material-filter="all" aria-pressed="true">All</button>
-              <button type="button" data-material-filter="video" aria-pressed="false">Videos</button>
-              <button type="button" data-material-filter="guide" aria-pressed="false">Guides &amp; Handouts</button>
-              <button type="button" data-material-filter="practice" aria-pressed="false">Tests &amp; Practice</button>
-              <span id="material-filter-count" aria-live="polite"></span>
-            </div>
-            <div id="materials-list" class="materials-groups" aria-live="polite"></div>
-            <div id="materials-filter-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h3>No Resources in This Category</h3><p>Choose another filter to see the rest of this event’s library.</p></div>
+          <nav id="practice-section-links" class="practice-section-links" aria-label="Practice sections"><button type="button" data-practice-section="exams" aria-pressed="true">Mock Exams</button><button id="topic-practice-jump" type="button" data-practice-section="drills" aria-pressed="false">Topic Drills</button><button id="guided-practice-jump" type="button" data-practice-section="guided" aria-pressed="false" hidden>Lesson Practice</button><button id="reference-practice-jump" type="button" data-practice-section="sources" aria-pressed="false" hidden>Rules &amp; Study Sources</button></nav>
+
+          <section id="mock-exams-block" class="section-block student-section" aria-labelledby="mock-exams-title"><div class="section-heading"><div><p class="kicker">Timed Practice</p><h2 id="mock-exams-title" tabindex="-1">Mock Exams</h2></div><button id="generate-mock" class="button button-primary" type="button">Create Practice Exam</button></div>
+          <div id="exam-list" class="exam-grid" aria-live="polite"></div>
+          <div id="exam-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h3>No Reviewed Exams Yet</h3><p>Use the course checkpoints and study references while exams are being prepared.</p></div>
           </section>
 
-          <section id="practice-labs-block" class="section-block student-section" aria-labelledby="practice-labs-title"><div class="section-heading"><div><p class="kicker">Targeted Training</p><h2 id="practice-labs-title">Skill Labs</h2></div><p>Study with feedback or rehearse under station timing.</p></div><div id="practice-set-list" class="practice-set-grid"></div><div id="practice-sets-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h3>Labs Are in Review</h3><p>Use a mock exam while targeted practice is being prepared.</p></div></section>
+          <section id="guided-practice-block" class="section-block guided-practice surface" aria-labelledby="guided-practice-title" hidden>
+            <div class="section-heading"><div><p class="kicker">Practice a Topic</p><h2 id="guided-practice-title" tabindex="-1">Guided Practice</h2></div><p>Choose a unit to study worked examples and answer lesson checkpoints with feedback.</p></div>
+            <label for="guided-practice-unit">Choose a course unit<select id="guided-practice-unit"></select></label>
+            <ul id="guided-practice-lessons" class="guided-practice-lessons" aria-live="polite"></ul>
+          </section>
 
-          <section class="section-block student-section" aria-labelledby="mock-exams-title"><div class="section-heading"><div><p class="kicker">Timed Simulations</p><h2 id="mock-exams-title">Mock Exams</h2></div><button id="generate-mock" class="button button-primary" type="button">Generate Mock Exam <span aria-hidden="true">✦</span></button></div>
-          <div id="exam-list" class="exam-grid" aria-live="polite"></div>
-          <div id="exam-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h3>No Reviewed Exams Yet</h3><p>Your official resources are ready above. A non-graded preview exam will appear after question review.</p></div>
+          <section id="practice-labs-block" class="section-block student-section" aria-labelledby="practice-labs-title"><div class="section-heading"><div><p class="kicker">Topic Practice</p><h2 id="practice-labs-title">Topic Drills</h2><p><strong>Practice with feedback:</strong> see why each answer is right after you respond. <strong>Timed drill:</strong> rehearse answering each question before its timer runs out.</p></div><p>Use these short drills to work on one topic between full mock exams. Choose a topic you missed, practice with feedback, then try the timed version when you can explain each answer.</p></div><div id="practice-set-list" class="practice-set-grid"></div><div id="practice-sets-empty" class="empty-state surface" hidden><h3>No topic drills available</h3><p>Use course checkpoints or choose a mock exam.</p></div></section>
+
+          <section class="section-block resource-library" id="materials-block" aria-labelledby="materials-title" hidden>
+            <div class="section-heading"><div><h2 id="materials-title" tabindex="-1">Rules &amp; Study Sources</h2></div><p>Look up the official rules or read more about a concept you missed. These links are optional reading, not assignments or graded tests. For step-by-step teaching, use Courses.</p></div>
+            <p id="materials-load-status" role="status" hidden></p><button id="materials-retry" type="button" class="button button-secondary" hidden>Try loading sources again</button><div id="material-course-link"></div>
+            <div class="material-search-fields">
+              <label for="material-search">Search references<input id="material-search" type="search" placeholder="Search a topic, title, or publisher"></label>
+              <label id="material-topic-wrap" for="material-topic">Browse a topic<select id="material-topic"><option value="">Any topic</option></select></label>
+            </div>
+            <div class="material-filter-row"><div id="materials-controls" class="material-filters" role="group" aria-label="Reference formats"></div><span id="material-filter-count" role="status"></span></div>
+            <div id="materials-list" class="materials-grid" aria-live="polite"></div>
+            <div id="materials-filter-empty" class="material-no-results" hidden><h3>No matching references</h3><p>Try another topic or search term.</p><button id="material-clear" type="button" class="button button-secondary">Clear search and topic</button></div>
+            <nav id="material-pagination" class="material-pagination" aria-label="Reference pages" hidden><button id="material-prev" type="button" class="button button-secondary">Previous</button><span id="material-page-label" role="status"></span><button id="material-next" type="button" class="button button-secondary">Next</button></nav>
           </section>
           </div>
 
@@ -358,11 +406,9 @@
           </article>
 
           <article id="practice-runner" class="practice-runner" aria-labelledby="practice-runner-title" hidden>
-            <header class="practice-runner-header"><button id="close-practice-lab" class="button button-quiet" type="button"><span aria-hidden="true">←</span> Back to Practice</button><div class="practice-runner-status"><span id="practice-mode-badge" class="practice-mode-badge">Study Lab</span><span id="practice-live-score">0 correct</span><strong id="practice-position">1 of 5</strong><span id="practice-timer" class="station-timer" role="timer" aria-label="Station time remaining" hidden>00:45</span></div></header>
+            <header class="practice-runner-header"><button id="close-practice-lab" class="button button-quiet" type="button"><span aria-hidden="true">←</span> Back to Practice</button><div class="practice-runner-status"><span id="practice-mode-badge" class="practice-mode-badge">Topic Drill</span><span id="practice-live-score">0 correct</span><strong id="practice-position">1 of 5</strong><span id="practice-timer" class="station-timer" role="timer" aria-label="Station time remaining" hidden>00:45</span></div></header>
             <div id="practice-ai-notice" class="exam-ai-notice" role="note" hidden>
-              <strong>AI-generated practice.</strong> These items were written and checked by
-              automated systems — a validator, an independent solver, and a verifier — but have
-              not yet been read by a subject expert. Treat them as practice, not as an answer key.
+              <strong>AI-generated practice.</strong> Automatic checks are complete; subject-expert review is pending. Read the explanation after answering to check your reasoning.
             </div>
             <div class="lesson-progress" aria-hidden="true"><span id="practice-progress-bar"></span></div>
             <div id="practice-item" class="practice-item surface" tabindex="-1"></div>
@@ -375,15 +421,15 @@
           <div id="results-empty" class="empty-state surface" hidden><span aria-hidden="true">◇</span><h2>No finished exams yet</h2><p>When you submit an exam it will be kept here with your score and answers.</p></div>
         </section>
         <section id="errors" class="view" aria-labelledby="errors-title" hidden>
-          <div class="page-heading"><p class="kicker">Error notebook</p><h1 id="errors-title">Make the Miss Useful</h1><p class="lede">Diagnose the cause, repair the idea, prove it on a new problem, then check it again later.</p></div>
-          <div class="repair-roadmap surface" aria-label="Error repair process"><span>1 · Explain</span><span>2 · Repair</span><span>3 · Prove</span><span>4 · Recheck</span></div>
+          <div class="page-heading"><p class="kicker">Error notebook</p><h1 id="errors-title">Review Missed Questions</h1><p class="lede">Review the feedback, explain your answer, and try a related question.</p></div>
+          <div class="repair-roadmap surface" aria-label="Error repair process"><span>1 · Explain</span><span>2 · Practice</span><span>3 · Check</span><span>4 · Revisit</span></div>
           <div id="error-notebook-list" aria-live="polite"></div>
-          <div id="error-empty" class="empty-state surface"><span aria-hidden="true">✓</span><h2>Your Follow-Through Is Complete</h2><p>Future lesson, lab, and exam misses will appear here with a specific repair path.</p></div>
+          <div id="error-empty" class="empty-state surface"><span aria-hidden="true">✓</span><h2>No Questions Waiting for Review</h2><p>Missed questions from lessons, practice, and exams will appear here.</p></div>
         </section>
 
         <section id="coach" class="view" aria-labelledby="coach-title" hidden>
           <div class="dashboard-heading">
-            <div><p class="kicker">Team command center</p><h1 id="coach-title">Coach Overview</h1><p class="lede">See who needs attention, assign the next practice, and keep every correction moving.</p></div>
+            <div><p class="kicker">Team overview</p><h1 id="coach-title">Coach Overview</h1><p class="lede">Check student progress and assign practice to your team.</p></div>
             <button id="show-assignment-form" class="button button-primary" type="button">Create Assignment <span aria-hidden="true">+</span></button>
           </div>
 
@@ -414,7 +460,7 @@
           </form>
 
           <section class="section-block" aria-labelledby="student-readiness-title">
-            <div class="section-heading"><div><p class="kicker">Intervention queue</p><h2 id="student-readiness-title">Student Readiness</h2></div><p>Attention flags combine unresolved errors and assignment performance.</p></div>
+            <div class="section-heading"><div><p class="kicker">Student progress</p><h2 id="student-readiness-title">Student Progress</h2></div><p>Use assignment results and open review questions to plan feedback.</p></div>
             <div class="coach-table-wrap surface"><table class="coach-table"><thead><tr><th scope="col">Student</th><th scope="col">Assignments</th><th scope="col">Average</th><th scope="col">Open Errors</th><th scope="col">Status</th><th scope="col">Access</th></tr></thead><tbody id="coach-student-rows"></tbody></table><div id="coach-student-empty" class="table-empty" hidden>No students have joined this team yet.</div></div>
           </section>
 
@@ -426,7 +472,7 @@
         </section>
 
         <section id="content" class="view" aria-labelledby="content-title" hidden>
-          <div class="dashboard-heading"><div><p class="kicker">Content operations</p><h1 id="content-title" tabindex="-1">Review and Release Courses</h1><p class="lede">Review lessons and questions against retained sources. Nothing reaches students until every required approval and release gate passes.</p></div><button id="refresh-content-operations" class="button button-primary" type="button">Refresh Workspace</button></div>
+          <div class="dashboard-heading"><div><p class="kicker">Content operations</p><h1 id="content-title" tabindex="-1">Review and Release Courses</h1><p class="lede">Review lessons and questions against retained sources. Unreviewed practice stays labelled until the required reviews pass.</p></div><button id="refresh-content-operations" class="button button-primary" type="button">Refresh Workspace</button></div>
           <!-- One workspace per tab. This page used to stack every queue into a single
                466,000-pixel scroll; the lesson queue sat below 500 expanded question cards
                and reviewers reported the page as empty. -->
@@ -444,19 +490,20 @@
           <!-- The workspace used to open on a raw queue with no explanation of how the
                pipeline fits together — new staff reported having no idea where to start. -->
           <section id="content-overview" class="cr-overview" data-cr-panel="overview" aria-labelledby="cr-overview-title">
-            <div class="section-heading"><div><p class="kicker">Start here</p><h2 id="cr-overview-title">How content reaches students</h2><p>Material moves through these steps in order, and nothing becomes visible to students until it clears every review gate. The counts show where work is waiting right now.</p></div></div>
+            <div class="section-heading"><div><p class="kicker">Start here</p><h2 id="cr-overview-title">How content reaches students</h2><p>Follow these steps to review and publish content. The counts show work awaiting review, including material already available as labelled practice.</p></div></div>
             <p id="cr-overview-now" class="cr-overview-now" role="status" aria-live="polite"></p>
             <ol class="cr-step-grid">
               <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">1</span><h3>Add materials</h3><p>Upload or import official source documents and approve their extraction. Every lesson and question downstream is grounded in these sources.</p><footer><span class="cr-step-count" id="step-count-intake">Clear</span><button type="button" class="button button-secondary button-compact" data-cr-goto="intake">Open Add Materials</button></footer></li>
               <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">2</span><h3>Review lessons</h3><p>Read each generated lesson against its retained source passages and record independent editorial and scientific decisions — two different reviewers per lesson.</p><footer><span class="cr-step-count" id="step-count-lessons">Clear</span><button type="button" class="button button-secondary button-compact" data-cr-goto="lessons">Open Review Lessons</button></footer></li>
-              <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">3</span><h3>Review questions</h3><p>Approve, edit, or withdraw generated practice questions. Only approved questions can appear in student exams and skill labs.</p><footer><span class="cr-step-count" id="step-count-questions">Clear</span><button type="button" class="button button-secondary button-compact" data-cr-goto="questions">Open Review Questions</button></footer></li>
+              <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">3</span><h3>Review questions</h3><p>Approve, edit, or withdraw generated practice questions. Only approved questions can appear in student exams and topic drills.</p><footer><span class="cr-step-count" id="step-count-questions">Clear</span><button type="button" class="button button-secondary button-compact" data-cr-goto="questions">Open Review Questions</button></footer></li>
               <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">4</span><h3>Review videos</h3><p>Watch each rendered lesson chapter before students do. Approving publishes it; requesting changes sends notes back to the storyboard.</p><footer><span class="cr-step-count" id="step-count-videos">Clear</span><button type="button" class="button button-secondary button-compact" data-cr-goto="videos">Open Review Videos</button></footer></li>
               <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">5</span><h3>Publish courses</h3><p>Preview a course exactly as a student will see it, then release it. The release gate is automatic: a course blocked by missing reviews or coverage cannot go live.</p><footer><span class="cr-step-count">Gated by steps 1–4</span><button type="button" class="button button-secondary button-compact" data-cr-goto="releases">Open Publish Courses</button></footer></li>
               <li class="cr-step surface"><span class="cr-step-num" aria-hidden="true">6</span><h3>Monitor &amp; administer</h3><p>Track source coverage per event, calibrate question difficulty from student data, triage student-reported content problems, and manage people and roles.</p><footer><span class="cr-step-count" id="step-count-ops">Clear</span><span class="cr-step-buttons"><button type="button" class="button button-secondary button-compact" data-cr-goto="coverage">Coverage</button><button type="button" class="button button-secondary button-compact" data-cr-goto="ops">Operations</button></span></footer></li>
             </ol>
           </section>
           <section id="content-insights" class="content-insights" data-cr-panel="insights" aria-labelledby="insights-title">
-            <div class="section-heading"><div><p class="kicker">Teaching view</p><h2 id="insights-title">Subject Insights</h2><p>Participation, progress, outcomes, and open issues per subject — computed from real student activity only. Staff walkthroughs are excluded.</p></div><div class="section-heading-actions"><p id="insights-totals" class="queue-count"></p><button id="refresh-insights" class="button button-secondary button-compact" type="button">Refresh</button></div></div>
+            <div id="insights-overview">
+            <div class="section-heading"><div><p class="kicker">Teaching view</p><h1 id="insights-title">Teaching Insights</h1><p>Participation, progress, outcomes, and open issues per subject — computed from real student activity only. Staff walkthroughs are excluded.</p></div><div class="section-heading-actions"><p id="insights-totals" class="queue-count"></p><button id="refresh-insights" class="button button-secondary button-compact" type="button">Refresh</button></div></div>
             <div class="insights-search">
               <label class="sr-only" for="insights-search">Search subjects</label>
               <input id="insights-search" type="search" autocomplete="off"
@@ -466,7 +513,6 @@
             <div id="insights-status" class="insights-status" role="status" aria-live="polite">Loading insights…</div>
             <!-- Picking a subject opens its students, courses and exams; the table answers
                  "where does it hurt", this answers "who, and in which lesson or exam". -->
-            <section id="insights-detail" class="insights-detail surface" aria-live="polite" hidden></section>
             <div class="insights-table-wrap">
               <table class="insights-table" hidden id="insights-table">
                 <thead><tr>
@@ -482,6 +528,9 @@
                 <tbody id="insights-rows"></tbody>
               </table>
             </div>
+              <div id="insights-overview-pagination"></div>
+          </div>
+            <section id="insights-detail" class="insights-detail surface" hidden></section>
           </section>
           <section class="content-studio-intake surface" data-cr-panel="intake" aria-labelledby="content-studio-title">
             <div class="section-heading"><div><p class="kicker">Content Studio</p><h2 id="content-studio-title">Intake and ground new material</h2><p>Upload a source, inspect extraction, then approve it before generating any student content.</p></div><span id="intake-live-status" class="status-pill" role="status" aria-live="polite">Private until reviewed</span></div>
@@ -576,7 +625,7 @@
             <div class="section-heading"><div><p class="kicker">Private intake</p><h2 id="parent-upload-title">Upload a PDF, DOCX, PPTX, or handout</h2><p>Do not upload student records or materials you do not have permission to share.</p></div><span class="status-pill">Staff review required</span></div>
             <form id="parent-intake-form" class="content-intake-form">
               <label>Material file<input id="parent-intake-file" name="file" type="file" accept=".pdf,.docx,.pptx,.txt,.md,.csv,application/pdf" required></label>
-              <label>Team ID <span class="label-note">optional; staff still approves</span><input id="parent-intake-team" name="team_id" type="number" min="1" inputmode="numeric"></label>
+              <label>Team number <span class="label-note">optional; ask your coach</span><input id="parent-intake-team" name="team_id" type="number" min="1" inputmode="numeric"></label>
               <label class="content-intake-rights">Rights / ownership declaration<textarea id="parent-intake-rights" name="rights_attestation" rows="2" minlength="10" required placeholder="I own this material or have permission to share it because…"></textarea></label>
               <button class="button button-primary" type="submit">Submit private material</button>
             </form>
@@ -589,7 +638,7 @@
             <div class="section-heading"><div><p class="kicker">Access relationship</p><h2 id="parent-link-title">Link your student</h2><p>Staff must approve this relationship before a contribution can be assigned to a student.</p></div></div>
             <form id="parent-relationship-form" class="content-intake-form">
               <label>Student email<input id="parent-student-email" type="email" required autocomplete="email"></label>
-              <label>Team ID <span class="label-note">required for team-scoped consent</span><input id="parent-relationship-team" type="number" min="1" inputmode="numeric"></label>
+              <label>Team number <span class="label-note">ask your coach if needed</span><input id="parent-relationship-team" type="number" min="1" inputmode="numeric"></label>
               <label>Note <span class="label-note">optional</span><input id="parent-relationship-note" type="text" maxlength="500"></label>
               <button class="button button-secondary" type="submit">Request relationship</button>
             </form>
@@ -610,6 +659,7 @@
            AI-generated, including transcribed past papers, while the badge beside it said
            "Transcribed from a real past paper". Both cannot be true. -->
       <div id="exam-ai-notice" class="exam-ai-notice" role="note" hidden></div>
+      <details id="exam-instructions" class="surface" hidden><summary>Exam instructions</summary><p id="exam-instructions-text"></p></details>
       <div class="exam-layout">
         <aside class="question-nav surface" aria-label="Question navigator"><p class="kicker">Question map</p><div id="question-map"></div><p><span class="map-key answered"></span>Answered <span class="map-key current"></span>Current</p></aside>
         <div><form id="exam-form"></form><div class="exam-actions"><button id="previous-question" class="button button-secondary" type="button">Previous</button><button id="next-question" class="button button-dark" type="button">Next Question</button><button id="submit-exam" class="button button-primary" type="button">Submit Exam</button></div></div>
@@ -617,10 +667,10 @@
     </section>
 
     <section id="review" class="review-mode" aria-labelledby="score" hidden>
-      <div class="review-hero surface"><div><p class="kicker">Post-exam review</p><h1 id="score">Exam Complete</h1><p>A score is a snapshot. Your next steps are where learning happens.</p></div><div id="score-ring" class="score-ring"><strong id="score-percent">0%</strong><span>Score</span></div></div>
-      <div class="review-intro"><p class="kicker">Your follow-through plan</p><h2>Work Every Error to Resolution</h2><p>Explain your thinking, repair the concept, and prove it on an unseen transfer problem.</p></div>
-      <section class="student-challenge-panel surface" aria-labelledby="student-challenge-title">
-        <div><p class="kicker">Content quality</p><h2 id="student-challenge-title">Something Wrong With a Question?</h2><p>Report a possible key, wording, factual, asset, or accessibility issue. Your report will be tied to the exact version you saw.</p></div>
+      <a href="/#results" class="button button-secondary">← Back to results</a><h1 id="review-title" tabindex="-1">Exam result</h1><div class="review-hero surface"><div><p class="kicker">Post-exam review</p><h2 id="score">Exam Complete</h2><p>Compare your answers with the reference answers and grading feedback.</p></div><div id="score-ring" class="score-ring"><strong id="score-percent">0%</strong><span>Score</span></div></div>
+
+      <details class="student-challenge-panel surface"><summary id="student-challenge-title">Report a problem with a question</summary><div>
+        <div><p class="kicker">Content quality</p><h2>Report a question</h2><p>Report a possible key, wording, factual, asset, or accessibility issue. Your report will be tied to the exact version you saw.</p></div>
         <form id="student-challenge-form">
           <label>Question<select id="challenge-question" name="question_id" required></select></label>
           <label>Issue Type<select name="category" required><option value="wrong_key">Possible Wrong Key</option><option value="ambiguity">Ambiguous Wording</option><option value="factual_error">Factual Error</option><option value="broken_asset">Broken or Missing Asset</option><option value="accessibility">Accessibility Problem</option><option value="other">Other Content Issue</option></select></label>
@@ -628,12 +678,15 @@
           <div class="form-actions"><button class="button button-secondary" type="submit">Submit Content Report</button></div>
           <p id="student-challenge-status" class="form-message" role="status" aria-live="polite"></p>
         </form>
-      </section>
+      </div></details>
       <section id="answer-key-panel" class="answer-key-panel surface" aria-labelledby="answer-key-title" hidden>
         <div class="section-heading"><div><p class="kicker">Answer key</p><h2 id="answer-key-title">Review Every Question</h2></div><p>Your response, the reference answer, and why.</p></div>
-        <div id="answer-key-list"></div>
+        <p id="answer-key-summary" role="status"></p>
+        <label for="answer-key-filter">Show questions</label>
+        <select id="answer-key-filter"><option value="all">All questions</option><option value="missed">Incorrect, partial and unanswered</option><option value="unanswered">Unanswered only</option><option value="pending">Grading pending</option></select>
+        <div id="answer-key-list"></div><nav id="answer-key-pagination" class="insight-pagination" aria-label="Question pages"></nav>
       </section>
-      <div id="remediation-list"></div>
+      <details class="surface review-practice"><summary>Related practice and saved explanations</summary><div id="remediation-list"></div></details>
       <button id="back-dashboard" class="button button-secondary" type="button">Back to my results</button>
     </section>
   </main>
@@ -658,6 +711,7 @@
       </div>
     </div>
   </div>
-  <script src="/static/app.js?v=65"></script>
+  <script src="/static/app.js?v=101"></script>
+  <script src="/static/landing.js?v=1"></script>
 </body>
 </html>

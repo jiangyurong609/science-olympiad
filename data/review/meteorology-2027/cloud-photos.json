@@ -1,0 +1,62 @@
+{
+  "training-cumulonimbus": {
+    "kind": "figure",
+    "url": "/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+    "file": "app/static/media/meteorology-2027/training-cumulonimbus-cloud.jpg",
+    "width": 1812,
+    "height": 1188,
+    "content_type": "image/jpeg",
+    "sha256": "488d44dba2c1c01f2a684cbf7491757c382f60a0752e9fddaf28372baa863d8e",
+    "alt": "Cumulonimbus with anvil; a still photograph does not establish rotation.",
+    "attribution": "NOAA Photo Library / National Severe Storms Laboratory; nssl0035",
+    "license": "Public domain \u2014 U.S. NOAA official-duty photograph",
+    "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0035jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_-_NOAA.jpg",
+    "key_description_private": "Cumulonimbus with anvil; a still photograph does not establish rotation."
+  },
+  "training-wall": {
+    "kind": "figure",
+    "url": "/static/media/meteorology-2027/training-wall-cloud.jpg",
+    "file": "app/static/media/meteorology-2027/training-wall-cloud.jpg",
+    "width": 1840,
+    "height": 1196,
+    "content_type": "image/jpeg",
+    "sha256": "13dc1821f0dc32804f3fe515819982c8acf899d00ceb53dda901a3b00902f3ca",
+    "alt": "Wall-cloud lowering with lightning; not all wall clouds produce tornadoes.",
+    "attribution": "NOAA Photo Library / National Severe Storms Laboratory; Brad Smull; nssl0092",
+    "license": "Public domain \u2014 U.S. NOAA official-duty photograph",
+    "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0092jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Wall_cloud_with_lightning_-_NOAA.jpg",
+    "key_description_private": "Wall-cloud lowering with lightning; not all wall clouds produce tornadoes."
+  },
+  "exam1": {
+    "kind": "figure",
+    "url": "/static/media/meteorology-2027/exam1-cloud.jpg",
+    "file": "app/static/media/meteorology-2027/exam1-cloud.jpg",
+    "width": 1832,
+    "height": 1192,
+    "content_type": "image/jpeg",
+    "sha256": "9d1bdddca4d4efd2c3b0803f977c5a57c86ed435c115e4fda69630b715e39655",
+    "alt": "Unlabelled cloud photograph: identify the visible structure; do not infer unseen motion.",
+    "attribution": "NOAA Photo Library / National Severe Storms Laboratory; nssl0114",
+    "license": "Public domain \u2014 U.S. NOAA official-duty photograph",
+    "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0114jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Thunderstorm_anvil_-_NOAA.jpg",
+    "key_description_private": "Anvil-spreading cumulonimbus"
+  },
+  "exam2": {
+    "kind": "figure",
+    "url": "/static/media/meteorology-2027/exam2-cloud.jpg",
+    "file": "app/static/media/meteorology-2027/exam2-cloud.jpg",
+    "width": 1832,
+    "height": 1208,
+    "content_type": "image/jpeg",
+    "sha256": "d8f76dbede6251f7b3b4ab5379930061657de2e19b0ed6b6e999269721dc9436",
+    "alt": "Unlabelled cloud photograph: identify the visible structure; do not infer unseen motion.",
+    "attribution": "NOAA Photo Library / National Severe Storms Laboratory; nssl0044",
+    "license": "Public domain \u2014 U.S. NOAA official-duty photograph",
+    "source_url": "https://www.noaa.gov/noaa-collections/photo-library/nssl0044jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Wall_cloud2_-_NOAA.jpg",
+    "key_description_private": "Localized wall-cloud lowering beneath the rain-free base"
+  }
+}

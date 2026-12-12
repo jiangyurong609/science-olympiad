@@ -30,6 +30,15 @@ LETTERS = "ABCDEF"
 POINTS = {"identify": 1.0, "classify_set": 2.0, "classify_one": 1.0, "rank": 3.0, "explain": 2.0,
           "application": 2.0, "recall_photo": 1.0, "recall_concept": 1.0}
 
+# These photos are not independently diagnostic at competition scale. Supply a 2027-rule
+# compatible clue rather than making the key depend on a student guessing from the image.
+REQUIRED_ID_CLUES = {
+    "diatomite": "is composed mainly of microscopic silica remains of diatoms",
+    "syenite": "is a coarse-grained intrusive igneous rock with abundant pink and white grains and few transparent grains",
+    "tuff": "is made of consolidated volcanic ash and other pyroclastic fragments",
+    "willemite": "has the zinc-silicate formula Zn2SiO4",
+}
+
 # specific varieties: the ID stem asks for "the specific variety"
 VARIETY_SLUGS = {
     "rock-crystal", "milky-quartz", "rose-quartz", "smoky-quartz", "amethyst", "citrine", "aventurine",
@@ -343,6 +352,8 @@ class StationGenerator:
             what = ("Identify the specific variety of the mineral shown." if variety
                     else "Identify the rock/mineral shown.")
             hint = st.hints.get(slug)
+            if slug in REQUIRED_ID_CLUES:
+                hint = REQUIRED_ID_CLUES[slug]
             stem = f"Specimen {st.label(slug)}: {what}"
             if hint:
                 stem += f" (Test result: it {hint}.)"

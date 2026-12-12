@@ -1,0 +1,233 @@
+{
+  "required": [
+    "acicular",
+    "bladed",
+    "botryoidal",
+    "cubic",
+    "dendritic",
+    "dodecahedral",
+    "doubly terminated",
+    "druzy",
+    "geodic",
+    "hexagonal",
+    "hopper",
+    "massive",
+    "micaceous",
+    "octahedral",
+    "pisolitic",
+    "prismatic",
+    "radiating",
+    "rosette",
+    "stalactitic",
+    "twinning",
+    "tabular"
+  ],
+  "witnesses": {
+    "acicular": [
+      {
+        "paper": 493,
+        "question": 64,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 493,
+        "question": 83,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "bladed": [
+      {
+        "paper": 493,
+        "question": 64,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 493,
+        "question": 83,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "botryoidal": [
+      {
+        "paper": 493,
+        "question": 64,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 493,
+        "question": 83,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "cubic": [
+      {
+        "paper": 494,
+        "question": 64,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 494,
+        "question": 83,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "dendritic": [
+      {
+        "paper": 493,
+        "question": 64,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 493,
+        "question": 83,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "dodecahedral": [
+      {
+        "paper": 495,
+        "question": 49,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "doubly terminated": [
+      {
+        "paper": 495,
+        "question": 59,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "druzy": [
+      {
+        "paper": 495,
+        "question": 84,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "geodic": [
+      {
+        "paper": 495,
+        "question": 69,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "hexagonal": [
+      {
+        "paper": 495,
+        "question": 49,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "hopper": [
+      {
+        "paper": 495,
+        "question": 69,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "massive": [
+      {
+        "paper": 495,
+        "question": 84,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "micaceous": [
+      {
+        "paper": 486,
+        "question": 60,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 59,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "octahedral": [
+      {
+        "paper": 495,
+        "question": 49,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "pisolitic": [
+      {
+        "paper": 495,
+        "question": 69,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "prismatic": [
+      {
+        "paper": 495,
+        "question": 59,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "radiating": [
+      {
+        "paper": 494,
+        "question": 64,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 494,
+        "question": 83,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "rosette": [
+      {
+        "paper": 494,
+        "question": 64,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 494,
+        "question": 83,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "stalactitic": [
+      {
+        "paper": 494,
+        "question": 64,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 494,
+        "question": 83,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "twinning": [
+      {
+        "paper": 495,
+        "question": 84,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "tabular": [
+      {
+        "paper": 495,
+        "question": 84,
+        "draft_source_exam_id": "new-13"
+      }
+    ]
+  },
+  "published_plan_hashes": {
+    "484": "b2734ce4a64212a357d27f5835137190aa46d076734a694deb09e69eb85307fb",
+    "485": "39a19abdb479d32f6c62b2a6818eedc9adbae3fafb022af37576297611d2a4bf",
+    "486": "5885b6f3a2309b26081f43e260dc278b3099b0ee319196db63c8b65862e10719",
+    "487": "5f9ad96214e20309e7ab831aa214d6973fbb2cce082ea67f21339a9c348ab4e7",
+    "488": "292ceb249b863213b63ae32a4738153da763c7b1f2d5f3a54555e9afa3becde3",
+    "489": "cabe4126405c1218bea3e5dfc9885a980763fb8765d99090431fa2b94f1d2b01",
+    "490": "25199aca729f5d3bc200577ea62fc44567dd93472aa10b1a141afa996d927dc1",
+    "491": "e530604eff61aeb8399f710b5664b7762873633a606521511fbc2fbbf4f1aac3",
+    "492": "68f6d7fb619951ed4c4cd729776df44fcfd1ef047f97b395825b633988731fb6",
+    "493": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "494": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "495": "83cdd124a8c526193e36e5314e54cad8ade706917d6a578dbf26ef9d2cb04bcb"
+  }
+}

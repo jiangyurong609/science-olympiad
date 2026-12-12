@@ -85,6 +85,9 @@ TARGET = {
         "application": (0.05, 0.15),              # real pooled 0.067
         "recall": (0.10, 0.38),                   # real pooled 0.334
     },
+    # The 2027 manual sets the identification share by available points (not item count).
+    # Enforce the official point-based floor and ceiling for each paper.
+    "identification_point_share": (0.30, 0.50),
     "category_points": {                          # per-item points, real pooled in comments
         "identify": 1.0,                          # 1.26
         "classify": 2.0,                          # 1.67
@@ -126,6 +129,8 @@ def summarize(items: list[dict]) -> dict:
         "single_choice_share": round(sum(1 for i in items if i["question_type"] == "single_choice") / n, 3),
         "free_response_share": round(sum(1 for i in items if i["question_type"] != "single_choice") / n, 3),
         "category_share": {k: round(v / n, 3) for k, v in sorted(cat.items())},
+        "identification_point_share": round(
+            sum(float(i["points"]) for i in items if i["category"] == "identify") / pts, 3),
         "type_share": {t: round(sum(1 for i in items if i["question_type"] == t) / n, 3)
                        for t in sorted({i["question_type"] for i in items})},
         "category_count": dict(sorted(cat.items())),
@@ -148,4 +153,6 @@ def check_profile(summary: dict) -> list[str]:
         band(key, summary[key], TARGET[key])
     for cat, lo_hi in TARGET["category_share"].items():
         band(f"category_share[{cat}]", summary["category_share"].get(cat, 0.0), lo_hi)
+    band("identification_point_share", summary["identification_point_share"],
+         TARGET["identification_point_share"])
     return bad

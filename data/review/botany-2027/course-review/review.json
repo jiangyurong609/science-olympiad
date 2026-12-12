@@ -1,0 +1,537 @@
+{
+  "checks": {
+    "botany-core-2027-stems-growth": {
+      "input_sha256": "bbdc4c7641df87c29784a5fca258fced9dfeda95bab025488e94b5400bb88348",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-stems-growth-check-1",
+            "index": 2,
+            "reason": "Scattered vascular bundles throughout ground tissue are consistent with a typical monocot stem, but bundle arrangement alone is not a universal taxonomic key."
+          },
+          {
+            "id": "botany-core-2027-stems-growth-check-2",
+            "index": 3,
+            "reason": "A dormant structure in the axil of a leaf is an axillary bud primordium; when activated, it develops into a leafy branch or new shoot module."
+          },
+          {
+            "id": "botany-core-2027-stems-growth-check-3",
+            "index": 1,
+            "reason": "The vascular cambium produces secondary xylem toward the inside and secondary phloem toward the outside, matching the described woody cross section."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The gallery image is sufficient for recognizing a peripheral bundle ring, but it has no callouts or scale bar; students must rely on the accompanying prose rather than labeled visual anatomy.",
+          "The lesson appropriately limits conclusions from bundle arrangement, but instructors should preserve that caution when converting the material into additional questions: ring versus scattered bundles is a tendency, not a universal monocot/eudicot key.",
+          "The written transfer task and rubric are correctly identified as unsaved, unscored self-checks; only the three MC checkpoints are scored and saved."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-cells-tissues": {
+      "input_sha256": "9aaa0a9613cb72f129b7cc56b865da59c0425a121caa219e93c3795eb2406b3c",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-cells-tissues-check-1",
+            "index": 1,
+            "reason": "Increasing magnification can enlarge the image without improving its resolving power, so adjacent details may remain indistinguishable."
+          },
+          {
+            "id": "botany-core-2027-cells-tissues-check-2",
+            "index": 0,
+            "reason": "The labeled arrangement shows the cortex outside the endodermis, with the pericycle and vascular tissues, including xylem and phloem, in the central region."
+          },
+          {
+            "id": "botany-core-2027-cells-tissues-check-3",
+            "index": 1,
+            "reason": "The described living, elongated cell with unevenly thickened primary walls at the corners is a collenchyma cell, which provides flexible support in growing stems."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-roots-uptake": {
+      "input_sha256": "db3164f31b7cfb102b54cfafb3a7b9de1c16398a1f3f8db72a60ac747511b270",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-roots-uptake-check-1",
+            "index": 2,
+            "reason": "From soil toward the center, the model shows epidermis, then cortex, endodermis, pericycle, and finally vascular tissues."
+          },
+          {
+            "id": "botany-core-2027-roots-uptake-check-2",
+            "index": 1,
+            "reason": "The intact Casparian strip blocks the apoplastic pathway at the endodermis, so water and ions must cross an endodermal cell membrane before entering the stele and reaching the vascular tissues."
+          },
+          {
+            "id": "botany-core-2027-roots-uptake-check-3",
+            "index": 1,
+            "reason": "Water moves down a water-potential gradient. The higher soil-water potential around Plant A favors entry, while concentrated solutes lower Plant B's soil-water potential, reducing or potentially reversing water entry unless other gradients compensate."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate within the stated basic-botany scope. The phrase \u201cmature roots contain epidermis, cortex, endodermis, pericycle, and stele\u201d should be understood as a typical vascular-root model, since root anatomy varies among taxa and developmental stages.",
+          "The simplified diagram appropriately omits scale and detailed vascular geometry; its labels and accompanying assumptions are sufficient for the scored questions. It should not be presented as representative of every root type.",
+          "The three scored MC checkpoints have sufficient stimuli, unambiguous answer keys, and explanations aligned with their prompts. The written transfer task is appropriately identified as an unsaved, unscored self-check rather than evidence of mastery.",
+          "Actual microscope handling is not assessed, consistent with the stated limitation. Source attribution and the CC BY-SA 4.0 credit remain visible."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-leaves-stomata": {
+      "input_sha256": "7d18e6fdd1b4c29d5db9230b235d90580f323677c9d50f1d98c0423a9aeb251d",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-leaves-stomata-check-1",
+            "index": 0,
+            "reason": "The loose mesophyll region contains larger internal air spaces that allow gases to diffuse through the leaf, supporting gas exchange."
+          },
+          {
+            "id": "botany-core-2027-leaves-stomata-check-2",
+            "index": 0,
+            "reason": "Moving, dry air maintains a steeper water-vapor gradient and removes the humid boundary layer, so Shoot B is predicted to lose more water by transpiration."
+          },
+          {
+            "id": "botany-core-2027-leaves-stomata-check-3",
+            "index": 1,
+            "reason": "The corrected mass-loss rate increased from 0.04 to 0.07 g/min, supporting greater net water loss under the tested conditions. Because light, humidity, stomatal aperture, and hormone levels were not measured, the mechanism cannot be determined."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-transport-storage": {
+      "input_sha256": "16fe3a968e7ef7215e53e78f7660ecda851d1a97f979f033354ffdc183157f86",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-transport-storage-check-1",
+            "index": 3,
+            "reason": "Evaporation from open stomata creates tension in the leaf that is transmitted through the cohesive water column, driving upward xylem flow under the cohesion-tension model."
+          },
+          {
+            "id": "botany-core-2027-transport-storage-check-2",
+            "index": 1,
+            "reason": "Both the storage root and mature leaf can function as phloem sources. Sucrose moves from each source toward its respective sink, potentially in opposite directions through separate sieve tubes."
+          },
+          {
+            "id": "botany-core-2027-transport-storage-check-3",
+            "index": 1,
+            "reason": "The tracer-front speed is 18 cm \u00f7 15 min = 1.2 cm/min. Accumulation above a girdle supports phloem involvement, but it does not by itself prove the complete transport mechanism."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and appropriately scoped to transport and storage. The phrase \u201cdiffusion supplies short-distance movement between cells\u201d is simplified because some short-distance cellular exchange also occurs through plasmodesmata and active transport; the lesson later provides that clarification.",
+          "The written self-check\u2019s suggested observations are partly overlapping (accumulation above the band and reduced delivery below it). For stronger experimental reasoning, it could explicitly require comparison with an unbanded control and specify timing or measurements.",
+          "The optional reading and source attribution are visible, including the CC BY-SA 4.0 statement. The three MC checkpoints are appropriately the only scored items; the written transfer is clearly labeled unsaved and unscored."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-hormones-tropisms": {
+      "input_sha256": "9709d3ddbb9222fdd31031a0a24188cfff38b79a0a1f61f877dd9fbf6c2b0220",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-hormones-tropisms-check-1",
+            "index": 0,
+            "reason": "The assay shows different dose-response patterns: root elongation rises at dose 1 then decreases at higher doses, while shoot elongation increases across the tested doses. Thus, roots and shoots respond differently under these conditions."
+          },
+          {
+            "id": "botany-core-2027-hormones-tropisms-check-2",
+            "index": 3,
+            "reason": "The observation supports that moist chilling can break seed dormancy, while subsequent warmer conditions permit germination and growth."
+          },
+          {
+            "id": "botany-core-2027-hormones-tropisms-check-3",
+            "index": 1,
+            "reason": "Comparing curvature and elongation on the two sides of shoots under directional light, with uniform light as a control, directly tests whether unequal elongation produces phototropic bending."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The synthetic assay is appropriately labeled as a model rather than species-specific evidence, but learners should not interpret its plotted values as calibrated universal dose thresholds.",
+          "The lesson provides conceptual interpretation of tropisms but does not assess physical microscope or specimen handling, consistent with the stated scope."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-photosynthesis-respiration": {
+      "input_sha256": "db522d81b6451a767cf607d657d82253335a9d536021627d7c3cafbf3c75afcd",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-photosynthesis-respiration-check-1",
+            "index": 3,
+            "reason": "Gross photosynthetic fixation equals net CO2 uptake plus respiratory CO2 release: 6 + 2 = 8 micromol CO2 m^-2 s^-1."
+          },
+          {
+            "id": "botany-core-2027-photosynthesis-respiration-check-2",
+            "index": 1,
+            "reason": "Once the curve plateaus, increasing light no longer increases photosynthesis, indicating that another factor (such as CO\u2082 availability, temperature, or enzyme capacity) has become limiting."
+          },
+          {
+            "id": "botany-core-2027-photosynthesis-respiration-check-3",
+            "index": 0,
+            "reason": "CAM plants characteristically open stomata at night and initially fix carbon into a four-carbon acid, unlike ordinary daytime C3 acquisition."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate at the stated introductory Division B level. It does not include an actual graph or diagram, so limiting-factor interpretation is based on verbal curve descriptions rather than figure reading or numerical data analysis.",
+          "The C3/C4 nighttime net-CO2 statement is context-dependent and is correctly intended to refer to darkness; retaining that context is important to avoid implying that C3 or C4 plants always release net CO2.",
+          "The lesson assesses conceptual and numerical reasoning through three scored MC checkpoints, while the written C4 transfer task is explicitly an unsaved self-check. It should not be presented as evidence of written mastery or empirical difficulty calibration.",
+          "Source attribution and CC BY-SA 4.0 licensing information are visible. Actual microscope/specimen handling and proctored-exam security are not assessed."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-seeds-propagation": {
+      "input_sha256": "b5b72519a8f4bf81774b04701a0381b6ab699e97d1a1794bf83158ef5eea062e",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-seeds-propagation-check-1",
+            "index": 0,
+            "reason": "The embryo forms by fertilization and is diploid (2n); the nutritive endosperm forms through double fertilization and is typically triploid (3n); the protective outer layer develops from diploid maternal integuments."
+          },
+          {
+            "id": "botany-core-2027-seeds-propagation-check-2",
+            "index": 2,
+            "reason": "A viable seed may fail to germinate when an external requirement such as water is absent; this is quiescence, not necessarily dormancy."
+          },
+          {
+            "id": "botany-core-2027-seeds-propagation-check-3",
+            "index": 2,
+            "reason": "The scion retains its genetic fruit traits, while the pest-tolerant rootstock contributes traits of its own root system; grafting does not merge their genomes or involve sexual reproduction."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-genetics-breeding": {
+      "input_sha256": "60339671dc09feb7a7469710fb7e00cb0c9a89701cc1a07177645ffee7042aa0",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-genetics-breeding-check-1",
+            "index": 1,
+            "reason": "An Aa \u00d7 aa cross produces approximately half Aa and half aa offspring, so about one-half show the dominant phenotype; actual samples may vary."
+          },
+          {
+            "id": "botany-core-2027-genetics-breeding-check-2",
+            "index": 2,
+            "reason": "Unlinked genes assort independently, so allele combinations at the two loci can be predicted using independent assortment."
+          },
+          {
+            "id": "botany-core-2027-genetics-breeding-check-3",
+            "index": 0,
+            "reason": "A same-condition comparison with a non-engineered crop directly measures whether engineering changes insect damage while controlling other factors."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The test-cross language could be made slightly more precise: a dominant-looking parent producing only dominant offspring supports AA but does not prove it in a finite sample; the lesson otherwise acknowledges this limitation.",
+          "Checkpoint 3 would be stronger experimentally if the answer specified replication, randomization, and an otherwise genetically comparable non-engineered control, although the current matched-control answer is sufficient for the stated claim.",
+          "This chapter appropriately covers a focused genetics/breeding/GMO slice rather than the full Botany B syllabus; no microscope handling or image-based interpretation is assessed."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-global-cycles": {
+      "input_sha256": "8df5ef64a44fcb40c41e13f3589ea7004687fbf9db2175f1c99c374e1fa4fed3",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-global-cycles-check-1",
+            "index": 0,
+            "reason": "NPP equals GPP minus autotrophic respiration: 500 \u2212 210 = 290 g C m^-2 yr^-1. Heterotrophic respiration is not subtracted when calculating NPP."
+          },
+          {
+            "id": "botany-core-2027-global-cycles-check-2",
+            "index": 3,
+            "reason": "Low oxygen and acidic conditions inhibit decomposer activity, slowing decomposition and mineral nitrogen release while allowing dead plant material to accumulate as peat-like organic matter."
+          },
+          {
+            "id": "botany-core-2027-global-cycles-check-3",
+            "index": 2,
+            "reason": "The appropriate microbe likely fixed atmospheric N2 into biologically usable nitrogen for the legume; the plant does not independently perform nitrogen fixation, and nitrogen does not replace respiration or directly produce oxygen."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The nitrate stock example is scientifically and arithmetically correct, but cramped text such as \"begins with12\" and \"add5\" should be spaced for student readability.",
+          "The lesson is text-only and does not assess diagrams, specimens, microscopes, or actual handling; this is appropriately disclosed and should not be interpreted as full event-practical preparation.",
+          "The three saved MC checks adequately assess selected carbon, decomposition, and nitrogen-cycle concepts, but they do not by themselves establish mastery of the lesson's phosphorus or stock-balance content. The written transfer remains correctly labeled as an unsaved, unscored self-check."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-competition-communities": {
+      "input_sha256": "cac8c0e4ea929f85575a9f231b701546cf5b512cd4f126a6d07b99e1f7de0b88",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-competition-communities-check-1",
+            "index": 2,
+            "reason": "Mean mass decreased from 60 g to 48 g, a 20% decrease. Equal total plant density does not identify the mechanism or establish that total community biomass decreased by exactly 20%."
+          },
+          {
+            "id": "botany-core-2027-competition-communities-check-2",
+            "index": 0,
+            "reason": "If focal plants grow normally with neighbor-conditioned water, a water-soluble chemical-release mechanism is less supported. Resource limitation or physical competition remains plausible."
+          },
+          {
+            "id": "botany-core-2027-competition-communities-check-3",
+            "index": 3,
+            "reason": "The evidence supports context-dependent succession: disturbance initiates change, while site conditions, arrival history, and species interactions can produce different outcomes."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is appropriately limited to competition and plant communities; it is not comprehensive coverage of the full Botany B scope.",
+          "The conditioned-water experiment is conceptually sound, but sterile filtration and matching dissolved nutrients, pH, and salts may be difficult for students to implement without additional procedural guidance. The lesson correctly presents the result as evidence for a soluble neighbor-mediated effect, not proof of allelopathy.",
+          "The checkpoints assess conceptual interpretation and experimental reasoning rather than actual specimen, microscope, or empirical data-analysis skills. Only the three MC checkpoints are scored and saved; the written transfer remains an unsaved self-check.",
+          "The visible source attribution and CC BY-SA 4.0 licensing statement should remain displayed wherever the lesson is published."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-health-diagnosis": {
+      "input_sha256": "443a90ec38bb5f79afc4a60ee8e2307415ababf90d840ab8ef3ee51151cc6de3",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-health-diagnosis-check-1",
+            "index": 3,
+            "reason": "Yellowing that appears first in older leaves supports a plausible mobile-nutrient limitation, but the observation does not identify a specific nutrient or prove a pathogen."
+          },
+          {
+            "id": "botany-core-2027-health-diagnosis-check-2",
+            "index": 1,
+            "reason": "Reducing leaf wetness makes the environment less favorable, and using a resistant host reduces host susceptibility; either change weakens a disease-triangle condition."
+          },
+          {
+            "id": "botany-core-2027-health-diagnosis-check-3",
+            "index": 1,
+            "reason": "Root damage from prolonged excess moisture can impair calcium uptake or transport, so adequate calcium in the soil does not rule out calcium-related tip burn."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No diagrams, micrographs, tables, or specimen images are included, so visual identification and image-based interpretation are not assessed; this is appropriate for the stated focused lesson but limits transfer to station-style stimuli.",
+          "Coverage is appropriately narrow: it addresses nutrient deficiencies, abiotic stress, and plant infection evidence rather than the full Botany B syllabus.",
+          "The three MC checkpoints are clear, have sufficient stimuli, and their keys and explanations align with the prompts. The written decision plan is correctly labeled as an unsaved, unscored self-check rather than evidence of mastery.",
+          "The lesson does not assess actual microscope handling, and it makes no unsupported claim of empirical difficulty calibration or written mastery."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-flowers-fertilization": {
+      "input_sha256": "eeafca6f9a54e2a2ae38e265c1f2d8b9d414b87d17cd9028399f3d24add2f39b",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-flowers-fertilization-check-1",
+            "index": 1,
+            "reason": "Pollen on the stigma does not prove successful fertilization; it may be incompatible or fail to germinate or grow a pollen tube to an ovule."
+          },
+          {
+            "id": "botany-core-2027-flowers-fertilization-check-2",
+            "index": 1,
+            "reason": "The experiment directly compares fruit set with visitor access versus exclusion under otherwise identical conditions, showing a large increase from 20% to 70%."
+          },
+          {
+            "id": "botany-core-2027-flowers-fertilization-check-3",
+            "index": 0,
+            "reason": "Pollen is produced in the anther, transferred to the stigma, grows through the style to the ovary and ovule, and delivers two sperm to the embryo sac."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 3 could be more precise by wording the path as \u201cpollen from anther \u2192 stigma; pollen tube through style and ovary \u2192 ovule/embryo sac,\u201d since the pollen itself does not travel intact through the style. The current explanation supplies this clarification, so the item remains usable."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-groups-life-cycles": {
+      "input_sha256": "057c947222303fe78140e038c41c03717ae20c8aa6963e7951b606770817ebc0",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-groups-life-cycles-check-1",
+            "index": 0,
+            "reason": "The diagram shows meiosis producing haploid spores, which then grow by mitosis into a multicellular haploid gametophyte."
+          },
+          {
+            "id": "botany-core-2027-groups-life-cycles-check-2",
+            "index": 3,
+            "reason": "The combination of true vascular tissue, a dominant independent sporophyte, sporangia, no seeds or pollen, and water-dependent sperm is most consistent with a seedless vascular plant."
+          },
+          {
+            "id": "botany-core-2027-groups-life-cycles-check-3",
+            "index": 3,
+            "reason": "In angiosperm double fertilization, one sperm fuses with the egg to form a diploid zygote, while the other fuses with the polar nuclei to form commonly triploid endosperm."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The generalized life-cycle diagram is accurate for land plants but should continue to be presented as a model rather than as a universal description of algal life cycles or every plant-group detail.",
+          "The monocot/eudicot comparison appropriately uses tendencies, but students should be reminded that individual characters are not reliable standalone identification keys.",
+          "The lesson covers this focused plant-groups/life-cycles chapter well, but it does not by itself address other 2027 Botany B areas such as plant diseases, nutrient deficiencies, GMOs, plant physiology, or global cycles.",
+          "The three scored MC checkpoints assess core recognition and classification; the written transfer task is correctly labeled unsaved and unscored, so no written mastery or empirical difficulty calibration should be inferred."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-history-evolution": {
+      "input_sha256": "f76a772536b942cb0b576d5fb49bee1045ec0d7c0f8e60c3a524304f6900be62",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-history-evolution-check-1",
+            "index": 3,
+            "reason": "The fossil provides evidence that pollen existed by 300 million years ago, but it does not establish that pollen originated exactly then."
+          },
+          {
+            "id": "botany-core-2027-history-evolution-check-2",
+            "index": 2,
+            "reason": "Similar spines and reduced leaves can evolve independently in unrelated lineages facing similar desert conditions, which is convergent evolution."
+          },
+          {
+            "id": "botany-core-2027-history-evolution-check-3",
+            "index": 1,
+            "reason": "\u201cAlgae\u201d is a useful ecological grouping for aquatic photosynthetic organisms, but it includes organisms from multiple evolutionary branches rather than necessarily forming a single clade."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The three scored MC checkpoints emphasize fossil inference and classification; they do not directly assess several taught milestones (microscopy, Linnaeus, Mendel, Priestley/Ingenhousz) or the land-plant innovations. Consider replacing or adding a checkpoint if balanced scored coverage is required.",
+          "The lesson contains no diagrams or visual fossil/phylogeny stimuli. This is usable as written, but a simple branching tree or stratigraphic-layer diagram could improve practical station-test preparation; actual microscope handling remains appropriately unassessed.",
+          "For maximum terminology precision, describe binomial nomenclature as a genus name plus specific epithet rather than \u201cspecific name.\u201d Also consider qualifying the pollen statement as applying especially to most seed plants, since reproductive details vary among seed-plant lineages."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-core-2027-plant-products": {
+      "input_sha256": "314f0006ed9e52517bacc6afe294fd45835727487f01c2400f09eed241dd3a31",
+      "blind": {
+        "answers": [
+          {
+            "id": "botany-core-2027-plant-products-check-1",
+            "index": 0,
+            "reason": "A sterile, seedless banana cannot reliably produce seed progeny. Vegetative propagation preserves the parent plant's traits as genetically identical clones."
+          },
+          {
+            "id": "botany-core-2027-plant-products-check-2",
+            "index": 3,
+            "reason": "Different varieties can be selected for enlargement of different plant organs, so selection can redirect development toward different harvestable organs."
+          },
+          {
+            "id": "botany-core-2027-plant-products-check-3",
+            "index": 2,
+            "reason": "A highly uniform hybrid population has reduced genetic variation, so it is less likely to include plants with resistance to a newly prevalent pathogen."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Coverage is appropriately focused on crop products and propagation, but it does not provide a table/graph or quantitative practice for yield, biomass allocation, or postharvest storage.",
+          "No diagrams or specimen-based tasks are included; this is consistent with the stated limitation that the lesson does not assess image interpretation or actual microscope handling."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

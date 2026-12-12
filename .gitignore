@@ -62,3 +62,37 @@ review-packet-*.json
 !app/static/media/rocks-and-minerals-open/
 !app/static/media/rocks-and-minerals-open/*.jpg
 !app/static/media/rocks-and-minerals-open/*.png
+
+# Local operational evidence may contain student records or temporary credentials.
+/output/
+/tmp/
+/docs/history/
+/docs/season_2027/dp_pilot/baseline/
+
+# Authoring caches, downloaded reference copies, and superseded drafts stay local.
+# Keep canonical courses/exams and their compact review manifests in source control.
+/data/review/**/assembly-history/
+/data/review/**/exam-drafts/
+/data/review/**/lesson-drafts/
+/data/review/**/review-inputs/
+/data/review/**/review-history/
+/data/review/**/course-repair/
+/data/review/**/exam-repair/
+/data/review/**/exam-refinement/
+/data/review/**/photo-candidates/
+/data/review/**/image-candidates/
+/data/review/**/retained-figure-drafts/
+/data/review/**/official/
+/data/review/**/scientific/
+/data/review/**/scientific-sources/
+/data/review/**/historical-scope/
+/data/review/**/past-paper-reading/
+/data/review/**/exam-review/[0-9a-f]*.json
+/data/review/**/course-review/[0-9a-f]*.json
+/data/review/**/*-before-*
+/data/review/**/*.before-*
+/data/review/**/browser*.json
+/data/review/**/browser*.png
+/data/review/**/preservation*.json
+/data/review/**/*production*.json
+/data/review/**/runtime-*.json

@@ -424,6 +424,9 @@ def test_every_computed_key_is_rederived_from_the_raw_data_by_an_independent_pat
                 else:
                     assert mentions(right, expected), (where, right, expected)
                     assert str(it["key_value"]) == str(expected) or close(it["key_value"], expected, 1e-9), where
+            elif it.get("response_format") == "written_identification":
+                assert it["key_value"] == expected, where
+                assert str(expected) in it["accepted"] or mentions(it["answer"], expected), where
             else:      # select-all short answer
                 assert it["key_value"] == expected, where
                 assert it["answer"] == ", ".join(expected), where
@@ -441,8 +444,15 @@ def test_concept_items_are_curated_bank_entries_with_one_key(spec):
             if it["kind"] != "concept":
                 continue
             row = bank[it["spec"]["concept_id"]]
-            assert it["choices"][it["correct_index"]] == row[4]
-            assert sorted(c for i, c in enumerate(it["choices"]) if i != it["correct_index"]) == sorted(row[5])
+            assert it["key_value"] == row[4]
+            if it["question_type"] == "single_choice":
+                assert it["choices"][it["correct_index"]] == row[4]
+                assert sorted(c for i, c in enumerate(it["choices"]) if i != it["correct_index"]) == sorted(row[5])
+            else:
+                from app.services.dp_written_responses import PROMPTS, REFERENCES
+                assert it["stem"] == PROMPTS[it["ask"]][0]
+                assert it["answer"] == REFERENCES.get(it["ask"], row[4])
+                assert it["science_source"].startswith("https://")
             seen.append(it["ask"])
     assert len(seen) == len(set(seen)), "a concept item is reused across tests"
 
@@ -678,7 +688,7 @@ def test_profile_is_inside_the_target_bands_and_the_stored_profile_is_honest(spe
         s = prof.summarize(t["items"])
         assert s == t["profile"]
         assert prof.check_profile(s) == [] and t["profile_violations"] == []
-        assert t["duration_minutes"] == 55
+        assert t["duration_minutes"] == 50
         assert sum(float(i["points"]) for i in t["items"]) == pytest.approx(s["total_points"])
         assert [i["position"] for i in t["items"]] == list(range(1, len(t["items"]) + 1))
 

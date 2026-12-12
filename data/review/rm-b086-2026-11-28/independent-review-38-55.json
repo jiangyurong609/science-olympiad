@@ -1,0 +1,137 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "8589a668fff3590962dcaec545aa3ad9d12cfc11a27ef89be851d6d5c45d359c",
+  "result": {
+    "reviewed_items": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "findings": [
+      {
+        "item": 38,
+        "severity": "low",
+        "issue": "The answer implies that metamorphic rocks require uniformly high pressure and temperature before melting. Partial melting depends on bulk composition, fluid activity, pressure-temperature path, and decompression as well as heating.",
+        "recommendation": "Award credit for explaining partial melting, magma formation, and subsequent crystallization. Avoid requiring a specific claim that both pressure and temperature must be exceptionally high."
+      },
+      {
+        "item": 39,
+        "severity": "high",
+        "issue": "The printed key confuses high-grade metamorphic rocks, especially granulite, with material crystallized from the partial melt. Granulite is generally a high-grade metamorphic residue or rock, whereas melt may crystallize as granitic or leucogranitic material and form leucosome in migmatite.",
+        "recommendation": "Key melt-derived granitic/leucogranitic material or leucosome, and accept migmatite when the student explains that it contains melt-derived and residual metamorphic components. Do not require granulite as the melt product."
+      },
+      {
+        "item": 40,
+        "severity": "medium",
+        "issue": "The key presents a broad numerical pressure-temperature range as though granulite occurrence uniquely establishes it. Granulite facies is principally a high-temperature facies, and the assemblage depends on bulk composition, fluid activity, and pressure.",
+        "recommendation": "Award the point for identifying granulite facies and high-temperature metamorphism. Do not require a single numerical P-T range or treat granulite as uniquely specifying pressure."
+      },
+      {
+        "item": 41,
+        "severity": "high",
+        "issue": "Printed question 44 is visibly corrupted and incomplete: the isotope identity, comparison, and likely requested explanation are absent, followed by 'Ex[2]'. The supplied Barrovian/Buchan answer is for an unrelated question and cannot fairly grade this stem.",
+        "recommendation": "Restore the complete question and specify the isotope or measurement being compared. Until restored, hold the item or accept scientifically defensible answers about fluid transport, mineral redistribution, partial melting, protolith composition, and isotopic resetting without imposing a unique yes/no conclusion."
+      },
+      {
+        "item": 42,
+        "severity": "high",
+        "issue": "Printed question 47 ends mid-sentence ('what effects would this have produce'), so the requested response is not fully recoverable from the supplied exam.",
+        "recommendation": "Restore the complete stem before scoring. If the intended question concerns collision effects, define the requested processes and accept crustal thickening, deformation, melting/melt segregation, and lateral extrusion where scientifically supported."
+      },
+      {
+        "item": 43,
+        "severity": "high",
+        "issue": "Printed question 48 is corrupted ('does this suppreject') and the supplied inference that one post-tectonic granite age rejects a prior collision hypothesis is not scientifically justified. A post-tectonic intrusion constrains the relative timing of deformation but does not by itself disprove an earlier collision.",
+        "recommendation": "Restore the stem and key it as a timing constraint. Require independent structural or geochronological evidence before accepting rejection of the collision hypothesis."
+      },
+      {
+        "item": 44,
+        "severity": "high",
+        "issue": "The photograph does not provide a sufficiently clear, oriented kinematic indicator to establish dextral shear confidently. Foliation or lineation alone cannot determine shear sense without reliable offset markers, porphyroclast geometry, or viewing/orientation information.",
+        "recommendation": "Provide a diagnostic, oriented image or add an explicit diagram/orientation. Accept only a ductile shear-zone interpretation if that is all the image supports; do not require dextral sense unless the image contains a defensible shear-sense indicator."
+      },
+      {
+        "item": 45,
+        "severity": "medium",
+        "issue": "The photograph appears to show a foliated banded rock with a contrasting vein or mineral, but the image alone does not uniquely establish gneiss and native gold. Color and a bright vein are insufficient to identify gold or its provenance.",
+        "recommendation": "Provide scale, diagnostic mineralogical information, or a clearer specimen image. Accept a gneiss-like metamorphic rock and a gold-bearing vein only when supported by stated context; do not grade visual gold identification as uniquely certain."
+      },
+      {
+        "item": 46,
+        "severity": "medium",
+        "issue": "Several low-resolution specimen photographs are not uniquely diagnostic. In particular, amphibolite, phyllite, serpentinite, hornblende, and some mica-bearing specimens can require texture, composition, scale, or testing information beyond these images.",
+        "recommendation": "Add diagnostic descriptions or clearer, labeled specimen views and publish an explicit accepted-equivalents rubric. Do not rely on color alone or require species-level identifications that the photographs cannot support."
+      },
+      {
+        "item": 47,
+        "severity": "high",
+        "issue": "The prompt says there may be multiple correct matches, but the key assigns exactly one mineral to each rock. Rock compositions are not fixed: amphibolite, schist, slate, phyllite, and serpentinite can each contain multiple common minerals, and 'most common' cannot be established from the photographs.",
+        "recommendation": "Either provide a constrained mineral list and composition data or revise the task to ask for a representative/diagnostic mineral. Publish all accepted matches and grade each relation independently rather than requiring the single printed pairing."
+      },
+      {
+        "item": 48,
+        "severity": "medium",
+        "issue": "Garnet and biotite can function as index minerals in suitable assemblages, but their significance is not universal. Muscovite generally spans a broad range and is not, by itself, a unique metamorphic-grade indicator.",
+        "recommendation": "Accept garnet and biotite only with appropriate assemblage/context qualification, and award the explanation point for recognizing that index minerals constrain conditions rather than uniquely fixing grade or P-T."
+      },
+      {
+        "item": 49,
+        "severity": "high",
+        "issue": "The key assumes a particular progressive sequence in which phyllite is the protolith of garnet schist and slate is the protolith of phyllite. Protoliths are not uniquely determined by the present rock name, and garnet schist may derive from varied pelitic or other compositions.",
+        "recommendation": "Ask for likely protoliths and explicitly permit alternatives. Award credit for shale/mudstone or other appropriate pelitic protoliths for slate, phyllite, and garnet schist, and do not require the displayed specimen-to-specimen sequence unless it is explicitly supplied as an assumption."
+      },
+      {
+        "item": 50,
+        "severity": "medium",
+        "issue": "The listed metamorphism types are plausible generalizations but are not uniquely determined for every specimen. Amphibolite, garnet schist, slate, and phyllite can form in more than one setting, while serpentinite commonly involves hydrothermal alteration but is not identifiable or genetically constrained by the photograph alone.",
+        "recommendation": "Use 'common setting' rather than an exclusive formation mechanism, provide the intended tectonic context, and accept contact, regional, or hydrothermal alternatives when scientifically justified."
+      },
+      {
+        "item": 51,
+        "severity": "medium",
+        "issue": "The printed key categorically states that regional metamorphism has higher pressure and lower temperature than contact metamorphism. Regional and contact are setting/process categories, not universal P-T rankings; regional metamorphism can attain high temperatures and contact aureoles can have variable pressures and thermal gradients.",
+        "recommendation": "Key broad-area burial/orogenic metamorphism versus localized heating adjacent to an intrusion. Do not require a categorical temperature or pressure comparison."
+      },
+      {
+        "item": 52,
+        "severity": "high",
+        "issue": "Retrograde metamorphism is not restricted to the seafloor. It can occur during cooling, decompression, exhumation, uplift, or fluid infiltration in many tectonic settings.",
+        "recommendation": "Award credit for lower-temperature re-equilibration, commonly aided by hydration or fluids, and accept any appropriate setting. Do not require seafloor occurrence."
+      },
+      {
+        "item": 53,
+        "severity": "medium",
+        "issue": "The key identifies directed pressure and crushing, but omits the characteristic shallow-crustal, brittle-to-brittle-ductile deformation context and may imply that flattened fragments are required in every case. Cataclastic rocks can show variable grain crushing, rotation, and comminution.",
+        "recommendation": "Accept differential stress or tectonic fault-zone deformation at relatively low temperature and pressure, with crushing/grinding as the resulting process. Treat angular fragments and flattened grains as examples rather than mandatory features."
+      },
+      {
+        "item": 54,
+        "severity": "medium",
+        "issue": "Shock lamellae, more precisely planar deformation features, are crystallographic lattice defects produced by extreme transient shock pressures and strain rates. They are not simply ordinary small fractures caused by an impact.",
+        "recommendation": "Require shock-induced crystallographic deformation or planar deformation features and distinguish them from ordinary fractures. Accept fracture language only when the student clearly connects it to shock-produced lattice deformation."
+      },
+      {
+        "item": 55,
+        "severity": "low",
+        "issue": "The printed answer uses 'transformation' instead of the standard tectonic term 'transform' boundary.",
+        "recommendation": "Use 'transform boundary' in the key, while accepting an obvious wording variant if the intended boundary type is clear."
+      }
+    ],
+    "summary": "The supplied set contains multiple high-impact problems: clipped or corrupted stems, an unrelated key for printed question 44, unsupported inferences about collision history, and image-based identifications or shear-sense claims that are not uniquely defensible from the native photographs. Several metamorphic keys also overstate universal P-T relationships, uniquely assign protoliths or minerals, or restrict retrograde metamorphism and shock deformation incorrectly. Items 41-43 should not be scored until their stems and intended questions are restored; image-dependent items require clearer diagnostics or broader accepted rubrics."
+  }
+}

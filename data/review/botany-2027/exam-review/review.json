@@ -1,0 +1,2443 @@
+{
+  "checks": {
+    "botany-2027-evidence-1/cells-tissues": {
+      "input_sha256": "08c4e0003cc2abfd37bb4a8b20e6f25859d374e0174351361ca0de7d572188d1",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Use a lens or illumination setup with better resolution.",
+            "reasoning": "Resolution is the ability to distinguish two closely spaced objects as separate. Increasing magnification alone enlarges the blur but does not improve resolution.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The guard cells become more turgid, the pore opens, and carbon dioxide entry can increase.",
+            "reasoning": "Accumulated solutes lower the guard cells\u2019 water potential, causing them to take up water and become turgid. Their increased turgor opens the stomatal pore, allowing greater carbon dioxide entry into the leaf.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 35.0,
+            "answer": "35.00 micrometres",
+            "reasoning": "The scale is 120 \u00f7 240 = 0.5 micrometres per pixel. The cell is 70 \u00d7 0.5 = 35.00 micrometres.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The cell wall maintains the cell\u2019s rigid outer shape. (2) As water leaves, the plasma membrane pulls away from the cell wall and shrinks inward (plasmolysis).",
+            "reasoning": "The rigid cellulose cell wall provides structural support. In a strongly hypertonic solution, water exits the cell by osmosis, causing the plasma membrane and contents to contract away from the wall.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 1's correct choice is scientifically acceptable, but \u201cillumination setup with better resolution\u201d is less precise than specifying improved numerical aperture, shorter wavelength, condenser alignment, or equivalent optical conditions. The supplied sources support those mechanisms.",
+          "The source lists contain several cross-item or mechanistically unrelated citations; relevant support is present, but citation presentation could be streamlined for readability and auditability.",
+          "The four supplied items are concentrated in cells, microscopy, osmosis, and stomata. This is acceptable for the separately reviewed four-question unit and does not indicate missing syllabus coverage in the full paper."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/competition-communities": {
+      "input_sha256": "f66849ffb8e0a9e729a6f246e4e03263b0531a60a25da2b5acb0f822f89a9c04",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 49,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The mixture is associated with lower focal-plant mean mass, but changed focal density and neighbor identity prevent isolating one cause.",
+            "reasoning": "The comparison shows an association between mixed planting and lower mean dry mass per focal plant. However, each pot changes both the number of focal plants and the identity of neighboring plants, so the result alone cannot establish nitrogen depletion, isolate interspecific competition, or determine total pot biomass.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Compare weed-conditioned solution with a matched control solution, equalizing nutrient concentrations, pH, ionic strength and volume, using identical recipient seedlings without live weed-root contact.",
+            "reasoning": "This design isolates a possible soluble chemical effect by matching nutrient availability, pH, salinity/ionic strength, and volume while preventing direct root competition or contact. The other designs leave major confounding factors uncontrolled.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": null,
+            "numeric_answer": 25,
+            "answer": "25%",
+            "reasoning": "[(72 \u2212 54) \u00f7 72] \u00d7 100 = (18 \u00f7 72) \u00d7 100 = 25%.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(a) Treatment: pots with the same number of focal plants plus the second species; control: pots with the same number of focal plants but no second species. (b) Keep conditions such as pot size/soil volume and watering, light, temperature, and experiment duration matched between groups.",
+            "reasoning": "Using equal focal-plant starting numbers makes any difference in focal growth attributable to adding the neighbor species rather than to changing focal density. Matching environmental and experimental conditions controls other sources of variation; total plant density can differ because neighbor addition is the variable being tested.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Questions 49, 51, and 52 repeatedly use the same competition/confounding context, so the cluster may cue a general control-variable strategy; this is acceptable but reduces construct variety.",
+          "The supplied textbook sources support the competition and experimental-inference mechanisms, while the numerical values, formula application, and authored treatment designs are synthetic stimuli rather than externally reported observations."
+        ],
+        "item_checks": [
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/flowers-fertilization": {
+      "input_sha256": "14c24e610acdda8a72ee855673c6d5f62674aaf3ea1754995c5e889a316724b4",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 33,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Stigma",
+            "reasoning": "Label A points to the flattened terminal structure at the top of the pistil, which is the stigma.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "One fuses with the egg and one fuses with the central cell, producing a zygote and usually triploid endosperm",
+            "reasoning": "In angiosperm double fertilization, one sperm fertilizes the haploid egg to form a diploid zygote. The other sperm fuses with the two polar nuclei in the central cell, usually forming triploid endosperm.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Pollen from a different plant yielded much more fruit than pollen from the same plant under the tested conditions; the cause of this difference is not identified.",
+            "reasoning": "Bagged flowers hand-pollinated with pollen from a different plant had 74 fruits, compared with 6 fruits when pollen came from the same plant. Thus, cross-plant pollen was associated with much greater fruit set in this experiment. The data do not uniquely establish why, and they do not support claims about a different species or direct fertilization by bagging.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "1. Pollination is the transfer of pollen from anther to stigma; fertilization is the fusion of a sperm cell with the egg cell in the ovule. 2. After fertilization, the ovule generally develops into a seed, and the ovary generally develops into a fruit.",
+            "reasoning": "Pollination places pollen on the stigma, whereas fertilization involves gamete fusion. In angiosperms, ovules mature into seeds and ovaries mature into fruits.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/global-cycles": {
+      "input_sha256": "3024a9847e8d500b369e964a478d5c2f1f9ed6ca1bf547af8f2dc924a2fbf17d",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 45,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Carbon from atmospheric CO2 contributed to the plant\u2019s new organic material.",
+            "reasoning": "Because carbon-13 was supplied in the air and later detected in newly formed leaf cellulose, atmospheric CO2 directly contributed carbon to that organic material.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Denitrification",
+            "reasoning": "In waterlogged, oxygen-poor soil, anaerobic microorganisms can use nitrate as an electron acceptor and reduce it to dinitrogen gas (N\u2082), explaining the decrease in nitrate and increase in dinitrogen.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": null,
+            "numeric_answer": 300,
+            "answer": "300 g C m^-2 yr^-1",
+            "reasoning": "NPP = GPP \u2212 autotrophic respiration = 480 \u2212 180 = 300 g C m^-2 yr^-1.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Energy moves through an ecosystem because energy is lost as heat during each transfer, so it cannot be recycled indefinitely. (2) Decomposers\u2014especially bacteria and fungi\u2014perform mineralization (ammonification), converting organic nitrogen in dead matter into ammonium/ammonia that plants can take up.",
+            "reasoning": "Energy transfer is inefficient because metabolism releases heat. Decomposer mineralization/ammonification converts organic nitrogen into inorganic ammonium, a plant-available form.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/genetics-breeding": {
+      "input_sha256": "011bdd15a90877591c0b90110a1e6e1b78bebf3f542aa948e00ad2d35eb41b80",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Cross it with a pp plant and examine whether any offspring are white.",
+            "reasoning": "This is a testcross. A PP plant crossed with pp produces all Pp purple offspring, whereas a Pp plant crossed with pp produces approximately half Pp purple and half pp white offspring.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The inserted gene is associated with insect resistance in this experiment",
+            "reasoning": "Because engineered corn exposed to the same corn-borer larvae showed less damage than the non-engineered control, the inserted gene is associated with increased insect resistance under these experimental conditions. This result does not prove that there are no ecological risks or that all genetically modified crops resist insects.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": null,
+            "numeric_answer": 80,
+            "answer": "80",
+            "reasoning": "Aa \u00d7 aa produces 1/2 Aa offspring with the dominant phenotype and 1/2 aa offspring with the recessive phenotype. Expected dominant-phenotype offspring = 160 \u00d7 1/2 = 80.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Crossing can produce a new combination of existing alleles through meiosis, including independent assortment and crossing over, followed by fertilization. (2) A genuinely new allele originates through mutation, such as a change in the DNA sequence; crossing only rearranges alleles that already exist.",
+            "reasoning": "Crossing and meiotic recombination reshuffle existing genetic variants, whereas mutation creates a new DNA sequence variant (allele).",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/groups-life-cycles": {
+      "input_sha256": "6621c0aa680cfb73cf0cd66de48d01db7cae1ae2df2dcb3dfacc6adea19afdc6",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 29,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "They are haploid spores that grow by mitosis into gametophytes.",
+            "reasoning": "Meiosis in the diploid sporophyte produces haploid spores. These spores germinate and develop by mitotic divisions into independent haploid gametophytes.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Fertilization success should decrease in both plants because sperm require water to reach the egg",
+            "reasoning": "Both mosses and ferns have flagellated sperm produced by their gametophytes. Their sperm need a continuous film of water to swim to the egg, so preventing that water film reduces fertilization success in both plants.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "A typical monocot, using several mutually consistent characters",
+            "reasoning": "Monocots typically have one cotyledon, parallel leaf venation, and flower parts in multiples of three. These three consistent traits support the monocot classification.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) A multicellular green body is not sufficient evidence of an embryophyte because some algae also have multicellular, photosynthetic bodies. Embryophytes are identified by additional derived features, especially retention and nourishment of the developing embryo on the parent gametophyte, along with their characteristic land-plant life cycle and adaptations. (2) \u201cCryptogams\u201d is an artificial grouping based mainly on inconspicuous or absent seeds, flowers, or reproductive structures. It can include unrelated lineages such as algae, bryophytes, and ferns, so its members do not necessarily share a recent common ancestor to the exclusion of other organisms and the group need not be monophyletic.",
+            "reasoning": "A shared general trait such as multicellular green photosynthetic tissue does not diagnose embryophytes. The historical cryptogam category is defined by a superficial reproductive criterion and combines multiple evolutionary lineages rather than representing a natural clade.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 29\u201332 form a tightly clustered life-cycle/taxonomy sequence. Position 32 explicitly uses \u201chistorically grouped\u201d and asks why cryptogams need not be a clade, which somewhat telegraphs its intended response; this is a mild cueing/readability concern rather than a grading defect.",
+          "Position 31 appropriately uses \u201ctypical\u201d because monocot characters are tendencies with exceptions; retain that qualifier in any revisions."
+        ],
+        "item_checks": [
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/history-evolution": {
+      "input_sha256": "f6a8948697a852404b30cc1d603c0becced00df288d9438d8e04ea97983724ed",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 61,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Seed-bearing plants existed by 320 million years ago, but they may have originated earlier.",
+            "reasoning": "The fossil provides evidence that seed-bearing plants existed at least 320 million years ago. Because the fossil record is incomplete, the group could have originated earlier; the oldest known fossil does not necessarily represent the true origin.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A waxy cuticle that limits water loss, together with regulated stomatal pores for gas exchange",
+            "reasoning": "The waxy cuticle reduces evaporation from land-plant surfaces, while regulated stomata permit carbon dioxide uptake and oxygen release when gas exchange is needed.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Cork contains repeated small compartments outlined by persistent cell walls.",
+            "reasoning": "Robert Hooke observed the boxlike compartments in thin cork sections and called them \u201ccells.\u201d",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) A living moss is not the direct ancestor of a living fern simply because it lacks vascular tissue; mosses and ferns are separate living lineages that share an older common ancestor, and absence of vascular tissue alone does not establish a direct ancestor\u2013descendant relationship. (2) Comparing several independent inherited characters is stronger because multiple traits provide more evidence of shared ancestry and reduce the chance that similarities are due to convergent evolution or environmental effects; leaf shape alone can evolve similarly in unrelated lineages.",
+            "reasoning": "Extant species on separate branches of a phylogenetic tree generally share an ancestral lineage rather than one being the direct ancestor of the other. Phylogenetic inference is more reliable when supported by multiple independent characters instead of one potentially convergent or environmentally influenced trait.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The source lists are substantially broader and more repetitive than necessary for these four items; item 61's cited fossil-calibration source supports the minimum-occurrence inference generally rather than the authored 320-million-year seed-bearing datum specifically. The supplied stem appropriately provides that datum, so this is not a grading defect.",
+          "These four items assess history/evolution heavily; that is acceptable because the broader syllabus and full-paper coverage are explicitly outside this four-item unit review."
+        ],
+        "item_checks": [
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/hormones-tropisms": {
+      "input_sha256": "10405b0343b133886bdb48b62e5df6d6857e0af4ea9226d2b3d4ab3f9f0c73da",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 21,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Light-directed auxin redistribution normally promotes greater elongation on the shaded side of the shoot.",
+            "reasoning": "In a shoot, light causes auxin to accumulate on the shaded side, where it stimulates greater cell elongation. This differential growth bends the shoot toward the light. Blocking auxin transport on the shaded side reduces the differential elongation and therefore reduces bending.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Roots and shoots can have different auxin sensitivities and dose-response relationships.",
+            "reasoning": "The same externally supplied auxin concentration produced opposite effects in roots and shoots, supporting tissue-specific sensitivity or dose-response behavior. It does not show different concentrations, auxin as an energy source, or a universal rule across all plant species.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Auxin from the shoot tip can contribute to apical dominance by suppressing lateral-bud outgrowth.",
+            "reasoning": "Removing the shoot tip releases lateral buds from apical dominance, while applying auxin to the cut stump restores suppression. This supports a hormonal role for shoot-tip auxin, not direct nutrition or shading. The control is described as contributory rather than necessarily exclusive.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) A relatively high auxin-to-cytokinin ratio generally promotes root formation, whereas a relatively high cytokinin-to-auxin ratio generally promotes shoot formation. (2) This is not a universal prediction for an intact plant because tissue-culture responses depend on the tissue type, hormone concentrations and sensitivity, developmental stage, and other environmental and physiological signals; intact plants have additional whole-organism regulation.",
+            "reasoning": "The classic tissue-culture pattern associates auxin dominance with rooting and cytokinin dominance with shoot formation. However, this simplified ratio rule is context-dependent and does not uniquely determine development in an intact plant.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "All four items are conceptual; no numeric arithmetic or figure-readability recalculation applies.",
+          "The Briggs chapter excerpts are not the primary direct support for the hormone mechanisms, but the supplied OSU Extension and OpenStax sources directly support the assessed phototropism, auxin, apical-dominance, and tissue-culture claims.",
+          "The four items intentionally share a hormone-and-growth context and the coaching destination repeats that context, but no cross-item cue creates an ambiguous answer or supplies an unrequested answer."
+        ],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/health-diagnosis": {
+      "input_sha256": "08fca0540702f59137205529f0968eecfcd8710d63463674c90510b114ff2c56",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 53,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Higher pH can reduce soluble, plant-available iron and impair iron-dependent photosynthetic processes.",
+            "reasoning": "Raising soil pH can make iron less soluble and less available to roots. Iron deficiency commonly appears first in newly expanding leaves as chlorosis because iron is relatively immobile within the plant and is needed for chlorophyll formation and photosynthetic electron transport.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Humidity is an environmental condition that can favor infection or pathogen spread in a susceptible host.",
+            "reasoning": "Because the genetically susceptible plants received the same pathogen, water, and nutrients, but disease developed mainly under humid conditions, the results support humidity favoring infection or pathogen spread. They do not establish infection of all plant species or rule out host susceptibility.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Nitrogen limitation caused the symptoms because nitrogen can be remobilized from older leaves to support newer growth.",
+            "reasoning": "The controlled comparison and symptom improvement after nitrate supplementation support nitrogen deficiency. Nitrogen is mobile within plants and can be remobilized from older leaves to newer growth, causing older leaves to yellow when nitrogen is limited.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Plot A is more likely to lose nitrate-nitrogen by leaching below the root zone. (2) The large application followed by heavy rains can exceed crop uptake, and nitrate is mobile in soil water, so rainfall carries it downward. Split applications in Plot B better match crop uptake and reduce excess nitrate available for leaching.",
+            "reasoning": "A single large fertilizer application before heavy rainfall leaves more nitrate available to move downward than the smaller, uptake-timed applications in Plot B.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/leaves-stomata": {
+      "input_sha256": "6f87cd23c21b50f496f4096baae759695a99c77441e340ca3365f447916dcc19",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 13,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The loosely arranged region provides internal air pathways that support diffusion between moist mesophyll surfaces and stomata.",
+            "reasoning": "The tightly packed layer beneath the upper epidermis is palisade mesophyll, while the loosely arranged region is spongy mesophyll. The air spaces in spongy mesophyll facilitate gas diffusion between internal moist cell surfaces and stomata.",
+            "ambiguous": false
+          },
+          {
+            "position": 14,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Leaf A will generally lose more water because drier air increases the vapor gradient and moving air removes humid boundary air.",
+            "reasoning": "Transpiration increases when the vapor-pressure gradient between the moist leaf interior and surrounding air is greater. Dry air increases this gradient, and moving air removes the humid boundary layer around the leaf, promoting further diffusion of water vapor.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": null,
+            "numeric_answer": 0.05,
+            "answer": "0.05 g/min",
+            "reasoning": "Plant-container mass loss = 112.4 \u2212 110.6 = 1.8 g. Corrected loss = 1.8 \u2212 0.3 = 1.5 g. Rate = 1.5 \u00f7 30 = 0.05 g/min.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The treatment caused a higher rate of leaf water loss than the matched control. Because stomatal density was unchanged, the difference is not explained by a difference in stomatal number per unit area. (2) Measure stomatal conductance or aperture (for example, with a porometer or epidermal-impression measurements) under the same environmental conditions; this would help distinguish altered stomatal opening from other causes such as cuticular or boundary-layer effects.",
+            "reasoning": "Corrected mass loss is assumed to represent water loss, so the higher mass-loss rate directly supports greater water loss. Unchanged stomatal density rules out density as the explanation but does not rule out differences in stomatal aperture or other routes of water loss. Measuring stomatal conductance/aperture under matched conditions would help distinguish these possibilities.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 14 changes both humidity and airflow, so the item supports the combined prediction rather than isolating either factor as a sole cause; the wording appropriately asks for a prediction, not causal attribution.",
+          "These four items form a focused leaves/transpiration unit and should not be interpreted as covering the full Botany Division B syllabus independently."
+        ],
+        "item_checks": [
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/photosynthesis-respiration": {
+      "input_sha256": "48a0474410de2e232d67bd04f97621c748a9f1dbc420e220057155e024a4ed74",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 25,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "ATP and NADPH",
+            "reasoning": "The light-dependent reactions produce ATP and NADPH, which supply energy and reducing power for carbon dioxide assimilation in the Calvin cycle.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The oxygen released during photosynthesis comes from water splitting",
+            "reasoning": "The isotope-tracing result shows that oxygen atoms from H2^18O appear in the released O2, whereas labeled CO2 contributes labeled atoms to carbohydrate but not to O2. Thus, the released oxygen originates from the splitting of water during the light reactions.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 11,
+            "answer": "11",
+            "reasoning": "Gross photosynthesis = net CO2 uptake + respiration CO2 release = 8 + 3 = 11 micromol CO2 m^-2 s^-1.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Oxygen release stops because O\u2082 is produced when water is split at photosystem II. (2) NADPH production stops or rapidly falls because blocking water splitting removes the electron source for linear electron flow through photosystem II to photosystem I and ultimately NADP\u207a. Cyclic electron flow around photosystem I may continue, but it does not produce NADPH.",
+            "reasoning": "Water oxidation at photosystem II supplies electrons and releases O\u2082. Without those electrons, linear electron transport cannot replenish the electrons needed to reduce NADP\u207a to NADPH.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 25 and 28 substantially reuse the same light-reaction mechanism (ATP/NADPH production, water oxidation, and electron flow). This is scientifically coherent but provides strong literal cueing within the four-question unit; reduce repetition or separate the items if independent discrimination is desired.",
+          "Position 27 is mathematically and scientifically well specified by its authored values and explicit gross-rate assumption, although the supplied OzFlux source extraction does not itself present that exact numerical exercise or formula.",
+          "For readability, render isotope notation with true superscripts and subscripts (H\u2082\u00b9\u2078O and C\u00b9\u2078O\u2082) in the student-facing version."
+        ],
+        "item_checks": [
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/plant-products": {
+      "input_sha256": "3bbf3664efd575d3ab1d5a51e1e98fa0e83ce5c658a9ae4a23df791aa1d99d5d",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 57,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The plants will be genetically very similar, so a pathogen able to infect one plant may spread readily through the crop.",
+            "reasoning": "Tuber pieces reproduce the potato asexually through vegetative propagation, producing genetically similar clones rather than offspring formed by meiosis and fertilization. This low genetic variation can make the crop uniformly susceptible to a pathogen.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Variety A has a greater yield response to increasing fertilizer than Variety B under these conditions.",
+            "reasoning": "Across the tested fertilizer range, Variety A's yield increases by 38 kg/plot (40 to 78), whereas Variety B's increases by 25 kg/plot (42 to 67). Thus, A shows the greater response under these conditions.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Cell damage brings myrosinase into contact with glucosinolates, producing isothiocyanates that can deter herbivores.",
+            "reasoning": "Glucosinolates and myrosinase are compartmentalized in intact cells. Chewing disrupts the compartments, allowing the enzyme to hydrolyze glucosinolates into reactive isothiocyanates, which function as chemical defenses against herbivores.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The scion normally supplies the fruit-bearing branches. (2) The rootstock can influence the scion\u2019s performance by changing water and mineral uptake and transport, thereby affecting its growth or fruit production, without the two partners\u2019 genomes merging.",
+            "reasoning": "In a graft, the scion is the attached shoot chosen for its fruit, while the rootstock provides the rooted lower portion. The vascular connection allows movement of water, minerals, sugars, and signaling hormones between them, but their cells and genomes remain genetically distinct.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 58 appropriately supports only a descriptive comparison under the tested conditions; it should not be generalized to all fertilizer levels or environments.",
+          "Position 57's pathogen-spread implication is appropriately conditional ('may') and does not claim universal susceptibility."
+        ],
+        "item_checks": [
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/roots-uptake": {
+      "input_sha256": "6c5331f6606e374e88d82c13ce3f7a774d774a5aa5b4b27193e70232bc2f0b78",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 5,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Zone of cell division",
+            "reasoning": "The zone of cell division is immediately behind the root cap and contains small cells actively undergoing mitosis.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "From the root cell into the soil solution, toward lower water potential.",
+            "reasoning": "Water initially moves from the higher water potential (\u22120.4 MPa in the root cell) to the lower water potential (\u22120.8 MPa in the soil solution).",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The claim is too broad: uptake can involve pumps, selective channels, or coupled ion transport, depending on the ion and gradient.",
+            "reasoning": "Root cells use multiple transport mechanisms. Some ions are actively transported by ATP-powered pumps, while others can move through selective channels or coupled transporters according to electrochemical gradients.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The root segment with the intact endodermis provides greater control over which dissolved ions reach the stele. (2) Its intact Casparian strip blocks apoplastic movement between endodermal cells, forcing ions to cross selectively permeable cell membranes before entering the stele; the damaged strip allows less-selective bypass through the cell walls.",
+            "reasoning": "The Casparian strip creates a barrier to extracellular (apoplastic) flow, so membrane transport proteins can regulate ion entry into the stele. Damage permits more direct apoplastic movement and therefore reduces control.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/seeds-propagation": {
+      "input_sha256": "4cb89a7d438fd7319671ac750b5073a45cdef4e1426eaa1ce5c982e3b9b28fb3",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 37,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "It protects the embryo and stored resources from physical damage and drying.",
+            "reasoning": "The seed coat surrounds the developing embryo and nutritive tissue, helping prevent mechanical injury and water loss after dispersal.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Root a stem cutting, because asexual propagation can clone the selected genotype.",
+            "reasoning": "A stem cutting reproduces the plant asexually, producing a genetically identical clone and preserving the selected apple cultivar's fruit traits. Seeds result from sexual reproduction and may not retain the parent genotype.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": 70,
+            "answer": "70%",
+            "reasoning": "(63 \u00f7 90) \u00d7 100 = 70%.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The shoot and rootstock retain their separate genetic identities; grafting does not merge their genomes. (2) Grafting functionally combines the shoot\u2019s desirable traits with the rootstock\u2019s disease resistance through their physical and vascular connection.",
+            "reasoning": "Grafting joins tissues so they can exchange water, minerals, sugars, and signals, but the cells of the scion and rootstock generally remain genetically distinct.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The four items appropriately assess only the seeds, propagation, germination, and grafting unit; they are not a stand-alone coverage check for the full Botany Division B syllabus.",
+          "The supplied coaching destination teaches the assessed mechanisms for all four items, including seed-coat function, vegetative propagation, germination percentages, and scion/rootstock genetic distinction."
+        ],
+        "item_checks": [
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/transport-storage": {
+      "input_sha256": "2e515f07143106f8bc8246e66724b576a04bf2a285e53f4d2945383af4794769",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 17,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A xylem tracheary conducting element",
+            "reasoning": "The prominent elongated central structure has conspicuous spiral or helical secondary wall thickening, characteristic of a xylem tracheary conducting element. Phloem sieve-tube elements lack this type of lignified spiral thickening.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The stronger leaf water loss increases tension that pulls more water upward through the xylem.",
+            "reasoning": "Increased transpiration lowers leaf water potential and strengthens the cohesion-tension pull, increasing upward water transport through the continuous xylem pathway.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": 1.5,
+            "answer": "1.5",
+            "reasoning": "Average speed = distance \u00f7 time = 24 cm \u00f7 16 min = 1.5 cm/min.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Evaporation of water from moist mesophyll cell walls through the stomata into the atmosphere generates negative pressure (tension) in the xylem, transmitted through the cohesive water column. (2) Sugar loading at the source lowers phloem water potential, causing water entry from the xylem and increasing turgor pressure; unloading at the sink removes sugar, promotes water exit, and lowers turgor pressure. This source-to-sink pressure gradient drives bulk phloem flow.",
+            "reasoning": "Transpiration creates xylem tension through evaporation and cohesion-tension. In phloem, osmotically driven water entry at sources raises hydrostatic pressure, while unloading at sinks lowers it, producing pressure-flow from source to sink.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Question 17 is appropriately keyed to the broad category of xylem tracheary conducting element; the figure alone should not be used to require a vessel-element-versus-tracheid distinction or a species identification.",
+          "Question 18 is scientifically valid under the stated continuous-pathway and ordinary-transpiration conditions. For maximal literal clarity, keep the referenced figure visibly attached to Question 18 or replace \u201cthis tissue\u201d with \u201cthe xylem tissue shown.\u201d",
+          "Question 19\u2019s authored tracer values are self-contained and the recalculation is correct: 24 \u00f7 16 = 1.5 cm/min. The answer field should continue to enforce the stem\u2019s numeric-only instruction while retaining the stated unit in the prompt.",
+          "Question 20 correctly avoids requiring ATP-dependent phloem loading; passive loading is also scientifically possible. The coaching destination explicitly teaches the assessed cohesion-tension and source-to-sink pressure-flow mechanisms."
+        ],
+        "item_checks": [
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-1/stems-growth": {
+      "input_sha256": "c7680b79da3a694219cb4fb41c9d5e35a06e21eb5b42e30a373aff9b0d59e500",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 9,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Scattered vascular bundles in ground tissue",
+            "reasoning": "The cross section shows numerous distinct vascular bundles distributed throughout the surrounding ground tissue rather than a single central cylinder or a continuous vascular-cambium ring. It is not a leaf cross section with parallel veins.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The shoot apical meristem and nearby expanding cells produce localized primary length growth.",
+            "reasoning": "In shoots, primary growth occurs near the apical meristem. Newly formed cells in nearby elongation zones expand, increasing spacing between dots near the tip, while older internodes have largely completed elongation.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A large radial accumulation of lignified conducting tissue, with successive growth rings",
+            "reasoning": "Substantial secondary growth produces secondary xylem and other thickened tissues, causing radial stem expansion and often visible annual growth rings. The other observations are not specific evidence of secondary growth.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Vascular cambium. (2) It produces secondary xylem (wood) on its inner side and secondary phloem on its outer side.",
+            "reasoning": "The vascular cambium is the lateral meristem located between the wood and outer conducting tissue; its inward derivatives are secondary xylem, while its outward derivatives are secondary phloem.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied micrograph has no scale, so it cannot support actual cell-size or specimen-size claims; none of the four questions requires such an inference.",
+          "The scattered-bundle arrangement is a strong anatomy cue but should remain a tendency rather than a universal monocot diagnostic; the explanation and coaching destination appropriately state this limitation."
+        ],
+        "item_checks": [
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/cells-tissues": {
+      "input_sha256": "a1a0788a7a977ae67ac1647aa4b12ae49141e1c9dba0cabb9ef909547e74bcad",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The conclusion is too broad: xylem can include living parenchyma, and phloem primarily translocates sugars and other organic solutes in watery sap.",
+            "reasoning": "Xylem is composed mainly of water-conducting tracheary elements that are dead at maturity, but it can also contain living parenchyma cells. Phloem contains living conducting cells and primarily transports sugars and other organic solutes rather than water alone.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Preparation A may exaggerate or simplify structures, whereas Preparation B provides evidence from an actual section but is still limited by light-microscope resolution.",
+            "reasoning": "A diagram can simplify or emphasize structures, while a stained tissue section shows actual tissue arrangement. However, light microscopy has limited resolution, so individual organelles may not be distinguishable.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 400,
+            "answer": "400\u00d7",
+            "reasoning": "Total magnification = 10\u00d7 eyepiece \u00d7 40\u00d7 objective = 400\u00d7.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Collenchyma: its cells remain alive and have unevenly thickened, flexible primary walls, allowing support during stem expansion. (2) Sclerenchyma: its cells are typically dead at maturity and have thick, lignified secondary walls, providing rigid support after maturation.",
+            "reasoning": "Collenchyma provides flexible support in growing regions, whereas sclerenchyma provides strong, rigid support from thick lignified walls even after the cells die.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Questions 1 and 4 deliberately reuse related living/dead-at-maturity and cell-wall concepts, and Questions 2 and 3 both contrast magnification with resolution; this creates mild thematic cueing but does not make any answer uniquely inferable without knowing the science or calculation.",
+          "Several per-item source lists include sources that are not needed for that item, especially the passive-transport and microscope-components references; this is a citation-curation issue rather than a grounding defect."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/competition-communities": {
+      "input_sha256": "d7d128bccc16861cbe84d509aa91952a19f8d7d848e3804c3d6b19cd8462bdee",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 49,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Compare 5 focal plants alone with 5 focal plants plus 5 neighbors.",
+            "reasoning": "Both treatments begin with the same focal-plant density (5 focal plants); the only added factor is the presence of 5 neighbors, allowing neighbor effects to be isolated.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Light availability may contribute to suppression; the rescue does not identify every interaction.",
+            "reasoning": "Supplemental lamps restore intercepted light and improve growth, supporting light limitation as a contributing factor. However, this result does not establish that light is the only interaction or rule out other mechanisms.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": null,
+            "numeric_answer": 208,
+            "answer": "208",
+            "reasoning": "Total dry biomass = (12 \u00d7 6) + (8 \u00d7 4) = 104 g. Dividing by the 0.5 m\u00b2 plot area gives 104 \u00f7 0.5 = 208 g/m\u00b2.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The observations support a benefit to species B. (2) Compare species A\u2019s growth, survival, or reproduction when growing with species B versus when A grows alone, using comparable replicated dry-condition plots, before calling the relationship mutualism.",
+            "reasoning": "B has higher survival beside A than alone, but A\u2019s performance was not measured. Mutualism requires evidence that both species benefit.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 49 appropriately uses an additive design, but changing total density means it isolates the consequence of adding neighbors rather than uniquely identifying the underlying mechanism; the stem explanation correctly states this limitation.",
+          "The cited chapters support the biological principles and interpretation. The numerical values and experimental setups are authored stimuli, appropriately checked from the supplied stems rather than expected to appear verbatim in the sources.",
+          "The coaching destination for all four positions directly teaches the assessed competition, light-interaction, biomass-density, mutualism, and warranted-inference mechanisms."
+        ],
+        "item_checks": [
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/flowers-fertilization": {
+      "input_sha256": "d6680e6640cb1c147db2c8d662f27b3b4fb4627217a18f1902c8f2e1f5f6a36e",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 33,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A \u2192 C \u2192 F \u2192 B \u2192 D",
+            "reasoning": "Pollen is produced in the anther (A), transferred to the stigma (C), grows down the style (F), reaches the ovary (B), and proceeds toward an ovule (D).",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Pollination occurred, but fertilization is not yet demonstrated because pollen may not have germinated or grown through the style.",
+            "reasoning": "Pollen is present on the stigma, which demonstrates pollination. The absence of observed pollen tubes after several hours does not demonstrate fertilization; the grains may not have germinated or the tubes may not yet have grown through the style.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Compatible pollen supply may limit fruit set under open conditions.",
+            "reasoning": "Open pollination produced fewer fruits (12/40) than open flowers supplemented with compatible cross-pollen (30/40), while bagged flowers without pollen produced none. This supports pollen limitation under open conditions, but does not prove self-incompatibility or nutrient deficiency.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The seed coat develops from the maternal ovule integuments, which are tissues of the mother and therefore have the maternal plant\u2019s genotype. (2) The embryo develops from the zygote formed when a maternal egg fuses with a sperm from the genetically different paternal plant, so it can contain alleles from both parents.",
+            "reasoning": "The seed coat is maternal sporophytic tissue, whereas the embryo is the sexually produced diploid offspring resulting from fertilization.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/groups-life-cycles": {
+      "input_sha256": "f5668d0d110ac9ab1c337c3ee7edfedcedc039a68833150e93c4405099d2e3bc",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 29,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "\u201cAlgae\u201d is a useful ecological grouping, but it is not necessarily a single clade.",
+            "reasoning": "The term \u201calgae\u201d groups diverse aquatic photosynthetic organisms by ecological traits, but DNA evidence showing they occur on widely separated branches indicates the group is polyphyletic rather than a single clade.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Fertilization should decrease in Plant X, whereas Plant Y can use pollen-tube growth rather than swimming sperm to reach the egg.",
+            "reasoning": "Ferns have flagellated sperm that require a continuous water film to swim to the egg. Pine sperm are delivered through pollen tubes, so fertilization is not dependent on external water for sperm movement.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "It retains and nourishes a multicellular embryo on the parent.",
+            "reasoning": "Embryophytes are land plants characterized by retaining and nourishing the developing multicellular embryo. Photosynthesis, cellulose, and growth in moist habitats also occur in many non-land plants and are not specific enough.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The claim is not justified because \u201ccryptogams\u201d is an informal grouping based on lacking conspicuous seeds, not a shared derived ancestry; mosses and ferns are not necessarily a natural clade. (2) Meiosis in the diploid fern sporophyte produces haploid spores. These spores grow into gametophytes, and mitosis in the gametophyte produces the sperm and eggs.",
+            "reasoning": "The absence of conspicuous seeds can result from different evolutionary lineages sharing an ancestral or convergent reproductive condition. In alternation of generations, sporophyte meiosis produces spores, while gametophyte mitosis produces gametes.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 29 and 32 deliberately reuse the classification-versus-clade distinction, and position 32 also reinforces the spores-versus-gametes mechanism. This creates some within-unit cueing, but it does not make either item ambiguous or scientifically unsound.",
+          "The four items assess a narrow plant-groups/life-cycles cluster; this is appropriate for a separately checked unit and does not imply missing coverage from the full paper."
+        ],
+        "item_checks": [
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/global-cycles": {
+      "input_sha256": "6ed9b92048e4d684473232b4ab4be30f1fe6b6b7b0cbc4438b1f8d18516c1f3e",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 45,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Weathering and release of mineral phosphate",
+            "reasoning": "Weathering breaks down phosphate-bearing rock and releases mineral phosphate into the soil or water, making phosphorus available for ecosystem uptake.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Atmospheric N2 converted to ammonia by nitrogen-fixing organisms",
+            "reasoning": "Biological nitrogen fixation is the conversion of atmospheric nitrogen gas (N2) into ammonia or ammonium by nitrogen-fixing organisms.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": null,
+            "numeric_answer": 4,
+            "answer": "4",
+            "reasoning": "Final stock = initial stock + nitrification \u2212 plant uptake \u2212 leaching \u2212 denitrification = 10 + 7 \u2212 8 \u2212 3 \u2212 2 = 4 kg N per hectare.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) High GPP can still produce only a modest biomass increase because much of the photosynthate is used in plant respiration, leaving relatively little net primary production for growth. (2) Waterlogging creates low-oxygen conditions that promote microbial denitrification, converting soil nitrate into gaseous nitrogen forms that escape the soil; therefore nitrate availability can fall even if plant uptake does not change.",
+            "reasoning": "GPP is total carbon fixation, whereas biomass gain is more closely related to net primary production after subtracting respiration. Waterlogged, oxygen-poor soils favor denitrification, which removes nitrate from the soil independently of the plant's uptake rate.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The four items are a narrow global-cycles unit and do not represent the complete Botany Division B syllabus; this is acceptable under the stated scope boundary.",
+          "The retained Briggs text is broad and sometimes uses simplified terminology, but the supplied OpenStax and coaching evidence adequately support the assessed mechanisms.",
+          "Item 48 accepts several valid biomass-loss mechanisms; graders should award the first point for any correctly linked offset to standing biomass, not require respiration specifically."
+        ],
+        "item_checks": [
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/genetics-breeding": {
+      "input_sha256": "c7cbdc1e8c6f76db2a81cf5b51cdeb834959e9e3d8484f9d25dcd3a1c7ec48db",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The prediction is incorrect because the cross is expected to produce equal proportions of dominant and recessive phenotypes",
+            "reasoning": "The cross Aa \u00d7 aa produces 50% Aa offspring with the dominant phenotype and 50% aa offspring with the recessive phenotype, giving a 1:1 ratio rather than 3:1.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The saved seeds underwent sexual reproduction, which reshuffled alleles and did not reliably preserve the hybrid combination",
+            "reasoning": "A heterozygous F1 hybrid produces genetically variable offspring through meiosis and fertilization. Allele segregation and recombination can break up the parental hybrid combinations, causing variation in yield and fruit size.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": null,
+            "numeric_answer": 14,
+            "answer": "14",
+            "reasoning": "Meiosis reduces the diploid chromosome number by half: 28 \u00f7 2 = 14 chromosomes per haploid spore nucleus.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Asexual propagation produces genetically identical offspring, preserving a desirable crop genotype and its traits. However, low genetic diversity means that if a pathogen can infect that genotype, most or all plants may be similarly susceptible, increasing the risk of widespread crop loss. (2) The Bt-corn result is specific to the Bt trait, the corn genotype, and the corn-borer pest under the tested conditions. It cannot automatically be generalized to all genetically modified crops because different modifications, crops, target organisms, environments, and ecological effects may produce different outcomes.",
+            "reasoning": "Asexual reproduction is clonal, so it preserves both valuable traits and any shared susceptibility. Evidence from one genetically engineered crop\u2013pest interaction does not establish that every GMO has the same benefits or effects; conclusions must match the particular trait, organism, and conditions studied.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 42: \u201creshuffled alleles\u201d is scientifically acceptable but slightly broad; allele segregation and fertilization, rather than crossing-over specifically, are sufficient to explain variation. No grading defect results because the rubric accepts the broader explanation.",
+          "The four items are concentrated in genetics, reproduction, breeding, and GMOs, but this is appropriate for the supplied four-question unit and does not imply that other syllabus domains are missing from the full paper."
+        ],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/health-diagnosis": {
+      "input_sha256": "7f5e9797faf9fc6c632713936c0cfb7644361199ff12009a6a9a3cc7e87486db",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 53,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Low oxygen can limit root aerobic ATP supply, weakening energy-dependent transport.",
+            "reasoning": "Prolonged flooding reduces oxygen diffusion through waterlogged soil, limiting root respiration and ATP production. Active mineral uptake depends on energy-driven membrane transport, so uptake declines even when dissolved nutrients are present.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Disease depends on the combination of susceptible host, pathogen and conducive environment.",
+            "reasoning": "The susceptible host became diseased only when the pathogen was present and prolonged leaf wetness provided a conducive environment. The healthy controls show that neither moisture nor pathogen exposure alone was sufficient.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Impaired water movement or root uptake may explain the symptom, so watering and root condition should be addressed before adding large amounts of calcium fertilizer.",
+            "reasoning": "Blossom-end rot is associated with inadequate calcium delivery to developing fruit, which can result from irregular watering or damaged roots even when soil calcium is adequate. Correcting water management and root problems is therefore the appropriate next step; the symptom does not uniquely indicate a virus or bacterial infection.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The tested plants were chlorotic because of iron deficiency, indicating that iron is required for normal chlorophyll production. (2) Recovery after iron treatment does not show that all chlorosis has the same cause because chlorosis is a nonspecific symptom that can also result from other nutrient deficiencies, disease, or environmental stress.",
+            "reasoning": "The only changed factor was iron, and chlorosis was reversed when iron was supplied, supporting iron deficiency as the cause in these matched plants. This result applies to the tested plants, not necessarily to every chlorotic plant, because different causes can produce the same symptom.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/history-evolution": {
+      "input_sha256": "9099f95dce32d5c57df93459f0fd59414197fec1cf4f662e47b1a8e8d98cf310",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 61,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Standardizing binomial naming and organizing species into a hierarchical classification",
+            "reasoning": "Carl Linnaeus is most closely associated with establishing binomial nomenclature and developing a hierarchical system for classifying organisms.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A is woody and perennial; B can be herbaceous and perennial.",
+            "reasoning": "Plant A has persistent, lignified stems that increase in diameter, characteristic of woody perennial growth. Plant B\u2019s aboveground herbaceous shoots die back seasonally while underground organs survive and regrow, which is consistent with an herbaceous perennial.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The traits were present by the ages of their respective deposits, but the fossils do not establish exact origins or a direct ancestor-descendant sequence.",
+            "reasoning": "A fossil provides a minimum age by showing that a trait existed no later than the time of deposition. These fossils do not prove exact evolutionary origins, that all plants followed the same sequence, or that one fossil was the direct ancestor of the other.",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) P and Q are the closest pair. (2) The shared thick cuticle in P and R may be a homoplastic similarity, such as convergent evolution or independent retention, and a single trait does not override the branching-history evidence.",
+            "reasoning": "The stated most recent common ancestor identifies P and Q as sister taxa. Similarity in one character, such as cuticle thickness, does not necessarily indicate the closest relationship because that character may have evolved independently or been retained in separate lineages.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "All four items are scientifically supported, independently agreed, unambiguous, and aligned with their coaching destinations. Item 63's wording is appropriately conservative; \u201cpresent by the ages of their respective deposits\u201d should not be changed to imply exact origins."
+        ],
+        "item_checks": [
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/hormones-tropisms": {
+      "input_sha256": "607113fb8c222e3cf46436bdc7728bbf05196314f049875c6132c7c0ad97dc45",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 21,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The conclusion ignores that different tissues can have different dose-response patterns.",
+            "reasoning": "The graph shows that shoot elongation is greatest at dose 100, while root elongation is greatest at dose 1 and decreases at higher doses. Therefore, tissue identity affects the response to auxin dose.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Compare tip-removed plants receiving auxin with tip-removed plants receiving the same solvent without auxin.",
+            "reasoning": "Both groups have the shoot tip removed and receive the same solvent; the only intended difference is the presence of auxin. Thus, differences in lateral-bud outgrowth can be attributed to the auxin treatment itself.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Yellowing is consistent with stress or senescence, but this observation alone neither identifies a hormone nor establishes the cause.",
+            "reasoning": "Leaf yellowing can result from water stress, senescence, nutrient limitations, disease, or other factors. The observation alone does not identify a specific hormone or prove a single cause.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Measure the increase in lateral-bud length over a set time period. (2) Keep plant genotype and developmental stage comparable between treatment and control groups.",
+            "reasoning": "Bud elongation is a measurable indicator of lateral-bud growth, and matching genotype and developmental stage helps ensure that differences are attributable to the treatment rather than initial plant differences.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/leaves-stomata": {
+      "input_sha256": "1cd64f4862a4a85a091b4627bbded235241eb18b6e74be9d1682ee0b1567d8c4",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 13,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "They are xylem elements that provide a pathway for water movement toward the leaf tissues.",
+            "reasoning": "The two widest-lumen cells are located in the vascular bundle and are consistent with large xylem vessel elements. Xylem conducts water and dissolved minerals toward the leaf tissues; guard cells and epidermal cells are not located in this central vascular bundle, and phloem transports sugars rather than water.",
+            "ambiguous": false
+          },
+          {
+            "position": 14,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Water vapor will tend to diffuse from moist internal leaf spaces toward the drier outside air, increasing transpiration.",
+            "reasoning": "With stomata open, the leaf\u2019s moist internal air spaces are connected to the drier outside air. The water-vapor concentration gradient drives diffusion outward, increasing transpiration. The image is consistent with internal air spaces but is not needed to identify this process.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": null,
+            "numeric_answer": 3,
+            "answer": "3",
+            "reasoning": "A\u2019s rate = 1.2 \u00f7 20 \u00f7 100 = 0.0006 g\u00b7min\u207b\u00b9\u00b7cm\u207b\u00b2. B\u2019s rate = 0.9 \u00f7 30 \u00f7 150 = 0.0002 g\u00b7min\u207b\u00b9\u00b7cm\u207b\u00b2. The ratio A \u00f7 B = 0.0006 \u00f7 0.0002 = 3.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Leaf transpiration would be overestimated because some of the measured mass loss comes from evaporation from the uncovered soil. (2) Cover or seal the soil surface with plastic or foil around the stem to prevent soil evaporation while allowing the plant to transpire.",
+            "reasoning": "The balance measures total water loss from both the plant and exposed soil, so attributing all mass loss to leaves produces a positive error. Covering the soil isolates leaf transpiration more effectively.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 13 and 14 reuse the same micrograph, so the earlier identification of the vascular bundle provides minor literal cueing for position 14; however, position 14 independently supplies the relevant mesophyll, stomatal, and humidity conditions and remains single-best.",
+          "The figure has no scale, but none of the four questions asks for actual cell size or infers species from pixels.",
+          "The cited sources support the biological mechanisms; the authored numerical dataset, control scenario, and figure interpretation are appropriately supplied in the stems rather than being treated as copied observations."
+        ],
+        "item_checks": [
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/photosynthesis-respiration": {
+      "input_sha256": "d2cb9a39c98cbcf42940d6b376fb6afd684dc006613497ec63de45bc67281f28",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 25,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "At high light under the original conditions, CO2 availability was limiting.",
+            "reasoning": "Net CO2 uptake levels off above 400 \u03bcmol photons m^-2 s^-1, so additional light no longer increases uptake. Because increasing CO2 substantially raises uptake at high light, CO2 availability was limiting under those conditions.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Plant P is CAM and Plant Q is C4 because P separates carbon fixation in time whereas Q separates it spatially.",
+            "reasoning": "Plant P shows CAM traits: nighttime stomatal opening, dawn acidity maximum, and daytime release/use of stored four-carbon compounds, indicating temporal separation of carbon fixation. Plant Q shows C4 anatomy and transport of four-carbon compounds from mesophyll cells to bundle-sheath cells, indicating spatial separation.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 50,
+            "answer": "50 micromol photons m\u207b\u00b2 s\u207b\u00b9",
+            "reasoning": "Net uptake increases by 4 micromol CO\u2082 m\u207b\u00b2 s\u207b\u00b9 over 40 micromol photons m\u207b\u00b2 s\u207b\u00b9, giving a slope of 0.1. Increasing from \u22121 to 0 requires 10 additional micromol photons m\u207b\u00b2 s\u207b\u00b9, so the compensation intensity is 40 + 10 = 50 micromol photons m\u207b\u00b2 s\u207b\u00b9.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Positive net CO\u2082 uptake means gross CO\u2082 fixation exceeds respiratory CO\u2082 release; respiration may still be occurring. (2) If respiration is the only offset, gross fixation minus net uptake equals the CO\u2082 released by respiration (the respiration rate).",
+            "reasoning": "Net CO\u2082 uptake = gross CO\u2082 fixation \u2212 respiratory CO\u2082 release. Therefore, net uptake can remain positive while respiration continues, and the gross-minus-net difference represents respiratory CO\u2082 release under the stated model.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/plant-products": {
+      "input_sha256": "5fe76d639ad91d8be4ebff06abf91c1662384fb419daa0feaa1c45ac98eed22a",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 57,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "X is a modified stem; Y is obtained from seeds.",
+            "reasoning": "A potato tuber is a modified underground stem, while canola oil is pressed from canola seeds.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Line P should show more inherited variation among offspring, whereas Line Q should produce genetically similar plants unless new changes arise.",
+            "reasoning": "Open-pollinated seed propagation involves sexual reproduction, including genetic contributions from pollen and recombination, so offspring can vary genetically. Cuttings are asexual clones of the selected parent and should therefore be genetically similar, aside from new mutations or environmental effects.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Treatment 2 produced the greatest measured yield, but the data alone do not establish that it is the best overall strategy.",
+            "reasoning": "Treatment 2 had the highest measured yield (91 kg), but it also required substantially more irrigation than Treatment 3. The observations do not provide enough information to determine overall strategy quality, resource efficiency, or performance across farms.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Both cohorts had the same whole-plant dry-mass gain: selected line = (60 + 10 + 10) \u2212 10 = 70 g per plant; control = (40 + 20 + 20) \u2212 10 = 70 g per plant. (2) The selected line\u2019s larger storage root reflects different allocation of biomass among plant parts, not greater whole-plant production. Its extra root mass is offset by lower stem and leaf mass, leaving the same final total mass and gain as the control.",
+            "reasoning": "Selected final mass is 80 g and control final mass is also 80 g. Subtracting the 10 g initial mass gives 70 g gain for each.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 60 has minor spacing/typography issues in expressions such as \u201cdry mass10 g\u201d and \u201croot,10 g\u201d; add spaces for readability.",
+          "Position 59 appropriately limits the conclusion to these observations; no causal or universal claim is credited.",
+          "The cited chapters support the mechanisms across their retained page ranges; authored numerical values in position 60 are correctly checked from the stem rather than expected to appear in the sources."
+        ],
+        "item_checks": [
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/roots-uptake": {
+      "input_sha256": "0fdf2d93da177d48fc2ad30e6fce4c6a0cceaa4b7d24fcf613ea7aca95b723e4",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 5,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Region X permits a more continuous apoplastic route toward the center, whereas Region Y requires membrane crossing at the endodermis.",
+            "reasoning": "The young region lacks a Casparian strip, so apoplastic movement can continue inward more readily. In the older region, the Casparian strip blocks the apoplast at the endodermis and forces water and dissolved ions to cross cell membranes, enabling selective control. Root hairs can absorb both water and mineral ions.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Reduced absorptive surface area, potentially impairing water and ion uptake",
+            "reasoning": "Root hairs greatly increase the root\u2019s surface area for absorption. Losing many of them immediately reduces the surface available for water and mineral uptake, even though the main root remains.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Measure water uptake over the same time interval in samples of comparable size and developmental stage, with comparable external water conditions and endodermal condition.",
+            "reasoning": "This directly measures the predicted outcome while controlling important variables that could affect water uptake. The measurement tests whether the hairier sample has greater uptake but does not by itself establish that root hairs caused the difference.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Pericycle. (2) Additional lateral roots increase the root system\u2019s surface area and soil volume explored, improving uptake of water and mineral nutrients.",
+            "reasoning": "Lateral roots originate from the pericycle, the tissue immediately inside the endodermis. More lateral roots expand soil exploration and absorptive area, improving resource acquisition.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Question 7 appropriately distinguishes association from causation; its controlled-comparison wording is scientifically sound, though measuring uptake in whole comparable plants would be clearer than referring to 'samples' if the intended unit is not a root sample."
+        ],
+        "item_checks": [
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/seeds-propagation": {
+      "input_sha256": "263ef34062ca056deaa0eb65b20b8f61e869ed96257f7edfb358370a9dbbe934",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 37,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The older batch may have reduced viability or may require an additional treatment; the results alone do not distinguish these explanations.",
+            "reasoning": "Lower germination after longer dry storage is consistent with reduced viability, but it could also reflect dormancy or a treatment requirement. The germination results alone cannot distinguish among these explanations.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Trace the structure's development from the flower and determine which tissue enlarges after fertilization.",
+            "reasoning": "Following development directly identifies whether the fleshy structure originates from the ovary or from other floral tissues. Seed number, animal dispersal, sweetness, and color do not establish tissue origin.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": 27,
+            "answer": "27",
+            "reasoning": "The central cell has two haploid polar nuclei (n + n = 9 + 9), and fusion with one haploid sperm nucleus adds 9 chromosomes: 9 + 9 + 9 = 27.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The lots were tested under different conditions\u2014Lot A for 10 days at 22\u00b0C versus Lot B for 5 days at 18\u00b0C\u2014so the higher germination could result from the longer test period and/or warmer temperature, not seed-lot quality alone. (2) Test both lots for the same duration at the same temperature, such as 10 days at 22\u00b0C.",
+            "reasoning": "The independent variables of test duration and temperature differ between lots, creating confounding factors. Matching these conditions would allow a fairer comparison of seed-lot quality.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/transport-storage": {
+      "input_sha256": "6d00ba3e1ad2771bec6273594c3c9eb9af174d29ab6e14a791395fe37bebf410",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 17,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The result supports phloem involvement, but altered water relations remain possible explanations",
+            "reasoning": "Removing the phloem ring and observing sugar accumulation above it is consistent with disrupted phloem transport. However, because leaf water status also differed, the experiment does not isolate phloem transport as the only cause.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Plant A may develop root pressure, whereas Plant B is more likely to have tension in its xylem water column",
+            "reasoning": "Moist soil and low transpiration favor root pressure from osmotic water movement into the xylem. Dry air, open stomata, and rapid transpiration increase cohesion-tension forces, producing negative pressure (tension) in the xylem.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": 0.36,
+            "answer": "0.36",
+            "reasoning": "Sugar transported per minute = 0.12 g/mL \u00d7 0.05 mL/min = 0.006 g/min. Over 60 minutes: 0.006 \u00d7 60 = 0.36 g.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Phloem transport follows source\u2013sink pressure gradients. Different sieve tubes or vascular pathways can have different source and sink locations, so one pathway can carry solutes upward while another carries them downward simultaneously; opposite directions are not required within a single sieve tube. (2) Tracer-front speed alone is not diagnostic because diffusion, xylem tension-driven movement, and phloem pressure flow can produce overlapping observed speeds. Additional evidence, such as direction, pressure, concentration gradients, or transport-inhibition experiments, is needed to distinguish the mechanisms.",
+            "reasoning": "Phloem flow is driven by local source-to-sink gradients, which may point in different directions in separate conducting pathways. A movement speed is only an outcome and does not uniquely identify the underlying transport mechanism without measurements or manipulations that distinguish them.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "botany-2027-evidence-2/stems-growth": {
+      "input_sha256": "390fb30c5d7ee0263aa80c42da692c5efd52bb9c4a411e7abab706cfd7726592",
+      "protocol": "botany-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 9,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "It is xylem containing conducting elements with relatively large lumens.",
+            "reasoning": "The conspicuous wide, open-looking cells with thick boundaries are consistent with xylem conducting elements, which have relatively large lumens and reinforced walls.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Sugar transport through phloem",
+            "reasoning": "Phloem transports sucrose from source tissues such as leaves to sinks such as roots. Water-conducting xylem function remains intact, as shown by the dye reaching the leaves.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "P is typically a monocot; Q is typically a eudicot.",
+            "reasoning": "Monocots typically have one cotyledon and parallel leaf veins. Eudicots typically have two cotyledons, netted veins, and flower parts in multiples of four or five.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Apical meristem; (2) Vascular cambium (a lateral meristem).",
+            "reasoning": "The shoot apical meristem produces primary growth, increasing shoot length. The vascular cambium produces secondary xylem inward, forming wood and increasing stem thickness.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 9 is appropriately qualitative: the supplied micrograph has no scale, and the item does not infer actual cell size.",
+          "Position 11 should retain the qualifiers \"typically\" because monocot/eudicot characters are tendencies rather than universal diagnostic rules; the current wording does so.",
+          "Position 11's ANBG source uses the broader historical term \"dicotyledon\" rather than \"eudicot,\" but the supplied Briggs chapter and the combined character set adequately support the intended eudicot interpretation."
+        ],
+        "item_checks": [
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

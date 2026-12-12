@@ -1,7 +1,7 @@
 from __future__ import annotations
 from datetime import datetime, timezone
 from enum import Enum
-from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, JSON, String, Text, UniqueConstraint
+from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, JSON, String, Text, UniqueConstraint, event
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.core.database import Base
 
@@ -747,6 +747,11 @@ class Exam(Base):
     event: Mapped[Event] = relationship()
 
 
+@event.listens_for(Exam, "before_insert")
+def _strict_timer_for_every_new_exam(mapper, connection, exam):
+    exam.blueprint = {**(exam.blueprint or {}), "strict_timer": True}
+
+
 class ExamItem(Base):
     __tablename__ = "exam_items"
     __table_args__ = (UniqueConstraint("exam_id", "position", name="uq_exam_item_position"),)
@@ -928,6 +933,9 @@ class Attempt(Base):
     time_spent_seconds: Mapped[int] = mapped_column(Integer, default=0)
     active_client_session_id: Mapped[str | None] = mapped_column(String(80), nullable=True)
     client_lease_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Set while the student has paused the clock (Save & Exit). `deadline_at` is frozen as of
+    # this moment and is moved forward by the paused time when the attempt is resumed.
+    paused_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     exam: Mapped[Exam] = relationship()
 
 
@@ -1264,4 +1272,18 @@ class VideoRender(Base):
     error: Mapped[str] = mapped_column(Text, default="")
     qa_status: Mapped[str] = mapped_column(String(32), default="pending", index=True)
     qa_notes: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
+
+
+class StudentAssignment(Base):
+    """Private, individual practice. The source exam and its submissions stay immutable."""
+    __tablename__ = "student_assignments"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    student_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
+    exam_id: Mapped[int] = mapped_column(ForeignKey("exams.id"), unique=True)
+    event_id: Mapped[int] = mapped_column(ForeignKey("events.id"), index=True)
+    created_by_user_id: Mapped[int] = mapped_column(ForeignKey("users.id"))
+    request_key: Mapped[str] = mapped_column(String(80), unique=True)
+    instructions: Mapped[str] = mapped_column(Text, default="")
+    due_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)

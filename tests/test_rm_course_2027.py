@@ -131,6 +131,9 @@ def test_every_lesson_has_the_five_parts_the_task_asks_for():
         assert any(b["type"] == "steps" and "station" in b["heading"] for b in l["blocks"]), l["slug"]
         cps = [b for b in l["blocks"] if b["type"] == "checkpoint"]
         assert len(cps) >= 3 and any(b["cognitive_level"] == "application" for b in cps), l["slug"]
+        # Images stay beside the checks; students should not have to leave a checkpoint to
+        # recover its specimen stimulus from a labelled gallery earlier in the lesson.
+        assert sum(bool(b.get("images")) for b in cps) >= int(len(cps) * 0.8), l["slug"]
         assert sum(t in {"property_cards", "steps", "worked_example", "image_gallery"} for t in types) >= 3
 
 
@@ -141,7 +144,10 @@ def test_checkpoints_are_gradeable_distinct_and_carry_a_note_for_every_wrong_cho
         assert lesson_blocks.is_gradeable(b), b["id"]
         assert 3 <= len(b["choices"]) <= 4 and len(set(b["choices"])) == len(b["choices"]), b["id"]
         assert set(b["misconception_by_choice"]) == {str(i) for i in range(len(b["choices"])) if i != b["correct_index"]}
-        assert not any(b.get(k) for k in ("images", "assets", "figures")), "a checkpoint cannot show a photo"
+        for image in b.get("images", []):
+            assert image.get("url", "").startswith("/static/media/rocks-and-minerals/")
+            assert image.get("alt", "").strip() and image.get("attribution", "").strip()
+            assert not image.get("note"), "checkpoint stimulus must not add an answer-revealing diagnostic note"
     for l in lessons():
         assert audit_lesson(l["slug"], l["blocks"]) == [], l["slug"]
     # the key is not always in the same place

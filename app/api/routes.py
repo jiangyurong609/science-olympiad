@@ -6,11 +6,13 @@ import logging
 import math
 import secrets
 from urllib.parse import urlparse
+from typing import Literal
 from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, UploadFile
 from jose import JWTError
 from pydantic import BaseModel, Field
 from sqlalchemy import func, or_, select
-from sqlalchemy.orm import Session
+from sqlalchemy.exc import IntegrityError
+from sqlalchemy.orm import Session, load_only
 from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.security import create_access_token, decode_access_token, hash_password, verify_password
@@ -23,7 +25,7 @@ from app.models.entities import (
     Response, ResponseRevision, ReviewDecision, RightsStatus,
     EventSourceMap, EventTaxonScope, ExtractionAsset, IngestionRun, RawArtifact, ScientificClaim, Skill, Source,
     SourcePassage, SourceSnapshot, SpecimenAsset, StudentContentFeedback, Taxon,
-    Team, TeamMembership, TransferAttempt, TutorMessage, TutorSession, UploadChunk, UploadSubmission, User, UserNotification,
+    StudentAssignment, Team, TeamMembership, TransferAttempt, TutorMessage, TutorSession, UploadChunk, UploadSubmission, User, UserNotification,
 )
 from app.schemas.api import (
     AccommodationUpdateRequest, AdminUserUpdate, AnswerKeyUpdate, ClaimCreateRequest, ClaimExtractionRequest,
@@ -45,6 +47,7 @@ from app.services.claim_extraction import extract_claims
 from app.services.scoring import finalize_attempt, score_response, is_gradeable, _question_from_snapshot
 from app.services.season_status import ARCHIVED_SEASON_STATUSES, HIDDEN_SEASON_STATUSES
 from app.services.answer_grading import grade_attempt_overrides, grade_single
+from app.services.model_provider import ModelProviderError
 from app.services.mock_exam import assemble_mock_exam, event_question_pool
 from app.services.blueprint import blueprint_for
 from app.services.remediation import build_delayed_review, build_transfer_question, grade_delayed_review, grade_transfer
@@ -56,6 +59,7 @@ from app.services.calibration import calculate_item_calibration
 from app.services.content_corrections import apply_score_correction
 from app.services.notifications import create_notification
 from app.services.daily_plan import build_daily_plan
+from app.services.targeted_assignments import for_student as targeted_for_student, attempt_presentation
 from app.services.tutor import TutorAccessError, create_tutor_session, respond_to_tutor
 from app.services.course_quality import (
     audit_course, blocks_citing_an_unavailable_source, blocks_referencing_absent_media,
@@ -87,9 +91,12 @@ RELEASE_LABELS = {
     "reviewed_practice": "Reviewed Practice",
     "past_test": "Past Test",
     "mock_shuffled": "Mock Exam",
-    "machine_practice": "AI Practice · Not Expert Reviewed",
+    "machine_practice": "AI Practice",
     "imported_practice": "Past Test · Transcribed, Not Reviewed",
-    "study_pack_practice": "Study Pack Practice · Not Expert Reviewed",
+    "study_pack_practice": "Study Pack Practice",
+    "ungraded_paper_preview": "Ungraded Paper Preview",
+    "source_paper_practice": "Past Paper Practice",
+    "targeted_practice": "Assigned Review · Source Questions",
     # An exam whose items have not been reviewed is not offered for new attempts. It stays
     # in the catalogue, labelled for what it is, rather than showing a Start button that the
     # server will refuse.
@@ -102,15 +109,24 @@ UNKNOWN_RELEASE_LABEL = "Unreviewed"
 
 
 def _finalize_graded(db: Session, attempt, submission_kind: str = "system"):
-    """Finalize an attempt, applying best-effort LLM grading for short-answer
-    responses on EVERY submit path (manual and deadline) so scoring is consistent."""
+    """Preserve submission on every path; leave unavailable prose grades pending."""
     try:
         overrides = grade_attempt_overrides(db, attempt)
-    except Exception:  # noqa: BLE001 — LLM grading is best-effort; fall back to deterministic
-        _log.warning("llm_grading_failed_fell_back_to_deterministic",
+    except Exception:  # noqa: BLE001 — preserve submission and defer semantic grading
+        _log.warning("llm_grading_pending",
                      exc_info=True, extra={"attempt_id": attempt.id})
         overrides = None
-    return finalize_attempt(db, attempt, submission_kind=submission_kind, overrides=overrides)
+    try:
+        return finalize_attempt(db, attempt, submission_kind=submission_kind, overrides=overrides,
+                                defer_ungraded_short=True)
+    except IntegrityError:
+        # Several autosaves in flight when the clock runs out each try to grade the attempt.
+        # The unique constraints let exactly one win; the others must not turn into a 500.
+        db.rollback()
+        db.refresh(attempt)
+        if attempt.status == AttemptStatus.IN_PROGRESS.value:
+            raise
+        return attempt
 
 
 def _aware(value: datetime) -> datetime:
@@ -739,6 +755,7 @@ def _lesson_response(lesson: Lesson, version: LessonVersion, progress: LessonPro
         "estimated_minutes": lesson.estimated_minutes,
         "version": version.version,
         "review_status": version.review_status,
+        "is_reference": lesson.status == "reference",
         "content": _student_lesson_content(version.content),
         "citations": version.citations,
         "progress": {
@@ -788,10 +805,21 @@ def list_event_lessons(
     event_id: int,
     db: Session = Depends(get_db),
     user: User = Depends(current_user),
+    collection: str = "core",
 ):
     if not db.get(Event, event_id):
         raise HTTPException(status_code=404, detail="Event not found")
     lesson_query = select(Lesson).where(Lesson.event_id == event_id)
+    if collection not in {"core", "reference"}:
+        raise HTTPException(status_code=422, detail="Unknown lesson collection")
+    if collection == "reference":
+        # References are an explicit, previously exposed collection. Show the specimen
+        # library and this learner's saved work, rather than another required course.
+        saved_ids = select(LessonProgress.lesson_id).where(LessonProgress.user_id == user.id)
+        lesson_query = lesson_query.where(Lesson.status == "reference",
+            (Lesson.slug.like("photo-lab-%")) | (Lesson.id.in_(saved_ids)))
+    else:
+        lesson_query = lesson_query.where(Lesson.status != "reference")
     if user.role not in {"admin", "editor", "sme", "calibrator"}:
         # `student_preview` used to *widen* what a student could open, from published lessons
         # to every non-withdrawn one — drafts included. Preview is meant to mean "this course
@@ -803,19 +831,10 @@ def list_event_lessons(
         # checkpoints an independent verifier disputes and 13 blocks that read from figures
         # the lesson never shows. A student's view no longer depends on the course's release
         # state; staff still see everything.
-        lesson_query = lesson_query.where(Lesson.status == "published")
+        lesson_query = lesson_query.where(Lesson.status == ("reference" if collection == "reference" else "published"))
     lessons = db.scalars(lesson_query.order_by(Lesson.sequence, Lesson.id)).all()
-    current_versions = {lesson.id: lesson.current_version for lesson in lessons}
-    versions = {
-        row.lesson_id: row for row in db.scalars(select(LessonVersion).where(
-            LessonVersion.lesson_id.in_(current_versions),
-        )).all()
-        if row.version == current_versions[row.lesson_id]
-    } if lessons else {}
-    lessons = [
-        lesson for lesson in lessons
-        if _lesson_is_student_visible(db, user, lesson, versions.get(lesson.id))
-    ]
+    versions = sv.current_lesson_versions(db, lessons)
+    lessons = sv.visible_lessons(db, user, lessons, versions)
     progress_rows = db.scalars(select(LessonProgress).where(
         LessonProgress.user_id == user.id,
         LessonProgress.lesson_id.in_([lesson.id for lesson in lessons]),
@@ -830,11 +849,25 @@ def list_event_lessons(
         "sequence": lesson.sequence,
         "estimated_minutes": lesson.estimated_minutes,
         "version": lesson.current_version,
+        "is_reference": lesson.status == "reference",
         "progress": {
             "status": progress_by_lesson[lesson.id].status,
             "current_block": progress_by_lesson[lesson.id].current_block,
         } if lesson.id in progress_by_lesson else {"status": "not_started", "current_block": 0},
     } for lesson in lessons]
+
+
+@router.get("/events/{event_id}/lessons/lookup/{lesson_slug}")
+def lookup_event_lesson(event_id: int, lesson_slug: str,
+                        db: Session = Depends(get_db), user: User = Depends(current_user)):
+    """Keep saved lesson links usable after a course is condensed, without widening gates."""
+    lesson = db.scalar(select(Lesson).where(Lesson.event_id == event_id, Lesson.slug == lesson_slug))
+    staff = user.role in {"admin", "editor", "sme", "calibrator"}
+    if not lesson or (lesson.status not in {"published", "reference"} and not staff):
+        raise HTTPException(status_code=404, detail="Lesson not found")
+    if not _lesson_is_student_visible(db, user, lesson):
+        raise HTTPException(status_code=404, detail="Lesson not found")
+    return {"id": lesson.id, "slug": lesson.slug, "is_reference": lesson.status == "reference"}
 
 
 def _mastery_level(probability: float, evidence_count: int) -> str:
@@ -948,10 +981,7 @@ def get_course_map(
         lesson_query = lesson_query.where(Lesson.status != "withdrawn")
     lessons = db.scalars(lesson_query).all() if lesson_ids else []
     if not staff:
-        lessons = [
-            lesson for lesson in lessons
-            if _lesson_is_student_visible(db, user, lesson)
-        ]
+        lessons = sv.visible_lessons(db, user, lessons)
     lessons_by_id = {lesson.id: lesson for lesson in lessons}
     progress_rows = db.scalars(select(LessonProgress).where(
         LessonProgress.user_id == user.id,
@@ -1042,6 +1072,9 @@ def get_course_map(
         "summary": course.summary,
         "status": "unreviewed_practice" if practice else course.status,
         "version": course.current_version,
+        "has_references": bool(db.scalar(select(Lesson.id).where(
+            Lesson.event_id == event.id, Lesson.status == "reference",
+            or_(Lesson.slug.like('photo-lab-%'),Lesson.id.in_(select(LessonProgress.lesson_id).where(LessonProgress.user_id==user.id)))).limit(1))),
         "objectives": course_version.objectives if course_version else [],
         "event": {
             "id": event.id, "slug": event.slug, "name": event.name,
@@ -1495,59 +1528,58 @@ def list_event_materials(
         EventSourceMap.event_id == event_id,
     ).order_by(EventSourceMap.purpose, EventSourceMap.id)).all()
     guided_lessons = {}
-    for lesson in db.scalars(select(Lesson).where(Lesson.event_id == event_id, Lesson.status == "published")).all():
-        version = db.scalar(select(LessonVersion).where(
-            LessonVersion.lesson_id == lesson.id, LessonVersion.version == lesson.current_version,
-        ))
-        # Do not expose a guided-lesson CTA unless the same lesson is actually
-        # launchable by this learner. Previously a material could advertise a
-        # published lesson that the lesson catalog filtered out, producing a
-        # misleading "Lesson not found" toast.
-        if not _lesson_is_student_visible(db, user, lesson, version):
-            continue
-        lesson_blocks = (version.content if version else [])
+    lessons = db.scalars(select(Lesson).where(Lesson.event_id == event_id, Lesson.status == 'published')).all()
+    versions = sv.current_lesson_versions(db, lessons)
+    for lesson in sv.visible_lessons(db, user, lessons, versions):
+        version = versions.get(lesson.id)
+        lesson_blocks = version.content if version else []
         for block in lesson_blocks:
-            if block.get("type") == "video" and block.get("transcript_source"):
-                guided_lessons[block["transcript_source"]] = {
-                    "id": lesson.id,
-                    "title": lesson.title,
-                    "summary": lesson.summary,
-                    "estimated_minutes": lesson.estimated_minutes,
-                    "checkpoint_count": sum(1 for item in lesson_blocks if item.get("type") == "checkpoint"),
-                }
+            if block.get('type') == 'video' and block.get('transcript_source'):
+                guided_lessons[block['transcript_source']] = dict(
+                    id=lesson.id, title=lesson.title, summary=lesson.summary,
+                    estimated_minutes=lesson.estimated_minutes,
+                    checkpoint_count=sum(item.get('type') == 'checkpoint' for item in lesson_blocks))
+    mappings = [m for m in mappings if m.purpose not in WITHHELD_MATERIAL_PURPOSES]
+    sources = {s.id:s for s in db.scalars(select(Source).where(
+        Source.id.in_({m.source_id for m in mappings}), Source.approved.is_(True)))}
+    # Rank by the original timestamp + id ordering; do not assume insertion order is time order.
+    ranked = select(SourceSnapshot.id, func.row_number().over(
+        partition_by=SourceSnapshot.source_id,
+        order_by=(SourceSnapshot.created_at.desc(), SourceSnapshot.id.desc())).label('rn')
+    ).where(SourceSnapshot.source_id.in_(sources)).subquery()
+    text_value = func.coalesce(SourceSnapshot.extracted_text, '')
+    snapshots = {r.source_id:r for r in db.execute(select(
+        SourceSnapshot.id, SourceSnapshot.source_id, SourceSnapshot.content_type, SourceSnapshot.byte_count,
+        func.substr(text_value, 1, 1200).label('excerpt'), func.length(text_value).label('text_chars'))
+        .join(ranked, ranked.c.id == SourceSnapshot.id).where(ranked.c.rn == 1))} if sources else {}
+    # Preserve Python's Unicode whitespace semantics even for an unusual long blank prefix.
+    ambiguous = [r.id for r in snapshots.values() if r.text_chars > 1200 and not r.excerpt.strip()]
+    remaining_text = dict(db.execute(select(SourceSnapshot.id, SourceSnapshot.extracted_text).where(
+        SourceSnapshot.id.in_(ambiguous))).all()) if ambiguous else {}
+    artifacts = {}
+    if snapshots:
+        for artifact in db.execute(select(RawArtifact.id, RawArtifact.snapshot_id,
+                RawArtifact.detected_media_type, RawArtifact.byte_count).where(
+                RawArtifact.snapshot_id.in_([r.id for r in snapshots.values()])).order_by(RawArtifact.id)):
+            artifacts.setdefault(artifact.snapshot_id, artifact)
     materials = []
     for mapping in mappings:
-        if mapping.purpose in WITHHELD_MATERIAL_PURPOSES:
-            continue
-        source = db.get(Source, mapping.source_id)
+        source = sources.get(mapping.source_id)
         if source is None:
             continue
-        # User-submitted sources remain private until an administrator accepts
-        # rights and provenance; never leak quarantined intake into the student
-        # resource library.
-        if not source.approved:
-            continue
-        snapshot = db.scalar(select(SourceSnapshot).where(
-            SourceSnapshot.source_id == source.id,
-        ).order_by(SourceSnapshot.created_at.desc(), SourceSnapshot.id.desc()))
-        artifact = db.scalar(select(RawArtifact).where(
-            RawArtifact.snapshot_id == snapshot.id,
-        )) if snapshot else None
-        text = (snapshot.extracted_text if snapshot else "") or ""
+        snapshot = snapshots.get(source.id)
+        artifact = artifacts.get(snapshot.id) if snapshot else None
+        excerpt = snapshot.excerpt if snapshot else ''
+        has_text = bool((remaining_text.get(snapshot.id) if snapshot and snapshot.id in remaining_text else excerpt or '').strip())
         materials.append({
-            "source_id": source.id,
-            "title": source.title,
-            "url": _public_material_url(source.url),
-            "purpose": mapping.purpose,
-            "publisher": source.publisher,
-            "content_type": snapshot.content_type if snapshot else "",
-            "media_type": artifact.detected_media_type if artifact else "",
-            "byte_count": artifact.byte_count if artifact else (snapshot.byte_count if snapshot else 0),
-            "text_chars": len(text),
-            "excerpt": text[:1200],
-            "has_text": bool(text.strip()),
-            "fetched_at": source.last_successful_crawl_at,
-            "guided_lesson": guided_lessons.get(source.id),
+            'source_id':source.id, 'title':source.title, 'url':_public_material_url(source.url),
+            'purpose':mapping.purpose, 'publisher':source.publisher,
+            'content_type':snapshot.content_type if snapshot else '',
+            'media_type':artifact.detected_media_type if artifact else '',
+            'byte_count':artifact.byte_count if artifact else snapshot.byte_count if snapshot else 0,
+            'text_chars':snapshot.text_chars if snapshot else 0, 'excerpt':excerpt,
+            'has_text':has_text, 'fetched_at':source.last_successful_crawl_at,
+            'guided_lesson':guided_lessons.get(source.id),
         })
     return {
         "event_id": event_id,
@@ -2263,7 +2295,7 @@ def start_lesson(lesson_id: int, db: Session = Depends(get_db), user: User = Dep
     lesson = db.get(Lesson, lesson_id)
     preview_course = db.scalar(select(Course).where(Course.event_id == lesson.event_id)) if lesson else None
     if not lesson or (
-        lesson.status != "published"
+        lesson.status not in {"published", "reference"}
         and not (preview_course and preview_course.status == "student_preview")
         and user.role not in {"admin", "editor", "sme", "calibrator"}
     ):
@@ -2303,7 +2335,7 @@ def save_lesson_progress(
     lesson = db.get(Lesson, lesson_id)
     preview_course = db.scalar(select(Course).where(Course.event_id == lesson.event_id)) if lesson else None
     if not lesson or (
-        lesson.status != "published"
+        lesson.status not in {"published", "reference"}
         and not (preview_course and preview_course.status == "student_preview")
         and user.role not in {"admin", "editor", "sme", "calibrator"}
     ):
@@ -2498,7 +2530,7 @@ def submit_lesson_checkpoint(
     lesson = db.get(Lesson, lesson_id)
     preview_course = db.scalar(select(Course).where(Course.event_id == lesson.event_id)) if lesson else None
     if not lesson or (
-        lesson.status != "published"
+        lesson.status not in {"published", "reference"}
         and not (preview_course and preview_course.status == "student_preview")
         and user.role not in {"admin", "editor", "sme", "calibrator"}
     ):
@@ -2618,9 +2650,11 @@ def student_dashboard(
     assignments = db.scalars(
         select(Assignment).where(Assignment.team_id.in_(team_ids)).order_by(Assignment.due_at)
     ).all() if team_ids else []
+    assignments = [a for a in assignments if (a.exam.blueprint or {}).get('target_student_id') in {None, user.id}]
     question_ids = [case.question_id for case in open_cases if case.question_id]
     questions = db.scalars(select(Question).where(Question.id.in_(question_ids))).all() if question_ids else []
     question_by_id = {question.id: question for question in questions}
+    targeted = targeted_for_student(db, user.id)
     return {
         "student": {
             "id": user.id,
@@ -2674,7 +2708,8 @@ def student_dashboard(
             }
             for assignment in assignments
         ],
-        "daily_plan": build_daily_plan(db, user, event_slug),
+        "targeted_assignments": targeted,
+        "daily_plan": build_daily_plan(db, user, event_slug, targeted_assignments=targeted),
     }
 
 
@@ -3192,7 +3227,7 @@ def generate(payload: QuestionGenerateRequest, db: Session = Depends(get_db), ac
     } for q in questions]
 
 
-def _resolve_asset_urls(assets) -> list:
+def _resolve_asset_urls(assets, signed_urls=None) -> list:
     """Give each stored figure a URL the browser can actually load.
 
     Recovered figures are recorded with a `storage_key` and no URL, deliberately: a signed
@@ -3210,10 +3245,22 @@ def _resolve_asset_urls(assets) -> list:
             continue
         try:
             from app.services import media_storage
-            resolved.append({**asset, "url": media_storage.playback_url(asset["storage_key"])})
+            url = signed_urls.get(asset["storage_key"]) if signed_urls is not None else media_storage.playback_url(asset["storage_key"])
+            resolved.append({**asset, "url": url} if url else asset)
         except Exception:
             resolved.append(asset)
     return resolved
+
+
+def _exam_asset_urls(items):
+    """Shared figures need one fresh signature each, not one per question."""
+    from app.services import media_storage
+    keys = list(dict.fromkeys(
+        asset['storage_key'] for item in items
+        for asset in item.snapshot.get('assets', [])
+        if isinstance(asset, dict) and asset.get('storage_key') and not asset.get('url')
+    ))
+    return media_storage.playback_urls(keys) if keys else {}
 
 
 def _snapshot_question(q: Question) -> dict:
@@ -3320,6 +3367,7 @@ def _lesson_citation_evidence(
 
 @router.get("/content/lessons/review-queue")
 def lesson_review_queue(
+    compact: bool = False,
     db: Session = Depends(get_db),
     actor: User = Depends(require_content_staff),
 ):
@@ -3448,7 +3496,9 @@ def lesson_review_queue(
                 "heading": block.get("heading") or block.get("title") or "",
                 "checkpoint": block.get("question", ""),
             } for block in version.content or []],
-            "evidence": _lesson_citation_evidence(db, version, passage_cache),
+            "evidence": [({key:value for key,value in row.items() if key != 'text'} if compact else row)
+                         for row in _lesson_citation_evidence(db, version, passage_cache)],
+            "evidence_loaded": not compact,
             # blocks pointing the student at material they were never given; a checkpoint
             # doing it is unanswerable, which a reviewer should see before approving
             "unavailable_source_blocks": blocks_citing_an_unavailable_source(version.content),
@@ -3468,6 +3518,17 @@ def lesson_review_queue(
             ),
         })
     return queue
+
+
+@router.get("/content/lessons/{lesson_id}/review-evidence")
+def lesson_review_evidence(lesson_id: int, version: int, db: Session = Depends(get_db),
+                           actor: User = Depends(require_content_staff)):
+    lesson = db.get(Lesson, lesson_id)
+    record = db.scalar(select(LessonVersion).where(LessonVersion.lesson_id == lesson_id,
+                                                  LessonVersion.version == version))
+    if not lesson or not record:
+        raise HTTPException(404, 'Lesson version not found')
+    return {'lesson_id': lesson_id, 'version': version, 'evidence': _lesson_citation_evidence(db, record)}
 
 
 @router.post("/content/lessons/{lesson_id}/reviews")
@@ -4041,15 +4102,19 @@ def create_exam(payload: ExamCreateRequest, db: Session = Depends(get_db), actor
 
 
 @router.get("/exams")
-def list_exams(db: Session = Depends(get_db), user: User = Depends(current_user)):
+def list_exams(db: Session = Depends(get_db), user: User = Depends(current_user), event_id: int | None = None):
     # Ephemeral, per-student shuffled mock exams are not part of the shared catalog;
     # they are taken immediately after generation, not browsed here.
     query = select(Exam).where(Exam.published.is_(True), Exam.release_class != "mock_shuffled")
+    if event_id is not None:
+        query = query.where(Exam.event_id == event_id)
     if user.organization_id is not None:
         query = query.where((Exam.organization_id.is_(None)) | (Exam.organization_id == user.organization_id))
     else:
         query = query.where(Exam.organization_id.is_(None))
     exams = db.scalars(query.order_by(Exam.created_at.desc())).all()
+    exams = [e for e in exams if not (e.blueprint or {}).get("target_student_id")
+             or (e.blueprint or {}).get("target_student_id") == user.id]
     accommodation = _effective_accommodation(db, user)
     multiplier = accommodation.time_multiplier if accommodation else 1.0
     # An attempt left open by "Save & Exit" is resumable by design, but the card said
@@ -4062,6 +4127,12 @@ def list_exams(db: Session = Depends(get_db), user: User = Depends(current_user)
             Attempt.status.in_([AttemptStatus.IN_PROGRESS.value, "content_hold"]),
         )).all()
     }
+    # Classify each paper once for this request. Pending and private assignments need
+    # snapshot/provenance checks; repeating those checks for every card field was expensive.
+    policies = {e.id: sv.exam_start_policy(db, e) for e in exams}
+    release_classes = {e.id: _effective_release_class(db, e, disposition=policies[e.id][0]) for e in exams}
+    # Even an unanswered strict attempt has a real deadline. An expired attempt is
+    # offered as a result/new attempt, never silently restarted on the same clock.
     return [{
         "id": e.id, "title": e.title, "duration_minutes": e.duration_minutes,
         "effective_duration_minutes": math.ceil(e.duration_minutes * multiplier),
@@ -4070,6 +4141,7 @@ def list_exams(db: Session = Depends(get_db), user: User = Depends(current_user)
         "event_id": e.event.id, "event_slug": e.event.slug,
         "event": e.event.name, "event_division": e.event.division,
         "question_count": len(e.question_ids),
+        "instructions": str((e.blueprint or {}).get("instructions") or ""),
         "event_season": e.event.season, "season_status": e.event.season_status,
         "disposition": sv.exam_disposition(e),
         "unreviewed": sv.is_unreviewed_practice(e),
@@ -4079,16 +4151,22 @@ def list_exams(db: Session = Depends(get_db), user: User = Depends(current_user)
         # then answered the Start button with a 409. The catalogue now reports what the
         # start endpoint will actually do, and carries the refusal text with it so the card
         # can explain itself instead of appearing to do nothing.
-        "release_class": _effective_release_class(db, e),
-        "release_label": RELEASE_LABELS.get(_effective_release_class(db, e),
+        "release_class": release_classes[e.id],
+        "release_label": RELEASE_LABELS.get(release_classes[e.id],
                                             UNKNOWN_RELEASE_LABEL),
-        "startable": _exam_startability(db, e)[0],
-        "blocked_reason": _exam_startability(db, e)[1],
+        "startable": policies[e.id][1][0],
+        "blocked_reason": policies[e.id][1][1],
+        "paper_preview_url": _paper_preview_url(e),
+        "corrected_edition": bool((e.blueprint or {}).get("corrected_edition")),
+        "difficulty_calibration": (e.blueprint or {}).get("difficulty_calibration"),
         "open_attempt": (
             {"attempt_id": open_attempts[e.id].id,
              "deadline_at": open_attempts[e.id].deadline_at.isoformat()
              if open_attempts[e.id].deadline_at else None,
-             "started_at": open_attempts[e.id].started_at.isoformat()}
+             "started_at": open_attempts[e.id].started_at.isoformat(),
+             "paused": open_attempts[e.id].paused_at is not None,
+             "expired": _attempt_expired(open_attempts[e.id]),
+             "remaining_seconds": _remaining_seconds(open_attempts[e.id])}
             if e.id in open_attempts else None),
     } for e in exams]
 
@@ -4098,20 +4176,29 @@ def _exam_startability(db: Session, exam: Exam) -> tuple[bool, str]:
     return sv.can_start_new_attempt(db, exam)
 
 
-def _effective_release_class(db: Session, exam: Exam) -> str:
+def _effective_release_class(db: Session, exam: Exam, *, disposition: str | None = None) -> str:
     """The release class the exam actually behaves as.
 
     A stored `imported_practice` on an exam whose disposition is `unreviewed_practice` is a
     promise the start endpoint will not keep. Report the disposition in that case, so the
     badge and the button agree with the server.
     """
-    disposition = sv.exam_disposition(exam)
+    if _paper_preview_url(exam):
+        return "ungraded_paper_preview"
+    disposition = sv.exam_disposition(exam) if disposition is None else disposition
     if disposition == sv.DISPOSITION_PENDING:
         disposition = sv.classify_exam(db, exam)
-    if exam.release_class in {"imported_practice", "machine_practice", "study_pack_practice"} \
+    if disposition == sv.DISPOSITION_SOURCE_PAPER_PRACTICE:
+        return "source_paper_practice"
+    if exam.release_class in {"imported_practice", "machine_practice", "study_pack_practice", "source_paper_practice"} \
             and disposition == sv.DISPOSITION_UNREVIEWED_PRACTICE:
         return sv.DISPOSITION_UNREVIEWED_PRACTICE
     return exam.release_class
+
+
+def _paper_preview_url(exam: Exam) -> str | None:
+    from app.services.exam_preview import paper_preview_url
+    return paper_preview_url(exam)
 
 
 @router.post("/exams/{exam_id}/start")
@@ -4133,15 +4220,19 @@ def start_exam(
         raise HTTPException(status_code=409, detail="This attempt is temporarily paused while a reported content issue is reviewed; your saved responses are preserved")
     if not exam:
         raise HTTPException(status_code=404, detail="Published exam not found")
+    if (exam.blueprint or {}).get("target_student_id") not in {None, user.id}:
+        raise HTTPException(status_code=404, detail="Exam not found")
     # Phase 0: resumption is resolved BEFORE any publication/disposition gate. Withdrawing or
     # unpublishing an exam must never strand a student mid-attempt — their work continues from
     # immutable ExamItem snapshots. Only the creation of a *new* attempt is gated.
     resuming = db.scalar(select(Attempt).where(
         Attempt.exam_id == exam.id, Attempt.user_id == user.id,
         Attempt.status == AttemptStatus.IN_PROGRESS.value,
-    ))
+    ).with_for_update())
     previous_attempt_auto_submitted = False
-    if resuming and resuming.deadline_at and datetime.now(timezone.utc) > _aware(resuming.deadline_at):
+    if resuming and _attempt_expired(resuming):
+        if not exam.published and not _has_saved_answers(db, resuming):
+            raise HTTPException(status_code=404, detail="Published exam not found")
         # The deadline already ended this attempt in spirit; make it so in fact, then treat
         # the click as what the student meant: begin again. This used to 409 with "reopen the
         # exam to begin a permitted new attempt" — an instruction to click the same button a
@@ -4170,9 +4261,32 @@ def start_exam(
         if (x_exam_client_session and existing.active_client_session_id
                 and existing.active_client_session_id != x_exam_client_session and lease_fresh):
             raise HTTPException(status_code=409, detail="This exam is already active in another browser tab or device; close it or wait 90 seconds before recovering here")
+    items = db.scalars(select(ExamItem).where(ExamItem.exam_id == exam.id).order_by(ExamItem.position)).all()
+    signed_urls = _exam_asset_urls(items)
+    required_keys = {a['storage_key'] for item in items for a in item.snapshot.get('assets', [])
+                     if isinstance(a, dict) and a.get('storage_key') and not a.get('url')
+                     and not item.snapshot.get('figure_missing')
+                     and (item.snapshot.get('answer_spec') or {}).get('scored') is not False
+                     and is_gradeable(item.snapshot['question_type'], item.snapshot.get('answer_spec') or {})}
+    if required_keys - signed_urls.keys():
+        raise HTTPException(status_code=503, detail="Exam figures could not be loaded. Please try again; your saved answers are preserved.")
+    if existing:
+        changed = False
+        if existing.paused_at is not None:
+            # The clock was stopped at `paused_at`; move the deadline forward by however long
+            # the student was away, so they resume with exactly the time that was left.
+            paused_for = datetime.now(timezone.utc) - _aware(existing.paused_at)
+            if existing.deadline_at is not None:
+                existing.deadline_at = _aware(existing.deadline_at) + paused_for
+            existing.paused_at = None
+            _audit(db, user, "attempt.resume", "attempt", existing.id,
+                   paused_seconds=int(paused_for.total_seconds()))
+            changed = True
         if x_exam_client_session:
             existing.active_client_session_id = x_exam_client_session
             existing.client_lease_at = datetime.now(timezone.utc)
+            changed = True
+        if changed:
             db.commit()
         attempt = existing
     else:
@@ -4192,11 +4306,13 @@ def start_exam(
                time_multiplier=time_multiplier)
         db.commit()
         db.refresh(attempt)
-    items = db.scalars(select(ExamItem).where(ExamItem.exam_id == exam.id).order_by(ExamItem.position)).all()
     responses = db.scalars(select(Response).where(Response.attempt_id == attempt.id)).all()
     response_by_question = {response.question_id: response for response in responses}
     return {
         "attempt_id": attempt.id, "title": exam.title,
+        # Whether "Save & Exit" stops the clock for this paper; the runner words its leave
+        # dialog from this rather than promising a pause that would not happen.
+        "pausable": _exam_pausable(exam),
         # Tells the runner to say what just happened — the prior attempt was graded at its
         # deadline and this is a fresh one — instead of silently presenting an empty paper.
         "previous_attempt_auto_submitted": previous_attempt_auto_submitted,
@@ -4209,6 +4325,10 @@ def start_exam(
         # the banner in the exam runner is driven by the same rule that decides whether the
         # exam may be served, so a labelling gap cannot open between them
         "unreviewed": sv.is_unreviewed_practice(exam),
+        "scoring_summary": (exam.blueprint or {}).get("scoring_summary"),
+        "instructions": str((exam.blueprint or {}).get("instructions") or ""),
+        "corrected_edition": bool((exam.blueprint or {}).get("corrected_edition")),
+        "edition_note": (exam.blueprint or {}).get("edition_note", ""),
         "duration_minutes": math.ceil(exam.duration_minutes * attempt.time_multiplier),
         "base_duration_minutes": exam.duration_minutes,
         "time_multiplier": attempt.time_multiplier,
@@ -4217,9 +4337,14 @@ def start_exam(
         "questions": [{
             "id": item.question_id, "stem": item.snapshot["stem"],
             "choices": item.snapshot.get("choices", []),
-            "assets": _resolve_asset_urls(item.snapshot.get("assets", [])),
+            "assets": _resolve_asset_urls(item.snapshot.get("assets", []), signed_urls),
             "figure_missing": bool(item.snapshot.get("figure_missing")),
+            "scored": is_gradeable(item.snapshot["question_type"], item.snapshot.get("answer_spec") or {}) and not item.snapshot.get("figure_missing", False),
+            "scoring_note": item.snapshot.get("scoring_note", ""),
             "question_type": item.snapshot["question_type"],
+            "points": float((item.snapshot.get("answer_spec") or {}).get("points", 1)),
+            "presentation": (attempt_presentation(item, items)
+                             if (exam.blueprint or {}).get('target_student_id') else item.snapshot.get("presentation", {})),
             "estimated_seconds": item.snapshot.get("estimated_seconds", 90),
             "version": item.question_version,
             "saved_answer": response_by_question[item.question_id].answer if item.question_id in response_by_question else None,
@@ -4228,7 +4353,32 @@ def start_exam(
             "saved_time_spent_seconds": response_by_question[item.question_id].time_spent_seconds if item.question_id in response_by_question else 0,
         } for item in items],
         "restored_response_count": len(responses),
+        "strict_timer": True,
+        "server_now": _iso_utc(datetime.now(timezone.utc)),
     }
+
+
+def _has_saved_answers(db: Session, attempt) -> bool:
+    return db.scalar(select(Response.id).where(Response.attempt_id == attempt.id).limit(1)) is not None
+
+
+def _attempt_expired(attempt) -> bool:
+    """Past its deadline AND running. A paused attempt's clock is stopped, so it cannot be late."""
+    return (attempt.paused_at is None and attempt.deadline_at is not None
+            and datetime.now(timezone.utc) >= _aware(attempt.deadline_at))
+
+
+def _exam_pausable(exam) -> bool:
+    """All exams use strict elapsed time; leaving a page never pauses its clock."""
+    return False
+
+
+def _remaining_seconds(attempt) -> int | None:
+    """Time left on the clock: frozen at `paused_at` while paused, otherwise live."""
+    if attempt.deadline_at is None:
+        return None
+    reference = _aware(attempt.paused_at) if attempt.paused_at else datetime.now(timezone.utc)
+    return max(0, int((_aware(attempt.deadline_at) - reference).total_seconds()))
 
 
 def _ensure_editable(db: Session, attempt: Attempt) -> None:
@@ -4236,14 +4386,17 @@ def _ensure_editable(db: Session, attempt: Attempt) -> None:
         raise HTTPException(status_code=409, detail="This attempt is paused for content review; your prior responses remain saved")
     if attempt.status != AttemptStatus.IN_PROGRESS.value:
         raise HTTPException(status_code=409, detail="Attempt is not editable")
-    if attempt.deadline_at and datetime.now(timezone.utc) > _aware(attempt.deadline_at):
-        _finalize_graded(db, attempt)
+    if attempt.paused_at is not None:
+        raise HTTPException(status_code=409, detail="This test is paused; resume it from Practice & Exams to keep answering")
+    if attempt.deadline_at and datetime.now(timezone.utc) >= _aware(attempt.deadline_at):
+        _finalize_graded(db, attempt, submission_kind="deadline_expired")
+        db.commit()
         raise HTTPException(status_code=409, detail="Exam time expired; attempt was automatically submitted")
 
 
 @router.put("/attempts/{attempt_id}/responses")
 def save_response(attempt_id: int, payload: ResponseSaveRequest, db: Session = Depends(get_db), user: User = Depends(current_user)):
-    attempt = db.get(Attempt, attempt_id)
+    attempt = db.scalar(select(Attempt).where(Attempt.id == attempt_id).with_for_update())
     if not attempt or attempt.user_id != user.id:
         raise HTTPException(status_code=404, detail="Attempt not found")
     _ensure_editable(db, attempt)
@@ -4253,7 +4406,7 @@ def save_response(attempt_id: int, payload: ResponseSaveRequest, db: Session = D
     serialized_answer = json.dumps(payload.answer, sort_keys=True, separators=(",", ":"))
     if len(serialized_answer.encode()) > 10_000:
         raise HTTPException(status_code=422, detail="Answer payload is too large")
-    allowed_metadata = {"offline_replay", "client_session_id", "connection", "user_agent_family"}
+    allowed_metadata = {"offline_replay", "client_session_id", "connection", "user_agent_family", "timing_version"}
     if set(payload.client_metadata) - allowed_metadata:
         raise HTTPException(status_code=422, detail="Unsupported client metadata")
     client_metadata = {
@@ -4323,19 +4476,62 @@ def save_response(attempt_id: int, payload: ResponseSaveRequest, db: Session = D
             "revision_id": revision.id, "content_hash": revision.content_hash, "updated_at": response.updated_at}
 
 
+@router.post("/attempts/{attempt_id}/pause")
+def pause_attempt(
+    attempt_id: int, x_exam_client_session: str | None = Header(default=None),
+    db: Session = Depends(get_db), user: User = Depends(current_user),
+):
+    """Legacy clients receive a clear refusal: every exam now has a strict clock."""
+    attempt = db.get(Attempt, attempt_id)
+    if not attempt or attempt.user_id != user.id:
+        raise HTTPException(status_code=404, detail="Attempt not found")
+    if attempt.status != AttemptStatus.IN_PROGRESS.value:
+        raise HTTPException(status_code=409, detail="Attempt is not in progress")
+    if _attempt_expired(attempt):
+        _finalize_graded(db, attempt, submission_kind="deadline_expired")
+        db.commit()
+        raise HTTPException(status_code=409, detail="Exam time expired; attempt was automatically submitted")
+    raise HTTPException(status_code=409, detail="All exams use strict timing; the clock cannot be paused")
+
+
+@router.get("/attempts/{attempt_id}/clock")
+def attempt_clock(attempt_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+    """Read the authoritative clock without trusting the device's wall-clock time."""
+    attempt = db.get(Attempt, attempt_id)
+    if not attempt or attempt.user_id != user.id:
+        raise HTTPException(status_code=404, detail="Attempt not found")
+    now = datetime.now(timezone.utc)
+    reference = _aware(attempt.paused_at) if attempt.paused_at else now
+    remaining_ms = (max(0, (_aware(attempt.deadline_at) - reference).total_seconds() * 1000)
+                    if attempt.deadline_at else 0)
+    return {"attempt_id": attempt.id, "status": attempt.status, "strict_timer": True,
+            "server_now": _iso_utc(now), "deadline_at": _iso_utc(attempt.deadline_at),
+            "remaining_ms": remaining_ms, "expired": _attempt_expired(attempt),
+            "legacy_paused": attempt.paused_at is not None}
+
+
 @router.post("/attempts/{attempt_id}/submit")
 def submit_attempt(
     attempt_id: int, x_exam_client_session: str | None = Header(default=None),
     db: Session = Depends(get_db), user: User = Depends(current_user),
 ):
-    attempt = db.get(Attempt, attempt_id)
+    attempt = db.scalar(select(Attempt).where(Attempt.id == attempt_id).with_for_update())
     if not attempt or attempt.user_id != user.id:
         raise HTTPException(status_code=404, detail="Attempt not found")
-    if (attempt.active_client_session_id and
+    # An attempt past its deadline is no longer anyone's to hold: a student returning from a
+    # different browser must be able to collect the result without waiting out a stale lease.
+    if attempt.status == AttemptStatus.IN_PROGRESS.value and attempt.paused_at is not None:
+        # A second tab left open on the exam hits zero on its own timer and auto-submits. The
+        # lease was cleared by the pause, so nothing else would stop it from grading a paused
+        # attempt at its old deadline. A pause ends only by resuming.
+        raise HTTPException(status_code=409, detail="This test is paused; resume it from Practice & Exams to finish or submit it")
+    expired = attempt.status == AttemptStatus.IN_PROGRESS.value and _attempt_expired(attempt)
+    if (not expired and attempt.active_client_session_id and
             x_exam_client_session != attempt.active_client_session_id):
         raise HTTPException(status_code=409, detail="Only the browser session that owns this exam may submit it")
     if attempt.status == AttemptStatus.IN_PROGRESS.value:
-        attempt = _finalize_graded(db, attempt, submission_kind="manual")
+        attempt = _finalize_graded(
+            db, attempt, submission_kind="deadline_expired" if expired else "manual")
         _audit(db, user, "attempt.submit", "attempt", attempt.id, score=attempt.score, max_score=attempt.max_score)
         db.commit()
     return {"id": attempt.id, "status": attempt.status, "score": attempt.score, "max_score": attempt.max_score}
@@ -4365,7 +4561,7 @@ def review_attempt(attempt_id: int, db: Session = Depends(get_db), user: User = 
         "challengeable_items": [{
             "question_id": item.question_id,
             "question_version": item.question_version,
-            "position": item.position + 1,
+            "position": display_position,
             "stem": item.snapshot["stem"],
             "challenge": ({
                 "id": challenge_by_question[item.question_id].id,
@@ -4373,8 +4569,21 @@ def review_attempt(attempt_id: int, db: Session = Depends(get_db), user: User = 
                 "category": challenge_by_question[item.question_id].category,
                 "public_note": (challenge_by_question[item.question_id].resolution or {}).get("public_note", ""),
             } if item.question_id in challenge_by_question else None),
-        } for item in items],
+        } for display_position, item in enumerate(items, 1)],
     }
+
+
+@router.post("/attempts/{attempt_id}/retry-grading")
+def retry_attempt_grading(attempt_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+    attempt = db.get(Attempt, attempt_id)
+    if not attempt or attempt.user_id != user.id:
+        raise HTTPException(status_code=404, detail="Attempt not found")
+    if attempt.status != AttemptStatus.SUBMITTED.value or attempt.score is not None:
+        raise HTTPException(status_code=409, detail="This attempt is not waiting for grading")
+    attempt = _finalize_graded(db, attempt, submission_kind="grading_retry")
+    _audit(db, user, "attempt.retry_grading", "attempt", attempt.id, pending=attempt.score is None)
+    db.commit()
+    return {"id": attempt.id, "status": attempt.status, "score": attempt.score, "max_score": attempt.max_score}
 
 
 def _reference_answer(snapshot: dict) -> str:
@@ -4415,7 +4624,10 @@ def check_response(
     if not response:
         raise HTTPException(status_code=409, detail="Answer this question before checking it")
     question = _question_from_snapshot(item)
-    correct, points, diagnostic = grade_single(item.snapshot, response.answer or {})
+    try:
+        correct, points, diagnostic = grade_single(item.snapshot, response.answer or {})
+    except ModelProviderError:
+        raise HTTPException(status_code=503, detail="Your answer is saved. Written-answer grading is temporarily unavailable; please retry.")
     return {
         "question_id": question_id,
         "correct": correct,
@@ -4447,8 +4659,10 @@ def attempt_answers(attempt_id: int, db: Session = Depends(get_db), user: User =
     responses = {r.question_id: r for r in db.scalars(select(Response).where(
         Response.attempt_id == attempt.id
     )).all()}
+    from app.services.grade_feedback import answer_state, breakdown
+    signed_urls = _exam_asset_urls(items)
     questions = []
-    for item in items:
+    for display_position, item in enumerate(items, 1):
         question = _question_from_snapshot(item)
         response = responses.get(item.question_id)
         if response and response.is_correct is None:
@@ -4469,12 +4683,19 @@ def attempt_answers(attempt_id: int, db: Session = Depends(get_db), user: User =
         questions.append({
             "misconception": misconception,
             "question_id": item.question_id,
-            "position": item.position + 1,
+            "position": display_position,
             "stem": item.snapshot["stem"],
             "question_type": item.snapshot["question_type"],
+            "assets": _resolve_asset_urls(item.snapshot.get("assets", []), signed_urls),
+            "presentation": item.snapshot.get("presentation", {}),
+            "choices": item.snapshot.get("choices", []),
+            "answer_state": answer_state(response.answer if response else {}, correct, points,
+                pending=bool(response and (response.diagnostic or {}).get('grading_pending')), scored=scored),
+            "grading_breakdown": breakdown(item.snapshot, (response.diagnostic or {}) if response else {}),
             "your_answer": response.answer if response else None,
             "correct": correct,
             "scored": scored,
+            "grading_pending": bool(response and (response.diagnostic or {}).get("grading_pending")),
             "points_awarded": points,
             "max_points": float(question.answer_spec.get("points", 1)) if scored else 0.0,
             "reference_answer": _reference_answer(item.snapshot),
@@ -5087,7 +5308,7 @@ def my_attempts(
             "exam_title": exam.title if exam else "Exam",
             "event": event_names.get(exam.event_id, "") if exam else "",
             "score": a.score, "max_score": a.max_score,
-            "ratio": (a.score / a.max_score) if a.max_score else None,
+            "ratio": (a.score / a.max_score) if a.max_score and a.score is not None else None,
             "submitted_at": _iso_utc(a.submitted_at), "status": a.status,
         })
     return {"attempts": out}
@@ -5295,7 +5516,7 @@ def content_insights_detail(
                          .order_by(Lesson.sequence, Lesson.id)).all()
     lesson_ids = [lesson.id for lesson in lessons]
     progress = db.execute(select(
-        LessonProgress.lesson_id, LessonProgress.user_id, LessonProgress.status
+        LessonProgress.lesson_id, LessonProgress.user_id, LessonProgress.status, LessonProgress.last_viewed_at
     ).where(LessonProgress.lesson_id.in_(lesson_ids or [-1]))).all()
 
     exams = db.scalars(select(Exam).where(Exam.event_id == event_id)
@@ -5318,13 +5539,17 @@ def content_insights_detail(
 
     per_student: dict[int, dict] = defaultdict(
         lambda: {"completed": 0, "in_progress": 0, "attempts": 0, "ratios": [],
-                 "answers": [], "last_active": None})
-    for lesson_id, user_id, status in progress:
+                 "answers": [], "last_active": None,"core_completed":0,"earlier_completed":0})
+    current_core={lesson.id for lesson in lessons if lesson.status=='published'}
+    for lesson_id, user_id, status, last_viewed in progress:
         if user_id not in students:
             continue
         row = per_student[user_id]
+        if last_viewed and (row['last_active'] is None or _aware(last_viewed) > row['last_active']):
+            row['last_active'] = _aware(last_viewed)
         if status == "completed":
             row["completed"] += 1
+            row['core_completed' if lesson_id in current_core else 'earlier_completed']+=1
         elif status == "in_progress":
             row["in_progress"] += 1
     for attempt in attempts:
@@ -5346,6 +5571,8 @@ def content_insights_detail(
         "email": students[uid].email,
         "division": students[uid].division,
         "lessons_completed": row["completed"],
+        "core_lessons_completed":row['core_completed'],
+        "earlier_lessons_completed":row['earlier_completed'],
         "lessons_in_progress": row["in_progress"],
         "attempts": row["attempts"],
         "avg_score_pct": ratio(row["ratios"]),
@@ -5356,7 +5583,7 @@ def content_insights_detail(
 
     completions = defaultdict(int)
     started = defaultdict(int)
-    for lesson_id, user_id, status in progress:
+    for lesson_id, user_id, status, last_viewed in progress:
         if user_id not in students:
             continue
         (completions if status == "completed" else started)[lesson_id] += 1
@@ -5445,3 +5672,178 @@ def set_answer_key(
     db.commit()
     return {"id": question.id, "answer_spec": spec,
             "gradeable": is_gradeable(question.question_type, spec)}
+
+
+# Teaching evidence is restricted to content staff; creating private assignments requires admin.
+@router.get('/content/insights/{event_id}/students/{student_id}')
+def insight_student(event_id: int, student_id: int, db: Session = Depends(get_db),
+                    actor: User = Depends(require_content_staff),
+                    section: Literal['full', 'overview'] = 'full'):
+    from app.services import teaching_insights as ti, targeted_assignments as ta
+    student = db.get(User, student_id)
+    if not db.get(Event, event_id) or not student or student.role != 'student' or not student.is_active:
+        raise HTTPException(404, 'Student or subject not found')
+    rows = (ti.exam_summary_evidence(db, event_id, student_id) if section == 'overview'
+            else ti.exam_evidence(db, event_id, student_id=student_id, per_exam=True))
+    summary_rows = rows if section == 'overview' else ti.latest_question_evidence(rows)
+    if section == 'full':
+        cache = ta.eligibility_cache(db, rows)
+        for row in rows:
+            row['assignment_blocked_reason'] = ta.eligibility(db, row, cache)
+            row['assignable'] = row['assignment_blocked_reason'] is None
+    saved_lessons=select(LessonProgress.lesson_id).where(LessonProgress.user_id==student_id)
+    course_query = select(Lesson).where(Lesson.event_id == event_id,
+        or_(Lesson.status=='published',Lesson.id.in_(saved_lessons))).order_by(Lesson.sequence,Lesson.id)
+    if section == 'overview':
+        course_count = db.scalar(select(func.count()).select_from(course_query.subquery())) or 0
+        courses = []
+    else:
+        courses = db.scalars(course_query).all()
+        course_count = len(courses)
+    attempts = db.execute(select(Attempt, Exam.title).join(Exam).where(
+        Attempt.user_id == student_id, Exam.event_id == event_id).options(load_only(
+            Attempt.id, Attempt.exam_id, Attempt.status, Attempt.score, Attempt.max_score,
+            Attempt.time_spent_seconds, Attempt.submitted_at, Attempt.started_at))
+        .order_by(Attempt.started_at.desc())).all()
+    assignments = [a for a in ta.for_student(db, student_id) if a['event_id'] == event_id]
+    event=db.get(Event,event_id)
+    from app.services.academic_coaching import coverage
+    return dict(kind='student', id=student.id, title=student.full_name, event_id=event_id,
+                coverage=coverage(summary_rows,event.slug),
+                evidence_notes=sorted({r['exclusion']for r in rows if r.get('exclusion')}),
+                summary=ti.summary(summary_rows), topics=ti.topic_rows(summary_rows,event.slug),
+                questions=ti.question_rows(rows) if section == 'full' else [],
+                guidance=ti.guidance(summary_rows), can_assign=actor.role == 'admin',
+                counts=dict(attempts=len(attempts), lessons=course_count, questions=len(rows), assignments=len(assignments)),
+                attempts=[dict(id=a.id, exam_id=a.exam_id, title=title, status=a.status,
+                               score=a.score, max_score=a.max_score, seconds=a.time_spent_seconds if a.submitted_at else None,
+                               submitted_at=ti.iso(a.submitted_at), started_at=ti.iso(a.started_at)) for a, title in attempts],
+                lessons=ti.course_details(db, courses, student_id), assignments=assignments)
+
+
+@router.get('/content/insights/{event_id}/exams/{exam_id}')
+def insight_exam(event_id: int, exam_id: int, db: Session = Depends(get_db),
+                 actor: User = Depends(require_content_staff)):
+    from app.services import teaching_insights as ti
+    exam = db.get(Exam, exam_id)
+    if not exam or exam.event_id != event_id:
+        raise HTTPException(404, 'Exam not found in this subject')
+    rows = ti.exam_evidence(db, event_id, exam_id=exam_id)
+    questions = ti.question_rows(rows)
+    observed = {(q['question_id'], q['version']) for q in questions}
+    # Also show every untouched question: no observations must not look like success.
+    for item in db.scalars(select(ExamItem).where(ExamItem.exam_id == exam_id).order_by(ExamItem.position)):
+        if (item.question_id, item.question_version) not in observed:
+            snap = item.snapshot or {}
+            questions.append(dict(question_id=item.question_id, version=item.question_version, position=item.position,
+                stem=snap.get('stem', 'Original question snapshot unavailable'), assets=ti.resolve_assets(snap.get('assets', [])),
+                presentation=snap.get('presentation', {}), choices=snap.get('choices', []),
+                answer_spec=snap.get('answer_spec', {}), explanation=snap.get('explanation', ''),
+                topic='No graded evidence', stats=ti.summary([]), patterns={}, responses=[],
+                guidance=ti.guidance([])))
+    return dict(kind='exam', id=exam.id, title=exam.title, event_id=event_id,
+                summary=ti.summary(rows), topics=ti.topic_rows(rows,exam.event.slug), questions=sorted(questions, key=lambda q:q['position']),
+                guidance=ti.guidance(rows), duration_minutes=exam.duration_minutes,
+                strict_timer=bool((exam.blueprint or {}).get('strict_timer')), learners=[])
+
+
+@router.get('/content/insights/{event_id}/lessons/{lesson_id}')
+def insight_lesson(event_id: int, lesson_id: int, db: Session = Depends(get_db),
+                   actor: User = Depends(require_content_staff)):
+    from app.services import teaching_insights as ti
+    lesson = db.get(Lesson, lesson_id)
+    if not lesson or lesson.event_id != event_id:
+        raise HTTPException(404, 'Course not found in this subject')
+    return {**ti.course_detail(db, lesson), 'event_id': event_id}
+
+
+class TargetedAssignmentRequest(BaseModel):
+    title: str = Field(min_length=3, max_length=200)
+    response_ids: list[int] = Field(min_length=1, max_length=100)
+    duration_minutes: int = Field(ge=1, le=180)
+    instructions: str = Field(default='', max_length=5000)
+    due_at: datetime | None = None
+    request_key: str = Field(min_length=16, max_length=80, pattern=r'^[a-zA-Z0-9_-]+$')
+
+
+@router.post('/content/insights/{event_id}/students/{student_id}/assignments')
+def assign_targeted_review(event_id: int, student_id: int, payload: TargetedAssignmentRequest,
+                           db: Session = Depends(get_db), actor: User = Depends(require_admin)):
+    from app.services import teaching_insights as ti, targeted_assignments as ta
+    student = db.get(User, student_id)
+    if not db.get(Event, event_id) or not student or student.role != 'student' or not student.is_active:
+        raise HTTPException(404, 'Student or subject not found')
+    existing = db.scalar(select(StudentAssignment).where(StudentAssignment.request_key == payload.request_key))
+    if existing:
+        if (existing.student_id != student_id or existing.event_id != event_id or existing.created_by_user_id != actor.id):
+            raise HTTPException(409, 'Assignment request key already used')
+        previous_exam = db.get(Exam, existing.exam_id)
+        previous_ids = [source['response_id'] for source in (previous_exam.blueprint or {}).get('targeted_sources', [])]
+        if (previous_ids != payload.response_ids or previous_exam.title != payload.title.strip()
+                or previous_exam.duration_minutes != payload.duration_minutes
+                or existing.instructions != payload.instructions.strip()
+                or _iso_utc(existing.due_at) != _iso_utc(payload.due_at)):
+            raise HTTPException(409, 'This request key belongs to a different assignment. Refresh the builder.')
+        return dict(id=existing.id, exam_id=existing.exam_id, student_id=student_id, existing=True)
+    if not payload.title.strip():
+        raise HTTPException(422, 'An assignment title is required')
+    if payload.due_at and _aware(payload.due_at) <= datetime.now(timezone.utc):
+        raise HTTPException(422, 'Choose a due date in the future')
+    candidates = {r['response_id']: r for r in ti.exam_evidence(db, event_id, student_id=student_id, per_exam=True)}
+    rows = [candidates.get(rid) for rid in payload.response_ids]
+    if any(r is None for r in rows):
+        raise HTTPException(409, 'Selection is outdated or does not belong to this student. Refresh the evidence.')
+    if len({r['question_id'] for r in rows}) != len(rows):
+        raise HTTPException(422, 'Select each question once')
+    cache = ta.eligibility_cache(db, rows)
+    for row in rows:
+        reason = ta.eligibility(db, row, cache)
+        if reason:
+            raise HTTPException(409, reason)
+    try:
+        assignment = ta.create(db, actor=actor, student=student, event_id=event_id, rows=rows,
+            title=payload.title.strip(), minutes=payload.duration_minutes, instructions=payload.instructions.strip(),
+            due_at=_aware(payload.due_at) if payload.due_at else None, request_key=payload.request_key)
+        _audit(db, actor, 'assignment.individual.create', 'exam', assignment.exam_id,
+               student_id=student_id, assignment_id=assignment.id, source_response_ids=payload.response_ids)
+        db.commit()
+    except IntegrityError:
+        db.rollback()
+        existing = db.scalar(select(StudentAssignment).where(StudentAssignment.request_key == payload.request_key))
+        if existing and existing.student_id == student_id and existing.created_by_user_id == actor.id:
+            return dict(id=existing.id, exam_id=existing.exam_id, student_id=student_id, existing=True)
+        raise HTTPException(409, 'Assignment changed while saving. Refresh before trying again.')
+    except ValueError as error:
+        db.rollback()
+        raise HTTPException(409, str(error))
+    return dict(id=assignment.id, exam_id=assignment.exam_id, student_id=student_id, existing=False)
+
+
+@router.post('/content/insights/{event_id}/students/{student_id}/assignments/{assignment_id}/retire')
+def retire_targeted_review(event_id: int, student_id: int, assignment_id: int,
+                           db: Session = Depends(get_db), actor: User = Depends(require_admin)):
+    assignment = db.get(StudentAssignment, assignment_id)
+    if not assignment or assignment.student_id != student_id or assignment.event_id != event_id:
+        raise HTTPException(404, 'Assignment not found')
+    exam = db.get(Exam, assignment.exam_id)
+    exam.published = False
+    _audit(db, actor, 'assignment.individual.retire', 'exam', exam.id, assignment_id=assignment.id, student_id=student_id)
+    db.commit()
+    return dict(id=assignment.id, retired=True)
+
+
+@router.get('/student/assignments')
+def student_assignments(db: Session = Depends(get_db), user: User = Depends(current_user)):
+    from app.services.targeted_assignments import student_assignment_rows
+    rows = student_assignment_rows(db, user.id)
+    accommodation = _effective_accommodation(db, user)
+    multiplier = accommodation.time_multiplier if accommodation else 1.0
+    for row in rows:
+        row['effective_duration_minutes'] = math.ceil(row['duration_minutes'] * multiplier)
+        if row['attempt_id'] and row['deadline_at']:
+            attempt = db.get(Attempt, row['attempt_id'])
+            row['effective_duration_minutes'] = math.ceil(row['duration_minutes'] * attempt.time_multiplier)
+            row['expired'] = _attempt_expired(attempt)
+        else:
+            row['expired'] = False
+    return dict(assignments=rows, server_now=_iso_utc(datetime.now(timezone.utc)))

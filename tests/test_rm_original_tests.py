@@ -135,6 +135,16 @@ def test_profile_is_inside_the_target_bands(spec):
         summary = exam_profile.summarize(t["items"])
         assert exam_profile.check_profile(summary) == [], t["test_id"]
         assert summary["total_points"] == pytest.approx(t["profile"]["total_points"])
+        assert 0.30 <= summary["identification_point_share"] <= 0.50
+
+
+def test_test_2_meets_the_official_identification_points_floor(spec):
+    from app.services.exam_profile import summarize
+    test = next(t for t in spec["tests"] if t["test_id"] == "rm-orig-b-2")
+    summary = summarize(test["items"])
+    assert summary["identification_point_share"] >= 0.30
+    assert {i["spec"]["specimen"] for i in test["items"]
+            if i["category"] == "identify" and i["points"] == 2.0} >= {"syenite", "willemite"}
 
 
 def test_profile_is_close_to_the_measured_real_papers(spec):

@@ -1,0 +1,2374 @@
+{
+  "checks": {
+    "circuit-lab-2027-evidence-1/charge-fields": {
+      "input_sha256": "be8854fcfe2da58147e741cc30fd87c147ef8a300a88906fb7626b297727c9d7",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "de46f2fd73ce21681d88f5df5f444c584fc6e24d834fd672dc4092b7efaf5997",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) Electrons moved onto the rod; (2) the cloth was left with an equal positive charge.",
+            "reasoning": "Rubbing transfers electrons from the cloth to the rod. Since the initially isolated system was neutral, the cloth has an equal-magnitude positive charge.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "(1) Negative charge shifts toward the rod; (2) the closer opposite charge attracts more strongly than the farther like charge repels.",
+            "reasoning": "A positively charged rod polarizes the neutral metal sphere, bringing negative charge toward its near side. The closer attraction exceeds the farther repulsion, producing a net attraction while total charge remains zero.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 9,
+            "answer": "9",
+            "reasoning": "The force magnitude is F = k|q\u2081q\u2082|/r\u00b2 = (9.0\u00d710\u2079)(2.0\u00d710\u207b\u2079)(5.0\u00d710\u207b\u2079)/(0.10)\u00b2 = 9.0\u00d710\u207b\u2076 N = 9.0 \u03bcN.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The air becomes ionized and electrically conducting, allowing breakdown and a brief discharge. (2) The spark can ignite flammable material and cause a fire.",
+            "reasoning": "A sufficiently strong electric field ionizes the air, creating a conducting path across the gap. The resulting spark can ignite nearby flammable material.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No actual teaching or exam images, figure SHA values, or image metadata were supplied, so readable-image, image-topology, and image-specific coaching checks could not be independently performed. The lesson contains no embedded image objects to compare.",
+          "The coaching lesson uses the correct independent teaching examples and does not appear to copy the exam's numerical values. Its charge-field examples teach the assessed methods rather than relying on the exam figures."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/boolean": {
+      "input_sha256": "921b550d0bdb6dc08d3db04ae57c3573d6fcb63b2f4d7f741e80b41786b5a469",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "cec0019fd1abfd5432753708ad97a9daea827cfb6ece3a0665af03bdfe9c6757",
+      "blind_questions_cached": 1,
+      "blind": {
+        "answers": [
+          {
+            "position": 45,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "F=A",
+            "reasoning": "F=AB+AB\u2032=A(B+B\u2032)=A\u00b71=A.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "F=(A+B)C\u2032; F=0",
+            "reasoning": "By De Morgan\u2019s law, F=((A+B)\u2032+C)\u2032=(A+B)C\u2032. With A=0, B=1, and C=1, (A+B)=1 and C\u2032=0, so F=0.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "N=NAND(A,B), then Y=NAND(N,N).",
+            "reasoning": "The first NAND gives N=(AB)\u2032. Using N as both inputs to the second NAND gives Y=(NN)\u2032=N\u2032=AB, which is the two-input AND function.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Y=A+B. (2) No; 2.4 V is below the receiver\u2019s required minimum HIGH voltage of 3.0 V, so a HIGH is not guaranteed.",
+            "reasoning": "N=NOR(A,B)=(A+B)\u2032. The second gate gives Y=NOR(N,N)=N\u2032=A+B. Comparing the stipulated limits, the possible 2.4 V output does not meet the receiver\u2019s 3.0 V minimum for HIGH.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Item 48 correctly treats the 2.4 V and 3.0 V values as explicit model stipulations rather than manufacturer facts. The supplied SN74HC00 datasheet is not needed to establish that comparison.",
+          "The teaching image is readable and is correctly interpreted only in its own context as an AND gate followed by NOT, yielding NAND. It is distinct from the four assessed items and does not create a topology or value mismatch."
+        ],
+        "item_checks": [
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/binary-gates": {
+      "input_sha256": "16b35f90fe7c79d67df9acdc17613ac87b0bbce155d89cbd20faf805bb6505b8",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "4468234bec629630ce8fedda910d3fa99d8e4535bbaff4c835683f6d0e79aa66",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 42,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Output 1; different function",
+            "reasoning": "The figure is NOR, NOT(A OR B). For A=0 and B=0, its output is 1. NOT(A AND B) is NAND, so the functions are different.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A LOW; B HIGH",
+            "reasoning": "A=0.80 V is at or below 1.35 V, so A is LOW. B=3.50 V is at or above 3.15 V, so B is HIGH.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "10010\u2082 + 00101\u2082 = 10111\u2082. No, five binary digits cannot represent decimal 32; the maximum five-digit value is 11111\u2082 = 31.",
+            "reasoning": "10010\u2082 is 18 and 00101\u2082 is 5, giving 23 = 10111\u2082. Five binary digits range from 0 through 11111\u2082, whose maximum is 31, so 32 cannot be represented.",
+            "ambiguous": false
+          },
+          {
+            "position": 41,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Y=0; NOR",
+            "reasoning": "The OR block receives A=0 and B=1, so its output is 1. The NOT block inverts this to Y=0. OR followed by NOT is equivalent to a NOR gate.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The teaching and exam figures are distinct in both topology and gate label, while the lesson teaches transferable gate-tracing and Boolean methods rather than repeating the exam values.",
+          "Items 41 and 42 reuse the same exam figure, but neither stem reveals the answer to the other; no material cross-item literal answer cue was found.",
+          "Item 43 is properly grounded as a stated ideal 4.5 V model; the datasheet threshold values corroborate the supplied limits but are not needed as an unstated device assumption."
+        ],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/current-voltage": {
+      "input_sha256": "4f045e7792b6f0fcf30f1665ef0c01f5565acc89c17b8b65466f8d43faf464f2",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "1cff2eaf7738fd5f79514619cf8eaac4c836ff950978cbe48bd1fd392a26aa11",
+      "blind_questions_cached": 2,
+      "blind": {
+        "answers": [
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The current is the same at every point, and the resistor transfers electrical energy to thermal energy.",
+            "reasoning": "A single closed series path has the same current throughout. The resistor dissipates electrical energy as thermal energy.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The open switch breaks the circuit, so there is no closed path for steady current. (2) The voltmeter has effectively infinite input resistance, so it draws negligible current while still measuring the source\u2019s 6.0 V potential difference across P and N.",
+            "reasoning": "The open switch prevents a complete conducting loop. A voltmeter connected across the source can read the terminal voltage without appreciable current because its input resistance is effectively infinite.",
+            "ambiguous": false
+          },
+          {
+            "position": 5,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "7.50 mA, from source positive through the resistor toward source negative.",
+            "reasoning": "Using Ohm\u2019s law, I = V/R = 15 V / 2.00 k\u03a9 = 7.50 mA. Conventional current through the external resistor flows from the source\u2019s positive terminal toward its negative terminal.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": null,
+            "numeric_answer": 6,
+            "answer": "6",
+            "reasoning": "Average current is I = Q/t = 0.018 C / 3.0 s = 0.006 A = 6 mA.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No teaching or exam images were supplied, and all four items have empty figure_shas; image readability, visible node/polarity labeling, and image-credit checks therefore could not be independently audited. The teaching lesson itself has no image to inspect, so this does not create a scientific error.",
+          "Item 7's calculated result is 6.0 mA to two significant figures, while the keyed numeric string is \"6\". This is numerically correct and should be accepted as equivalent, but the key could use \"6.0\" to match the stated significant-figure convention.",
+          "The lesson's worked example uses the same 6.0 V source value as item 8, but the topology and task differ. This is acceptable transfer practice, not an answer leak; nevertheless, retaining distinct values would reduce any appearance of literal cueing."
+        ],
+        "item_checks": [
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/dc-ac-safety": {
+      "input_sha256": "3cdfe6f6b4cbf353876b0d9f1f1ef9f7e8338f8403f0ac6a2d5da8b33710dc40",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "ee7140fd2a37f1690d23f60747974d88bf6edb1b34d1f258da4a2c93000de911",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 13,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Source A has one-direction DC suitable for low-voltage electronics; Source B provides periodically reversing AC used for household appliances.",
+            "reasoning": "A battery supplies direct current with one direction, while a household utility outlet supplies alternating current that periodically reverses direction.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The claim is incorrect; a fuse or circuit breaker is intended to interrupt excessive sustained current and primarily limits overheating, not every shock hazard.",
+            "reasoning": "Overcurrent protection is designed mainly to interrupt excessive current and reduce overheating or fire risk; it does not detect or prevent every possible shock condition.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Remove the damaged lead from service and replace it with an undamaged, properly insulated lead before construction. (2) Do not perform the proposed household-mains activity; use only the isolated low-power DC setup under appropriate supervision.",
+            "reasoning": "A damaged lead presents an avoidable insulation hazard, and the instructions specify preparation with isolated low-power DC equipment rather than household mains.",
+            "ambiguous": false
+          },
+          {
+            "position": 14,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The wire path has the larger current, and excessive heating or equipment damage is the dominant immediate concern.",
+            "reasoning": "Using I = V/R, the 600 \u03a9 path carries 6.0/600 = 0.010 A, while the 0.30 \u03a9 wire path carries 6.0/0.30 = 20 A. Thus the wire path has the much larger current, creating a principal immediate hazard of excessive heating or equipment damage.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No image assets or SHA-linked teaching figures were supplied. Image readability and figure-specific grounding therefore cannot be independently audited; the four exam items themselves do not depend on figures.",
+          "Items 14 and 16 closely mirror the lesson's worked example, checkpoint, self-check, and safety instructions. The numerical values differ, but the answer structure and hazard conclusions are conspicuous literal cues. This is permissible under the stated coaching policy, but it weakens transfer assessment.",
+          "The lesson appropriately excludes RMS, frequency, waveform, mains construction, and practical authorization despite the cited source containing broader AC material. The practice-only safety boundary is presented as an instructional stipulation rather than an external scientific fact."
+        ],
+        "item_checks": [
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/diodes-leds": {
+      "input_sha256": "08bfbc92e3f0a9b410a9a20e71d00084dc0eaab9412417a5a2561fd2c62062e3",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "3320d477f10b46c9303b50a84b4a186e96cd1fd1c92c3727b6e45e18c973a981",
+      "blind_questions_cached": 2,
+      "blind": {
+        "answers": [
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": 400,
+            "answer": "400",
+            "reasoning": "The resistor must drop 6.00 V \u2212 2.00 V = 4.00 V. Thus R = V/I = 4.00 V / 0.010 A = 400 \u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Branch A carries the greater current; branch A needs a 450 \u03a9 resistor.",
+            "reasoning": "Branch A current is (5.0 \u2212 2.0)/300 = 10.0 mA. Branch B current is (5.0 \u2212 3.0)/300 = 6.67 mA, so A carries more. For equal current to branch B, branch A requires R = (5.0 \u2212 2.0)/0.00667 \u2248 450 \u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 37,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Forward-biased; the exact current cannot be inferred from these two voltages alone.",
+            "reasoning": "The anode is at 0.80 V and the cathode at 0.10 V, so the anode-to-cathode voltage is +0.70 V, indicating forward bias. Without an I\u2013V relationship or external circuit, the current cannot be determined.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The resistor; the LED is represented by the stipulated fixed-drop model rather than an ohmic resistor.",
+            "reasoning": "The resistor obeys I = V/R. The LED is specified using a fixed forward-voltage-drop model, not an ohmic resistance model, so I = V/R is not applied directly to it.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No lesson or exam image assets/SHA data were supplied; image readability and visual-topology checks cannot be independently performed. The written stems nevertheless define the relevant circuits and conditions sufficiently.",
+          "Items 38 and 39 intentionally reuse the resistor-versus-fixed-drop method. This is a direct method cue, but it is an allowed recurrence of a standard identity and does not create an invalid answer leak under the stated coaching policy."
+        ],
+        "item_checks": [
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/history": {
+      "input_sha256": "a3013635b0425202583c98bef7a6b626398e4ea28a898e0be6d8a580966def2b",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "4a6959950bb83e9cf3c907fa462aa236e59448d50fb45581e154da8f91557120",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 57,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A: Ampere; B: Coulomb",
+            "reasoning": "Ampere is associated with forces between parallel currents, while Coulomb's law describes the inverse-square force between stationary point charges.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "A: Ohm; B: Volta",
+            "reasoning": "Ohm identified the voltage-current relationship for ohmic conductors, while Volta developed a sustained chemical source of current.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Hertz: electromagnetic-wave experiments; Kirchhoff: junction and loop rules.",
+            "reasoning": "Hertz provided experimental evidence for electromagnetic waves, whereas Kirchhoff formulated the junction and loop rules for circuits.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Required expression: A AND (B OR C), i.e. A(B + C). (2) For (A,B,C) = (1,0,0), the required expression outputs 0, while the student's expression A OR (B AND C) outputs 1.",
+            "reasoning": "The indicator requires A=1 and at least one of B or C=1, so the condition is A AND (B OR C). With (1,0,0), A is true but neither B nor C is true; therefore the required output is 0, whereas the student's OR expression outputs 1.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The history lesson\u2019s worked example and checkpoint use descriptions very close to items 57 and 59, and the Boolean lesson directly rehearses the same type of expression tested in item 60. This is permissible under the stated policy because these are required standard facts and identities, but it provides limited transfer distance.",
+          "The Boolean teaching-image metadata says that all values are shown, although the diagram has no numerical values; its functional connections and labels are clear and sufficient for the lesson."
+        ],
+        "item_checks": [
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/meters-breadboards": {
+      "input_sha256": "62124d92042304e8cb5e34964f24ef3046b66781162ee6d88f43a7ef11000f35",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "f0d62cc5b8d63e642f90c94ea2ac347f91c2b237c81b04026689a0af353fcfd2",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 53,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Connect the voltmeter in parallel with R1; its high resistance draws little current from the R1 branch.",
+            "reasoning": "A voltmeter measures the potential difference between two points, so it is connected in parallel with R1. Its high resistance minimizes the additional current it draws and therefore minimally changes the circuit current.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "a3 and e2",
+            "reasoning": "The wire joining a2 to a3, together with the connections within numbered row 2, provides a wire-only path from a3 to e2. The resistor between e2 and f2 is not traversed.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": null,
+            "numeric_answer": 2.0,
+            "answer": "2.00",
+            "reasoning": "The voltage across R_X is one-third of the 12 V source: 4/12 = R_X/(4.00 + R_X). Solving gives R_X = 2.00 k\u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The voltmeter is actually across R1, because the series current is 9.0 V/(2.00 k\u03a9+1.00 k\u03a9)=3.00 mA, giving R1 a voltage of 6.0 V (while R2 would be 3.0 V). (2) With the circuit powered off, trace or use continuity mode to verify that one probe is connected to each terminal of R1\u2014not the two terminals of R2\u2014and that the probe leads are not swapped onto R1\u2019s nodes.",
+            "reasoning": "The voltage divides in proportion to resistance: R1 receives 2/3 of 9.0 V=6.0 V, and R2 receives 1/3=3.0 V. Therefore the displayed +6.0 V identifies R1 as the measured resistor.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/parallel-networks": {
+      "input_sha256": "4c3a8d530770855319703c7fac966e50de850ccfbf8d02872968c54fd98f06bc",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "1ae9acae5a36e0c64955289be38d378777622895b2e08c3489a533d73964e33d",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 21,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) R2 and R3 are parallel; (2) V_R1 < V_R2 = V_R3 for the shown values.",
+            "reasoning": "R2 and R3 share the same upper and lower nodes, so they are parallel and have equal voltage. Their parallel equivalent is 180 \u03a9, in series with R1 = 150 \u03a9; therefore the voltage across R1 is less than the voltage across the parallel combination.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) Total resistance increases to 450 \u03a9; (2) source current decreases.",
+            "reasoning": "Opening R3 removes that parallel branch, leaving R1 and R2 in series: 150 \u03a9 + 300 \u03a9 = 450 \u03a9. With the source voltage fixed, the increased total resistance causes the source current to decrease.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": null,
+            "numeric_answer": 27.27,
+            "answer": "27.27",
+            "reasoning": "The parallel resistance is (300 \u00d7 450)/(300 + 450) = 180 \u03a9. Total resistance is 150 + 180 = 330 \u03a9, so source current is 9/330 A = 27.27 mA.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) 6 V; (2) 0 A",
+            "reasoning": "With R3 disconnected, R1 and R2 form a series divider. The current is 9/(150 + 300) = 0.02 A, so the voltage across R2 is 0.02 \u00d7 300 = 6 V. The disconnected R3 branch carries zero current.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Item 23 uses the phrase \"actual mixed figure\" although the supplied figure is explicitly an idealized original model; \"supplied mixed figure\" would be clearer and avoid any implication of a physical measurement.",
+          "The four items appropriately share the assessed method while using a distinct teaching example: the teaching images use 12 V, 100/200/300 ohms and 9 V, 150/450/900 ohms, whereas the exam image uses 9 V, 150/300/450 ohms.",
+          "The teaching lesson's own images are readable at the supplied resolution, with visible values, nodes, source polarity, and topology. The exam image is likewise readable and unambiguous.",
+          "The two-point item explicitly requests two independent components, and its rubric awards one point for each. No hidden condition is required."
+        ],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/power-energy": {
+      "input_sha256": "c633e88b3c64e4078a2a48f119b60c008e1692672851c632ec2a66d28d04e722",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "4248eaf0de4d17ef94c82b12cd3bfd7af75dbdcc677b4c6e2a5c15c4cbbddfed",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 25,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) 4.5 W; (2) yes",
+            "reasoning": "Using P = V\u00b2/R = (9.0 V)\u00b2/(18 \u03a9) = 4.5 W. The resistor is ohmic, so P = V\u00b2/R is valid.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "4.5 W, because actual power is the selected voltage times actual current.",
+            "reasoning": "The negotiated voltage is 9.0 V and the actual current is 0.50 A, so P = VI = (9.0)(0.50) = 4.5 W.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 1.44,
+            "answer": "1.44",
+            "reasoning": "The battery stores approximately (3.6 V)(1.5 Ah) = 5.4 Wh. Accounting for 75% efficiency requires 5.4/0.75 = 7.2 Wh from the charger. At 5.0 V and 1.0 A, charger power is 5.0 W, giving t = 7.2 Wh/5.0 W = 1.44 h.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Ah measures electric charge capacity: current in amperes delivered or stored over time in hours. (2) V \u00d7 Ah gives approximate stored energy in watt-hours (Wh).",
+            "reasoning": "An ampere-hour is a charge-capacity unit, and multiplying nominal voltage by ampere-hours produces watt-hours as an approximate energy measure.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Item 27 is scientifically well specified under the conventional interpretation that 75% energy efficiency is the fraction of charger output energy stored in the battery. For maximum literal clarity, the stem could state that definition explicitly."
+        ],
+        "item_checks": [
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/protection": {
+      "input_sha256": "aa813f0ba67804da969f29372b7dcb7c2951aa2469b9c163e192256dce64e5a2",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "060e5873c6249447e03606e7f2ca5fc9ce92db0113523e1f2d266035d6f32e2d",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 33,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Overcurrent protection is implicated; the equal readings show no residual-current imbalance",
+            "reasoning": "The 1.40 A load exceeds the 1.00 A fuse rating, implicating overcurrent protection. Equal outgoing and returning currents have zero difference, so there is no residual-current imbalance.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Residual-current protection is implicated; some current is not returning through the intended conductor",
+            "reasoning": "The unequal readings exceed the detector's response threshold, indicating residual current. Since the total load is below the fuse rating, overcurrent protection is not implicated.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The detector threshold is not met because the current difference is 0.000 A; the readings do not establish fuse overcurrent.",
+            "reasoning": "The outgoing and returning currents are both 0.020 A, so their difference is 0.000 A, below the 0.005 A response threshold. The readings are also far below the 1.00 A fuse rating, so they do not establish fuse overcurrent. These modeled readings do not prove contact is harmless.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The observation fits the model; an intact fuse does not prove there is no overcurrent.",
+            "reasoning": "The model states that a steady 1.50 A current takes 5.0 s to open the fuse. Therefore, remaining intact after 1.0 s is expected and does not rule out an overcurrent.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No teaching or exam image assets, figure hashes, or image metadata were supplied, so image readability, visible-node completeness, and reuse-credit checks could not be independently verified.",
+          "The exact numerical fuse timing and ideal residual-current-detector behavior are authored model stipulations rather than facts established by the cited excerpts; the stems identify them as model conditions, which is appropriate."
+        ],
+        "item_checks": [
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/resistors": {
+      "input_sha256": "b118e61e94458150bdcfe5d6b21fb525defb66555144ba31ffa0b7c5c1f2e306",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "9cfe956021fa03d4f3eca36f86c96095ee195517ba7723136128b292f1b65505",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 9,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Resistance becomes four times as large because R is proportional to L/A.",
+            "reasoning": "Doubling L multiplies resistance by 2, while halving A multiplies it by another 2, so the total factor is 4.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": 10.5,
+            "answer": "10.5",
+            "reasoning": "Brown-black gives 10, and the orange multiplier gives 10 k\u03a9 nominal. The upper 5% limit is 10 \u00d7 1.05 = 10.5 k\u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(a) The geometric factors are length L and cross-sectional area A. Increasing L increases R; increasing A decreases R. (b) The circuit must be powered off, and the resistor must be isolated from other branches or parallel paths. Place the probes across the resistor\u2019s two terminals.",
+            "reasoning": "These follow directly from R = \u03c1L/A and from the requirements for measuring a component\u2019s individual resistance.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The reading is consistent with the parallel path; isolate one target-resistor lead before checking its own resistance.",
+            "reasoning": "Two 1.00 k\u03a9 resistors in parallel measure 500 \u03a9 across the same nodes. To measure the target resistor alone, disconnect or lift one of its leads. Power must remain removed for resistance measurement.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No lesson image assets, image roles, or SHA values are actually supplied, so image readability, reuse credits, and image-specific coaching cannot be independently audited. The four items themselves contain no figures and do not depend on missing images.",
+          "The supplied sources support the governing principles, while the numerical resistor-band lookup is explicitly supplied in item 11 and the circuit values are authored models; these are appropriate, but should not be represented as independently sourced empirical measurements."
+        ],
+        "item_checks": [
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/combinational": {
+      "input_sha256": "7ac6fbb998304c4c638e9b31ba4a416dbdf9815f04c7f6510bffec1a50b5db3c",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "abbc4880ca8e2a6e8cc325e5be2b979b73eda590e8df2db7fa69baba5668e8f7",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 49,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Y = 0; W = 1",
+            "reasoning": "With G = 0, the multiplexer is enabled. CBA = 110 selects D6, which is 0, so Y = 0 and the inverted output W = 1.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Y = 0; W = 1, because the high strobe disables selection",
+            "reasoning": "G = 1 disables the multiplexer. The supplied model specifies Y = 0 and W = 1 regardless of the select and data inputs.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "sum = 1; carry-out = 1",
+            "reasoning": "A + B + Cin = 1 + 1 + 1 = 3, which is binary 11: sum bit 1 and carry-out 1.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": null,
+            "numeric_answer": 19,
+            "answer": "19",
+            "reasoning": "1101\u2082 = 13 and 0110\u2082 = 6; 13 + 6 = 19.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No exam or teaching images were supplied; all figure_shas are empty, so image readability, visible wiring, and image-specific topology could not be independently checked. The four items are nevertheless self-contained and do not require an image.",
+          "Items 49 and 50 are closely related and both rely on the same manufacturer-specific SN74HC151 convention. This is acceptable because the convention is an assessed scientific fact and item 50 changes the operating condition, but the pair provides limited breadth.",
+          "The CD74HC283 extract identifies a binary full adder and its carry behavior but does not reproduce the complete one-bit truth table. Item 52 remains scientifically grounded by the stated full-adder model and ordinary binary addition, though a more explicit source excerpt could improve auditability."
+        ],
+        "item_checks": [
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/series-schematics": {
+      "input_sha256": "aabbf73c60b0ef348d98390e484814e8ac3cedc137d6c16bf015e72b1a7d3fa3",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "7cd9629a11be52555a940d38b39485353242d12cc93c37e95439f4b65504bfd0",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 18,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "0 A and 9 V",
+            "reasoning": "Opening the connection breaks the circuit, so the steady-state current is 0 A. With no current, there is no voltage drop across either resistor; X remains at the source-positive potential and Z at source-negative potential, so V_X \u2212 V_Z = 9 V.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": 450,
+            "answer": "450",
+            "reasoning": "The two series resistances add: R_eq = 150 \u03a9 + 300 \u03a9 = 450 \u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Approximately 0 V across R2; (2) the current through R1 is greater than in the intact circuit.",
+            "reasoning": "A zero-resistance wire in parallel with R2 forces the voltage across R2 to approximately 0 V. R2 is bypassed, leaving only R1 in the circuit, so the R1 current increases from 9/(150+300) A to 9/150 A.",
+            "ambiguous": false
+          },
+          {
+            "position": 17,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Currents equal; R2 has twice the voltage drop of R1.",
+            "reasoning": "In a series circuit, the same current flows through both resistors. Since voltage drop is V = IR and R2 = 300 \u03a9 is twice R1 = 150 \u03a9, R2 has twice the voltage drop.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Items 17\u201320 reuse the same exam schematic and closely related circuit conditions, but no item provides a literal answer to another; each answer still requires the stated operation or comparison.",
+          "The supplied teaching image uses a different 12 V, 100 \u03a9/200 \u03a9 numerical model while retaining the series topology. This supports method transfer and does not constitute answer leakage."
+        ],
+        "item_checks": [
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-1/switches-relays": {
+      "input_sha256": "faca976e34827d21a4620e35922ead0cca2b7defb4094db6c84dd78c32224f38",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "c2eebe126f49b8d4c86a3e1726613bffdebff8c2595a40a816bd6e381754ab23",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 29,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "(1) Disconnected; (2) connected",
+            "reasoning": "With both switches selecting T1, switch 1 connects to its T1 traveler, which is wired to switch 2's T2; switch 2 instead selects T1, so the circuit is open. With switch 1 selecting T1 and switch 2 selecting T2, the selected travelers are directly connected, completing the load circuit.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "(1) An open or disconnected coil path; (2) the contacts fail to transfer when energized",
+            "reasoning": "A specified 12.0 V across the coil with zero current indicates an open or disconnected coil path. COM-NC conducting when de-energized is normal, but COM-NO remaining open when energized indicates that the contacts fail to transfer.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "(1) 5.0 V and 80 mA; (2) yes, 12.0 V and 0.40 A are within the contact limits",
+            "reasoning": "The coil's specified operating values are 5.0 V and 80 mA. The contact circuit uses 12.0 V and 0.40 A, both below the 30 V and 1.0 A maximum contact ratings.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Lamp on; (2) lamp off",
+            "reasoning": "When the coil is de-energized, COM connects to NC, completing the 3 V lamp circuit. When energized, COM transfers to NO; because NO is unused, the lamp circuit is open.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No actual stimulus or teaching images, image hashes, or image metadata are supplied, so image readability, labels, polarity visibility, and reuse-credit claims cannot be independently checked.",
+          "The teaching worked example uses uncrossed traveler wiring, while item 29 uses crossed wiring. This is a valid transfer variation, but the lesson would be clearer if it included an explicit crossed-wiring practice example or warning that traveler node correspondence is defined by the stem.",
+          "Item 30's separate contact test should state that the coil is energized in an independently verified test setup; otherwise the previously diagnosed open coil path makes the phrase 'when the coil is energized' physically difficult to realize."
+        ],
+        "item_checks": [
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/boolean": {
+      "input_sha256": "a417b30bf89baadc3bf6bc07c59c6bd86a295f98244fa541046b1c440b47422c",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "1912b808c5634318df314ed1ae87678cfcbc9dccee6981e339df2913571322ef",
+      "blind_questions_cached": 2,
+      "blind": {
+        "answers": [
+          {
+            "position": 45,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "F=A",
+            "reasoning": "Using Boolean algebra, (A+B)(A+B\u2032)=A+BB\u2032=A+0=A.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Y=(A\u2032+B)\u2032; Y=1 for (A,B)=(1,0) only",
+            "reasoning": "By De Morgan\u2019s law, (A\u2032+B)\u2032=AB\u2032. This is 1 only when A=1 and B=0.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "N1=NOR(A,A); N2=NOR(B,B); Y=NOR(N1,N2).",
+            "reasoning": "NOR(A,A)=NOT A and NOR(B,B)=NOT B. NOR(NOT A, NOT B)=A AND B.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Use A=1, B=0, C=0: F=(1 OR 0) AND 0=0, while G=1 OR (0 AND 0)=1. (2) F is equivalent to (A AND C) OR (B AND C).",
+            "reasoning": "The input triple demonstrates different outputs, and the second expression applies distribution of AND over OR.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied Boolean-algebra source extracts support De Morgan's laws, complements, and universal NAND/NOR gates directly. The distributive identity used in position 48 is scientifically correct and within scope, but it is not stated verbatim in the retained source text; it is supported as a standard Boolean deduction.",
+          "The teaching image and exam image are distinct and were interpreted separately: the teaching image is AND followed by NOT (NAND), while the exam image for position 46 is A AND NOT B. Both images are readable, fully labelled, and internally unambiguous."
+        ],
+        "item_checks": [
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/binary-gates": {
+      "input_sha256": "c07da42079ffec6805181d585260d81df5e847bf48932fff302de13826609362",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "b89f899a4ab81ea37c0e05c04b77d31c62506c4028e4db67144f288fef458d4d",
+      "blind_questions_cached": 2,
+      "blind": {
+        "answers": [
+          {
+            "position": 43,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Neither LOW nor HIGH is guaranteed by these limits.",
+            "reasoning": "2.20 V is above the guaranteed-LOW maximum of 1.35 V but below the guaranteed-HIGH minimum of 3.15 V, so neither state is guaranteed.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) 5; (2) 11010\u2082",
+            "reasoning": "00101\u2082 equals 4+1=5. Adding 10101\u2082 (21) and 00101\u2082 (5) gives 26, which is 11010\u2082.",
+            "ambiguous": false
+          },
+          {
+            "position": 41,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Intermediate=1; Y=0",
+            "reasoning": "With B=0, the NOT block outputs 1. The AND inputs are A=0 and intermediate=1, so Y=0.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "(A AND B) OR(NOT A AND NOT B)",
+            "reasoning": "This expression is 1 for 00 and 11, and 0 for 01 and 10, matching the specified output rows.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/charge-fields": {
+      "input_sha256": "91233d05fb9d60506164e8ea47b74a05b1b8272bffd43fc26560dcf22020171c",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "ccd5a3a7721ca867a2d6659c2d98c8869df6f4db2686baaade773bc4c0014c29",
+      "blind_questions_cached": 2,
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) The sphere is positive; (2) electrons move from the sphere into Earth.",
+            "reasoning": "The negatively charged rod repels electrons in the grounded sphere, so electrons flow from the sphere to Earth. Disconnecting the ground first leaves the sphere positively charged; removing the rod afterward does not change its net positive charge.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 4,
+            "answer": "4",
+            "reasoning": "By Coulomb\u2019s law, the force scales as charge product divided by separation squared: 18 \u00d7 2 \u00f7 3\u00b2 = 4 \u03bcN.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) To the right; (2) to the left.",
+            "reasoning": "At P, the electric field from the negative source charge points toward the source, to the right. The negative test charge experiences force opposite the field direction, to the left.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) The cloth\u2019s final net charge is +6.0 nC, because total charge is conserved and the isolated system began neutral. (2) A spark could ignite flammable vapors or materials, causing a fire.",
+            "reasoning": "The rod\u2019s \u22126.0 nC charge must be balanced by +6.0 nC on the cloth so the total charge remains zero. An electrostatic discharge can provide an ignition source.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No exam or teaching image assets or image SHAs were supplied, so image readability and visual rendering could not be independently checked. These four items are text-only and do not depend on a figure."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/combinational": {
+      "input_sha256": "ab8b63280f2f2b1dc7f27dda88011030f34cb9474590e6cf8c8442dcd8dac270",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "15f4a0bc1f8334a5392db7715674c853bc44aa0d1768da85ead1189ebd5229f9",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 49,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "G=0,CBA=101",
+            "reasoning": "With G=0, the multiplexer is enabled. Selecting CBA=101 routes D5 to Y; since D5 is HIGH, Y=1 and its complement W=0.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": null,
+            "numeric_answer": 4,
+            "answer": "4",
+            "reasoning": "Carry-out is 1 for the four input combinations containing at least two 1s: 011, 101, 110, and 111.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "S = A XOR B XOR Cin; Cout = AB + ACin + BCin",
+            "reasoning": "The sum is 1 when an odd number of inputs are 1, represented by the three-input XOR. Carry-out is 1 when any pair of inputs is 1, represented by AB + ACin + BCin.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Sum=1; carry-out=0",
+            "reasoning": "A full adder computes A+B+Cin = 0+0+1 = 1, so the sum bit is 1 and the carry-out is 0.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/current-voltage": {
+      "input_sha256": "51df1ca94e54c2bcc64ae3625b5f2d5936007946801a8508fe175e60014dd17b",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "4e27800947c8a0116c8cd018efd2f02321dc5673009cefef226304f5385d3bf3",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 5,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A carries twice the current of B, and A receives twice the power of B.",
+            "reasoning": "With the same 12 V source, I=V/R, so the 1.0 k\u03a9 resistor carries twice the current of the 2.0 k\u03a9 resistor. Since P=V\u00b2/R at fixed voltage, A also receives twice the power.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Element A; 0.40 A",
+            "reasoning": "Element A has a constant resistance: 2.0/0.10 = 4.0/0.20 = 6.0/0.30 = 20 \u03a9, so it is ohmic. At 8.0 V, I = V/R = 8.0/20 = 0.40 A. Element B's resistance changes with voltage.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) In current mode, the meter has very low resistance, so placing it directly across the source effectively shorts the source and can cause excessive current or damage. (2) To measure resistor current, the meter must be placed in series with the resistor, so the circuit current passes through the meter.",
+            "reasoning": "A current measurement requires the meter to be part of the current path. Connecting it across the ideal source is a short-circuit arrangement rather than a series measurement.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": null,
+            "numeric_answer": 5,
+            "answer": "5",
+            "reasoning": "Average power is 2.4 J / 40 s = 0.06 W. Using P = VI, the current is 0.06 W / 12 V = 0.005 A = 5 mA.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/diodes-leds": {
+      "input_sha256": "de236c07ac4d62042ce6aabec05d4af41e5e2f6d217582018df91a75875f2892",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "010a2a71cde1f3e37aed80eeeea98a8d55ac9762d629fec19d037308d5677a44",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 37,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A hole is a missing electron in an otherwise occupied valence-bond state; the junction barrier is reduced.",
+            "reasoning": "A hole is the effective positive carrier produced by a missing valence electron. Forward bias lowers the PN-junction barrier.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Forward-biased; current would rise greatly because the LED does not provide reliable current limiting",
+            "reasoning": "The source polarity places the LED in forward bias. Bypassing the 220 \u03a9 resistor removes the intended current limiting, so the current would rise greatly and could damage the LED.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": 40,
+            "answer": "40",
+            "reasoning": "Each branch current is (9.0 V \u2212 3.0 V) / 300 \u03a9 = 20 mA. Two identical parallel branches draw 40 mA total.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) New branch A current: 15 mA. With LED A shorted, the 400 \u03a9 resistor has the full 6.0 V across it, so I_A = 6.0 V / 400 \u03a9 = 15 mA. (2) Branch B current: 10 mA, unchanged, because branch B remains across the unchanged 6.0 V source: I_B = (6.0 V \u2212 3.0 V) / 300 \u03a9 = 10 mA.",
+            "reasoning": "The ideal voltage source fixes the voltage across each parallel branch independently. Shorting LED A leaves only its 400 \u03a9 resistor across 6.0 V; branch B's voltage and components are unchanged.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No lesson image assets or image SHA values were supplied, so readability, visible labels, and topology of the teaching images cannot be independently verified. The textual teaching models are internally distinct from the four exam items, and no exam image was used for coaching critique.",
+          "Item 38's qualitative outcome depends on the explicitly ideal source and the absence of any other series impedance; the stem supports the intended choice, but the explanation should continue to describe the result as potentially excessive/damaging rather than assign a finite current."
+        ],
+        "item_checks": [
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/history": {
+      "input_sha256": "82a40efe2496b2ea9b868b564726c0c954521e4ac9feeb64466256df8efaad6e",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "22e90ce3a2424374bb77efb1ea38eda8c03d1f4bfe018e71d5c8ec6132794cc0",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 57,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "A: Volta; B: Hertz",
+            "reasoning": "Volta is associated with chemical cells producing sustained current, while Hertz experimentally detected electromagnetic waves.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Ohm for the conductor; Coulomb for the charges.",
+            "reasoning": "Ohm\u2019s law gives current proportional to voltage for an ohmic conductor at fixed temperature. Coulomb\u2019s law gives an inverse-square dependence of force on separation.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Ampere: forces between currents; Kirchhoff: network rules.",
+            "reasoning": "Ampere is associated with forces between current-carrying conductors, while Kirchhoff developed the junction and loop rules for electrical networks.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Use inputs A=1 and B=1: inclusive OR proposes 1, but the required \u201cinputs differ\u201d output is 0. A corrected expression is (A OR B) AND NOT(A AND B).",
+            "reasoning": "The indicator is true only for unequal inputs, which is exclusive OR. Inclusive OR incorrectly returns true when both inputs are 1; combining OR with NOT(AND) removes that case.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Several items designate a broad or irrelevant URL in the singular science_source field even though the relevant evidence is present in science_sources: item 57 relies on the Volta and Hertz sources, and item 60 relies on the Boolean/XOR source rather than OpenStax electromotive-force material.",
+          "The Boolean teaching lesson includes an XOR construction closely related to item 60, but this is an allowed recurrence of a standard identity; the item still requests transfer through a new wording and counterexample."
+        ],
+        "item_checks": [
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/meters-breadboards": {
+      "input_sha256": "0b2705ec51c126af96f98e41aba8ce2c62c8f80f46c1f4ca670627663ec1419f",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "6a739abf01be90ecb329aa16ec9cb0c4abe2aabc1e7a18f1e8c0bab69e1338e6",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 53,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "R is bypassed, so its voltage becomes zero in this ideal model.",
+            "reasoning": "An ideal ammeter has zero resistance. Placing it across R shorts the same two nodes, so the voltage across R is zero.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Only the second resistor bridges distinct nodes.",
+            "reasoning": "a2 and e2 are connected within the same numbered row, so the first resistor is connected across one node. a3 and f3 are separate groups, so the second resistor connects two distinct nodes.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": null,
+            "numeric_answer": 4,
+            "answer": "4",
+            "reasoning": "The two 100 k\u03a9 resistors in parallel have an equivalent resistance of 50 k\u03a9. This is in series with the known 100 k\u03a9 resistor, so the loaded divider voltage is 12 \u00d7 50/(100 + 50) = 4 V.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Turn the power off, disconnect the circuit from every source, discharge capacitors, and isolate the part or connection from parallel paths before testing resistance or continuity. (2) For a suspected open wire between terminals A and B, test continuity directly between A and B with the circuit unpowered and isolated; an open circuit or very high resistance supports that the wire is open.",
+            "reasoning": "Resistance and continuity measurements require no applied power and require isolation so other circuit paths do not produce a misleading reading. A direct high-resistance/OL reading across the suspected wire supports an open connection.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The teaching breadboard lesson uses the same defined a\u2013e/f\u2013j node convention as item 54, but it does not provide the exam answer verbatim; this is acceptable transfer of a standard node-mapping skill rather than literal answer leakage.",
+          "Both teaching images are readable, internally consistent, and used only for their own lesson context. The exam items are self-contained text models and do not improperly depend on the teaching images."
+        ],
+        "item_checks": [
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/parallel-networks": {
+      "input_sha256": "2afe59477ddaa1c55a05696ebb3f087e29c218463b7f0cefdef0397b5add6615",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "742efeac323ed3d791bb39472646e08cb601e20c97d850ccde8ef55b6294cfb4",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 22,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "(1) 75.00 mA; (2) the short bypasses R2 and R3, leaving only R1 to limit the ideal source current.",
+            "reasoning": "An ideal wire shorting R3 connects the two parallel-section nodes directly, so the voltage across both R2 and R3 is zero and that section is bypassed. The source current is therefore 15 V/200 \u03a9 = 0.075 A = 75.00 mA.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": null,
+            "numeric_answer": 26.67,
+            "answer": "26.67%",
+            "reasoning": "Initially, R2 || R3 = 240 \u03a9, so the total resistance is 440 \u03a9 and the source current is 34.0909 mA. With R3 open, the total resistance is 200+400 = 600 \u03a9 and the source current is 25.00 mA. The decrease is (34.0909\u221225.00)/34.0909 \u00d7 100 = 26.67%.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Yes; the voltmeter and R3 are connected across the same two circuit nodes, so they have the same potential difference.",
+            "reasoning": "R2 and R3 are parallel elements sharing the same two nodes. An ideal voltmeter draws no current but measures the potential difference between those nodes, which equals the voltage across R3.",
+            "ambiguous": false
+          },
+          {
+            "position": 21,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "(1) 8.18 V; (2) rises to 10.00 V.",
+            "reasoning": "R2 and R3 are initially in parallel: R2 || R3 = (400\u00d7600)/(400+600) = 240 \u03a9. With R1 = 200 \u03a9 in series, the voltage across the parallel branch and therefore R2 is 15\u00d7240/(200+240) = 8.18 V. After R3 opens, R2 is the only load, so the divider gives 15\u00d7400/(200+400) = 10.00 V; the voltage rises.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "All three supplied images are readable, clearly labeled, and show the relevant topology, values, polarity, and source voltage. The teaching images are distinct from the exam image while teaching the same transferable series-parallel method.",
+          "Items 21\u201324 intentionally reuse one exam topology and parameter set. This is not a correctness defect, but it creates a tightly clustered practice set in which later node-based questions may reinforce concepts used earlier. The recurring parallel-node identity is a permitted standard concept, not a prohibited literal answer leak.",
+          "The cited sources support the series/parallel laws and Ohm\u2019s-law deductions; the exact exam values and schematic are original authored models, so their exact numerical results are deductions rather than quoted source examples.",
+          "Item 22 correctly relies on the stem\u2019s explicit ideal-wire fault condition; the fault need not be drawn because the protocol permits an explicit textual circuit alteration."
+        ],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/protection": {
+      "input_sha256": "687128badbe86cc087c4a4abddaa623b85c1dc2a4538117adf0976240a5aeab8",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "a49fcda3835b13c24d11d94847d4f89877da877b25725e1ba4dd4481d378003f",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 33,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Investigate a short or excessive load; after removing the fault, a breaker may be reset, whereas an opened fuse must be replaced with the specified type and rating.",
+            "reasoning": "A breaker opening while equal outgoing and return currents are measured points first toward overcurrent from a short or excessive load, not residual-current leakage. Once the fault is removed, the breaker can be reset; a blown fuse must be replaced with the specified type and rating.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The readings do not identify overcurrent, and the 0.04 A imbalance is below the 0.05 A threshold.",
+            "reasoning": "The 0.72 A load is below the 1.00 A fuse rating, so the readings do not identify overcurrent. The imbalance is 0.72 A \u2212 0.68 A = 0.04 A, which is less than the 0.05 A detector threshold.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The model shows no measured residual-current imbalance; the result does not establish how a real GFCI responds to steady DC.",
+            "reasoning": "Equal outgoing and intended-return readings mean zero measured imbalance within the ideal model. Because no real-GFCI waveform, timing, or steady-DC specification is provided, its response cannot be inferred.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": null,
+            "numeric_answer": 0.012,
+            "answer": "The imbalance is 0.012 A, and the detector response conditions are met: 0.012 A exceeds the 0.005 A threshold and persists for 8 ms, longer than 5 ms.",
+            "reasoning": "Imbalance = 0.200 A \u2212 0.188 A = 0.012 A. Since 0.012 A > 0.005 A and 8 ms > 5 ms, both stated response conditions are satisfied.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No teaching or exam images, figure SHAs, or image metadata were supplied, so image readability, topology transfer, and image-specific coaching checks could not be performed.",
+          "Items 33\u201336 are highly clustered and repeat literal cues about equal outgoing/return currents, overcurrent versus residual-current protection, and ideal-model limitations. This is scientifically coherent and permitted for standard identities, but it reduces independence and may cue later answers.",
+          "The supplied OpenStax excerpts do not directly specify real GFCI behavior with steady DC. Item 35 appropriately avoids asserting that behavior and asks only what cannot be concluded; its support therefore depends on the explicitly stated model boundary and absence of device specifications.",
+          "The practice safety boundary is appropriately presented as a course/model instruction rather than as a quoted external source fact."
+        ],
+        "item_checks": [
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/power-energy": {
+      "input_sha256": "8303a0ce84125505e875c957faf98f1bff3b46a7c4dcb55e4fdb48ca7eca5f4d",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "1503dd9ef31f8133b4751f35f7e67358335db9f0a15731d4b06353db0ef875c1",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 26,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "2.0 C passes through the load and 12 J is transferred.",
+            "reasoning": "Charge is Q = It = (0.20 A)(10 s) = 2.0 C. Energy is E = VQ = (6.0 V)(2.0 C) = 12 J.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 88.89,
+            "answer": "88.89",
+            "reasoning": "Output energy = (9.0 V)(2.0 A)(0.75 h) = 13.5 Wh. Efficiency = (12.0 Wh / 13.5 Wh) \u00d7 100 = 88.89%.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) 2.00 Wh input energy. (2) The 0.50 Wh difference can be dissipated as heat and other charging losses, such as losses in the charger, battery resistance, and electrochemical processes.",
+            "reasoning": "Input energy = (5.0 V)(0.80 A)(0.50 h) = 2.00 Wh. The difference from the 1.50 Wh stored energy is 0.50 Wh.",
+            "ambiguous": false
+          },
+          {
+            "position": 25,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Treat the modes as selectable alternatives; each current is a maximum capability.",
+            "reasoning": "The charger provides either 9.0 V at up to 3.0 A or 15.0 V at up to 2.0 A. The modes are alternatives, not additive, and the listed currents are maximum capabilities rather than currents forced through the device.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No lesson or exam images were supplied for these four items; all figure lists are empty, so readable-image, topology-image, and image-specific coaching checks could not be performed.",
+          "The lesson opening and checkpoint 3 closely state the conceptual answer to item 25, and the lesson repeatedly supplies the method used in item 27. These are permitted standard facts under the coaching policy, but they create a literal answer cue and reduce independence for those items.",
+          "The lesson's optional focused reading cites an internal-resistance source that is not included among the supplied primary-source extracts. None of items 25\u201328 depends on that material.",
+          "Item 28 is scientifically sound under its stated measurement model, but the supplied OpenStax extracts support the energy accounting more directly than the specific charging-loss examples. The heat-loss conclusion remains a valid deduction."
+        ],
+        "item_checks": [
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/resistors": {
+      "input_sha256": "d1a85874cbf6b130258d30f7557e297e942928e5665309bdd9f2b232a288ca7b",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "f4c33074b9148292786c2db06336508846dd730532ab109868d7ac32744c9e3c",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 9,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Connect the voltmeter in parallel between P and Q; it reads 6.00 V.",
+            "reasoning": "A voltmeter is connected in parallel. The ideal 6.00 V source fixes the voltage between P and Q, so the meter reads 6.00 V despite its finite resistance.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Wire B has one-quarter the resistance because R = \u03c1L/A, so halving length and doubling area each reduce resistance by a factor of 2.",
+            "reasoning": "R_B/R_A=(L/2)/(2A) divided by (L/A)=1/4.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": 0.18,
+            "answer": "0.18 \u03a9",
+            "reasoning": "Using R=\u03c1L/A, the replacement resistance is 0.12\u00d7(3/2)=0.18 \u03a9.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(a) The circuit must be powered off, and the resistor must be isolated from the rest of the circuit (for example, by disconnecting at least one lead). (b) Place the two probes across the two terminals of the resistor.",
+            "reasoning": "Resistance mode uses the meter's own test source and should not be applied to an energized or electrically connected circuit. Measuring across the component places the probes at its two terminals.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No actual exam or teaching image assets or SHA values were supplied, so image readability and visual fidelity could not be independently audited. These four items have no figure dependencies.",
+          "Items 9\u201312 form a narrow resistance and measurement cluster; this is not a defect in the four-item review, but it should not be treated as evidence of whole-paper topic balance.",
+          "Item 10 exposes the standard R = \u03c1L/A identity in a distractor choice, and item 11 applies the same identity. This is acceptable under the stated policy permitting standard identities and transfer, and it does not reveal item 11's numeric result."
+        ],
+        "item_checks": [
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/switches-relays": {
+      "input_sha256": "a7508f31f647240d67258fd55f0d3318e4b677b53e2f42a0a1ca50d0ae93d030",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "55ad0fdbe9e88e85c0d384bb93f56337bec2d273021df50feccda953bb5a0261",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 29,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "(1) L1 conducts; (2) no, because C connects to only one terminal at a time",
+            "reasoning": "Selecting T1 connects source-positive P through L1 to source-negative N. T2 is disconnected, and an SPDT switch connects the common to only one terminal at a time.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "(1) Energized COM-NO; (2) the relay provides electrical isolation between coil and contacts",
+            "reasoning": "Energizing the coil closes COM-NO, completing the separate 6.0 V lamp circuit. The isolated relay contacts allow the coil and contact circuits to use different supply voltages.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "(1) Actuated because it has already exceeded pull-in current; (2) normal because the current is below drop-out current",
+            "reasoning": "The current first reaches 80 mA, exceeding the 70 mA pull-in threshold, so the relay actuates and remains actuated at 50 mA. At 20 mA, the current is below the 30 mA drop-out threshold, so it returns to normal.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) X is the common terminal: it is the terminal that is closed to Y in the left position and to Z in the right position, while Y\u2013Z remains open in both positions. (2) The lamp would light in the left position, because X\u2013Y is closed and completes the circuit from battery positive through the lamp to battery negative.",
+            "reasoning": "The terminal that connects alternately to each of the other two terminals is the SPDT common. Thus X is common, and the X\u2013Y connection in the left position completes the specified lamp circuit.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No figure_shas or actual lesson image assets are supplied, so image readability, visual wiring, and reuse-credit checks cannot be independently verified. The review therefore relies on the textual circuit descriptions and teaching models.",
+          "Items 29\u201332 intentionally reuse closely related SPDT and relay concepts. This creates strong thematic overlap, but the repeated definitions are permitted standard knowledge and do not create an invalid answer cue."
+        ],
+        "item_checks": [
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/dc-ac-safety": {
+      "input_sha256": "23f6b98080e8900b444a396de37f912a3404ab62a9daf4c63f04d945610a3a47",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "42f9c6aa0649028453bfc79f95f25221bfebeb42d4382d37d57f8e1c9cb656eb",
+      "blind_questions_cached": 3,
+      "blind": {
+        "answers": [
+          {
+            "position": 14,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The resistor path is modeled at 0.20 A, the wire path at 30 A, and the 0.50 A rating is a limit rather than a current forced into either path.",
+            "reasoning": "Using I = V/R, the 30 \u03a9 resistor draws 6.0/30 = 0.20 A, while the 0.20 \u03a9 path draws 6.0/0.20 = 30 A. The 0.50 A label states a maximum intended output capability, not a forced current.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The proposal can remove protection against excessive sustained current, increasing the chance of overheated wiring; a fuse is overcurrent protection, not a guarantee against every shock.",
+            "reasoning": "A 5.0 A fuse may allow currents exceeding the wiring's 1.5 A rating, creating a thermal/fire hazard. A fuse provides overcurrent protection but does not guarantee protection from shock.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(a) Reversing current direction does not prevent heating: an ohmic resistor dissipates power according to P = I\u00b2R, so either current direction produces heating. (b) Direct current can cause a fire because its electrical power can heat wiring or components continuously, potentially igniting materials even though its direction is fixed.",
+            "reasoning": "Both claims confuse current direction with power dissipation. Resistive heating depends on the square of current magnitude, and sustained DC power can produce enough heat to cause ignition.",
+            "ambiguous": false
+          },
+          {
+            "position": 13,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Varying DC for portable electronics; AC for suitably designed household appliances.",
+            "reasoning": "A power bank\u2019s voltage changes over time but does not reverse polarity, so it is varying DC. A household outlet supplies AC, which is used by suitably designed household appliances.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No lesson or exam image files, image hashes, or rendered schematics are included, so visual readability and image-specific topology checks cannot be independently verified. The supplied items have no figure dependencies.",
+          "The teaching lesson appropriately uses distinct example values and topology from the assessed items and teaches transferable DC/AC, Ohm's-law, hazard, and protection methods without reproducing the exam examples."
+        ],
+        "item_checks": [
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "circuit-lab-2027-evidence-2/series-schematics": {
+      "input_sha256": "3ef0bf8333b11c48bc9d5086ef76ae9943c486187f8c20ba02d32389b368d094",
+      "protocol": "circuit-lab-blind-source-image-review-v1",
+      "visible_input_sha256": "4c71cd8544cec141fcefd4015ad1770648de9a10063bfea7c4386b7359795200",
+      "blind_questions_cached": 4,
+      "blind": {
+        "answers": [
+          {
+            "position": 17,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Series; equal current",
+            "reasoning": "R1 and R2 are connected end-to-end in one loop, so they are in series and the same current flows through both.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "R2 has0 V; source current increases.",
+            "reasoning": "A zero-resistance wire shorts R2, giving it 0 V. The total resistance decreases from 600 \u03a9 to 200 \u03a9, so source current increases.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": 25,
+            "answer": "25",
+            "reasoning": "The series resistance is 200 \u03a9 + 400 \u03a9 = 600 \u03a9. Thus I = 15 V / 600 \u03a9 = 0.025 A = 25 mA.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "R1: 5 V; R2: 10 V",
+            "reasoning": "The current is 25 mA. Therefore, V_R1 = 0.025 A \u00d7 200 \u03a9 = 5 V, and V_R2 = 0.025 A \u00d7 400 \u03a9 = 10 V.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The four exam images are readable and show the required topology, values, source polarity, and ideal-model condition. The teaching image is separately used for coaching and has different values, so no exam-image substitution or literal numerical leakage was identified.",
+          "The paper profile and four-item excerpt are internally consistent, although the excerpt itself does not demonstrate the claimed full-paper totals of 60 entries and 75 points."
+        ],
+        "item_checks": [
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

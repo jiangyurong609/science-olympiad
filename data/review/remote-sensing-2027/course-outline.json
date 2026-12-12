@@ -1,0 +1,176 @@
+{
+  "event_slug": "remote-sensing-b-2027",
+  "rules": "docs/season_2027/manual_scope/remote-sensing.md",
+  "rules_original": "docs/season_2027/manual_scope/remote-sensing.md",
+  "rule_overlays": [],
+  "corrections_check": "data/review/remote-sensing-2027/official/rules-source-reading.json",
+  "lessons": [
+    {
+      "slug": "light-interactions",
+      "title": "Explain the signal before reading the image",
+      "coverage": [
+        "Electromagnetic spectrum and relative wavelength/frequency; UV, visible, NIR, SWIR, TIR and microwave",
+        "Reflection, absorption, scattering, polarization, refraction; qualitative Snell and inverse-square trends",
+        "Irradiance versus directional radiance, albedo and surface reflectance",
+        "Chapter boundary: teach and assess the listed signal-interaction mechanisms. Do NOT recap wave/Wien/radar-altimetry calculations, complete mission lists or InSAR here; later focused chapters teach them. Work through a reflection/refraction/irradiance/radiance example and make all3checks assess this chapter\u2019s own mechanisms."
+      ],
+      "prior": []
+    },
+    {
+      "slug": "wave-temperature",
+      "title": "Use the two permitted light equations",
+      "coverage": [
+        "c=\u03bb\u03bd in vacuum with mixed units and provided constants",
+        "Wien \u03bbmax=b/T, kelvin, peak versus practical sensor band",
+        "Qualitative Stefan\u2013Boltzmann and emissivity; no quantitative unstarred laws"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "sensor-choice",
+      "title": "Choose a sensor for the observation",
+      "coverage": [
+        "Passive optical and thermal versus active microwave",
+        "Scanning, multispectral systems, radiometers, optical/IR/thermal imagers",
+        "Weather, illumination, atmosphere and task constraints; no always-best sensor"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "radar-elevation",
+      "title": "Interpret radar, range and surface movement",
+      "coverage": [
+        "SAR backscatter, roughness, moisture, polarization and geometry",
+        "Basic InSAR phase/displacement interpretation, line of sight and confounders",
+        "Radar-altimetry R=c\u0394t/2, round trip, reference elevation; DEM and SRTM surfaces",
+        "Physical realism: introduced ground-surface elevations must be plausible Earth elevations (roughly\u2212500to9000m), including worked and transfer examples. Use the exact supplied time/altitude table. Avoid125km ground elevations. Do not add UI scoring/save instructions to scientific worked steps or transfer criteria; existing labels communicate saving."
+      ],
+      "prior": []
+    },
+    {
+      "slug": "orbits-coverage",
+      "title": "Match an orbit to coverage and timing",
+      "coverage": [
+        "Low, medium, high, polar/nonpolar, geosynchronous versus geostationary",
+        "Qualitative Kepler relation only; orbit period is not usable revisit",
+        "GOES versus polar coverage, clouds, latitude and constellation assumptions"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "resolution-missions",
+      "title": "Compare permitted missions and resolutions",
+      "coverage": [
+        "Spatial, temporal, spectral and SNR/sensitivity radiometric resolution",
+        "Native resolution versus output pixels, resampling and mixed pixels",
+        "Exact Landsat5\u20139 TM/ETM/OLI,Sentinel1A/B,2A/B,Terra MODIS/ASTER,SRTM,ECOSTRESS,GOES instrument purposes; no extra missions"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "map-evidence",
+      "title": "Read map metadata and measure distance",
+      "coverage": [
+        "Location, acquisition date, legend, scale, orientation and labels",
+        "Scale conversion, feature distance, perimeter and area",
+        "Raster sampling and realistic uncertainty; no hidden georeferencing assumptions"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "terrain-contours",
+      "title": "Read elevation, contours and gradients",
+      "coverage": [
+        "Altitude/elevation reference, DEM versus local ground",
+        "Contour intervals and unlabelled summits, slope=rise/run, drainage direction",
+        "Radar geometry, elevation changes and subsidence interpretation limits"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "spectral-composites",
+      "title": "Decode natural and false color",
+      "coverage": [
+        "Explicit RGB channel assignments, reflectance signatures, natural/false/grayscale displays",
+        "Vegetation red absorption/NIR reflection; SWIR moisture/fire/snow differences",
+        "Spectral ambiguity, texture/context and supplied legends; no NDVI formula task"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "land-classification",
+      "title": "Classify land cover and test the map",
+      "coverage": [
+        "Supervised labelled training versus unsupervised grouping and subsequent interpretation",
+        "Provided spectral/spatial evidence, independent validation, mixed pixels",
+        "Exact supplied NLCD legend, classification map versus surface reality"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "change-impacts",
+      "title": "Measure land-cover change and its limits",
+      "coverage": [
+        "Paired georegistered classifications, area and transition direction",
+        "NLCD/CONUS land-cover change index concept and product-specific legends",
+        "Urbanization, deforestation, habitat loss and potential damage versus proof of causation"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "vegetation-rivers-ice",
+      "title": "Follow vegetation, glaciers and rivers",
+      "coverage": [
+        "Seasonal vegetation/forest/agriculture change without unlisted quantitative indices",
+        "Glacial movement versus terminus retreat and snow seasonal confounders",
+        "Fluvial patterns, channel migration, bank erosion and deposition; scale and comparable dates"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "thermal-surfaces",
+      "title": "Interpret surface temperature and urban heat",
+      "coverage": [
+        "Thermal emission versus reflected visible/SWIR signals",
+        "Emissivity, atmospheric correction, acquisition time, albedo, engineered/natural surfaces",
+        "ECOSTRESS land-surface temperature/water stress, Terra thermal imagery; LST is not air temperature"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "flood-fire-landslides",
+      "title": "Interpret flood, fire and landslide evidence",
+      "coverage": [
+        "Flood extent from optical/SAR with geometry and ambiguity",
+        "Active fire versus burn scar, visible smoke/SWIR/thermal evidence",
+        "Volcano/landslide thermal, spectral and elevation observations, hazard presence versus quantified damage"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "atmosphere-quality",
+      "title": "Separate atmospheric effects from surface change",
+      "coverage": [
+        "Aerosol absorption/scattering, haze, cloud/shadow effects and transmission windows",
+        "Supplied quality flags as masks, invalid-data accounting, saturation and sensitivity",
+        "Matched season, sensor/bands, acquisition geometry and processing; GOES cloud evolution"
+      ],
+      "prior": []
+    },
+    {
+      "slug": "observation-plan",
+      "title": "Build a defensible monitoring comparison",
+      "coverage": [
+        "Select permitted sensor/orbit/resolution/time using a stated objective",
+        "Combine imagery, maps and field validation; distinguish observation/inference/test",
+        "Evaluate habitat/urbanization/hazard implications with uncertainty and appropriate follow-up"
+      ],
+      "prior": []
+    }
+  ],
+  "point_policy": {
+    "concepts_percent": 30,
+    "imagery_data_percent": 70
+  },
+  "course_prior_count": 43
+}

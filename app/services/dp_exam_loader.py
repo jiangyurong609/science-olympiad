@@ -19,7 +19,7 @@ from app.services.student_visibility import classify_exam
 
 IMPORT_KIND = "generated_original_hydrology"
 RELEASE_CLASS = "machine_practice"
-SECONDS_PER_POINT = 26                    # about 55 minutes over about 120 points
+SECONDS_PER_POINT = 23                    # about 50 minutes over about 129 points
 TOPIC = "hydrology-2027"
 
 
@@ -33,11 +33,19 @@ def _answer_spec(item: dict) -> dict:
         return {"correct_index": item["correct_index"], "points": item["points"], "distractor_error_types": labels}
     if item["question_type"] == "numeric":
         return {"answer": item["answer"], "tolerance": item["tolerance"], "points": item["points"], "rubric": item["rubric"]}
-    return {"answer": item["answer"], "accepted": list(item["accepted"]), "points": item["points"], "rubric": item["rubric"]}
+    return {"answer": item["answer"], "accepted": list(item["accepted"]), "points": item["points"], "rubric": item["rubric"],
+            "grading_context": item.get("grading_context", {}),
+            **({"rubric_criteria": list(item["rubric_criteria"])} if item.get("rubric_criteria") else {})}
 
 
 def _snapshot(q: Question) -> dict:
     return {"stem": q.stem, "choices": q.choices, "assets": q.assets, "question_type": q.question_type,
+            "presentation": {"section": q.generation_provenance.get("section", ""),
+                             "topic": q.generation_provenance.get("subtopic", ""),
+                             "figure_no": q.generation_provenance.get("figure_no"),
+                             "cluster_positions": q.generation_provenance.get("cluster_positions", []),
+                             "tiebreaker": q.generation_provenance.get("tiebreaker", False),
+                             **({"context": q.generation_provenance["presentation_context"]} if q.generation_provenance.get("presentation_context") else {})},
             "answer_spec": q.answer_spec, "explanation": q.explanation, "citations": q.citations,
             "concept_id": q.concept_id, "estimated_seconds": q.estimated_seconds}
 
@@ -49,6 +57,19 @@ def find_existing(db, event, test_id: str) -> list[Exam]:
         if meta.get("test_id") == test_id:
             out.append(exam)
     return out
+
+
+def served_assets(item, meta):
+    import copy
+    assets = copy.deepcopy(item["assets"])
+    for asset in assets:
+        if asset.get("url", "").startswith("data:"):
+            key = meta.get("asset_storage_keys", {}).get(asset["sha256"])
+            if not key:
+                raise ValueError("Inline figure requires a verified immutable storage key")
+            asset.pop("url")
+            asset["storage_key"] = key
+    return assets
 
 
 def load_test(db, event, test: dict, meta: dict, *, replace: bool = False) -> dict:
@@ -70,22 +91,27 @@ def load_test(db, event, test: dict, meta: dict, *, replace: bool = False) -> di
         db.add(source)
         db.flush()
     scen = {s["scenario"]: s for s in test["scenarios"]}
-    common = {"import_kind": IMPORT_KIND, "original": True, "generator_version": GENERATOR_VERSION, "test_id": test["test_id"],
-              "spec_sha256": sha, "answer_computed_from": "scenario data in data/review/dp-generated-hydrology/tests.json",
+    common = {"import_kind": IMPORT_KIND, "original": True, "generator_version": meta.get("generator_version", GENERATOR_VERSION), "test_id": test["test_id"],
+              "spec_sha256": sha, "answer_computed_from": meta.get("key_source_path", "data/review/dp-generated-hydrology/tests.json"),
               "unverified_auto_import": False}
     questions = []
     for item in sorted(test["items"], key=lambda i: i["position"]):
         sc = scen.get(item["scenario"]) if item["scenario"] else None
         q = Question(
             event_id=event.id, source_id=source.id, status=QuestionStatus.DRAFT.value, question_type=item["question_type"],
-            stem=item["stem"], choices=list(item["choices"]), assets=list(item["assets"]), answer_spec=_answer_spec(item),
-            explanation=f"{item['answer']}. {item['explanation']}".strip(), citations=[{"source_id": source.id}],
+            stem=item["stem"], choices=list(item["choices"]), assets=served_assets(item, meta), answer_spec=_answer_spec(item),
+            explanation=f"{item['answer']}. {item['explanation']}".strip(),
+            citations=[{"source_id": source.id}, *(
+                [{"url": item["science_source"], "title": "Scientific background"}]
+                if item.get("science_source") else [])],
             difficulty={"easy": 0.3, "medium": 0.5, "hard": 0.7}[item["tier"]],
             cognitive_level="recall" if item["kind"] == "concept" else "analysis" if item["tier"] == "hard" else "application",
-            estimated_seconds=int(round(item["points"] * SECONDS_PER_POINT)),
+            estimated_seconds=int(item.get("estimated_seconds", round(item["points"] * SECONDS_PER_POINT))),
             generation_provenance={
                 **common, "section": item["section"], "label": str(item["position"]), "kind": item["kind"], "ask": item["ask"],
+                **({"presentation_context": item["presentation_context"]} if item.get("presentation_context") else {}),
                 "scenario": item["scenario"], "figure_kind": sc["kind"] if sc else None, "topic": TOPIC, "subtopic": item["topic"],
+                "figure_no": sc["figure_no"] if sc else None, "cluster_positions": sc["items"] if sc else [],
                 "topic_tags": [item["topic"], item["kind"], item["tier"]], "tiebreaker": item["tiebreaker"],
                 "key_value": item["key_value"], "item_spec": item.get("spec"),
                 "image_dependent": bool(item["assets"]), "figure_resolved": bool(item["assets"]),
@@ -96,10 +122,11 @@ def load_test(db, event, test: dict, meta: dict, *, replace: bool = False) -> di
     exam = Exam(
         event_id=event.id, title=test["title"], duration_minutes=test["duration_minutes"], question_ids=[q.id for q in questions],
         published=False, disposition="pending_disposition", release_class=RELEASE_CLASS,
-        blueprint={"import_kind": IMPORT_KIND, "feedback_mode": "after_submit", "question_count": len(questions), "snapshot_schema": 1,
+        blueprint={"import_kind": IMPORT_KIND, "feedback_mode": "after_submit", "question_count": len(questions), "snapshot_schema": 1, "strict_timer": True,
                    "topic": TOPIC, "season_fit": "2027",
-                   "generated_original": {"test_id": test["test_id"], "spec_sha256": sha, "generator_version": GENERATOR_VERSION,
+                   "generated_original": {"test_id": test["test_id"], "spec_sha256": sha, "generator_version": meta.get("generator_version", GENERATOR_VERSION),
                                           "profile": test["profile"], "original": True,
+                                          **({"timing_target": test["timing_target"]} if test.get("timing_target") else {}),
                                           "figures": [{"figure_no": s["figure_no"], "kind": s["kind"], "file": s["figure"]["file"],
                                                        "sha256": s["figure"]["sha256"]} for s in test["scenarios"]]}})
     db.add(exam)

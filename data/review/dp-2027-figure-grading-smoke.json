@@ -1,0 +1,102 @@
+{
+  "method": "Operational grade_batch against graph and temperature-profile item families, with exact figure scenario data",
+  "checks": [
+    {
+      "position": 8,
+      "student_answer": "The outlet is third order.",
+      "expected_credit": 1.0,
+      "grade": {
+        "id": 0,
+        "verdict": "correct",
+        "credit": 1.0,
+        "rationale": "The student correctly identifies the outlet as third order."
+      },
+      "passed": true
+    },
+    {
+      "position": 8,
+      "student_answer": "At Q, two first-order headwaters join to make order 2. I cannot finish the outlet order.",
+      "expected_credit": 0.5,
+      "grade": {
+        "id": 1,
+        "verdict": "partial",
+        "credit": 0.5,
+        "rationale": "The statement that two first-order streams at Q form an order-2 stream is correct, but the outlet order is not provided."
+      },
+      "passed": true
+    },
+    {
+      "position": 8,
+      "student_answer": "The outlet has order 8 because every tributary increases the order.",
+      "expected_credit": 0.0,
+      "grade": {
+        "id": 2,
+        "verdict": "incorrect",
+        "credit": 0.0,
+        "rationale": "The claimed order 8 is incorrect, and the rule that every tributary increases order is scientifically wrong."
+      },
+      "passed": true
+    },
+    {
+      "position": 8,
+      "student_answer": "",
+      "expected_credit": 0.0,
+      "grade": {
+        "id": 3,
+        "verdict": "incorrect",
+        "credit": 0.0,
+        "rationale": "The response is blank."
+      },
+      "passed": true
+    },
+    {
+      "position": 35,
+      "student_answer": "The July thermocline is 6 to 8 metres.",
+      "expected_credit": 1.0,
+      "grade": {
+        "id": 4,
+        "verdict": "correct",
+        "credit": 1.0,
+        "rationale": "The student correctly identifies the July thermocline as 6\u20138 m."
+      },
+      "passed": true
+    },
+    {
+      "position": 35,
+      "student_answer": "The measured temperature drops from 25.4 to 18.2 C between depths 6 and 8 m, but my final answer is 8-10 m.",
+      "expected_credit": 0.5,
+      "grade": {
+        "id": 5,
+        "verdict": "partial",
+        "credit": 0.5,
+        "rationale": "The temperature readings correctly show the largest drop from 6 to 8 m, but the stated final interval is wrong."
+      },
+      "passed": true
+    },
+    {
+      "position": 35,
+      "student_answer": "The July thermocline is from 0 to 2 m.",
+      "expected_credit": 0.0,
+      "grade": {
+        "id": 6,
+        "verdict": "incorrect",
+        "credit": 0.0,
+        "rationale": "The 0\u20132 m interval does not have the steepest July temperature change."
+      },
+      "passed": true
+    },
+    {
+      "position": 35,
+      "student_answer": "",
+      "expected_credit": 0.0,
+      "grade": {
+        "id": 7,
+        "verdict": "incorrect",
+        "credit": 0.0,
+        "rationale": "The response is blank."
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}

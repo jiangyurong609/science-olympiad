@@ -24,6 +24,12 @@ from app.services.rm_station_generator import (
 from app.services.specimen_table import ROOT, TABLE_PATH, load_rows, photo_manifest
 
 GENERATOR_VERSION = "rm-original-stations-v1"
+
+# Two specific specimen-name answers in Test 2 carry two points each. Both points score
+# identification only; this corrects the paper's share of available identification points.
+EXTRA_ID_POINT_ITEMS = {
+    "rm-orig-b-2": {"syenite", "willemite"},
+}
 REVIEW_DIR = ROOT / "data" / "review" / "rm-generated-stations"
 SPEC_PATH = REVIEW_DIR / "tests.json"
 PHOTO_MAP_PATH = REVIEW_DIR / "photo_map.json"
@@ -295,6 +301,11 @@ def assemble_test(gen: StationGenerator, plan: dict, prior_counts: dict) -> dict
             rec.update({"position": pos, "label": label, "station": st.number,
                         "section": f"Station {st.number}: {st.title}"})
             out_items.append(rec)
+    for item in out_items:
+        slug = (item.get("spec") or {}).get("specimen")
+        if item.get("category") == "identify" and slug in EXTRA_ID_POINT_ITEMS.get(plan["test_id"], set()):
+            item["points"] = 2.0
+            item["point_note"] = "Two points for the correct specimen identification."
     summary = exam_profile.summarize(out_items)
     return {
         "test_id": plan["test_id"], "title": plan["title"], "seed": plan["seed"],

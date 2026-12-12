@@ -1,0 +1,310 @@
+{
+  "checks": {
+    "bridge-chemistry": {
+      "input_sha256": "85e57a1ee3a73feef344b8b3a6ac9a8960d378f8542359a5888d29ed198d850d",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-chemistry-transfer-1",
+            "index": 3,
+            "reason": "Pure elemental sulfur is odorless; the rotten-egg smell is from hydrogen sulfide, so identification should rely on diagnostic properties rather than an improvised smell test."
+          },
+          {
+            "id": "bridge-chemistry-transfer-2",
+            "index": 2,
+            "reason": "Polymorphism means the same chemical composition occurs in two distinct crystal structures."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written model should explicitly state that calcite and aragonite are distinct mineral species that are polymorphs, not merely different varieties of one species; the current wording implies this but does not say it directly.",
+          "The rubric's statement that texture, associated minerals, host rock, and geologic context are \u201cneeded\u201d is somewhat absolute. Revise to \u201cmay be needed\u201d or \u201ccan help support\u201d because a sufficiently diagnostic observation or chemical setting may establish an environment without every listed evidence type.",
+          "No diagrams or arithmetic are used in this lesson, so those audit dimensions are not exercised here. The lesson appropriately limits scoring claims to the multiple-choice checkpoints and labels written work as a self-check."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-evidence": {
+      "input_sha256": "bd6fb324165bf90ab59062fddb6ad4794780cd0e00b21f5b8dfef999565864af",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-evidence-transfer-1",
+            "index": 1,
+            "reason": "Density = 54.0 g \u00f7 20.0 cm\u00b3 = 2.70 g/cm\u00b3. Specific gravity is the ratio to water, so it is 2.70 without units."
+          },
+          {
+            "id": "bridge-evidence-transfer-2",
+            "index": 1,
+            "reason": "Cleavage geometry can distinguish minerals even when density is similar; another diagnostic property should also be compared."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-habits": {
+      "input_sha256": "762916d41ca3f2b0963283907ce043398e014a5e5c006e5c3b7b54b243c7f6d4",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-habits-transfer-1",
+            "index": 2,
+            "reason": "Tiny needle-shaped crystals are acicular, and fanning from a common point forms a radiating aggregate."
+          },
+          {
+            "id": "bridge-habits-transfer-2",
+            "index": 0,
+            "reason": "Massive describes the lack of visible crystal outlines; it does not rule out ordered internal structure."
+          },
+          {
+            "id": "bridge-habits-transfer-3",
+            "index": 2,
+            "reason": "Figure B shows overlapping rounded, grape-like lobes characteristic of a botryoidal aggregate surface."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The B schematic uses overlapping circular outlines rather than clearly three-dimensional rounded lobes, so some learners may read it as disks rather than a botryoidal surface; the accompanying explanation and answer key make the intended interpretation clear."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-sedimentary": {
+      "input_sha256": "7cc5b8ab4ac1a5b8cc828c2ffb0155197788f7812a3f410a24dc220dfff3de9a",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-sedimentary-transfer-1",
+            "index": 2,
+            "reason": "Nearly uniform grain size indicates well sorted, while angular edges indicate poorly rounded."
+          },
+          {
+            "id": "bridge-sedimentary-transfer-2",
+            "index": 2,
+            "reason": "In-place marine fossils and associated marine beds provide direct evidence of a marine setting, unlike sorting alone."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-metamorphic": {
+      "input_sha256": "d5f20444e6e1e7e040b096313de6f3d286593a49bea3a1db6d297e9a6b65fd18",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-metamorphic-transfer-1",
+            "index": 2,
+            "reason": "Non-foliation can occur in both contact and regional metamorphism, so it does not distinguish the setting by itself."
+          },
+          {
+            "id": "bridge-metamorphic-transfer-2",
+            "index": 1,
+            "reason": "Sillimanite is an index mineral whose conditions depend on the full assemblage, composition, and geologic setting; it does not specify one exact temperature alone."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 1 is scientifically keyed correctly, but its mention of being far from a mapped intrusion is not necessary to support the keyed conclusion; consider clarifying that this location makes contact metamorphism less likely while still not ruling it out without broader field evidence.",
+          "The lesson appropriately teaches that the listed index minerals are conditional evidence, but it could explicitly state that the listed sequence is an event-scope simplification rather than a universal metamorphic progression."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-igneous": {
+      "input_sha256": "3db6f7016d11dec86dee4cd207c2d7e783153f745aed0a3b3c7f8875da369f0c",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-igneous-transfer-1",
+            "index": 0,
+            "reason": "After removing 50 kg of crystals, 150 kg of melt remains; silica remaining is 110 - 20 = 90 kg. The percentage is 90/150 \u00d7 100 = 60%."
+          },
+          {
+            "id": "bridge-igneous-transfer-2",
+            "index": 3,
+            "reason": "Fine grains support relatively rapid final cooling, but color and grain size alone do not establish exact composition or setting."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The calculations and answer keys are internally consistent. For maximum clarity, replace \u201cmelt contains ... crystals\u201d with \u201ccrystal-bearing magma\u201d or explicitly state that suspended crystals are included in the total mass."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-cycle": {
+      "input_sha256": "357c97a8e391eeeff8b009a80676bf22f1770780e720e019d3a0a4e654337028",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-cycle-transfer-1",
+            "index": 0,
+            "reason": "Weathering produces sediment, erosion/transport moves it, deposition accumulates it, and lithification forms the clastic sedimentary rock without melting."
+          },
+          {
+            "id": "bridge-cycle-transfer-2",
+            "index": 2,
+            "reason": "Hardness measures resistance to scratching, while fracture reflects resistance to breaking; a material can have high scratch hardness yet fracture under impact."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate and the checkpoint keys are unambiguous. The written rubric appropriately matches the self-check prompt, but it is not an independently scored assessment, consistent with the lesson and event scope.",
+          "The statement that granite weathering produces sand is context-dependent: granite can supply sand-sized grains, but weathering may also produce finer material and weathering products. The existing wording \u201cgrains\u201d and \u201csand\u201d is acceptable for this constructed route.",
+          "The material-selection example correctly uses Mohs hardness for the stated constraint, but real abrasive performance also depends on toughness, grain shape, and durability; the lesson appropriately limits the conclusion to the supplied hardness requirement."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "bridge-timed": {
+      "input_sha256": "7706135a539d4466b0b11d7ede8a3544953051c81c2be380741c3f1ac7d36312",
+      "blind": {
+        "answers": [
+          {
+            "id": "bridge-timed-transfer-1",
+            "index": 0,
+            "reason": "Attempted points are 120 total minus 30 left blank, or 90 points. The performance is 66/90 = 73.3%."
+          },
+          {
+            "id": "bridge-timed-transfer-2",
+            "index": 1,
+            "reason": "The plan follows the three-minute rotation and no-return rules by completing observations and answers within each station and moving when called."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The statement that the web app uses a strict 50-minute whole-paper timer is not represented by a timer block in the supplied lesson data; verify that the platform actually enforces or displays this timer, or revise the wording to describe it as a suggested practice setup."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "station-strategy-and-documentation": {
+      "input_sha256": "c49701eccca97e4f7260d04ab66ecc0249b82d1964b2d8ae49d9fef331130dbf",
+      "blind": {
+        "answers": [
+          {
+            "id": "station-strategy-and-documentation-check-1",
+            "index": 2,
+            "reason": "When time is called, immediately and quietly move to the next station; returning is not allowed."
+          },
+          {
+            "id": "station-strategy-and-documentation-check-2",
+            "index": 1,
+            "reason": "This note records the requested cleavage-pattern choices and hardness evidence or ordering for each specimen without unnecessary detail."
+          },
+          {
+            "id": "station-strategy-and-documentation-check-3",
+            "index": 1,
+            "reason": "The answer blank should contain the complete specimen name, while the specimen letter remains linked to the supporting evidence notes."
+          },
+          {
+            "id": "station-strategy-and-documentation-check-4",
+            "index": 1,
+            "reason": "The team cannot return to an earlier station, but can update the earlier response while remaining at the current station."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is appropriately framed as historical and repeatedly directs students to follow the current supervisor\u2019s instructions. The historical station details, including 3 minutes at 16 stations and station-specific testing restrictions, should remain clearly localized to that cited example, as they are here.",
+          "The video and historical-paper activities support strategy practice rather than 2027 Division B content mastery; this lesson should not be interpreted as assessing identification or written mastery of the event scope."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "photo-lab-foliated-metamorphic": {
+      "input_sha256": "36377c728187392a65b3632132a6199227bf231936bb83f39dbab55e3ef1c8b1",
+      "blind": {
+        "answers": [
+          {
+            "id": "foliated-metamorphic-photo-lab-check-1",
+            "index": 3,
+            "reason": "The typical shale-derived sequence from lower to higher metamorphic grade is slate, phyllite, mica schist, then gneiss."
+          },
+          {
+            "id": "foliated-metamorphic-photo-lab-check-2",
+            "index": 0,
+            "reason": "Slate is a metamorphic rock; lignite and bituminous coal are sedimentary, while bauxite is a sedimentary/residual ore."
+          },
+          {
+            "id": "foliated-metamorphic-photo-lab-check-3",
+            "index": 2,
+            "reason": "Phyllite typically follows slate as metamorphic grade increases."
+          },
+          {
+            "id": "foliated-metamorphic-photo-lab-check-4",
+            "index": 1,
+            "reason": "Shale is the common sedimentary protolith of slate."
+          },
+          {
+            "id": "foliated-metamorphic-photo-lab-check-5",
+            "index": 0,
+            "reason": "Typical slate has dull, planar slaty cleavage, whereas phyllite commonly has a silky sheen and wavier foliation."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson's main property citation is explicitly machine-authored and not geologist-reviewed; verify all 2027 National List entries and specimen properties against the official Science Olympiad materials before publication.",
+          "\u201cBituminous coal ... Most common coal\u201d is context-dependent and unnecessary for this lesson; consider removing or revising to \u201ca common coal rank\u201d unless the official list specifically requires that wording.",
+          "\u201cTalc Schist (Soapstone): ... scratched by a fingernail\u201d is a useful typical clue, but whole-rock hardness varies with accessory minerals. Retain \u201ccommonly\u201d or phrase it as \u201ca talc-rich surface may be scratched by a fingernail.\u201d",
+          "The gallery is labeled and several images are outcrops or groups of samples, so it supports comparison rather than independent identification. The lesson acknowledges this; ensure the linked unlabeled drill supplies clear hand-sample images and sufficient diagnostic clues.",
+          "Several image attribution fields have blank license URLs, and some thumbnail source URLs may be fragile. Confirm image licensing, attribution, and asset availability before release."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

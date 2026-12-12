@@ -1,0 +1,25 @@
+{
+ "sha256": "05563faa08f6f5f610ffcbd6b482ec131564a5525d057f67bb64d975aeebe1dd",
+ "text": [
+  "I-1",
+  "I-2",
+  "II-1",
+  "II-2",
+  "II-3",
+  "Square: male; circle: female; filled: affected; unfilled: unaffected.\nUnfilled symbols do not distinguish carriers. Read the stated penetrance assumptions.",
+  "0",
+  "2",
+  "4",
+  "6",
+  "8",
+  "10",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "Synthetic family; test inheritance models against all observed relatives"
+ ]
+}

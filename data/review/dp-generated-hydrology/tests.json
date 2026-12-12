@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generator_version": "dp-original-hydrology-v1",
+  "generator_version": "dp-original-hydrology-v3",
   "original": true,
   "import_kind": "generated_original_hydrology",
   "note": "Original generated hydrology tests; every numeric/ranking key computed from the scenario data."
@@ -10,7 +10,7 @@
    "test_id": "dp-orig-hydro-1",
    "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 1",
    "seed": 20271001,
-   "duration_minutes": 55,
+   "duration_minutes": 50,
    "scenarios": [
     {
      "scenario": "dp-orig-hydro-1-climate",
@@ -940,17 +940,15 @@
      "kind": "concept",
      "topic": "hydrologic_cycle",
      "ask": "transpiration",
-     "stem": "Which process returns water vapor to the atmosphere from the leaves of plants?",
-     "question_type": "single_choice",
-     "choices": [
-      "Condensation",
-      "Infiltration",
-      "Transpiration",
-      "Percolation"
-     ],
-     "correct_index": 2,
+     "stem": "Name the process by which plants release water vapor through their leaves.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Transpiration",
-     "accepted": [],
+     "accepted": [
+      "Transpiration",
+      "transpiration"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -971,13 +969,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Transpiration. Award 2 points for the correct identification or equivalent term; zero for another identification.",
      "explanation": "Plants move soil water to their leaves, where it evaporates.",
      "spec": {
       "template": "concept",
       "concept_id": "transpiration"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
      "position": 3,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
@@ -1150,17 +1150,14 @@
      "kind": "concept",
      "topic": "climatic_controls",
      "ask": "rain_shadow",
-     "stem": "Why is the leeward side of a mountain range usually much drier than the windward side?",
-     "question_type": "single_choice",
-     "choices": [
-      "Winds blow from the leeward side toward the sea",
-      "Air is forced upward on the leeward side, which dries it",
-      "Mountains absorb water vapor from the air",
-      "Air has lost most of its moisture on the windward side and warms as it descends"
+     "stem": "Explain why a mountain's leeward slope can receive less precipitation than its windward slope.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Air rising on the windward slope expands and cools, favoring condensation and precipitation. Descending leeward air compresses and warms, lowering relative humidity; reduced incoming moisture and warming can produce a rain shadow.",
+     "accepted": [
+      "Air rising on the windward slope expands and cools, favoring condensation and precipitation. Descending leeward air compresses and warms, lowering relative humidity; reduced incoming moisture and warming can produce a rain shadow."
      ],
-     "correct_index": 3,
-     "answer": "Air has lost most of its moisture on the windward side and warms as it descends",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -1181,13 +1178,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Air rising on the windward slope expands and cools, favoring condensation and precipitation. Descending leeward air compresses and warms, lowering relative humidity; reduced incoming moisture and warming can produce a rain shadow.. Award 1 point for windward ascent, cooling, and condensation or precipitation; award 1 point for leeward descent and warming or reduced relative humidity. Score each element independently; zero if neither is correct.",
      "explanation": "Orographic lift wrings out moisture on the windward slope; descending air warms and dries.",
      "spec": {
       "template": "concept",
       "concept_id": "rain_shadow"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.weather.gov/safety/winter-lake-effect-snow",
      "position": 7,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
@@ -1198,16 +1197,13 @@
      "topic": "drainage_networks",
      "ask": "trunk",
      "stem": "Use the figure below. The map shows a stream network drawn from its sources (top) to its mouth (bottom). Use Strahler stream ordering: a stream with no tributaries is first order; two streams of the same order join to make one stream of the next higher order; a stream joined by a lower-order stream keeps its order. What is the Strahler order of the main stream where it leaves the map at the mouth?",
-     "question_type": "single_choice",
-     "choices": [
-      "2",
-      "3",
-      "4",
-      "8"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "3",
-     "accepted": [],
+     "accepted": [
+      "3"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -1228,9 +1224,81 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 3. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Orders present: {1: 9, 2: 6, 3: 2}.",
      "scenario": "dp-orig-hydro-1-strahler",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
+     "grading_context": {
+      "figure_kind": "strahler",
+      "data": {
+       "parent": {
+        "0": null,
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 7,
+        "9": 8,
+        "10": 8,
+        "11": 7,
+        "12": 0,
+        "13": 12,
+        "14": 13,
+        "15": 13,
+        "16": 12
+       },
+       "x": {
+        "4": 0,
+        "5": 1,
+        "3": 0.5,
+        "6": 2,
+        "2": 1.25,
+        "9": 3,
+        "10": 4,
+        "8": 3.5,
+        "11": 5,
+        "7": 4.25,
+        "1": 2.75,
+        "14": 6,
+        "15": 7,
+        "13": 6.5,
+        "16": 8,
+        "12": 7.25,
+        "0": 5.0
+       },
+       "depth": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 4,
+        "6": 3,
+        "7": 2,
+        "8": 3,
+        "9": 4,
+        "10": 4,
+        "11": 3,
+        "12": 1,
+        "13": 2,
+        "14": 3,
+        "15": 3,
+        "16": 2
+       },
+       "labels": {
+        "P": 10,
+        "Q": 3
+       },
+       "trunk": 0,
+       "shown": []
+      },
+      "method_key": "Orders present: {1: 9, 2: 6, 3: 2}.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 8,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -1304,16 +1372,13 @@
      "topic": "drainage_networks",
      "ask": "label_order",
      "stem": "Use the figure below. The map shows a stream network drawn from its sources (top) to its mouth (bottom). Use Strahler stream ordering: a stream with no tributaries is first order; two streams of the same order join to make one stream of the next higher order; a stream joined by a lower-order stream keeps its order. What is the Strahler order of the stream segment labelled Q?",
-     "question_type": "single_choice",
-     "choices": [
-      "1",
-      "2",
-      "3",
-      "4"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "2",
-     "accepted": [],
+     "accepted": [
+      "2"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -1334,9 +1399,81 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Segment Q is order 2.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 2. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
+     "explanation": "Trace tributaries downstream to segment Q. Start headwaters at order 1, increase the order only where equal-order tributaries meet, and retain the larger order at unequal junctions. Segment Q is order 2.",
      "scenario": "dp-orig-hydro-1-strahler",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
+     "grading_context": {
+      "figure_kind": "strahler",
+      "data": {
+       "parent": {
+        "0": null,
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 7,
+        "9": 8,
+        "10": 8,
+        "11": 7,
+        "12": 0,
+        "13": 12,
+        "14": 13,
+        "15": 13,
+        "16": 12
+       },
+       "x": {
+        "4": 0,
+        "5": 1,
+        "3": 0.5,
+        "6": 2,
+        "2": 1.25,
+        "9": 3,
+        "10": 4,
+        "8": 3.5,
+        "11": 5,
+        "7": 4.25,
+        "1": 2.75,
+        "14": 6,
+        "15": 7,
+        "13": 6.5,
+        "16": 8,
+        "12": 7.25,
+        "0": 5.0
+       },
+       "depth": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 4,
+        "6": 3,
+        "7": 2,
+        "8": 3,
+        "9": 4,
+        "10": 4,
+        "11": 3,
+        "12": 1,
+        "13": 2,
+        "14": 3,
+        "15": 3,
+        "16": 2
+       },
+       "labels": {
+        "P": 10,
+        "Q": 3
+       },
+       "trunk": 0,
+       "shown": []
+      },
+      "method_key": "Trace tributaries downstream to segment Q. Start headwaters at order 1, increase the order only where equal-order tributaries meet, and retain the larger order at unequal junctions. Segment Q is order 2.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 10,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -1411,17 +1548,17 @@
      "kind": "concept",
      "topic": "drainage_networks",
      "ask": "divide",
-     "stem": "A drainage divide is",
-     "question_type": "single_choice",
-     "choices": [
-      "the line along which a river changes order",
-      "the lowest point of a basin",
-      "the point where a tributary joins the main stream",
-      "the high ground that separates two adjacent drainage basins"
-     ],
-     "correct_index": 3,
+     "stem": "Name the high boundary separating two surface drainage basins.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "the high ground that separates two adjacent drainage basins",
-     "accepted": [],
+     "accepted": [
+      "divide",
+      "drainage divide",
+      "the high ground that separates two adjacent drainage basins",
+      "watershed divide"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -1442,13 +1579,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: the high ground that separates two adjacent drainage basins. Award 2 points for the correct identification or equivalent term; zero for another identification.",
      "explanation": "Rain falling on opposite sides of a divide goes to different basins.",
      "spec": {
       "template": "concept",
       "concept_id": "divide"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
      "position": 12,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -1458,17 +1597,16 @@
      "kind": "concept",
      "topic": "drainage_networks",
      "ask": "trellis",
-     "stem": "Which drainage pattern is typical of alternating belts of resistant and weak rock in folded mountains?",
-     "question_type": "single_choice",
-     "choices": [
-      "Dendritic",
-      "Rectangular",
-      "Trellis",
-      "Radial"
-     ],
-     "correct_index": 2,
+     "stem": "Identify the drainage pattern in which short tributaries join nearly parallel main valleys at roughly right angles.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Trellis",
-     "accepted": [],
+     "accepted": [
+      "Trellis",
+      "trellis",
+      "trellis drainage"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -1489,13 +1627,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Trellis. Award 2 points for the correct identification or equivalent term; zero for another identification.",
      "explanation": "Main streams follow the weak belts and short tributaries join at right angles.",
      "spec": {
       "template": "concept",
       "concept_id": "trellis"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
      "position": 13,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -1637,6 +1777,46 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-1-longprofile",
+     "grading_context": {
+      "figure_kind": "longprofile",
+      "data": {
+       "stations": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "distance_km": [
+        0,
+        21,
+        38,
+        45,
+        75
+       ],
+       "elevation_m": [
+        1050,
+        933,
+        852,
+        741,
+        649
+       ],
+       "shown": [
+        0,
+        21,
+        38,
+        45,
+        75,
+        1050,
+        933,
+        852,
+        741,
+        649
+       ]
+      },
+      "method_key": "Reach A-B has the largest drop (117 m) but it is 21 km long, so its gradient is only 5.6 m/km; reach C-D drops 111 m over 7 km, a gradient of 15.9 m/km, which is steeper. Gradient is the drop divided by the length of the reach, not the drop alone.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 16,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -1713,17 +1893,14 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "competence",
-     "stem": "A stream's competence is",
-     "question_type": "single_choice",
-     "choices": [
-      "the total mass of sediment it can carry",
-      "the volume of water it carries per second",
-      "the largest particle size it can move",
-      "the slope of its channel"
+     "stem": "What does stream competence describe? Distinguish it from capacity.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Competence is the largest grain size a stream can transport; capacity is the amount of sediment it can transport under the stated conditions.",
+     "accepted": [
+      "Competence is the largest grain size a stream can transport; capacity is the amount of sediment it can transport under the stated conditions."
      ],
-     "correct_index": 2,
-     "answer": "the largest particle size it can move",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -1744,13 +1921,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Competence is the largest grain size a stream can transport; capacity is the amount of sediment it can transport under the stated conditions.. Award 1 point for competence is the largest transportable grain size; award 1 point for capacity is transportable sediment quantity. Score each element independently; zero if neither is correct.",
      "explanation": "Competence depends on velocity; capacity is the total load.",
      "spec": {
       "template": "concept",
       "concept_id": "competence"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 18,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -1760,17 +1939,14 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "cutbank",
-     "stem": "Where along a meander bend is the stream bank eroded fastest?",
-     "question_type": "single_choice",
-     "choices": [
-      "On the point bar",
-      "On the outside of the bend (the cut bank), where the current is fastest",
-      "In the straight reaches between bends only",
-      "On the inside of the bend, where the water is shallowest"
+     "stem": "On which side of a meander does a cut bank form, and what process maintains it?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "A cut bank forms on the outside of a meander, where flow erodes the bank.",
+     "accepted": [
+      "A cut bank forms on the outside of a meander, where flow erodes the bank."
      ],
-     "correct_index": 1,
-     "answer": "On the outside of the bend (the cut bank), where the current is fastest",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -1791,13 +1967,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: A cut bank forms on the outside of a meander, where flow erodes the bank.. Award 1 point for outside of the bend; award 1 point for erosion of the outer bank. Score each element independently; zero if neither is correct.",
      "explanation": "The fastest flow swings toward the outer bank.",
      "spec": {
       "template": "concept",
       "concept_id": "cutbank"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 19,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -2041,17 +2219,14 @@
      "kind": "concept",
      "topic": "floods_hydrographs",
      "ask": "urban_hydro",
-     "stem": "Compared with its hydrograph before development, the storm hydrograph of a watershed after urbanisation typically has",
-     "question_type": "single_choice",
-     "choices": [
-      "a longer lag time and a higher peak discharge",
-      "a longer lag time and a lower peak discharge",
-      "a shorter lag time and a higher peak discharge",
-      "an unchanged peak discharge and a lower baseflow only"
-     ],
-     "correct_index": 2,
+     "stem": "For the same storm, state two typical changes to a hydrograph after extensive paving and installation of storm drains.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "a shorter lag time and a higher peak discharge",
-     "accepted": [],
+     "accepted": [
+      "a shorter lag time and a higher peak discharge"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -2072,13 +2247,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: a shorter lag time and a higher peak discharge. Award 1 point for shorter lag time; award 1 point for higher peak discharge under comparable storm conditions. Score each element independently; zero if neither is correct.",
      "explanation": "Pavement and storm drains speed runoff.",
      "spec": {
       "template": "concept",
       "concept_id": "urban_hydro"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/100-year-flood",
      "position": 25,
      "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
      "tiebreaker": false,
@@ -2272,17 +2449,14 @@
      "kind": "concept",
      "topic": "groundwater",
      "ask": "water_table",
-     "stem": "The water table is",
-     "question_type": "single_choice",
-     "choices": [
-      "the top of the capillary fringe",
-      "the upper surface of the zone of saturation",
-      "the surface of the nearest stream",
-      "the base of the zone of aeration only"
+     "stem": "Define the water table. Distinguish it from the top of the capillary fringe.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "The water table is the surface where pore-water pressure equals atmospheric pressure. In an unconfined aquifer it marks the top of the main saturated zone; capillary water can extend above it under negative pressure.",
+     "accepted": [
+      "The water table is the surface where pore-water pressure equals atmospheric pressure. In an unconfined aquifer it marks the top of the main saturated zone; capillary water can extend above it under negative pressure."
      ],
-     "correct_index": 1,
-     "answer": "the upper surface of the zone of saturation",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -2303,13 +2477,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: The water table is the surface where pore-water pressure equals atmospheric pressure. In an unconfined aquifer it marks the top of the main saturated zone; capillary water can extend above it under negative pressure.. Award 1 point for water pressure equals atmospheric pressure or upper boundary of the main saturated zone; award 1 point for capillary water can occur above it under negative pressure. Score each element independently; zero if neither is correct.",
      "explanation": "Below it, all pores are filled with water.",
      "spec": {
       "template": "concept",
       "concept_id": "water_table"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://pubs.usgs.gov/circ/circ1139/",
      "position": 30,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
@@ -2319,17 +2495,14 @@
      "kind": "concept",
      "topic": "groundwater",
      "ask": "capillary",
-     "stem": "The capillary fringe is",
-     "question_type": "single_choice",
-     "choices": [
-      "the zone just above the water table where water is drawn upward into small pores",
-      "the surface of a perched water table",
-      "the zone below the water table filled with air",
-      "the confining layer of an aquifer"
-     ],
-     "correct_index": 0,
+     "stem": "Define the capillary fringe and explain why it can lie above the water table.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "the zone just above the water table where water is drawn upward into small pores",
-     "accepted": [],
+     "accepted": [
+      "the zone just above the water table where water is drawn upward into small pores"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -2350,13 +2523,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: the zone just above the water table where water is drawn upward into small pores. Award 1 point for zone above the water table; award 1 point for capillary forces draw water into small pores. Score each element independently; zero if neither is correct.",
      "explanation": "Surface tension lifts water above the water table.",
      "spec": {
       "template": "concept",
       "concept_id": "capillary"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://pubs.usgs.gov/circ/circ1139/",
      "position": 31,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
@@ -2480,17 +2655,14 @@
      "kind": "concept",
      "topic": "karst",
      "ask": "karst_origin",
-     "stem": "Karst landscapes form chiefly when",
-     "question_type": "single_choice",
-     "choices": [
-      "lava flows crack as they cool",
-      "glaciers scour bedrock",
-      "rivers deposit thick sand layers",
+     "stem": "Explain the chemical process that produces karst in limestone.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "slightly acidic water dissolves soluble rock such as limestone",
+     "accepted": [
       "slightly acidic water dissolves soluble rock such as limestone"
      ],
-     "correct_index": 3,
-     "answer": "slightly acidic water dissolves soluble rock such as limestone",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -2511,13 +2683,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: slightly acidic water dissolves soluble rock such as limestone. Award 1 point for dissolution of soluble carbonate rock; award 1 point for slightly acidic water, commonly carbonic acid from dissolved CO2. Score each element independently; zero if neither is correct.",
      "explanation": "Carbonic acid in rain and soil water dissolves calcium carbonate.",
      "spec": {
       "template": "concept",
       "concept_id": "karst_origin"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
      "position": 34,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
@@ -2528,16 +2702,13 @@
      "topic": "lakes",
      "ask": "thermo_layer",
      "stem": "Use the figure below. Temperature was measured every 2 m of depth in a deep temperate lake in July and again in January (the lake was ice-covered in January). The thermocline is the layer in which temperature changes fastest with depth. Between which depths is the July thermocline (the steepest 2-m layer)?",
-     "question_type": "single_choice",
-     "choices": [
-      "4 to 6 m",
-      "6 to 8 m",
-      "8 to 10 m",
-      "12 to 14 m"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "6 to 8 m",
-     "accepted": [],
+     "accepted": [
+      "6 to 8 m"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -2558,9 +2729,81 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 6 to 8 m. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Largest drop, 7.2 C, over 6 to 8 m.",
      "scenario": "dp-orig-hydro-1-lakestrat",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
+     "grading_context": {
+      "figure_kind": "lakestrat",
+      "data": {
+       "depth_m": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+       ],
+       "temp_july_c": [
+        25.7,
+        25.6,
+        25.5,
+        25.4,
+        18.2,
+        13.8,
+        13.7,
+        13.6,
+        13.4,
+        13.3,
+        13.2
+       ],
+       "temp_january_c": [
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ],
+       "shown": [
+        25.7,
+        25.6,
+        25.5,
+        25.4,
+        18.2,
+        13.8,
+        13.7,
+        13.6,
+        13.4,
+        13.3,
+        13.2,
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ]
+      },
+      "method_key": "Largest drop, 7.2 C, over 6 to 8 m.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 35,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -2712,6 +2955,76 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-1-lakestrat",
+     "grading_context": {
+      "figure_kind": "lakestrat",
+      "data": {
+       "depth_m": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+       ],
+       "temp_july_c": [
+        25.7,
+        25.6,
+        25.5,
+        25.4,
+        18.2,
+        13.8,
+        13.7,
+        13.6,
+        13.4,
+        13.3,
+        13.2
+       ],
+       "temp_january_c": [
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ],
+       "shown": [
+        25.7,
+        25.6,
+        25.5,
+        25.4,
+        18.2,
+        13.8,
+        13.7,
+        13.6,
+        13.4,
+        13.3,
+        13.2,
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ]
+      },
+      "method_key": "In January the surface water is colder (0.8 C) than the water at 20 m (3.8 C), so colder, less dense water lies over warmer, denser water (water is densest near 4 C); in July it is the other way (25.7 C at the surface, 13.2 C at the bottom).",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 38,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -2781,17 +3094,14 @@
      "kind": "concept",
      "topic": "lakes",
      "ask": "kettle",
-     "stem": "A kettle lake forms when",
-     "question_type": "single_choice",
-     "choices": [
-      "a volcano's crater fills with water",
-      "a river meander is cut off",
-      "a block of stagnant glacial ice buried in sediment melts and leaves a depression",
-      "a fault drops a valley floor"
-     ],
-     "correct_index": 2,
+     "stem": "Explain how a kettle lake basin forms.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "a block of stagnant glacial ice buried in sediment melts and leaves a depression",
-     "accepted": [],
+     "accepted": [
+      "a block of stagnant glacial ice buried in sediment melts and leaves a depression"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -2812,13 +3122,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: a block of stagnant glacial ice buried in sediment melts and leaves a depression. Award 1 point for buried or stranded glacial ice melts; award 1 point for a depression remains and can fill with water. Score each element independently; zero if neither is correct.",
      "explanation": "Kettles are pits left by buried ice.",
      "spec": {
       "template": "concept",
       "concept_id": "kettle"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
      "position": 40,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -2991,17 +3303,14 @@
      "kind": "concept",
      "topic": "wetlands",
      "ask": "bog",
-     "stem": "A bog is best described as",
-     "question_type": "single_choice",
-     "choices": [
-      "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
-      "a forested wetland on a river floodplain",
-      "a wetland dominated by cattails along a lake shore",
-      "a wetland fed by mineral-rich groundwater with neutral water"
-     ],
-     "correct_index": 0,
+     "stem": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
-     "accepted": [],
+     "accepted": [
+      "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -3022,13 +3331,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates. Award 1 point for predominantly precipitation-fed; award 1 point for typically acidic and nutrient-poor conditions. Score each element independently; zero if neither is correct.",
      "explanation": "Rain-fed bogs are low in minerals and acidic.",
      "spec": {
       "template": "concept",
       "concept_id": "bog"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
      "position": 44,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -3152,17 +3463,14 @@
      "kind": "concept",
      "topic": "paleohydrology",
      "ask": "raindrop",
-     "stem": "Raindrop imprints preserved on a bedding surface show that",
-     "question_type": "single_choice",
-     "choices": [
-      "the sediment was deposited by wind",
-      "a glacier covered the surface",
-      "the muddy surface was exposed to air during a rain shower and then buried",
-      "the surface was deep underwater"
-     ],
-     "correct_index": 2,
+     "stem": "What does a convincing set of preserved raindrop imprints indicate about conditions at the sediment surface?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "the muddy surface was exposed to air during a rain shower and then buried",
-     "accepted": [],
+     "accepted": [
+      "the muddy surface was exposed to air during a rain shower and then buried"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -3183,13 +3491,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: the muddy surface was exposed to air during a rain shower and then buried. Award 1 point for sediment surface exposed to air during rainfall; award 1 point for soft sediment records impacts and later burial/preservation retains them. Score each element independently; zero if neither is correct.",
      "explanation": "They record subaerial exposure.",
      "spec": {
       "template": "concept",
       "concept_id": "raindrop"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://cmgds.marine.usgs.gov/data/seds/bedforms/animation.html",
      "position": 47,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
@@ -3410,6 +3720,52 @@
       "S10"
      ],
      "scenario": "dp-orig-hydro-1-wq_do",
+     "grading_context": {
+      "figure_kind": "wq_do",
+      "data": {
+       "km": [
+        -10,
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+       ],
+       "do_mgl": [
+        9.0,
+        9.0,
+        4.1,
+        3.1,
+        3.6,
+        4.7,
+        5.7,
+        6.6,
+        7.3,
+        7.8
+       ],
+       "csat": 9.4,
+       "standard": 5.0,
+       "shown": [
+        9.0,
+        9.0,
+        4.1,
+        3.1,
+        3.6,
+        4.7,
+        5.7,
+        6.6,
+        7.3,
+        7.8,
+        9.4
+       ]
+      },
+      "method_key": "DO below 5.0: ['S3', 'S4', 'S5', 'S6'].",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 49,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -3433,17 +3789,14 @@
      "kind": "concept",
      "topic": "water_quality",
      "ask": "dam_downstream",
-     "stem": "Immediately downstream of a large dam, a river typically",
-     "question_type": "single_choice",
-     "choices": [
-      "builds up its bed with extra sediment",
-      "loses all of its flow",
-      "becomes more turbid with fine silt",
-      "erodes its bed and banks, because the reservoir traps most of the sediment"
+     "stem": "A reservoir traps sediment but releases flows capable of moving bed material. Predict a downstream channel response and explain the sediment-budget mechanism.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "If releases can entrain bed material while incoming sediment supply is reduced, the channel can lose stored sediment through bed degradation or incision. Bank erosion is also possible but depends on channel and bank conditions.",
+     "accepted": [
+      "If releases can entrain bed material while incoming sediment supply is reduced, the channel can lose stored sediment through bed degradation or incision. Bank erosion is also possible but depends on channel and bank conditions."
      ],
-     "correct_index": 3,
-     "answer": "erodes its bed and banks, because the reservoir traps most of the sediment",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -3464,13 +3817,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: If releases can entrain bed material while incoming sediment supply is reduced, the channel can lose stored sediment through bed degradation or incision. Bank erosion is also possible but depends on channel and bank conditions.. Award 1 point for reservoir reduces downstream sediment supply; award 1 point for competent releases can cause net erosion or incision; bank erosion is optional. Score each element independently; zero if neither is correct.",
      "explanation": "Clear, sediment-starved water regains its load by erosion.",
      "spec": {
       "template": "concept",
       "concept_id": "dam_downstream"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/contamination-groundwater",
      "position": 50,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -3578,17 +3933,15 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "flow_dir",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. In which general direction is the groundwater flowing across the mapped area?",
-     "question_type": "single_choice",
-     "choices": [
-      "Toward the southeast",
-      "Toward the northwest",
-      "Toward the southwest",
-      "Toward the northeast"
-     ],
-     "correct_index": 3,
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. In which general direction is the groundwater flowing across the mapped area?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Toward the northeast",
-     "accepted": [],
+     "accepted": [
+      "Toward the northeast",
+      "northeast"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -3609,9 +3962,51 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Toward the northeast. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Groundwater flows from high head to low head, at right angles to the contours.",
      "scenario": "dp-orig-hydro-1-potentio",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/how-streamflow-measured",
+     "grading_context": {
+      "figure_kind": "potentio",
+      "data": {
+       "wells": [
+        {
+         "name": "W1",
+         "x": 1700,
+         "y": 1000,
+         "head": 117.7
+        },
+        {
+         "name": "W2",
+         "x": 500,
+         "y": 600,
+         "head": 131.7
+        },
+        {
+         "name": "W3",
+         "x": 800,
+         "y": 1600,
+         "head": 121.1
+        }
+       ],
+       "domain_m": 2000,
+       "K_m_per_day": 30,
+       "shown": [
+        117.7,
+        131.7,
+        121.1,
+        1700,
+        500,
+        800,
+        1000,
+        600,
+        1600
+       ]
+      },
+      "method_key": "Groundwater flows from high head to low head, at right angles to the contours.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 53,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
@@ -3635,7 +4030,7 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "pair_gradient",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The hydraulic gradient between two wells is the difference in hydraulic head divided by the straight-line distance between them. What is the hydraulic gradient between W2 and W3? Give the number only, in m/km, rounded to 1 decimal place.",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. The hydraulic gradient between two wells is the difference in hydraulic head divided by the straight-line distance between them. What is the hydraulic gradient between W2 and W3? Give the number only, in m/km, rounded to 1 decimal place.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
@@ -3688,7 +4083,7 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "darcy",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / distance), calculate the specific discharge q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / straight-line distance), calculate the magnitude of the Darcy-flux component along that well-pair line: |q_parallel| = K x |i_parallel|. This is not the total flux magnitude, because the line need not follow groundwater flow. Give the number only, in m/day, rounded to 2 decimal places.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
@@ -3711,7 +4106,7 @@
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "q = 30 x 0.0102.",
+     "explanation": "Directional component magnitude = 30 x 0.0102; the full head-gradient vector determines total flux.",
      "decimals": 2,
      "scenario": "dp-orig-hydro-1-potentio",
      "position": 55,
@@ -3791,13 +4186,13 @@
     "figure_items": 30,
     "figure_share": 0.536,
     "figures": 11,
-    "single_choice_share": 0.536,
+    "single_choice_share": 0.214,
     "numeric_share": 0.411,
-    "short_answer_items": 3,
+    "short_answer_items": 21,
     "type_count": {
      "numeric": 23,
-     "short_answer": 3,
-     "single_choice": 30
+     "short_answer": 21,
+     "single_choice": 12
     },
     "topic_count": {
      "climatic_controls": 4,
@@ -3844,7 +4239,7 @@
    "test_id": "dp-orig-hydro-2",
    "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 2",
    "seed": 20271002,
-   "duration_minutes": 55,
+   "duration_minutes": 50,
    "scenarios": [
     {
      "scenario": "dp-orig-hydro-2-budget",
@@ -4901,6 +5296,60 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-2-budget",
+     "grading_context": {
+      "figure_kind": "budget",
+      "data": {
+       "years": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "p_mm": [
+        1180,
+        1390,
+        940,
+        1210,
+        1130
+       ],
+       "et_mm": [
+        740,
+        620,
+        540,
+        460,
+        590
+       ],
+       "q_mm": [
+        360,
+        840,
+        440,
+        840,
+        670
+       ],
+       "area_km2": 180,
+       "shown": [
+        1180,
+        1390,
+        940,
+        1210,
+        1130,
+        740,
+        620,
+        540,
+        460,
+        590,
+        360,
+        840,
+        440,
+        840,
+        670,
+        180
+       ]
+      },
+      "method_key": "Storage rose in water year 1 because precipitation (1180 mm) exceeded evapotranspiration plus outflow (740 + 360 = 1100 mm); dS = P - ET - Q = 80 mm, a gain.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 4,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
@@ -5015,17 +5464,14 @@
      "kind": "concept",
      "topic": "hydrologic_cycle",
      "ask": "ice_residence",
-     "stem": "Which of these reservoirs has the longest average residence time for water?",
-     "question_type": "single_choice",
-     "choices": [
-      "Large ice sheets",
-      "The atmosphere",
-      "Rivers",
-      "Soil moisture"
+     "stem": "Explain why water stored in an ice sheet can have a longer residence time than water in a river.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Large ice sheets can store a large volume relative to the water leaving through melt and ice flow each year, so their storage-to-throughput timescale can be much longer than a river's. Individual water molecules need not have that same age.",
+     "accepted": [
+      "Large ice sheets can store a large volume relative to the water leaving through melt and ice flow each year, so their storage-to-throughput timescale can be much longer than a river's. Individual water molecules need not have that same age."
      ],
-     "correct_index": 0,
-     "answer": "Large ice sheets",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -5046,13 +5492,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Large ice sheets can store a large volume relative to the water leaving through melt and ice flow each year, so their storage-to-throughput timescale can be much longer than a river's. Individual water molecules need not have that same age.. Award 1 point for large storage relative to throughput; award 1 point for long exchange timescale compared with a river; not every molecule has that age. Score each element independently; zero if neither is correct.",
      "explanation": "Ice sheets hold water for thousands of years; the atmosphere for about a week.",
      "spec": {
       "template": "concept",
       "concept_id": "ice_residence"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
      "position": 7,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
@@ -5063,16 +5511,13 @@
      "topic": "climatic_controls",
      "ask": "shadow",
      "stem": "Use the figure below. Six weather stations lie on a west-to-east line across a mountain range. Prevailing winds blow from the west. The table gives each station's elevation, mean annual precipitation (P) and potential evapotranspiration (PET). Which station lies deepest in the rain shadow (the driest station downwind of the crest)?",
-     "question_type": "single_choice",
-     "choices": [
-      "S1",
-      "S3",
-      "S4",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "S6",
+     "accepted": [
       "S6"
      ],
-     "correct_index": 3,
-     "answer": "S6",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -5093,9 +5538,79 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: S6. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Leeward stations: P = [790, 380, 210].",
      "scenario": "dp-orig-hydro-2-climate",
+     "response_format": "written_identification",
+     "science_source": "https://www.weather.gov/safety/winter-lake-effect-snow",
+     "grading_context": {
+      "figure_kind": "climate",
+      "data": {
+       "names": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+       ],
+       "x_km": [
+        0,
+        35,
+        70,
+        95,
+        130,
+        220
+       ],
+       "elev_m": [
+        60,
+        650,
+        1900,
+        1000,
+        520,
+        450
+       ],
+       "p_mm": [
+        590,
+        1350,
+        2360,
+        790,
+        380,
+        210
+       ],
+       "pet_mm": [
+        970,
+        810,
+        500,
+        820,
+        970,
+        1250
+       ],
+       "wind_from": "west",
+       "shown": [
+        590,
+        1350,
+        2360,
+        790,
+        380,
+        210,
+        970,
+        810,
+        500,
+        820,
+        970,
+        1250,
+        60,
+        650,
+        1900,
+        1000,
+        520,
+        450
+       ]
+      },
+      "method_key": "Leeward stations: P = [790, 380, 210].",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 8,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
@@ -5225,17 +5740,14 @@
      "kind": "concept",
      "topic": "climatic_controls",
      "ask": "lake_effect",
-     "stem": "Lake-effect snow forms when",
-     "question_type": "single_choice",
-     "choices": [
-      "a lake freezes and releases stored heat to the air",
-      "snow melted on the lake is evaporated and falls back on the lake only",
-      "cold dry air crosses a relatively warm lake, picks up moisture and heat, and drops snow on the downwind shore",
-      "warm moist air rises over a mountain range beside the lake"
+     "stem": "Explain how cold air passing over a relatively warm, ice-free lake can increase precipitation downwind.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Cold air gains heat and moisture while crossing relatively warm, ice-free water. Enhanced instability and ascent favor condensation and cloud formation, increasing precipitation downwind. The precipitation may be rain or snow depending on temperatures; snow is a common cold-season outcome.",
+     "accepted": [
+      "Cold air gains heat and moisture while crossing relatively warm, ice-free water. Enhanced instability and ascent favor condensation and cloud formation, increasing precipitation downwind. The precipitation may be rain or snow depending on temperatures; snow is a common cold-season outcome."
      ],
-     "correct_index": 2,
-     "answer": "cold dry air crosses a relatively warm lake, picks up moisture and heat, and drops snow on the downwind shore",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -5256,13 +5768,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Cold air gains heat and moisture while crossing relatively warm, ice-free water. Enhanced instability and ascent favor condensation and cloud formation, increasing precipitation downwind. The precipitation may be rain or snow depending on temperatures; snow is a common cold-season outcome.. Award 1 point for cold air acquires heat and moisture over relatively warm ice-free water; award 1 point for instability/ascent and condensation can produce enhanced downwind precipitation. Score each element independently; zero if neither is correct.",
      "explanation": "The lake supplies the moisture and heat.",
      "spec": {
       "template": "concept",
       "concept_id": "lake_effect"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.weather.gov/safety/winter-lake-effect-snow",
      "position": 11,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
@@ -5315,17 +5829,16 @@
      "kind": "concept",
      "topic": "drainage_networks",
      "ask": "dendritic",
-     "stem": "A dendritic (tree-like) drainage pattern most often develops on",
-     "question_type": "single_choice",
-     "choices": [
-      "alternating folded rock layers",
-      "parallel fault-bounded valleys",
-      "a single volcanic cone",
-      "rock or sediment of fairly uniform resistance with little structural control"
+     "stem": "Name the branching, tree-like drainage pattern that commonly develops on relatively uniform substrate.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Dendritic drainage is a branching, tree-like pattern commonly associated with relatively uniform resistance and little structural control.",
+     "accepted": [
+      "Dendritic drainage is a branching, tree-like pattern commonly associated with relatively uniform resistance and little structural control.",
+      "dendritic",
+      "dendritic drainage"
      ],
-     "correct_index": 3,
-     "answer": "rock or sediment of fairly uniform resistance with little structural control",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -5346,13 +5859,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
-     "explanation": "Without structural control, streams branch randomly.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Dendritic drainage is a branching, tree-like pattern commonly associated with relatively uniform resistance and little structural control.. Award 2 points for the correct identification or equivalent term; zero for another identification.",
+     "explanation": "Relatively uniform resistance and weak structural control allow a tree-like network guided by local slopes and drainage processes.",
      "spec": {
       "template": "concept",
       "concept_id": "dendritic"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
      "position": 13,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -5362,17 +5877,18 @@
      "kind": "concept",
      "topic": "drainage_networks",
      "ask": "second_order",
-     "stem": "In Strahler stream ordering, the stream formed where two first-order streams join is",
-     "question_type": "single_choice",
-     "choices": [
-      "a tributary with no order",
-      "still a first-order stream",
-      "a third-order stream",
-      "a second-order stream"
-     ],
-     "correct_index": 3,
+     "stem": "Under Strahler ordering, what downstream order results when two first-order tributaries join?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "a second-order stream",
-     "accepted": [],
+     "accepted": [
+      "2",
+      "a second-order stream",
+      "order 2",
+      "second order",
+      "second-order"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -5393,13 +5909,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: a second-order stream. Award 2 points for the correct identification or equivalent term; zero for another identification.",
      "explanation": "Two streams of equal order n join to make order n + 1.",
      "spec": {
       "template": "concept",
       "concept_id": "second_order"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
      "position": 14,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -5621,17 +6139,14 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "pointbar",
-     "stem": "Point bars are deposited",
-     "question_type": "single_choice",
-     "choices": [
-      "on the inside of meander bends, where the current is slow",
-      "only in braided streams",
-      "at the mouth of a stream where it enters the sea",
-      "on the outside of meander bends"
+     "stem": "On which side of a meander does a point bar form, and what process builds it?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "A point bar grows by sediment deposition on the inside of a meander.",
+     "accepted": [
+      "A point bar grows by sediment deposition on the inside of a meander."
      ],
-     "correct_index": 0,
-     "answer": "on the inside of meander bends, where the current is slow",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -5652,13 +6167,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: A point bar grows by sediment deposition on the inside of a meander.. Award 1 point for inside of the meander bend; award 1 point for sediment deposition. Score each element independently; zero if neither is correct.",
      "explanation": "Slower water drops sediment on the inner bank.",
      "spec": {
       "template": "concept",
       "concept_id": "pointbar"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 19,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -5668,17 +6185,14 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "braided",
-     "stem": "Braided channels are most likely where a stream has",
-     "question_type": "single_choice",
-     "choices": [
-      "a single deep channel in bedrock",
-      "an abundant coarse bed load and easily eroded banks",
-      "a very low gradient and cohesive muddy banks",
-      "a clear-water discharge from a dam"
+     "stem": "Describe a braided channel planform and one condition that favors it.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "A braided river has multiple interweaving channels separated by mobile sediment bars; abundant sediment supply relative to transport capacity and erodible banks can favor braiding.",
+     "accepted": [
+      "A braided river has multiple interweaving channels separated by mobile sediment bars; abundant sediment supply relative to transport capacity and erodible banks can favor braiding."
      ],
-     "correct_index": 1,
-     "answer": "an abundant coarse bed load and easily eroded banks",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -5699,13 +6213,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: A braided river has multiple interweaving channels separated by mobile sediment bars; abundant sediment supply relative to transport capacity and erodible banks can favor braiding.. Award 1 point for multiple interweaving channels around mobile bars; award 1 point for abundant sediment supply relative to transport capacity or erodible banks. Score each element independently; zero if neither is correct.",
      "explanation": "Excess load builds bars that split the flow.",
      "spec": {
       "template": "concept",
       "concept_id": "braided"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 20,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -5794,6 +6310,235 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-2-hydro_compare",
+     "grading_context": {
+      "figure_kind": "hydro_compare",
+      "data": {
+       "hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+       ],
+       "rain_mm": [
+        0,
+        0,
+        8,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "q_a": [
+        24,
+        24,
+        24,
+        24,
+        160,
+        87,
+        38,
+        26,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+       ],
+       "q_b": [
+        24,
+        24,
+        24,
+        24,
+        38,
+        65,
+        85,
+        91,
+        87,
+        77,
+        66,
+        55,
+        46,
+        40,
+        35,
+        31,
+        29,
+        27,
+        26,
+        25,
+        25,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+       ],
+       "baseflow": 24,
+       "shown": [
+        24,
+        24,
+        24,
+        24,
+        160,
+        87,
+        38,
+        26,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        38,
+        65,
+        85,
+        91,
+        87,
+        77,
+        66,
+        55,
+        46,
+        40,
+        35,
+        31,
+        29,
+        27,
+        26,
+        25,
+        25,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        0,
+        0,
+        8,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24
+       ]
+      },
+      "method_key": "Watershed A is more likely the paved suburb: its lag time is 1 h against 4 h and its peak discharge is 160 m^3/s against 91 m^3/s, because impervious surfaces prevent infiltration and send runoff to the stream faster.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 22,
      "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
      "tiebreaker": false,
@@ -5988,6 +6733,41 @@
       "OW5"
      ],
      "scenario": "dp-orig-hydro-2-drawdown",
+     "grading_context": {
+      "figure_kind": "drawdown",
+      "data": {
+       "swl": 84.0,
+       "r_m": [
+        10,
+        25,
+        60,
+        120,
+        250
+       ],
+       "level_m": [
+        80.4,
+        81.5,
+        82.6,
+        83.4,
+        84.0
+       ],
+       "shown": [
+        80.4,
+        81.5,
+        82.6,
+        83.4,
+        84.0,
+        84.0,
+        10,
+        25,
+        60,
+        120,
+        250
+       ]
+      },
+      "method_key": "No drawdown = water level equal to the pre-pumping level.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 26,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
@@ -6458,17 +7238,14 @@
      "kind": "concept",
      "topic": "karst",
      "ask": "karst_vulnerable",
-     "stem": "Groundwater in karst aquifers is especially vulnerable to contamination because",
-     "question_type": "single_choice",
-     "choices": [
-      "limestone neutralises every pollutant",
-      "karst has no water table",
-      "sinkholes and conduits let surface water reach the aquifer quickly with little filtering",
-      "the water moves too slowly to carry pollutants"
-     ],
-     "correct_index": 2,
+     "stem": "Explain why a spill entering a karst sinkhole can threaten a connected spring quickly.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "sinkholes and conduits let surface water reach the aquifer quickly with little filtering",
-     "accepted": [],
+     "accepted": [
+      "sinkholes and conduits let surface water reach the aquifer quickly with little filtering"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -6489,13 +7266,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: sinkholes and conduits let surface water reach the aquifer quickly with little filtering. Award 1 point for rapid connection through sinkholes/conduits to groundwater or springs; award 1 point for limited filtration or short travel time leaves less attenuation opportunity. Score each element independently; zero if neither is correct.",
      "explanation": "Water moves through open conduits, not slowly through soil.",
      "spec": {
       "template": "concept",
       "concept_id": "karst_vulnerable"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
      "position": 36,
      "section": "Karst (3.g.vi)",
      "tiebreaker": false,
@@ -6506,16 +7285,13 @@
      "topic": "lakes",
      "ask": "thermo_layer",
      "stem": "Use the figure below. Temperature was measured every 2 m of depth in a deep temperate lake in July and again in January (the lake was ice-covered in January). The thermocline is the layer in which temperature changes fastest with depth. Between which depths is the July thermocline (the steepest 2-m layer)?",
-     "question_type": "single_choice",
-     "choices": [
-      "4 to 6 m",
-      "6 to 8 m",
-      "8 to 10 m",
-      "12 to 14 m"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "6 to 8 m",
-     "accepted": [],
+     "accepted": [
+      "6 to 8 m"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -6536,9 +7312,81 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 6 to 8 m. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Largest drop, 5.2 C, over 6 to 8 m.",
      "scenario": "dp-orig-hydro-2-lakestrat",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
+     "grading_context": {
+      "figure_kind": "lakestrat",
+      "data": {
+       "depth_m": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+       ],
+       "temp_july_c": [
+        25.9,
+        25.8,
+        25.7,
+        22.2,
+        17.0,
+        16.9,
+        16.8,
+        16.7,
+        16.5,
+        16.4,
+        16.3
+       ],
+       "temp_january_c": [
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ],
+       "shown": [
+        25.9,
+        25.8,
+        25.7,
+        22.2,
+        17.0,
+        16.9,
+        16.8,
+        16.7,
+        16.5,
+        16.4,
+        16.3,
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ]
+      },
+      "method_key": "Largest drop, 5.2 C, over 6 to 8 m.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 37,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -6714,17 +7562,14 @@
      "kind": "concept",
      "topic": "lakes",
      "ask": "turnover",
-     "stem": "Fall turnover in a temperate lake occurs when",
-     "question_type": "single_choice",
-     "choices": [
-      "inflowing streams stop flowing",
-      "the surface water cools until its density matches the deeper water, and wind can mix the whole lake",
-      "the thermocline becomes steeper",
-      "ice forms over the surface"
-     ],
-     "correct_index": 1,
+     "stem": "Explain how autumn cooling and wind can produce turnover in a temperate dimictic lake.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "the surface water cools until its density matches the deeper water, and wind can mix the whole lake",
-     "accepted": [],
+     "accepted": [
+      "the surface water cools until its density matches the deeper water, and wind can mix the whole lake"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -6745,13 +7590,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: the surface water cools until its density matches the deeper water, and wind can mix the whole lake. Award 1 point for surface cooling reduces the density contrast in a dimictic lake; award 1 point for wind can mix water through the weakened stratification. Score each element independently; zero if neither is correct.",
      "explanation": "Mixing is possible when density differences vanish.",
      "spec": {
       "template": "concept",
       "concept_id": "turnover"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
      "position": 41,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -6811,16 +7658,13 @@
      "topic": "wetlands",
      "ask": "peak_month",
      "stem": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. In which month was the water level highest at Site X?",
-     "question_type": "single_choice",
-     "choices": [
-      "Jul",
-      "May",
-      "Jun",
-      "Dec"
-     ],
-     "correct_index": 2,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Jun",
-     "accepted": [],
+     "accepted": [
+      "Jun"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -6841,9 +7685,86 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Jun. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Highest at Jun (44 cm).",
      "scenario": "dp-orig-hydro-2-wetland",
+     "response_format": "written_identification",
+     "science_source": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
+     "grading_context": {
+      "figure_kind": "wetland",
+      "data": {
+       "months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+       ],
+       "site_x_cm": [
+        -57,
+        -41,
+        -16,
+        12,
+        33,
+        44,
+        36,
+        18,
+        -15,
+        -42,
+        -58,
+        -65
+       ],
+       "site_y_cm": [
+        -15,
+        -42,
+        -22,
+        -27,
+        -16,
+        -48,
+        -46,
+        -31,
+        -43,
+        -17,
+        -14,
+        -38
+       ],
+       "shown": [
+        -57,
+        -41,
+        -16,
+        12,
+        33,
+        44,
+        36,
+        18,
+        -15,
+        -42,
+        -58,
+        -65,
+        -15,
+        -42,
+        -22,
+        -27,
+        -16,
+        -48,
+        -46,
+        -31,
+        -43,
+        -17,
+        -14,
+        -38
+       ]
+      },
+      "method_key": "Highest at Jun (44 cm).",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 43,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -6924,17 +7845,14 @@
      "kind": "concept",
      "topic": "wetlands",
      "ask": "fen",
-     "stem": "Compared with a bog, a fen",
-     "question_type": "single_choice",
-     "choices": [
-      "receives water only from rain",
-      "is fed by groundwater or surface water, so it is less acidic and richer in nutrients",
-      "has no peat",
-      "is always forested"
+     "stem": "Compare a fen's water and mineral supply with a rain-fed bog's. Avoid assuming every fen has the same pH.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Fens receive mineral-bearing groundwater or surface inflow as well as precipitation; bogs depend mainly on precipitation. Fens are generally less acidic and more mineral-rich, but their pH varies.",
+     "accepted": [
+      "Fens receive mineral-bearing groundwater or surface inflow as well as precipitation; bogs depend mainly on precipitation. Fens are generally less acidic and more mineral-rich, but their pH varies."
      ],
-     "correct_index": 1,
-     "answer": "is fed by groundwater or surface water, so it is less acidic and richer in nutrients",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -6955,13 +7873,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Fens receive mineral-bearing groundwater or surface inflow as well as precipitation; bogs depend mainly on precipitation. Fens are generally less acidic and more mineral-rich, but their pH varies.. Award 1 point for fen receives mineral-bearing groundwater or surface inflow; award 1 point for rain-fed bog has lower mineral inputs; pH is variable and not a fixed required value. Score each element independently; zero if neither is correct.",
      "explanation": "Mineral-bearing inflow supports a more diverse community.",
      "spec": {
       "template": "concept",
       "concept_id": "fen"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
      "position": 45,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -7073,17 +7993,14 @@
      "kind": "concept",
      "topic": "paleohydrology",
      "ask": "crossbed",
-     "stem": "Large-scale cross-bedding in a river sandstone records",
-     "question_type": "single_choice",
-     "choices": [
-      "migrating dunes or bars in a current of water",
-      "drying and shrinkage of mud",
-      "the growth of stalagmites",
-      "quiet settling of clay in a deep lake"
+     "stem": "In a river sandstone, what process produces cross-bedding, and what can foreset orientation reveal?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Migrating subaqueous dunes or bars deposit inclined foresets on their lee faces; foresets generally dip downstream and can indicate paleoflow direction in a supported river interpretation.",
+     "accepted": [
+      "Migrating subaqueous dunes or bars deposit inclined foresets on their lee faces; foresets generally dip downstream and can indicate paleoflow direction in a supported river interpretation."
      ],
-     "correct_index": 0,
-     "answer": "migrating dunes or bars in a current of water",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -7104,13 +8021,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Migrating subaqueous dunes or bars deposit inclined foresets on their lee faces; foresets generally dip downstream and can indicate paleoflow direction in a supported river interpretation.. Award 1 point for migration of dunes or bars deposits inclined foresets; award 1 point for foreset dip can indicate downstream paleoflow under the stated river interpretation. Score each element independently; zero if neither is correct.",
      "explanation": "Foresets are the former lee faces of bedforms.",
      "spec": {
       "template": "concept",
       "concept_id": "crossbed"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://cmgds.marine.usgs.gov/data/seds/bedforms/animation.html",
      "position": 48,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
@@ -7120,17 +8039,14 @@
      "kind": "concept",
      "topic": "water_quality",
      "ask": "do_decay",
-     "stem": "Why does dissolved oxygen fall in a river downstream of an outfall carrying organic waste?",
-     "question_type": "single_choice",
-     "choices": [
-      "Fish remove oxygen faster than it enters",
-      "The waste heats the water, which makes it denser",
-      "Bacteria that decompose the waste use up dissolved oxygen",
-      "Oxygen is absorbed by clay minerals"
-     ],
-     "correct_index": 2,
+     "stem": "Explain how an input of biodegradable organic waste can lower dissolved oxygen downstream.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Bacteria that decompose the waste use up dissolved oxygen",
-     "accepted": [],
+     "accepted": [
+      "Bacteria that decompose the waste use up dissolved oxygen"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -7151,13 +8067,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Bacteria that decompose the waste use up dissolved oxygen. Award 1 point for microbial decomposition of organic material; award 1 point for respiration consumes dissolved oxygen, increasing oxygen demand. Score each element independently; zero if neither is correct.",
      "explanation": "Biochemical oxygen demand.",
      "spec": {
       "template": "concept",
       "concept_id": "do_decay"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/contamination-groundwater",
      "position": 49,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -7167,17 +8085,14 @@
      "kind": "concept",
      "topic": "water_quality",
      "ask": "impervious",
-     "stem": "Replacing forest with paved surfaces most directly",
-     "question_type": "single_choice",
-     "choices": [
-      "reduces infiltration and increases surface runoff",
-      "increases groundwater recharge",
-      "lowers peak discharge",
-      "reduces the speed of runoff"
-     ],
-     "correct_index": 0,
+     "stem": "For similar rainfall, state how replacing permeable forest soil with pavement usually changes infiltration and surface runoff.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "reduces infiltration and increases surface runoff",
-     "accepted": [],
+     "accepted": [
+      "reduces infiltration and increases surface runoff"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -7198,13 +8113,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: reduces infiltration and increases surface runoff. Award 1 point for reduced infiltration; award 1 point for increased surface runoff for comparable rainfall. Score each element independently; zero if neither is correct.",
      "explanation": "Pavement is impermeable.",
      "spec": {
       "template": "concept",
       "concept_id": "impervious"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/contamination-groundwater",
      "position": 50,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -7214,17 +8131,14 @@
      "kind": "concept",
      "topic": "water_quality",
      "ask": "nonpoint",
-     "stem": "Which is a nonpoint source of water pollution?",
-     "question_type": "single_choice",
-     "choices": [
-      "A leaking tank at a single industrial site",
-      "Fertiliser washed off farm fields by rain",
-      "A factory's discharge pipe",
-      "Effluent from a sewage-plant outfall pipe"
+     "stem": "Give one example of a nonpoint pollution source and explain why it is classified as nonpoint.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Rainfall washing fertilizer from many farm fields is a nonpoint source because the input comes from a diffuse area rather than one discrete discharge outlet.",
+     "accepted": [
+      "Rainfall washing fertilizer from many farm fields is a nonpoint source because the input comes from a diffuse area rather than one discrete discharge outlet."
      ],
-     "correct_index": 1,
-     "answer": "Fertiliser washed off farm fields by rain",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -7245,13 +8159,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Rainfall washing fertilizer from many farm fields is a nonpoint source because the input comes from a diffuse area rather than one discrete discharge outlet.. Award 1 point for valid diffuse example such as runoff from many farm fields; award 1 point for spread-out source rather than a discrete outfall. Score each element independently; zero if neither is correct.",
      "explanation": "Nonpoint pollution comes from diffuse areas, not a single pipe.",
      "spec": {
       "template": "concept",
       "concept_id": "nonpoint"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/contamination-groundwater",
      "position": 51,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -7261,17 +8177,15 @@
      "kind": "topo",
      "topic": "measurement_maps",
      "ask": "flow_dir",
-     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart and every contour is labelled in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. In which general direction does the stream flow across the map?",
-     "question_type": "single_choice",
-     "choices": [
-      "Toward the southwest",
-      "Toward the northwest",
-      "Toward the southeast",
-      "Toward the northeast"
-     ],
-     "correct_index": 3,
+     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart. Contour labels and the stated contour interval give elevations in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. In which general direction does the stream flow across the map?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Toward the northeast",
-     "accepted": [],
+     "accepted": [
+      "Toward the northeast",
+      "northeast"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -7280,7 +8194,7 @@
      "error_values": [
       [
        "Toward the southwest",
-       "reversed (read V's as pointing downstream)"
+       "reversed (flow toward higher elevation)"
       ],
       [
        "Toward the southeast",
@@ -7292,9 +8206,41 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
-     "explanation": "Contours bend upstream in V shapes; the stream runs toward the northeast.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Toward the northeast. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
+     "explanation": "A is at 300 m and B is at 240 m. The stream runs downhill from A toward B, toward the northeast.",
      "scenario": "dp-orig-hydro-2-topo",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/how-streamflow-measured",
+     "grading_context": {
+      "figure_kind": "topo",
+      "data": {
+       "theta_down": 36.76,
+       "g": 20,
+       "c": 12,
+       "z0": 260,
+       "interval": 20,
+       "A": [
+        1.3,
+        0.9
+       ],
+       "B": [
+        3.1,
+        3.3
+       ],
+       "zA": 300,
+       "zB": 240,
+       "size_km": 5.0,
+       "shown": [
+        300,
+        240,
+        20,
+        12,
+        260
+       ]
+      },
+      "method_key": "A is at 300 m and B is at 240 m. The stream runs downhill from A toward B, toward the northeast.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 52,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
@@ -7318,7 +8264,7 @@
      "kind": "topo",
      "topic": "measurement_maps",
      "ask": "gradient",
-     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart and every contour is labelled in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. Find the elevations of A and B from the contour lines and the distance between them from the coordinates. What is the average stream gradient between A and B? Give the number only, in m/km, rounded to 1 decimal place.",
+     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart. Contour labels and the stated contour interval give elevations in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. Find the elevations of A and B from the contour lines and the distance between them from the coordinates. What is the average stream gradient between A and B? Give the number only, in m/km, rounded to 1 decimal place.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
@@ -7345,7 +8291,7 @@
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "60 m over 3.00 km.",
+     "explanation": "Elevation drop = 60 m; coordinate distance = 3.0000 km. Divide the drop by the full, unrounded coordinate distance, then round only the final gradient to one decimal place.",
      "decimals": 1,
      "scenario": "dp-orig-hydro-2-topo",
      "position": 53,
@@ -7371,7 +8317,7 @@
      "kind": "topo",
      "topic": "measurement_maps",
      "ask": "relief",
-     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart and every contour is labelled in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. How much lower is B than A? Give the number only, in metres.",
+     "stem": "Use the figure below. The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart. Contour labels and the stated contour interval give elevations in metres above sea level. Points A and B lie on the stream channel; the table gives their map coordinates in km. How much lower is B than A? Give the number only, in metres.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
@@ -7474,13 +8420,13 @@
     "figure_items": 29,
     "figure_share": 0.527,
     "figures": 10,
-    "single_choice_share": 0.527,
+    "single_choice_share": 0.218,
     "numeric_share": 0.418,
-    "short_answer_items": 3,
+    "short_answer_items": 20,
     "type_count": {
      "numeric": 23,
-     "short_answer": 3,
-     "single_choice": 29
+     "short_answer": 20,
+     "single_choice": 12
     },
     "topic_count": {
      "climatic_controls": 4,
@@ -7528,7 +8474,7 @@
    "test_id": "dp-orig-hydro-3",
    "title": "Dynamic Planet B 2027 (Earth's Fresh Waters): Original Practice Test 3",
    "seed": 20271003,
-   "duration_minutes": 55,
+   "duration_minutes": 50,
    "scenarios": [
     {
      "scenario": "dp-orig-hydro-3-climate",
@@ -8440,17 +9386,16 @@
      "kind": "concept",
      "topic": "hydrologic_cycle",
      "ask": "groundwater_largest",
-     "stem": "Excluding ice, which is the largest reservoir of fresh water on the continents?",
-     "question_type": "single_choice",
-     "choices": [
-      "Freshwater lakes",
-      "Rivers and streams",
-      "Groundwater",
-      "Soil moisture"
-     ],
-     "correct_index": 2,
+     "stem": "Excluding ice, name the largest global freshwater reservoir.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Groundwater",
-     "accepted": [],
+     "accepted": [
+      "Groundwater",
+      "ground water",
+      "groundwater"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -8471,13 +9416,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Groundwater. Award 2 points for the correct identification or equivalent term; zero for another identification.",
      "explanation": "Groundwater far exceeds all lakes, rivers and soil moisture.",
      "spec": {
       "template": "concept",
       "concept_id": "groundwater_largest"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
      "position": 3,
      "section": "Hydrologic cycle, water budgets (3.a)",
      "tiebreaker": false,
@@ -8650,17 +9597,14 @@
      "kind": "concept",
      "topic": "climatic_controls",
      "ask": "continentality",
-     "stem": "Compared with a coastal city at the same latitude, a city deep in the interior of a large continent usually has",
-     "question_type": "single_choice",
-     "choices": [
-      "a larger annual temperature range",
-      "higher humidity all year",
-      "a smaller annual temperature range",
-      "milder winters"
+     "stem": "Explain one way distance from an ocean can affect a region's freshwater supply.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "An inland region can have less direct access to ocean moisture and larger seasonal temperature ranges. Precipitation and evapotranspiration therefore vary with circulation, relief, and season; distance from the sea alone does not determine a water budget.",
+     "accepted": [
+      "An inland region can have less direct access to ocean moisture and larger seasonal temperature ranges. Precipitation and evapotranspiration therefore vary with circulation, relief, and season; distance from the sea alone does not determine a water budget."
      ],
-     "correct_index": 0,
-     "answer": "a larger annual temperature range",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -8681,13 +9625,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: An inland region can have less direct access to ocean moisture and larger seasonal temperature ranges. Precipitation and evapotranspiration therefore vary with circulation, relief, and season; distance from the sea alone does not determine a water budget.. Award 1 point for inland location can alter ocean-moisture access or seasonal temperature; award 1 point for a justified consequence for precipitation or evapotranspiration without claiming distance uniquely sets supply. Score each element independently; zero if neither is correct.",
      "explanation": "Land heats and cools faster than water, which moderates coastal climates.",
      "spec": {
       "template": "concept",
       "concept_id": "continentality"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.weather.gov/safety/winter-lake-effect-snow",
      "position": 7,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
@@ -8697,17 +9643,16 @@
      "kind": "concept",
      "topic": "climatic_controls",
      "ask": "playa",
-     "stem": "A playa is best described as",
-     "question_type": "single_choice",
-     "choices": [
-      "a dry lake bed in a closed desert basin that holds shallow water only after heavy rain",
-      "a ridge of sediment built beside a river channel",
-      "a cutoff meander lake on a floodplain",
-      "a permanent freshwater lake in a karst sinkhole"
+     "stem": "Name the flat floor of a closed arid basin that may hold an ephemeral lake and accumulate evaporite deposits.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "A playa is the flat floor of a closed, usually arid basin, which may hold an ephemeral lake and accumulate fine sediment and evaporite deposits.",
+     "accepted": [
+      "A playa is the flat floor of a closed, usually arid basin, which may hold an ephemeral lake and accumulate fine sediment and evaporite deposits.",
+      "playa",
+      "playa lake bed"
      ],
-     "correct_index": 0,
-     "answer": "a dry lake bed in a closed desert basin that holds shallow water only after heavy rain",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -8728,13 +9673,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
-     "explanation": "Evaporation leaves salts and fine sediment on the playa floor.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: A playa is the flat floor of a closed, usually arid basin, which may hold an ephemeral lake and accumulate fine sediment and evaporite deposits.. Award 2 points for the correct identification or equivalent term; zero for another identification.",
+     "explanation": "Runoff and wind supply fine sediment; evaporation concentrates dissolved ions and can precipitate salts on the playa floor.",
      "spec": {
       "template": "concept",
       "concept_id": "playa"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.weather.gov/safety/winter-lake-effect-snow",
      "position": 8,
      "section": "Climatic controls (3.b)",
      "tiebreaker": false,
@@ -8745,16 +9692,13 @@
      "topic": "drainage_networks",
      "ask": "trunk",
      "stem": "Use the figure below. The map shows a stream network drawn from its sources (top) to its mouth (bottom). Use Strahler stream ordering: a stream with no tributaries is first order; two streams of the same order join to make one stream of the next higher order; a stream joined by a lower-order stream keeps its order. What is the Strahler order of the main stream where it leaves the map at the mouth?",
-     "question_type": "single_choice",
-     "choices": [
-      "3",
-      "4",
-      "5",
-      "8"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "4",
-     "accepted": [],
+     "accepted": [
+      "4"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -8775,9 +9719,82 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 4. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Orders present: {1: 9, 2: 5, 3: 2, 4: 1}.",
      "scenario": "dp-orig-hydro-3-strahler",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
+     "grading_context": {
+      "figure_kind": "strahler",
+      "data": {
+       "parent": {
+        "0": null,
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 5,
+        "7": 5,
+        "8": 0,
+        "9": 8,
+        "10": 9,
+        "11": 9,
+        "12": 8,
+        "13": 12,
+        "14": 13,
+        "15": 13,
+        "16": 12
+       },
+       "x": {
+        "3": 0,
+        "4": 1,
+        "2": 0.5,
+        "6": 2,
+        "7": 3,
+        "5": 2.5,
+        "1": 1.5,
+        "10": 4,
+        "11": 5,
+        "9": 4.5,
+        "14": 6,
+        "15": 7,
+        "13": 6.5,
+        "16": 8,
+        "12": 7.25,
+        "8": 5.875,
+        "0": 3.6875
+       },
+       "depth": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 3,
+        "7": 3,
+        "8": 1,
+        "9": 2,
+        "10": 3,
+        "11": 3,
+        "12": 2,
+        "13": 3,
+        "14": 4,
+        "15": 4,
+        "16": 3
+       },
+       "labels": {
+        "P": 12,
+        "Q": 14,
+        "R": 1
+       },
+       "trunk": 0,
+       "shown": []
+      },
+      "method_key": "Orders present: {1: 9, 2: 5, 3: 2, 4: 1}.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 9,
      "section": "Drainage basins and stream networks (3.c)",
      "tiebreaker": false,
@@ -9048,17 +10065,15 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "knickpoint",
-     "stem": "A waterfall or rapids where a stream's longitudinal profile steepens abruptly is called a",
-     "question_type": "single_choice",
-     "choices": [
-      "point bar",
-      "meander scar",
-      "knickpoint",
-      "base level"
-     ],
-     "correct_index": 2,
+     "stem": "Name an abrupt steepening in a river's longitudinal profile, often expressed as a waterfall or rapids.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "knickpoint",
-     "accepted": [],
+     "accepted": [
+      "knick point",
+      "knickpoint"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -9079,13 +10094,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
-     "explanation": "Knickpoints migrate upstream by erosion.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: knickpoint. Award 2 points for the correct identification or equivalent term; zero for another identification.",
+     "explanation": "Knickpoints can migrate upstream by erosion, depending on the controlling geology and flow.",
      "spec": {
       "template": "concept",
       "concept_id": "knickpoint"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 15,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -9095,17 +10112,14 @@
      "kind": "concept",
      "topic": "rivers_streams",
      "ask": "levee",
-     "stem": "Natural levees form because",
-     "question_type": "single_choice",
-     "choices": [
-      "floodwater leaving the channel slows and drops its coarsest sediment next to the bank",
-      "tributaries deposit gravel at junctions",
-      "wind piles sand along rivers",
-      "rivers erode their banks upward during floods"
-     ],
-     "correct_index": 0,
+     "stem": "Explain why natural levees develop beside a channel during overbank floods.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "floodwater leaving the channel slows and drops its coarsest sediment next to the bank",
-     "accepted": [],
+     "accepted": [
+      "floodwater leaving the channel slows and drops its coarsest sediment next to the bank"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -9126,13 +10140,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: floodwater leaving the channel slows and drops its coarsest sediment next to the bank. Award 1 point for overbank flow slows outside the channel; award 1 point for relatively coarse sediment deposits near the bank. Score each element independently; zero if neither is correct.",
      "explanation": "Levees are ridges built from overbank deposits.",
      "spec": {
       "template": "concept",
       "concept_id": "levee"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
      "position": 16,
      "section": "Fluvial processes, channels and landforms (3.d, 3.e)",
      "tiebreaker": false,
@@ -9396,17 +10412,14 @@
      "kind": "concept",
      "topic": "floods_hydrographs",
      "ask": "channelise",
-     "stem": "Straightening and lining a river channel to move water quickly tends to",
-     "question_type": "single_choice",
-     "choices": [
-      "send flood peaks downstream faster and with less attenuation",
-      "reduce flood peaks everywhere downstream",
-      "raise the water table beside the channel",
-      "increase sinuosity"
+     "stem": "Explain how straightening and smoothing a channel can change the timing of a flood wave downstream.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Under otherwise comparable conditions, a shorter flow path can reduce travel time, while smoother lining can reduce resistance. Flood peaks can arrive sooner or undergo less attenuation; downstream conditions and floodplain storage also affect the response.",
+     "accepted": [
+      "Under otherwise comparable conditions, a shorter flow path can reduce travel time, while smoother lining can reduce resistance. Flood peaks can arrive sooner or undergo less attenuation; downstream conditions and floodplain storage also affect the response."
      ],
-     "correct_index": 0,
-     "answer": "send flood peaks downstream faster and with less attenuation",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -9427,13 +10440,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Under otherwise comparable conditions, a shorter flow path can reduce travel time, while smoother lining can reduce resistance. Flood peaks can arrive sooner or undergo less attenuation; downstream conditions and floodplain storage also affect the response.. Award 1 point for shorter or smoother flow path increases routing speed; award 1 point for flood wave can arrive downstream sooner with less attenuation. Score each element independently; zero if neither is correct.",
      "explanation": "A shorter, smoother channel increases velocity.",
      "spec": {
       "template": "concept",
       "concept_id": "channelise"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/100-year-flood",
      "position": 22,
      "section": "Streamflow, floods, hydrographs (3.f, 3.k.iii)",
      "tiebreaker": false,
@@ -9469,6 +10484,44 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-3-aquifer",
+     "grading_context": {
+      "figure_kind": "aquifer",
+      "data": {
+       "wells": [
+        {
+         "name": "W3",
+         "x": 500,
+         "role": "unconfined",
+         "ground": 190.0,
+         "level": 176.0
+        },
+        {
+         "name": "W1",
+         "x": 1500,
+         "role": "confined_dry",
+         "ground": 150.0,
+         "level": 132.0
+        },
+        {
+         "name": "W2",
+         "x": 2500,
+         "role": "confined_flowing",
+         "ground": 108.0,
+         "level": 112.0
+        }
+       ],
+       "shown": [
+        190.0,
+        150.0,
+        108.0,
+        176.0,
+        132.0,
+        112.0
+       ]
+      },
+      "method_key": "W2 flows because the water level in the well (112.0 m) is higher than the ground surface (108.0 m): the confined water's pressure (hydraulic head) lifts it above the land surface.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 23,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
@@ -9893,17 +10946,14 @@
      "kind": "concept",
      "topic": "groundwater",
      "ask": "intrusion",
-     "stem": "Heavy pumping of wells in a coastal aquifer can cause",
-     "question_type": "single_choice",
-     "choices": [
-      "more springs along the shore",
-      "saltwater intrusion into the freshwater aquifer",
-      "a thicker confining layer",
-      "a higher water table near the coast"
+     "stem": "Name a coastal groundwater problem caused by lowering freshwater head through excessive pumping, and explain the mechanism.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Saltwater intrusion can occur when pumping lowers freshwater hydraulic head and weakens the seaward freshwater gradient, allowing saline water to move toward the well or inland.",
+     "accepted": [
+      "Saltwater intrusion can occur when pumping lowers freshwater hydraulic head and weakens the seaward freshwater gradient, allowing saline water to move toward the well or inland."
      ],
-     "correct_index": 1,
-     "answer": "saltwater intrusion into the freshwater aquifer",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -9924,13 +10974,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Saltwater intrusion can occur when pumping lowers freshwater hydraulic head and weakens the seaward freshwater gradient, allowing saline water to move toward the well or inland.. Award 1 point for saltwater intrusion; award 1 point for lower freshwater head allows saline water to move inland or toward a pumped well. Score each element independently; zero if neither is correct.",
      "explanation": "Lower freshwater heads let denser seawater move inland.",
      "spec": {
       "template": "concept",
       "concept_id": "intrusion"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://pubs.usgs.gov/circ/circ1139/",
      "position": 32,
      "section": "Groundwater and aquifers (3.g)",
      "tiebreaker": false,
@@ -10159,16 +11211,13 @@
      "topic": "lakes",
      "ask": "thermo_layer",
      "stem": "Use the figure below. Temperature was measured every 2 m of depth in a deep temperate lake in July and again in January (the lake was ice-covered in January). The thermocline is the layer in which temperature changes fastest with depth. Between which depths is the July thermocline (the steepest 2-m layer)?",
-     "question_type": "single_choice",
-     "choices": [
-      "2 to 4 m",
-      "4 to 6 m",
-      "6 to 8 m",
-      "10 to 12 m"
-     ],
-     "correct_index": 1,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "4 to 6 m",
-     "accepted": [],
+     "accepted": [
+      "4 to 6 m"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -10189,9 +11238,81 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: 4 to 6 m. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Largest drop, 6.8 C, over 4 to 6 m.",
      "scenario": "dp-orig-hydro-3-lakestrat",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
+     "grading_context": {
+      "figure_kind": "lakestrat",
+      "data": {
+       "depth_m": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+       ],
+       "temp_july_c": [
+        23.4,
+        23.3,
+        23.2,
+        16.4,
+        12.3,
+        12.1,
+        12.0,
+        11.9,
+        11.8,
+        11.7,
+        11.5
+       ],
+       "temp_january_c": [
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ],
+       "shown": [
+        23.4,
+        23.3,
+        23.2,
+        16.4,
+        12.3,
+        12.1,
+        12.0,
+        11.9,
+        11.8,
+        11.7,
+        11.5,
+        0.8,
+        1.4,
+        1.8,
+        2.1,
+        2.4,
+        2.6,
+        2.9,
+        3.1,
+        3.4,
+        3.6,
+        3.8
+       ]
+      },
+      "method_key": "Largest drop, 6.8 C, over 4 to 6 m.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 37,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -10359,17 +11480,20 @@
      "kind": "concept",
      "topic": "lakes",
      "ask": "eutrophic",
-     "stem": "Eutrophication of a lake is usually driven by an excess of",
-     "question_type": "single_choice",
-     "choices": [
-      "nutrients such as phosphorus and nitrogen",
-      "dissolved oxygen",
-      "cold water",
-      "calcium carbonate"
-     ],
-     "correct_index": 0,
+     "stem": "Name two nutrients whose excessive delivery can promote lake eutrophication.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "nutrients such as phosphorus and nitrogen",
-     "accepted": [],
+     "accepted": [
+      "N and P",
+      "P and N",
+      "nitrate and phosphate",
+      "nitrogen and phosphorus",
+      "nutrients such as phosphorus and nitrogen",
+      "phosphate and nitrate",
+      "phosphorus and nitrogen"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -10390,13 +11514,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: nutrients such as phosphorus and nitrogen. Award 1 point for nitrogen; award 1 point for phosphorus. Score each element independently; zero if neither is correct.",
      "explanation": "Nutrients feed algal blooms that later consume oxygen when they decay.",
      "spec": {
       "template": "concept",
       "concept_id": "eutrophic"
      },
      "scenario": null,
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/lakes-and-reservoirs",
      "position": 41,
      "section": "Lakes (3.h)",
      "tiebreaker": false,
@@ -10407,16 +11533,13 @@
      "topic": "wetlands",
      "ask": "peak_month",
      "stem": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. In which month was the water level highest at Site X?",
-     "question_type": "single_choice",
-     "choices": [
-      "Sep",
-      "Mar",
-      "Aug",
-      "Oct"
-     ],
-     "correct_index": 0,
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Sep",
-     "accepted": [],
+     "accepted": [
+      "Sep"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -10437,9 +11560,86 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Sep. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Highest at Sep (30 cm).",
      "scenario": "dp-orig-hydro-3-wetland",
+     "response_format": "written_identification",
+     "science_source": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
+     "grading_context": {
+      "figure_kind": "wetland",
+      "data": {
+       "months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+       ],
+       "site_x_cm": [
+        -36,
+        -55,
+        -61,
+        -53,
+        -32,
+        -11,
+        13,
+        28,
+        30,
+        26,
+        9,
+        -12
+       ],
+       "site_y_cm": [
+        -27,
+        -40,
+        -32,
+        -41,
+        -33,
+        -23,
+        -22,
+        -26,
+        -31,
+        -16,
+        -26,
+        -19
+       ],
+       "shown": [
+        -36,
+        -55,
+        -61,
+        -53,
+        -32,
+        -11,
+        13,
+        28,
+        30,
+        26,
+        9,
+        -12,
+        -27,
+        -40,
+        -32,
+        -41,
+        -33,
+        -23,
+        -22,
+        -26,
+        -31,
+        -16,
+        -26,
+        -19
+       ]
+      },
+      "method_key": "Highest at Sep (30 cm).",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 42,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -10544,6 +11744,81 @@
      ],
      "explain": true,
      "scenario": "dp-orig-hydro-3-wetland",
+     "grading_context": {
+      "figure_kind": "wetland",
+      "data": {
+       "months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+       ],
+       "site_x_cm": [
+        -36,
+        -55,
+        -61,
+        -53,
+        -32,
+        -11,
+        13,
+        28,
+        30,
+        26,
+        9,
+        -12
+       ],
+       "site_y_cm": [
+        -27,
+        -40,
+        -32,
+        -41,
+        -33,
+        -23,
+        -22,
+        -26,
+        -31,
+        -16,
+        -26,
+        -19
+       ],
+       "shown": [
+        -36,
+        -55,
+        -61,
+        -53,
+        -32,
+        -11,
+        13,
+        28,
+        30,
+        26,
+        9,
+        -12,
+        -27,
+        -40,
+        -32,
+        -41,
+        -33,
+        -23,
+        -22,
+        -26,
+        -31,
+        -16,
+        -26,
+        -19
+       ]
+      },
+      "method_key": "Site X has standing water (a level above 0) in 5 months (Jul, Aug, Sep, Oct, Nov), which is between 3 and 11, so it is seasonally flooded.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 44,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -10567,17 +11842,14 @@
      "kind": "concept",
      "topic": "wetlands",
      "ask": "marsh_swamp",
-     "stem": "A swamp differs from a marsh in that a swamp is dominated by",
-     "question_type": "single_choice",
-     "choices": [
-      "trees and shrubs, while a marsh is dominated by soft-stemmed plants such as reeds and cattails",
-      "open water with no plants",
-      "peat moss, while a marsh is dominated by trees",
-      "salt-tolerant grasses only"
+     "stem": "Distinguish a swamp from a marsh by its dominant vegetation.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Swamps are typically dominated by woody trees or shrubs; marshes are typically dominated by herbaceous, often emergent soft-stemmed plants such as reeds and cattails.",
+     "accepted": [
+      "Swamps are typically dominated by woody trees or shrubs; marshes are typically dominated by herbaceous, often emergent soft-stemmed plants such as reeds and cattails."
      ],
-     "correct_index": 0,
-     "answer": "trees and shrubs, while a marsh is dominated by soft-stemmed plants such as reeds and cattails",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "easy",
@@ -10598,13 +11870,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Swamps are typically dominated by woody trees or shrubs; marshes are typically dominated by herbaceous, often emergent soft-stemmed plants such as reeds and cattails.. Award 1 point for swamp dominated by woody trees/shrubs; award 1 point for marsh dominated by herbaceous or soft-stemmed vegetation. Score each element independently; zero if neither is correct.",
      "explanation": "Woody vegetation marks swamps.",
      "spec": {
       "template": "concept",
       "concept_id": "marsh_swamp"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
      "position": 45,
      "section": "Wetlands (3.h.v)",
      "tiebreaker": false,
@@ -10712,7 +11986,7 @@
      "kind": "paleoflood",
      "topic": "paleohydrology",
      "ask": "thickest",
-     "stem": "Use the figure below. A trench in a river terrace exposes a stack of flood-deposited sand beds (light) separated by dark, organic-rich soils that formed between floods. Beds are numbered from the top (youngest, bed 1). Charcoal at the base of the lowest bed dates to 3500 years before present and charcoal at the top of the highest bed to 650 years before present. Which bed is the thickest, recording the largest flood?",
+     "stem": "Use the figure below. A trench in a river terrace exposes a stack of flood-deposited sand beds (light) separated by dark, organic-rich soils that formed between floods. Beds are numbered from the top (youngest, bed 1). Charcoal at the base of the lowest bed dates to 3500 years before present and charcoal at the top of the highest bed to 650 years before present. Which preserved flood bed is thickest? Thickness alone does not establish which flood had the greatest peak discharge.",
      "question_type": "single_choice",
      "choices": [
       "Bed 2",
@@ -10769,17 +12043,14 @@
      "kind": "concept",
      "topic": "paleohydrology",
      "ask": "paleochannel",
-     "stem": "A paleochannel is",
-     "question_type": "single_choice",
-     "choices": [
-      "a channel dug by people for irrigation",
-      "a cave passage in limestone",
-      "an ancient stream channel preserved, filled with sediment, in the sediment or rock record",
-      "a channel cut by a modern flood"
+     "stem": "Define a paleochannel and state one kind of evidence that can help identify it.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "A paleochannel is a former river or stream course preserved in sediment or rock. An erosional channel-shaped base with contrasting sand or gravel fill can help identify one; context is needed to distinguish alternatives.",
+     "accepted": [
+      "A paleochannel is a former river or stream course preserved in sediment or rock. An erosional channel-shaped base with contrasting sand or gravel fill can help identify one; context is needed to distinguish alternatives."
      ],
-     "correct_index": 2,
-     "answer": "an ancient stream channel preserved, filled with sediment, in the sediment or rock record",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -10800,13 +12071,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: A paleochannel is a former river or stream course preserved in sediment or rock. An erosional channel-shaped base with contrasting sand or gravel fill can help identify one; context is needed to distinguish alternatives.. Award 1 point for preserved former river or stream course; award 1 point for valid supporting evidence, such as channel-shaped erosion and contrasting fill. Score each element independently; zero if neither is correct.",
      "explanation": "Its sand and gravel fill marks a former river course.",
      "spec": {
       "template": "concept",
       "concept_id": "paleochannel"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://cmgds.marine.usgs.gov/data/seds/bedforms/animation.html",
      "position": 49,
      "section": "Paleohydrology and sedimentary structures (3.i)",
      "tiebreaker": false,
@@ -11019,6 +12292,52 @@
       "S10"
      ],
      "scenario": "dp-orig-hydro-3-wq_do",
+     "grading_context": {
+      "figure_kind": "wq_do",
+      "data": {
+       "km": [
+        -10,
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+       ],
+       "do_mgl": [
+        8.2,
+        8.2,
+        4.4,
+        3.6,
+        4.0,
+        4.8,
+        5.6,
+        6.3,
+        6.9,
+        7.3
+       ],
+       "csat": 8.6,
+       "standard": 5.0,
+       "shown": [
+        8.2,
+        8.2,
+        4.4,
+        3.6,
+        4.0,
+        4.8,
+        5.6,
+        6.3,
+        6.9,
+        7.3,
+        8.6
+       ]
+      },
+      "method_key": "DO below 5.0: ['S3', 'S4', 'S5', 'S6'].",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 51,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -11042,17 +12361,14 @@
      "kind": "concept",
      "topic": "water_quality",
      "ask": "road_salt",
-     "stem": "Runoff carrying road salt into a stream most directly increases the stream's",
-     "question_type": "single_choice",
-     "choices": [
-      "bed load",
-      "channel sinuosity",
-      "dissolved oxygen demand from algae",
-      "dissolved ion content (specific conductance)"
+     "stem": "Describe one way road deicing salt can affect connected surface water or groundwater.",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
+     "answer": "Dissolved sodium and chloride can increase specific conductance in streams and groundwater. A rising chloride concentration can affect freshwater organisms or water supplies; conductance alone does not uniquely identify road salt.",
+     "accepted": [
+      "Dissolved sodium and chloride can increase specific conductance in streams and groundwater. A rising chloride concentration can affect freshwater organisms or water supplies; conductance alone does not uniquely identify road salt."
      ],
-     "correct_index": 3,
-     "answer": "dissolved ion content (specific conductance)",
-     "accepted": [],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -11073,13 +12389,15 @@
       ]
      ],
      "needs_figure": false,
-     "rubric": "Curated textbook fact (not computed).",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Dissolved sodium and chloride can increase specific conductance in streams and groundwater. A rising chloride concentration can affect freshwater organisms or water supplies; conductance alone does not uniquely identify road salt.. Award 1 point for dissolved ions, chloride, or conductance increase; award 1 point for a valid freshwater water-quality or organism consequence, without claiming conductance uniquely proves road salt. Score each element independently; zero if neither is correct.",
      "explanation": "Salt dissolves into sodium and chloride ions.",
      "spec": {
       "template": "concept",
       "concept_id": "road_salt"
      },
      "scenario": null,
+     "response_format": "written_explanation",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/contamination-groundwater",
      "position": 52,
      "section": "Human impacts and water quality (3.j)",
      "tiebreaker": false,
@@ -11089,17 +12407,15 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "flow_dir",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. In which general direction is the groundwater flowing across the mapped area?",
-     "question_type": "single_choice",
-     "choices": [
-      "Toward the west",
-      "Toward the north",
-      "Toward the east",
-      "Toward the south"
-     ],
-     "correct_index": 3,
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. In which general direction is the groundwater flowing across the mapped area?",
+     "question_type": "short_answer",
+     "choices": [],
+     "correct_index": null,
      "answer": "Toward the south",
-     "accepted": [],
+     "accepted": [
+      "Toward the south",
+      "south"
+     ],
      "tolerance": 0.0,
      "points": 2.0,
      "tier": "medium",
@@ -11120,9 +12436,51 @@
       ]
      ],
      "needs_figure": true,
-     "rubric": "Computed from the scenario data.",
+     "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: Toward the south. Award 2 points for the correct identification (a correct label alone is sufficient). Award 1 point for a correct relevant figure reading or method with an incomplete or erroneous final label. Zero for an unsupported wrong identification.",
      "explanation": "Groundwater flows from high head to low head, at right angles to the contours.",
      "scenario": "dp-orig-hydro-3-potentio",
+     "response_format": "written_identification",
+     "science_source": "https://www.usgs.gov/special-topics/water-science-school/science/how-streamflow-measured",
+     "grading_context": {
+      "figure_kind": "potentio",
+      "data": {
+       "wells": [
+        {
+         "name": "W1",
+         "x": 1600,
+         "y": 1400,
+         "head": 157.3
+        },
+        {
+         "name": "W2",
+         "x": 1200,
+         "y": 600,
+         "head": 152.8
+        },
+        {
+         "name": "W3",
+         "x": 300,
+         "y": 1000,
+         "head": 155.8
+        }
+       ],
+       "domain_m": 2000,
+       "K_m_per_day": 30,
+       "shown": [
+        157.3,
+        152.8,
+        155.8,
+        1600,
+        1200,
+        300,
+        1400,
+        600,
+        1000
+       ]
+      },
+      "method_key": "Groundwater flows from high head to low head, at right angles to the contours.",
+      "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."
+     },
      "position": 53,
      "section": "Measuring and monitoring: maps, gauging (3.k)",
      "tiebreaker": false,
@@ -11146,7 +12504,7 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "downgradient",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. A contaminant spill occurs at W1, the well with the highest head. Which of the other wells lies most nearly along the direction of groundwater flow from the spill?",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. A contaminant spill occurs at W1, the well with the highest head. Which of the other wells lies most nearly along the direction of groundwater flow from the spill?",
      "question_type": "single_choice",
      "choices": [
       "Neither; groundwater flows along the contours",
@@ -11203,7 +12561,7 @@
      "kind": "potentio",
      "topic": "measurement_maps",
      "ask": "darcy",
-     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / distance), calculate the specific discharge q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
+     "stem": "Use the figure below. The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. The aquifer's hydraulic conductivity K is 30 m/day. Using the hydraulic gradient between W2 and W3 (head difference / straight-line distance), calculate the magnitude of the Darcy-flux component along that well-pair line: |q_parallel| = K x |i_parallel|. This is not the total flux magnitude, because the line need not follow groundwater flow. Give the number only, in m/day, rounded to 2 decimal places.",
      "question_type": "numeric",
      "choices": [],
      "correct_index": null,
@@ -11226,7 +12584,7 @@
      ],
      "needs_figure": true,
      "rubric": "Computed from the scenario data.",
-     "explanation": "q = 30 x 0.0030.",
+     "explanation": "Directional component magnitude = 30 x 0.0030; the full head-gradient vector determines total flux.",
      "decimals": 2,
      "scenario": "dp-orig-hydro-3-potentio",
      "position": 55,
@@ -11354,13 +12712,13 @@
     "figure_items": 32,
     "figure_share": 0.561,
     "figures": 12,
-    "single_choice_share": 0.544,
+    "single_choice_share": 0.281,
     "numeric_share": 0.404,
-    "short_answer_items": 3,
+    "short_answer_items": 18,
     "type_count": {
      "numeric": 23,
-     "short_answer": 3,
-     "single_choice": 31
+     "short_answer": 18,
+     "single_choice": 16
     },
     "topic_count": {
      "climatic_controls": 5,

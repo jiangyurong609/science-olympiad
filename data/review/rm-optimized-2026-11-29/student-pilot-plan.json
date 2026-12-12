@@ -1,0 +1,24 @@
+{
+  "purpose": "Proposed human pacing validation; no student pilot has been performed",
+  "forms": [
+    "Mock 11 optimized",
+    "Mock 12 optimized"
+  ],
+  "conditions": {
+    "participants": "actual Division B pairs at the intended preparation level",
+    "references": "allowed binder, field guide, annotated 2027 list, Class II calculator and magnifier",
+    "limit_minutes": 50,
+    "strict_timer": true
+  },
+  "record": [
+    "prior subject preparation",
+    "form order",
+    "server elapsed start-to-submit",
+    "questions left blank",
+    "Q86 completion",
+    "per-question score and time",
+    "clarification requests",
+    "model-grading disagreements checked against rubrics"
+  ],
+  "evaluation": "Check whether prepared teams can complete substantive work with review time; examine floor/ceiling effects and overloaded items. Compare forms using different team/form orders. Revise time estimates from observations rather than presenting an author estimate as measured pacing."
+}

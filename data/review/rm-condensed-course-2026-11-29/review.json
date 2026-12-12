@@ -1,0 +1,445 @@
+{
+  "checks": {
+    "core-2027-chemistry": {
+      "input_sha256": "93ee262bedc6891ecfb1081d3d294d7a3f3064c7b2724e68985f43fc29d77711",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-chemistry-1",
+            "index": 3,
+            "reason": "Pure native sulfur is odorless; the rotten-egg smell is associated with hydrogen sulfide, so identification should rely on diagnostic properties rather than an improvised smell test."
+          },
+          {
+            "id": "core-2027-chemistry-2",
+            "index": 2,
+            "reason": "Polymorphism means the same chemical composition occurs in two distinct crystal structures."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and within the mineral-chemistry scope, but it is narrow: it provides no specimen/image-based identification practice, despite identification comprising 30\u201350% of the event points.",
+          "The written rubric is clearly labeled as a self-check and is not scored, consistent with the app rules. The two multiple-choice checkpoints have sufficient information and unambiguous keys, but they do not establish written mastery or empirical difficulty calibration.",
+          "For maximum causal precision, the calcite formation example could state that precipitation occurs when groundwater becomes supersaturated, such as through CO2 loss in a cave; the current wording remains scientifically acceptable."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-habits": {
+      "input_sha256": "662b585b3a1147b8ed7abae33396ee8a6e41656ad518dd1166943487589438cd",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-habits-1",
+            "index": 2,
+            "reason": "\u201cNeedle-shaped\u201d means acicular, and \u201cfan outward from a common point\u201d describes a radiating aggregate."
+          },
+          {
+            "id": "core-2027-habits-2",
+            "index": 0,
+            "reason": "Massive describes the absence of visible crystal outlines; it does not establish whether internal structure is ordered."
+          },
+          {
+            "id": "core-2027-habits-3",
+            "index": 2,
+            "reason": "In the figure, B is a cluster of rounded, grape-like lobes, matching a botryoidal aggregate surface."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-evidence": {
+      "input_sha256": "864e23b59ba9f3bdf0477a5e84dfc5a16d8e14728ba39f58582f7838f8e10e7f",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-evidence-1",
+            "index": 1,
+            "reason": "Density = 54.0 g \u00f7 20.0 mL = 2.70 g/cm\u00b3. Specific gravity is the unitless ratio to water, so it is 2.70."
+          },
+          {
+            "id": "core-2027-evidence-2",
+            "index": 1,
+            "reason": "Similar density does not prove identical mineral identity; cleavage geometry, especially the angles, and another diagnostic property should be compared."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "This lesson appropriately targets evidence-based identification, but it covers only a narrow portion of the full Rocks and Minerals B scope; it should not be treated as comprehensive event preparation.",
+          "The written response and rubric are explicitly self-checks, not scored assessments; only the two multiple-choice checkpoints are app-scored, and this lesson provides no empirical difficulty or mastery claim."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-salts": {
+      "input_sha256": "d55aa9ab34507edcee4e23770c993ef59a3301536a6bf3531349b425b545813e",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-salts-transfer-1",
+            "index": 1,
+            "reason": "Dolomite typically reacts weakly with acid on an intact surface but more strongly when powdered, so this evidence supports dolomite."
+          },
+          {
+            "id": "core-2027-salts-transfer-2",
+            "index": 3,
+            "reason": "CaSO4\u00b72H2O is the chemical formula for gypsum, which is a sulfate mineral."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The phrase \u201cuse an acid clue legally\u201d could be made more precise: students should interpret only a written or supplied reaction record; HCl is not used or provided at competition, and taste tests are prohibited.",
+          "The lesson covers selected carbonate, halide, sulfate, phosphate, and borate examples; it appropriately warns that the six labeled photographs do not replace study of the complete 2027 National Rocks and Minerals List."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-metallic": {
+      "input_sha256": "ed57c85af54c4717fb78a94cef59a025dad5140a758199ed0e696c8a4471c08f",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-metallic-transfer-1",
+            "index": 3,
+            "reason": "Magnetite is strongly magnetic and typically leaves a black streak; hematite is not strongly magnetic, and galena is nonmagnetic."
+          },
+          {
+            "id": "core-2027-metallic-transfer-2",
+            "index": 3,
+            "reason": "Gold is softer and malleable, whereas a brittle specimen with hardness 3.5\u20134 should prompt consideration of chalcopyrite and additional diagnostic tests."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-quartz": {
+      "input_sha256": "9b38d517c6063d3382e77b601c5a7c6c63611d83064747f4db1848483a762b0d",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-quartz-transfer-1",
+            "index": 3,
+            "reason": "Quartz has hardness 7 and no cleavage, while feldspar has hardness about 6 and two cleavage directions near 90\u00b0."
+          },
+          {
+            "id": "core-2027-quartz-transfer-2",
+            "index": 2,
+            "reason": "Hydrated amorphous silica fits opal, which is a mineraloid rather than crystalline quartz."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately treats the image galleries and written task as teaching/self-check material, while only the two MC checkpoints are scored. For maximum precision, the written model could say that crystalline SiO2 with hardness 7 and no cleavage supports quartz under ordinary surface conditions, since SiO2 has other polymorphs, although this is not a substantive defect in the lesson context."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-silicates": {
+      "input_sha256": "3814a3e7736c87e8f65687007e390be3a66b973b582a0ab0aac423438628fabc",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-silicates-transfer-1",
+            "index": 3,
+            "reason": "Splitting along one dominant plane indicates basal cleavage, while sheets springing back after bending indicates elastic tenacity."
+          },
+          {
+            "id": "core-2027-silicates-transfer-2",
+            "index": 0,
+            "reason": "A dodecahedral habit and lack of cleavage support a garnet hypothesis, but these observations alone do not establish chemistry or species identity."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate for the concepts it presents: augite/pyroxene cleavage near 90\u00b0, hornblende/amphibole cleavage near 56\u00b0/124\u00b0, mica basal cleavage and elasticity, and garnet's typical lack of cleavage and dodecahedral habit are appropriately qualified.",
+          "The six labeled photographs are suitable as teaching galleries but are not sufficient for identification practice across the full 2027 National Rocks and Minerals List. The lesson correctly warns learners to use the full List and an unlabeled drill.",
+          "Some statements are intentionally brief rather than fully diagnostic, especially the references to kyanite, staurolite, and the additional silicates. Consider adding one or two concrete distinguishing properties for those minerals in the linked reference lessons.",
+          "The supplied citation is general and does not directly document all structural, cleavage-angle, or chemical claims. Add authoritative mineralogy references if citations are required for every major explanation.",
+          "The written task and rubric are aligned and explicitly self-checked rather than scored. The two multiple-choice checkpoints have unambiguous keys and explanations; they should not be interpreted as evidence of written mastery or empirical difficulty calibration."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-cycle": {
+      "input_sha256": "1a70e06034d3d052641c6f621cb1bac19cc6d2edbf6080ec3d85cd55094c7cbc",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-cycle-1",
+            "index": 0,
+            "reason": "Weathering breaks basalt into sediment, which is transported, deposited, and lithified into a clastic sedimentary rock without melting."
+          },
+          {
+            "id": "core-2027-cycle-2",
+            "index": 2,
+            "reason": "Hardness measures resistance to scratching, while fracture under impact reflects resistance to breaking; a material can have high scratch hardness but still be brittle."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-gems": {
+      "input_sha256": "ec935678c2a4e7b5cf6b6f44eb61fe3aeab619332a0eb3671c9764c5a572bb22",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-gems-transfer-1",
+            "index": 2,
+            "reason": "Kunzite and hiddenite are both color varieties of the mineral spodumene."
+          },
+          {
+            "id": "core-2027-gems-transfer-2",
+            "index": 3,
+            "reason": "A gem is a use or value category; a pearl is biogenic and consists primarily of mineral material (such as calcium carbonate) with organic material, so it is not one mineral species."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson names all required listed varieties in text but provides no teaching image for morganite, hiddenite, peridot, or pearl; consider adding labeled examples or explicitly stating that these are text-only coverage.",
+          "The reminder to use the full 2027 National Rocks and Minerals List does not provide a direct link or embedded access point, which may reduce practical usability.",
+          "The only citation is a general NPS minerals page; add an official Science Olympiad rules/list citation for the event-specific variety scope and a source supporting the pearl and amber classifications."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-igneous": {
+      "input_sha256": "7dabd5480e2f209792d94ea241e71f2517c33fc87f3d1e819ab88b2f1764d037",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-igneous-1",
+            "index": 0,
+            "reason": "After removing 50 kg of crystals, 150 kg of melt remains; its silica mass is 110 \u2212 20 = 90 kg. The percentage is 90/150 \u00d7 100 = 60%."
+          },
+          {
+            "id": "core-2027-igneous-2",
+            "index": 3,
+            "reason": "Fine grain size supports rapid final cooling, but without mineral or chemical analysis the rock's composition cannot be determined."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-igneous-id": {
+      "input_sha256": "672cb962d218146f868a01cbacf08853ee970f8d271a59bc7cfc7feea9762add",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-igneous-id-transfer-1",
+            "index": 0,
+            "reason": "Andesite is an extrusive igneous rock with intermediate composition and fine-grained groundmass."
+          },
+          {
+            "id": "core-2027-igneous-id-transfer-2",
+            "index": 2,
+            "reason": "Pegmatitic describes an exceptionally coarse-grained texture; composition and geologic history require additional evidence."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "This is appropriately scoped as a core igneous-identification lesson, not a complete 2027 specimen-list review. The lesson correctly signals that six labeled teaching photos do not replace practice with the full official list.",
+          "The gallery specimens are labeled and some are polished or visually atypical, so learners should continue to rely on supplied composition, texture, and setting evidence rather than color alone."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-sedimentary": {
+      "input_sha256": "e511dabd60102bb795dda92710c8ed0aed18f443063fe2c7db413ac3747194bc",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-sedimentary-1",
+            "index": 2,
+            "reason": "Nearly uniform grain size indicates well sorted, while angular edges indicate poorly rounded grains."
+          },
+          {
+            "id": "core-2027-sedimentary-2",
+            "index": 2,
+            "reason": "In-place marine fossils and associated marine beds provide direct evidence for a marine setting, distinguishing it from a desert dune."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The \u201cThree origins\u201d card slightly conflates biochemical and organic sedimentary materials. Biochemical sediments can also form through biologically mediated precipitation, not only accumulated biological material; consider wording such as \u201cbiochemical materials are produced or accumulated through biological activity, whereas organic rocks chiefly involve accumulated biological matter.\u201d",
+          "The self-rubric is usable, but its four model steps are not explicitly labeled as four scoring criteria. Labeling them Criterion 1\u20134 would make the written self-check easier for students to apply consistently."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-sedimentary-id": {
+      "input_sha256": "23f28421de13187a26e1228c8e263e120e820e02c629265bca467febf8ac40e5",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-sedimentary-id-transfer-1",
+            "index": 1,
+            "reason": "Diatomite is a fine, silica-rich rock formed from diatom remains and does not react with carbonate acid."
+          },
+          {
+            "id": "core-2027-sedimentary-id-transfer-2",
+            "index": 3,
+            "reason": "Coquina is a limestone composed predominantly of loosely cemented visible shell fragments."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The gallery label \"Chert/Flint\" could be more precise: flint is a variety of chert, not a wholly separate equivalent rock name. Consider labeling it \"Chert (flint variety)\".",
+          "The written task's phrase \"strong carbonate reaction\" is scientifically understandable, but explicitly identifying it as a supplied reaction with hydrochloric acid would better match the event rules and avoid implying that students may perform the test."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-metamorphic": {
+      "input_sha256": "bc984cdee54fe9fa92bf84b5100f197256b355f5d1c086d9898e8003a21e4445",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-metamorphic-1",
+            "index": 2,
+            "reason": "Non-foliated texture can occur in both contact and regional metamorphism, so it alone does not identify the metamorphic setting."
+          },
+          {
+            "id": "core-2027-metamorphic-2",
+            "index": 1,
+            "reason": "Sillimanite is an indicator of metamorphic conditions, but its interpretation depends on assemblage, composition, and geologic setting rather than specifying one exact temperature."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-timed": {
+      "input_sha256": "c85dba7c05cbbaa7b4e5dfbc224f068bed749fe9a780fbbbabf9ba69db0e10f7",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-timed-1",
+            "index": 0,
+            "reason": "Attempted points are 120 \u2212 30 = 90, so performance is 66 \u00f7 90 = 73.3%."
+          },
+          {
+            "id": "core-2027-timed-2",
+            "index": 1,
+            "reason": "The plan follows the stated three-minute rotation with no return by completing observations and answers within each station and moving when called."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically and procedurally accurate, but the generic phrase \u201cScore all items\u201d could be clarified as a learner-completed practice review rather than app-scored written mastery. The lesson elsewhere correctly identifies written work as a self-check and MC checkpoints as scored."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "core-2027-metamorphic-id": {
+      "input_sha256": "a918fedf126300efe9fc29bb331579aa271a6d93427da70469fb10d0eac83c25",
+      "blind": {
+        "answers": [
+          {
+            "id": "core-2027-metamorphic-id-transfer-1",
+            "index": 2,
+            "reason": "Phyllite is fine-grained and commonly has a silky mica sheen with wavy foliation, fitting the described evidence better than slate or gneiss."
+          },
+          {
+            "id": "core-2027-metamorphic-id-transfer-2",
+            "index": 1,
+            "reason": "\u201cMica schist\u201d describes the schistose mica-rich texture, while \u201cgarnet-bearing\u201d adds mineral-composition information; both can describe the same rock."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound for its narrow metamorphic-identification focus, but it does not teach the official grade topics (low/medium/high metamorphic grade and the listed index minerals). Add an explicit scope note directing students to a separate grade/index-mineral lesson so the title is not interpreted as saying grade evidence is unimportant.",
+          "The identification examples are appropriately labeled teaching galleries, but the lesson should continue to make clear that appearance alone can be insufficient for real specimens; supplied composition, diagnostic properties, or context may be required, consistent with the event rules."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

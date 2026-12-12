@@ -11,7 +11,7 @@ practice — but it may not be presented as verified, and new exposure to it is 
 """
 from __future__ import annotations
 
-from sqlalchemy import select
+from sqlalchemy import select, tuple_
 from sqlalchemy.orm import Session
 
 from app.services import lesson_blocks
@@ -46,9 +46,10 @@ DISPOSITION_MACHINE_PRACTICE = "machine_practice"
 # different in kind: that one cleared a solver and a verifier, this one is a faithful
 # transcription whose questions someone else wrote.
 DISPOSITION_IMPORTED_PRACTICE = "imported_practice"
+DISPOSITION_SOURCE_PAPER_PRACTICE = "source_paper_practice"
 DISPOSITIONS = {
     DISPOSITION_REVIEWED, DISPOSITION_UNREVIEWED_PRACTICE, DISPOSITION_MACHINE_PRACTICE,
-    DISPOSITION_IMPORTED_PRACTICE, DISPOSITION_WITHDRAWN, DISPOSITION_PENDING,
+    DISPOSITION_IMPORTED_PRACTICE, DISPOSITION_SOURCE_PAPER_PRACTICE, DISPOSITION_WITHDRAWN, DISPOSITION_PENDING,
 }
 
 
@@ -87,34 +88,49 @@ def exam_disposition(exam: Exam) -> str:
 
 
 def can_start_new_attempt(db: Session, exam: Exam) -> tuple[bool, str]:
+    return exam_start_policy(db, exam)[1]
+
+
+def exam_start_policy(db: Session, exam: Exam) -> tuple[str, tuple[bool, str]]:
     """New exposure is stricter than resumption.
 
     A student part-way through an attempt keeps working from immutable ExamItem snapshots —
     withdrawing content must never strand saved work. But nobody new is sent into an exam
     whose items no human has accepted.
     """
-    if not exam.published:
-        return False, "This exam is not published."
     disposition = exam_disposition(exam)
+    if not exam.published:
+        return disposition, (False, "This exam is not published.")
+    if (exam.blueprint or {}).get("publication_mode") == "ungraded_paper_preview":
+        return disposition, (False, "Open the ungraded paper preview. Scoring is unavailable while the source and answer key are reviewed.")
     if disposition == DISPOSITION_WITHDRAWN:
-        return False, "This exam has been withdrawn while its content is corrected."
+        return disposition, (False, "This exam has been withdrawn while its content is corrected.")
     if disposition == DISPOSITION_PENDING:
         # Undecided is not a licence: classify from actual contents. An exam of reviewed
         # items is allowed; anything containing unreviewed items falls through to the
         # unreviewed-practice branch below and is refused.
         disposition = classify_exam(db, exam)
+    if ((exam.blueprint or {}).get('import_kind') == 'source_reviewed_original_academic'
+            and disposition == DISPOSITION_MACHINE_PRACTICE):
+        # Re-check exact review/snapshot binding for each NEW attempt. Saved attempts
+        # continue from their immutable snapshots even if a source is later edited.
+        disposition = classify_exam(db, exam)
+        if disposition != DISPOSITION_MACHINE_PRACTICE:
+            return disposition, (False, 'This exam needs another content check before a new attempt can start.')
     if disposition == DISPOSITION_IMPORTED_PRACTICE:
-        return True, ""
+        return disposition, (True, "")
+    if disposition == DISPOSITION_SOURCE_PAPER_PRACTICE:
+        return disposition, (True, "")
     if disposition == DISPOSITION_MACHINE_PRACTICE:
         # Serveable, and the client must say what it is. `is_unreviewed_practice` stays True
         # for this, so every surface that labels unreviewed content already labels this too.
-        return True, ""
+        return disposition, (True, "")
     if disposition == DISPOSITION_UNREVIEWED_PRACTICE:
-        return False, (
+        return disposition, (False, (
             "This exam is historical practice whose items have not been reviewed, so it is "
             "no longer offered for new attempts."
-        )
-    return True, ""
+        ))
+    return disposition, (True, "")
 
 
 def is_unreviewed_practice(exam: Exam) -> bool:
@@ -127,7 +143,7 @@ def is_unreviewed_practice(exam: Exam) -> bool:
 # evidence, so `item_clears_every_gate` refuses them; this narrower gate serves them, labelled as
 # unreviewed machine practice, and nothing else. A question qualifies only with ALL of: a computed-key
 # import kind, `original`, a recorded data source and spec hash, and a key the scorer can grade.
-COMPUTED_KEY_IMPORT_KINDS = {"generated_original_station", "generated_original_hydrology", "generated_original_coaster"}
+COMPUTED_KEY_IMPORT_KINDS = {"generated_original_station", "generated_original_hydrology", "generated_original_coaster", "generated_original_meteorology"}
 
 
 def item_has_computed_key(question: Question) -> bool:
@@ -150,6 +166,9 @@ def classify_exam(db: Session, exam: Exam) -> str:
     any divergence between the two. Judging the id list alone would let reviewed current
     questions authorise older or extra unreviewed snapshots.
     """
+    if (exam.blueprint or {}).get("target_student_id"):
+        from app.services.targeted_assignments import inherited_disposition
+        return inherited_disposition(db, exam)
     declared = list(exam.question_ids or [])
     items = db.scalars(select(ExamItem).where(ExamItem.exam_id == exam.id)
                        .order_by(ExamItem.position)).all()
@@ -169,6 +188,10 @@ def classify_exam(db: Session, exam: Exam) -> str:
     questions = {q.id: q for q in db.scalars(
         select(Question).where(Question.id.in_(served_ids))
     ).all()} if served_ids else {}
+    if (exam.blueprint or {}).get("publication_mode") == DISPOSITION_SOURCE_PAPER_PRACTICE:
+        from app.services.source_paper_practice import release_passes
+        return (DISPOSITION_SOURCE_PAPER_PRACTICE if release_passes(db, exam, items, questions)
+                else DISPOSITION_UNREVIEWED_PRACTICE)
     machine_only = False
     for item in items:
         question = questions.get(item.question_id)
@@ -180,7 +203,9 @@ def classify_exam(db: Session, exam: Exam) -> str:
             # never by setting a field. One item short of the gates and the whole exam falls
             # back to `unreviewed_practice`, which refuses new attempts.
             from scripts.build_launch_exams import item_clears_every_gate
-            if not (item_clears_every_gate(question) or item_has_computed_key(question)):
+            from app.services.academic_assessment_evidence import item_has_source_reviewed_key
+            if not (item_clears_every_gate(question) or item_has_computed_key(question)
+                    or item_has_source_reviewed_key(question, item, expected_event_id=exam.event_id)):
                 return DISPOSITION_UNREVIEWED_PRACTICE
             machine_only = True
             continue
@@ -220,6 +245,7 @@ def lesson_is_student_visible(
     user: User,
     lesson: Lesson,
     version: LessonVersion | None = None,
+    *, review_decisions=None,
 ) -> bool:
     if user.role in {"admin", "editor", "sme", "calibrator"}:
         return True
@@ -243,7 +269,8 @@ def lesson_is_student_visible(
     # taught, and that still requires editor and SME below. The asymmetry is the point: a
     # machine that finds "the basal ganglia are placed in the cerebral cortex" should be able
     # to pull the lesson without being able to bless the next one.
-    if automated_review_rejected(db, lesson, version):
+    if (automated_review_rejected(db, lesson, version) if review_decisions is None else
+            any(stage == 'automated' and decision == 'reject' for stage, decision in review_decisions)):
         return False
     # Visibility was previously granted to every lesson on a pre-2027 event, so review
     # evidence was never consulted for most of the catalog. Legacy content is now
@@ -268,7 +295,7 @@ def lesson_is_student_visible(
     # shows. Grandfathered content is already handled explicitly above by the
     # `unreviewed_practice` disposition, so preview needs no exemption of its own: it governs
     # when a finished course becomes visible, not whether review happened.
-    decisions = db.execute(select(
+    decisions = review_decisions if review_decisions is not None else db.execute(select(
         ReviewDecision.stage, ReviewDecision.decision,
     ).where(
         ReviewDecision.entity_type == "lesson",
@@ -279,3 +306,28 @@ def lesson_is_student_visible(
         stage for stage, decision in decisions if decision == "approved"
     }
     return {"editor", "sme"}.issubset(approved_stages)
+
+
+def current_lesson_versions(db: Session, lessons):
+    pairs = [(lesson.id, lesson.current_version) for lesson in lessons]
+    return {v.lesson_id: v for v in db.scalars(select(LessonVersion).where(
+        tuple_(LessonVersion.lesson_id, LessonVersion.version).in_(pairs)))} if pairs else {}
+
+
+def visible_lessons(db: Session, user: User, lessons, versions=None):
+    """The same version-specific gates, batched without weakening the rejection gate."""
+    lessons = list(lessons)
+    if user.role in {"admin", "editor", "sme", "calibrator"} or not lessons:
+        return lessons
+    versions = current_lesson_versions(db, lessons) if versions is None else versions
+    pairs = [(l.id, versions[l.id].version) for l in lessons if l.id in versions]
+    from collections import defaultdict
+    decisions = defaultdict(list)
+    if pairs:
+        for row in db.execute(select(ReviewDecision.entity_id, ReviewDecision.entity_version,
+                ReviewDecision.stage, ReviewDecision.decision).where(
+                    ReviewDecision.entity_type == 'lesson',
+                    tuple_(ReviewDecision.entity_id, ReviewDecision.entity_version).in_(pairs))):
+            decisions[(row.entity_id, row.entity_version)].append((row.stage, row.decision))
+    return [l for l in lessons if l.id in versions and lesson_is_student_visible(
+        db, user, l, versions[l.id], review_decisions=decisions[(l.id, versions[l.id].version)])]

@@ -1,0 +1,549 @@
+{
+  "checks": {
+    "fw-core-2027-networks": {
+      "input_sha256": "83cf09023b1774edabfddeac75d43f41d309aeb568851509688bb9728b5adc6f",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-networks-visual",
+            "index": 0,
+            "reason": "The left side reaches order 3; the right side reaches order 2. Their junction therefore remains order 3 because unequal orders retain the higher order."
+          },
+          {
+            "id": "fw-core-2027-networks-check-1",
+            "index": 2,
+            "reason": "Basin B has impermeable rock, so more rainfall runs off rather than infiltrating, producing more closely spaced channels and higher drainage density."
+          },
+          {
+            "id": "fw-core-2027-networks-check-2",
+            "index": 1,
+            "reason": "Total channel length is 30 + 20 = 50 km, so drainage density is 50/25 = 2.00 km per km\u00b2."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The drainage-density relationship with impermeable ground is appropriately framed as an expectation, but students should not generalize it as universal: climate, relief, vegetation, soil thickness, fractures, and channel-mapping criteria also affect drainage density.",
+          "The visual checkpoint is scientifically sufficient for topology and Strahler ordering, but the figure has no scale or elevation data; this is appropriate for the stated task and should not be used to infer discharge, gradient, or basin size."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-budget": {
+      "input_sha256": "20ae5e57e26e75cb6f0d6c03b068411aff942e15cbd9a2553c680d8e4cf89105",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-budget-visual",
+            "index": 1,
+            "reason": "Water year 5 has the largest storage loss: dS = 1040 - 610 - 550 = -120 mm."
+          },
+          {
+            "id": "fw-core-2027-budget-check-1",
+            "index": 1,
+            "reason": "Residence time = 3.6 km\u00b3 \u00f7 0.9 km\u00b3/year = 4.0 years."
+          },
+          {
+            "id": "fw-core-2027-budget-check-2",
+            "index": 2,
+            "reason": "Flux = 240 km\u00b3 \u00f7 8 years = 30.0 km\u00b3 per year."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The residence-time checkpoint appropriately supplies the formula, but its scenario would be more physically explicit if it stated that 0.9 km\u00b3/year is a representative steady-throughput flux; a fixed volume alone does not establish steady state.",
+          "The visual checkpoint is sufficient because the table and figure agree, but the figure is somewhat redundant with the table."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-climate": {
+      "input_sha256": "ccc169c6eae7d3cc590d3f39e347642a1a14cd67a833dc51831262800343b9ab",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-climate-visual",
+            "index": 1,
+            "reason": "S6 is farthest downwind east of the crest and has the lowest precipitation (210 mm/yr) and greatest moisture deficit, so it is deepest in the rain shadow."
+          },
+          {
+            "id": "fw-core-2027-climate-check-1",
+            "index": 0,
+            "reason": "Moving from the canyon mouth toward the closed basin, the alluvial surface generally flattens and deposits become finer, ending in clay and evaporite salt crust on the playa."
+          },
+          {
+            "id": "fw-core-2027-climate-check-2",
+            "index": 1,
+            "reason": "Each year, 2,500,000 m\u00b3 \u00d7 400 g/m\u00b3 = 1,000,000,000 g = 1,000 tonnes of salt. Over 30 years, that is 30,000 tonnes."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The worked example treats a stream ending at a salt-accumulating flat as evidence of a closed drainage boundary. That interpretation is plausible, but the prompt does not explicitly state that the basin is closed; revise the prompt to say 'closed basin' or soften the step to 'may indicate terminal, closed drainage.'",
+          "The visual checkpoint's key is unambiguous, but its explanation only lists precipitation values. Adding the station labels and, optionally, comparing P/PET would make the evidence-based reasoning more explicit.",
+          "The written-task criteria are useful but self-checked rather than scored. They should not be presented as evidence of written mastery or as calibrated difficulty data; the lesson currently states this limitation appropriately."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-gauging": {
+      "input_sha256": "a66011c816ff51403e73edca194634526a021242aafe3e1ce9872c9857f52429",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-gauging-check-1",
+            "index": 3,
+            "reason": "The old curve predicts the pre-deposition discharge for that stage, which is now too high because the gravel bar reduces discharge at the same stage. New measurements are needed to update the curve."
+          },
+          {
+            "id": "fw-core-2027-gauging-check-2",
+            "index": 2,
+            "reason": "Using Q = 4 \u00d7 (G \u2212 0.5)^2 with G = 3.5 m: Q = 4 \u00d7 (3.0)^2 = 36.0 m\u00b3/s."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and the checkpoint keys and arithmetic are unambiguous. For maximum precision, phrase the deposition answer as \u201cthe old rating curve overpredicts discharge at a given stage\u201d because the curve itself has not changed; the channel relationship has shifted.",
+          "Use typographically consistent units such as m\u00b3/s rather than m3/s throughout."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-channel-flow": {
+      "input_sha256": "b110b97020c6473f0c84dc3a8741a30680267ef934871bc2691fd1e89eaea3ac",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-channel-flow-check-1",
+            "index": 3,
+            "reason": "For the same area, the wide shallow channel has a longer wetted perimeter, so its hydraulic radius is smaller. The semicircle therefore has greater hydraulic radius and discharge."
+          },
+          {
+            "id": "fw-core-2027-channel-flow-check-2",
+            "index": 2,
+            "reason": "With hydraulic radius and slope equal, Manning's equation gives velocity proportional to 1/n. Thus vP/vQ = 0.050/0.0125 = 4.00."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written comparison criteria give correct numerical values but omit units; include m\u00b2, m, m, and m/s explicitly to reinforce dimensional reasoning.",
+          "For maximum precision, the checkpoint wording should say the same energy slope (or explicitly state that channel slope is being used as its approximation), since Manning\u2019s equation uses energy slope rather than bed slope in general."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-floods": {
+      "input_sha256": "a507e612cf089adfeca24b4dde5c2730a4a06cecd04af8dec327fcbdf828b479",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-floods-hydrograph",
+            "index": 0,
+            "reason": "Rainfall peaks at hour 1 and discharge peaks at hour 3, so lag is 2 h. Peak discharge is 26 m\u00b3/s; subtracting the 8 m\u00b3/s baseflow gives 18 m\u00b3/s."
+          },
+          {
+            "id": "fw-core-2027-floods-visual",
+            "index": 3,
+            "reason": "The largest annual peak is 1594 m\u00b3/s in 2015, and the second-largest is 1509 m\u00b3/s in 2016."
+          },
+          {
+            "id": "fw-core-2027-floods-check-1",
+            "index": 2,
+            "reason": "The 8,000 cfs flood becomes rank 4 after two larger floods occur. Thus T = (45 + 1) / 4 = 11.5 years."
+          },
+          {
+            "id": "fw-core-2027-floods-check-2",
+            "index": 2,
+            "reason": "The largest peak has m = 1, so T = (30 + 1) / 1 = 31 years."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically and arithmetically consistent, and both scored visual checkpoints have sufficient stimuli with unambiguous keys.",
+          "Some citations are unrelated to this lesson\u2019s actual content (for example, drainage density and impervious-surface passages); citation cleanup would improve usability but does not affect correctness.",
+          "The lesson appropriately presents recurrence intervals as statistical estimates rather than schedules. Self-checks and written work are not scored, consistent with the stated app behavior."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-sediment": {
+      "input_sha256": "9fcdbcbe7edb562402b21cd331ff9aa21cbcbb7a79deea0357c7c50328d7f6bf",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-sediment-check-1",
+            "index": 3,
+            "reason": "At 5 cm/s, the flow is below the deposition speeds for 1 mm (10 cm/s), 10 mm (60 cm/s), and 100 mm (200 cm/s) grains, so those sizes settle."
+          },
+          {
+            "id": "fw-core-2027-sediment-check-2",
+            "index": 3,
+            "reason": "40 m\u00b3/s \u00d7 250 g/m\u00b3 = 10,000 g/s. Over 86,400 s, this is 864,000,000 g = 864,000 kg = 864 tonnes per day."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The threshold table is an explicitly simplified pedagogical model, not an empirically calibrated deposition or erosion curve; retain the stated simplification and avoid presenting its numerical thresholds as universal field values.",
+          "The lesson has no diagrams, which is acceptable for this narrow sediment-transport lesson, but future coverage of bedforms, channel form, or sedimentary structures should include labeled figures or map/photograph interpretation tasks."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-rivers": {
+      "input_sha256": "0f0ee8b35195ba5b523e72dfc823d92e4839fcfd9199a55ce5efbe62eac29662",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-rivers-visual",
+            "index": 1,
+            "reason": "Reach B-C has the steepest gradient: (779 - 746) m / (24 - 18) km = 33/6 = 5.5 m/km, greater than the other reaches."
+          },
+          {
+            "id": "fw-core-2027-rivers-check-1",
+            "index": 3,
+            "reason": "An alluvial fan forms when a steep stream exits a canyon, slows on a flat basin, and deposits sediment in a cone-shaped fan with its apex at the canyon mouth."
+          },
+          {
+            "id": "fw-core-2027-rivers-check-2",
+            "index": 1,
+            "reason": "The cutoff reduces channel length from 20 km to 16 km. Sinuosity = 16/12.5 = 1.28."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The worked example mixes m/m (0.004 and 0.009) with the later m/km convention. Label the results consistently as 4 m/km and 9 m/km, or explicitly state that the decimal values are dimensionless m/m.",
+          "The written rubric could be more explicit that an upstream dam may cause deposition in the reservoir or alter sediment supply and that downstream incision depends on sediment availability, competence, substrate, and distance; the existing criterion is scientifically acceptable but somewhat terse.",
+          "The lesson uses Wikipedia extensively for supporting citations. For competition-facing scientific claims, prefer primary or institutional sources such as USGS, NPS, NOAA, or the official Science Olympiad rules where available."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-head": {
+      "input_sha256": "6c2b4372cdc2b35cd24fe1d50d89989ef432a660e3eb92d051c039e48238412c",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-head-check-1",
+            "index": 1,
+            "reason": "A dye tracer test directly measures whether contaminants travel from the landfill to the well and the travel time over the local 800 m distance."
+          },
+          {
+            "id": "fw-core-2027-head-check-2",
+            "index": 2,
+            "reason": "The apparent speed is distance divided by time: 480 m \u00f7 12 days = 40 m per day."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson uses no actual potentiometric/head-map diagram, so it explains map limitations but does not provide practice interpreting contours, flow direction, or a water-table surface.",
+          "For maximum precision, state that head comparisons and Darcy calculations assume wells are screened in the same hydrostratigraphic unit and are at or near static equilibrium; the stated one-dimensional, saturated porous-flow assumptions otherwise make the arithmetic correct.",
+          "The tracer checkpoint is scientifically appropriate as the best option, but real landfill investigations require regulatory controls, and tracer first-arrival speed is not necessarily contaminant travel time because transport, sorption, dispersion, and degradation may differ."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-karst": {
+      "input_sha256": "99bd04f1147ab7002b792c65244fe0847411a8ee07d7e282752e58bde0dda4d3",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-karst-visual",
+            "index": 2,
+            "reason": "B marks a surface depression in the limestone, characteristic of a sinkhole (closed depression) formed by dissolution or collapse."
+          },
+          {
+            "id": "fw-core-2027-karst-check-1",
+            "index": 1,
+            "reason": "Peak dye concentration occurs at 18 hours. The apparent speed is 3,600 m \u00f7 18 h = 200 m/h."
+          },
+          {
+            "id": "fw-core-2027-karst-check-2",
+            "index": 3,
+            "reason": "From Day 2 at 22:00 to Day 3 at 07:00 is 9 hours."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson accurately addresses a focused subset of the groundwater/karst scope, but it does not cover other examinable areas such as aquifer properties, hydraulic gradient, recharge/discharge, saltwater intrusion, or detailed karst hydrology; it should not be treated as comprehensive Dynamic Planet B preparation.",
+          "The figure is suitable for practice, but because the labels directly identify the features and the question asks only for label B, the checkpoint tests figure lookup more than substantial interpretation."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-lakes": {
+      "input_sha256": "5c90731e13104584ff63b2b1c509f5ad5c9745f6be4997a42d01e1837494e3aa",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-lakes-visual",
+            "index": 2,
+            "reason": "In July, temperature changes most between 8 m (24.1 \u00b0C) and 10 m (17.6 \u00b0C), a 6.5 \u00b0C decrease."
+          },
+          {
+            "id": "fw-core-2027-lakes-check-1",
+            "index": 3,
+            "reason": "The thermocline strongly limits vertical mixing, so decomposer activity can consume deep oxygen faster than it is replenished."
+          },
+          {
+            "id": "fw-core-2027-lakes-check-2",
+            "index": 1,
+            "reason": "Pure fresh water reaches its greatest density at 4 \u00b0C."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically and mathematically consistent, but it covers only a subset of the 2027 lake/wetland scope; it does not substantially address lake shoreline features, wetland types and hydrology, lake formation evidence in depth, or lake inflow/outflow interpretation beyond the worked budget.",
+          "The figure and checkpoint support the intended answer, but the underlying data representation stores July and January values in one combined `shown` array; ensure the app does not expose or misinterpret that field instead of the clearly labeled figure/table.",
+          "The written response criteria appropriately address the prompt, but they are self-check criteria only. They should not be presented as scored evidence of written mastery; only the two MC checkpoints are scored."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-wetlands": {
+      "input_sha256": "d3c2218a9310e300833af7fef98779ff77cabc54b9ea19b0b10f964687c1ebbe",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-wetlands-visual",
+            "index": 2,
+            "reason": "Site Y has negative monthly mean water levels in all 12 months, so it has fewer than 3 months with standing water: rare or brief standing water."
+          },
+          {
+            "id": "fw-core-2027-wetlands-check-1",
+            "index": 3,
+            "reason": "As the fen rises above groundwater and becomes rain-fed, it becomes more acidic and can transition into a bog."
+          },
+          {
+            "id": "fw-core-2027-wetlands-check-2",
+            "index": 0,
+            "reason": "Site 1 has acidic, rain-fed water, Sphagnum moss, and peat soil, which are characteristic of a bog."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-record": {
+      "input_sha256": "9fa50961796e21339f94282906b0da15ad02365a0fefcc896379ef04d8deda84",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-record-visual",
+            "index": 1,
+            "reason": "Panel C shows polygonal mud cracks viewed from above, indicating a muddy surface that dried in air."
+          },
+          {
+            "id": "fw-core-2027-record-check-1",
+            "index": 1,
+            "reason": "The highest terrace, Terrace C, is the oldest because the river abandoned it before cutting down to form the lower terraces."
+          },
+          {
+            "id": "fw-core-2027-record-check-2",
+            "index": 0,
+            "reason": "Cross-sectional area is 30 m \u00d7 2 m = 60 m\u00b2. Using Q = area \u00d7 velocity gives 60 \u00d7 1.5 = 90 m\u00b3/s."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The terrace-age conclusion is valid under the prompt\u2019s stated assumption of progressive downstream incision; in real settings, uplift, subsidence, or complex aggradation could disrupt the height\u2013age relationship."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-impacts": {
+      "input_sha256": "683bddfe4a09f17bdf4cc34e0be5fb672e95741df2bddba66552e433c6542daf",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-impacts-visual",
+            "index": 2,
+            "reason": "The table shows the lowest dissolved oxygen, 3.0 mg/L, at 20 km downstream."
+          },
+          {
+            "id": "fw-core-2027-impacts-check-1",
+            "index": 3,
+            "reason": "Algae die and sink; decomposer bacteria consume dissolved oxygen while breaking them down, causing low oxygen near the bottom."
+          },
+          {
+            "id": "fw-core-2027-impacts-check-2",
+            "index": 3,
+            "reason": "Percent increase = (85 - 5) / 5 \u00d7 100 = 1,600%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The written mass-flux and source-evidence task is self-checked only, so its criteria do not provide scored evidence of mastery; only the three multiple-choice checkpoints contribute to app scoring.",
+          "The agricultural-source prompt asks for one measurement, while the comparison criteria recommend a monitoring plan involving discharge, concentration, multiple sites, and multiple flow conditions. Clarify that this is an acceptable measurement plan or request one specific measurement strategy.",
+          "The dissolved-oxygen checkpoint is scientifically adequate, but the figure's y-axis does not start at zero. Retaining the data table and point labels makes the minimum unambiguous; otherwise, consider a clearer axis baseline or explicit note that only relative station values are being compared."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-maps": {
+      "input_sha256": "79a057de780afd68573c2df01d262efba14523fb6f041daedcdb260b81991a16",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-maps-visual",
+            "index": 1,
+            "reason": "Point A lies on the 340 m contour and B on the 240 m contour, so the elevation change is 100 m. Their coordinate separation is sqrt((3.57\u22120.89)^2 + (3.45\u22121.08)^2) = 3.58 km, giving an average gradient of 100/3.58 \u2248 28.0 m/km."
+          },
+          {
+            "id": "fw-core-2027-maps-check-1",
+            "index": 0,
+            "reason": "A high line separating streams that flow into different drainage areas is a watershed divide."
+          },
+          {
+            "id": "fw-core-2027-maps-check-2",
+            "index": 2,
+            "reason": "The elevation drop is 640 \u2212 400 = 240 m, over 30 \u2212 10 = 20 km. Gradient = 240 \u00f7 20 = 12 m per km."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The central figure\u2019s alt text is generic and does not convey the key contour values, point locations, or coordinate data; provide a more informative accessible description or a text-equivalent table for nonvisual learners.",
+          "The citation attached to the gradient checkpoint appears mismatched: it points to an ephemeral-stream source rather than a source specifically supporting longitudinal gradient calculation."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-exchange": {
+      "input_sha256": "aaf69461b3405e95285952f66dcaa28855174a542924540881db5f22d6273ed3",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-exchange-check-1",
+            "index": 1,
+            "reason": "Pumping lowers the freshwater level and hydraulic pressure, allowing denser saltwater to move inland or upward toward the well."
+          },
+          {
+            "id": "fw-core-2027-exchange-check-2",
+            "index": 1,
+            "reason": "Using 40 m of freshwater thickness per 1 m of water-table elevation: 3 \u00d7 40 = 120 m below sea level."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The 40:1 freshwater-lens relationship is an idealized Ghyben\u2013Herzberg approximation and depends on assumptions about freshwater\u2013saltwater density and hydrostatic equilibrium; labeling it as an approximation would improve scientific precision, although the question explicitly supplies the rule.",
+          "For maximum clarity, state that groundwater head and stream stage must be elevations referenced to the same datum before comparing 51 m and 50 m."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "fw-core-2027-aquifers": {
+      "input_sha256": "b95c45aefe2cddb59585e063bb1e27e3996b7b026933bf0c52e44869b0d94f24",
+      "blind": {
+        "answers": [
+          {
+            "id": "fw-core-2027-aquifers-visual",
+            "index": 0,
+            "reason": "W2's screen is in the lower sand-and-gravel layer beneath the clay confining layer. Its water level rises to 132 m, above the top of that aquifer, indicating a confined aquifer under pressure."
+          },
+          {
+            "id": "fw-core-2027-aquifers-check-1",
+            "index": 2,
+            "reason": "Jar 2 has lower porosity because the fine sand fills spaces that would otherwise be pore spaces between the marbles."
+          },
+          {
+            "id": "fw-core-2027-aquifers-check-2",
+            "index": 2,
+            "reason": "Water drained = specific yield \u00d7 area \u00d7 drop = 0.20 \u00d7 4,000 m\u00b2 \u00d7 1.5 m = 1,200 m\u00b3."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson accurately distinguishes porosity, specific yield, permeability, and hydraulic conductivity, but it does not explicitly teach hydraulic gradient, Darcy's law, or groundwater-flow direction. Add a brief flow example if the title is intended to cover groundwater flow as well as storage and transmission.",
+          "For maximum precision, define the water table as the surface in an unconfined aquifer where pore-water pressure equals atmospheric pressure; calling it a 'pressure surface' could be confused with a potentiometric surface.",
+          "The jar question is scientifically sound under the stated fixed-volume setup, but clarify that the fine sand occupies pore spaces while the total jar volume remains 1 L. This prevents ambiguity about whether additional material changes the sample volume.",
+          "The diagram and W2 key are sufficient: W2's screen is below the clay confining layer, and its 132 m potentiometric level is above the confined aquifer top and below land surface. The lesson appropriately distinguishes artesian conditions from a flowing artesian well."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

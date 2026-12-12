@@ -431,7 +431,8 @@ def items_strahler(d, rng):
             key_text=str(lo), key_value=lo, sort=int,
             wrong=[(str(lo + 1), "one too high"), (str(lo - 1) if lo > 1 else str(lo + 2), "one too low"),
                    (str(top), "order of the main stream"), (str(lo + 2), "other")],
-            why=f"Segment {label} is order {lo}.")),
+            why=(f"Trace tributaries downstream to segment {label}. Start headwaters at order 1, increase the order only "
+                 f"where equal-order tributaries meet, and retain the larger order at unequal junctions. Segment {label} is order {lo}."))),
         ("bifurcation", lambda: numeric_item(
             kind="strahler", topic="drainage_networks", ask="bifurcation", points=3, tier="hard",
             stem=pre + "The bifurcation ratio between first- and second-order streams is the number of first-order "
@@ -537,17 +538,17 @@ def items_topo(d, rng):
     flow = compass_of(d["theta_down"], 9)
     dkm = dist(d["A"], d["B"])
     dz = d["zA"] - d["zB"]
-    pre = (f"{FIG} The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart and every contour is "
-           f"labelled in metres above sea level. Points A and B lie on the stream channel; the table gives their "
+    pre = (f"{FIG} The topographic map covers a 5 km by 5 km area; grid lines are 1 km apart. Contour labels and the "
+           f"stated contour interval give elevations in metres above sea level. Points A and B lie on the stream channel; the table gives their "
            f"map coordinates in km. ")
     return run([
         ("flow_dir", lambda: mc_item(
             kind="topo", topic="measurement_maps", ask="flow_dir", rng=rng, points=2, tier="medium",
             stem=pre + "In which general direction does the stream flow across the map?",
             key_text=f"Toward the {flow}", key_value=flow,
-            wrong=[(f"Toward the {opposite(flow)}", "reversed (read V's as pointing downstream)"),
+            wrong=[(f"Toward the {opposite(flow)}", "reversed (flow toward higher elevation)"),
                    (f"Toward the {turned(flow, 2)}", "perpendicular"), (f"Toward the {turned(flow, -2)}", "perpendicular")],
-            why=f"Contours bend upstream in V shapes; the stream runs toward the {flow}.")),
+            why=f"A is at {d['zA']} m and B is at {d['zB']} m. The stream runs downhill from A toward B, toward the {flow}.")),
         ("gradient", lambda: numeric_item(
             kind="topo", topic="measurement_maps", ask="gradient", points=3, tier="hard",
             stem=pre + "Find the elevations of A and B from the contour lines and the distance between them from "
@@ -555,7 +556,7 @@ def items_topo(d, rng):
                        "in m/km, rounded to 1 decimal place.",
             key=dz / dkm, d=1, errors=[(dz, "elevation difference only"), (dz / (dkm * 1000), "distance in metres"),
                                        (dkm / dz, "inverted")],
-            why=f"{dz} m over {fnum(dkm, 2)} km.")),
+            why=f"Elevation drop = {dz} m; coordinate distance = {fnum(dkm, 4)} km. Divide the drop by the full, unrounded coordinate distance, then round only the final gradient to one decimal place.")),
         ("relief", lambda: numeric_item(
             kind="topo", topic="measurement_maps", ask="relief", points=2, tier="easy",
             stem=pre + "How much lower is B than A? Give the number only, in metres.",

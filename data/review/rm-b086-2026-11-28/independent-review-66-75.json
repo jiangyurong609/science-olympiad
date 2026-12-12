@@ -1,0 +1,81 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "6e25483d391849550ab321e158bd9feb38da1e3ebcfb2ee8a5ceacbae9e6f657",
+  "result": {
+    "reviewed_items": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "findings": [
+      {
+        "item": 66,
+        "severity": "high",
+        "issue": "The stem calls all ten specimens varieties of quartz, but opal is a hydrated silica mineraloid rather than quartz, and jasper is a silica-rich rock rather than a quartz mineral variety. Agate and tiger's eye also require broader gemological usage rather than a strict mineral-species interpretation. Several photographed materials are visually atypical, so color alone cannot securely establish every identification.",
+        "recommendation": "Revise the stem to refer to quartz and related silica gem materials, or state the intended broad gemological classification. Provide a verified specimen map and accept scientifically equivalent classifications such as chalcedony/agate where appropriate. Do not require a treatment or provenance inference from appearance alone."
+      },
+      {
+        "item": 67,
+        "severity": "high",
+        "issue": "The printed color-origin key contains substantive scientific errors and corrupted text. Amethyst color is not adequately described as trace iron plus specific K-40/U/Th radiation; irradiation and iron-related color centers should be the central mechanism. Agate color is not normally assigned to tiny iron and magnesium crystals as a general rule. Citrine may be natural or heat-treated, and 'non-radiated' is not a reliable general definition. Tiger's-eye color is principally associated with iron oxides or hydroxides in a quartz pseudomorph after crocidolite, not simply 'unoxidized croc.' Opal play-of-color applies only to suitable ordered structures, not to opal generally.",
+        "recommendation": "Replace the key with mechanism-based, non-exclusive answers. Accept iron oxides/hydroxides, manganese, inclusions, irradiation-induced color centers, fluid inclusions, and heat treatment where scientifically applicable. Separate intrinsic color from treatment and from optical effects, and repair the clipped phrases and mineral names."
+      },
+      {
+        "item": 68,
+        "severity": "high",
+        "issue": "The phrase 'do not have their normal colors' is undefined, and the proposed explanations for specimens C, D, and E cannot be established from photographs alone. A yellow color does not prove iron inclusions, an orange/yellow color does not prove heat treatment, and blue tiger's-eye/hawk's-eye does not by itself prove a particular oxidation state or unoxidized crocidolite. The item also appears to depend on the unverified Q66 specimen mapping.",
+        "recommendation": "Define the reference color and provide documented specimen identities or treatment information. If the intended lesson is color variation, grade descriptions of plausible mechanisms rather than one asserted cause. Accept heat treatment, inclusions, oxidation state, and other supported alternatives only when the specimen metadata establishes them."
+      },
+      {
+        "item": 69,
+        "severity": "medium",
+        "issue": "The proposed rubric appropriately avoids requiring fuchsite in yellow aventurine and crystallinity in opal, but the photographed optical effects still cannot be confirmed with certainty from a single image. In particular, opal's play-of-color should not be treated as generic iridescence, and the mechanism requires an ordered silica-sphere structure rather than merely 'opal.'",
+        "recommendation": "Use the more precise terms aventurescence, chatoyancy, and play-of-color, while accepting equivalent descriptions of reflection, scattering, or diffraction. State that the rubric concerns the pictured effect and does not require a particular inclusion species unless independently documented."
+      },
+      {
+        "item": 70,
+        "severity": "medium",
+        "issue": "Jasper is a silica-rich rock, not a mineral, and the phrase 'a high proportion of outside minerals inside it' is scientifically vague. Jasper may contain abundant iron oxides, clay, volcanic material, or other inclusions, but the BIF relationship is not universal: jasper commonly occurs as jasper-rich bands or interbeds in BIF/jaspilite.",
+        "recommendation": "Ask for a specimen containing abundant non-quartz inclusions or foreign material and identify BIF/jaspilite as an example occurrence. Do not imply that every jasper has the same inclusion proportion or that every BIF contains jasper."
+      },
+      {
+        "item": 72,
+        "severity": "medium",
+        "issue": "The wording 'Which of these gemstones have a variety?' is ambiguous because it does not specify whether students should name mineral varieties, gem varieties, or the variety represented by each specimen. The key effectively expects the named gem varieties of spodumene, beryl, corundum, and olivine, but this intent is not stated.",
+        "recommendation": "Rewrite the stem as 'Identify the gem variety represented by each specimen' or explicitly ask which mineral species and variety are shown. Accept both mineral-species and accepted variety names where the requested level is clear."
+      },
+      {
+        "item": 73,
+        "severity": "low",
+        "issue": "Precious gemstone is a historical and trade classification, not a scientific category, and its membership is not completely universal. The key identifies five specimens while awarding any four, which is potentially fair but should be explicit because C is a sapphire variety and D is emerald.",
+        "recommendation": "State that the question uses the conventional trade list of diamond, ruby, sapphire, and emerald. Keep the any-four rule, or award one point for each of the five correct specimens with a four-point cap."
+      },
+      {
+        "item": 74,
+        "severity": "medium",
+        "issue": "The stem's phrase 'odd optical varieties' is imprecise. The effect in specimen F is more specifically opal play-of-color, which is conventionally distinguished from generic iridescence. A photograph alone also cannot prove the proposed microscopic structure, although it can support a description of the observed effect.",
+        "recommendation": "Ask for the optical effect and its structural basis, using 'play-of-color' for suitable opal. Accept diffraction/interference from ordered silica-sphere arrays and equivalent scientifically accurate descriptions; do not require the material to be crystalline quartz."
+      },
+      {
+        "item": 75,
+        "severity": "medium",
+        "issue": "The item calls jasper a mineral even though it is a rock or rock-like aggregate, and 'outside minerals inside it' is not standard terminology. Although jasper can occur in BIF, the answer 'BIF' alone is broader than the relevant jasper-rich association.",
+        "recommendation": "Use 'rock or silica-rich aggregate' and define the expected concept as abundant inclusions or clasts. Accept BIF, jaspilite, or jasper-rich BIF, while not requiring all BIF to contain jasper."
+      },
+      {
+        "item": 76,
+        "severity": "high",
+        "issue": "The printed key's explanation for specimen C is scientifically oversimplified and partly malformed. Padparadscha is a color variety of sapphire, and its orange-pink color cannot be reliably diagnosed from a photograph or reduced to a simple threshold of iron and chromium that prevents ruby classification. Specimen J's yellow sapphire color may involve Fe3+ substitution and related charge-transfer/color-center effects, but this also should not be required solely from visual color.",
+        "recommendation": "Verify the specimen identities and any treatment or analytical data before assigning a chromophore mechanism. Grade C primarily on identifying padparadscha sapphire and accept appropriately qualified explanations involving Fe, Cr, and/or V contributions. For J, accept Fe-related color-center or charge-transfer explanations without requiring an unsupported exact oxidation-state model. Clarify that specimen I is the intended typical blue sapphire reference."
+      }
+    ],
+    "summary": "The supplied items contain several substantive taxonomy and color-mechanism problems, especially the treatment of opal and jasper as quartz varieties and the overconfident Q67, Q68, and Q76 explanations. The photographs can support broad identification and visible optical effects but cannot by themselves establish heat treatment, oxidation state, inclusion chemistry, provenance, or exact chromophore mechanisms. Revise the stems for mineralogical precision, verify the image-to-key mappings, and use broad scientifically defensible private rubrics with partial credit and explicit acceptance of equivalent explanations."
+  }
+}

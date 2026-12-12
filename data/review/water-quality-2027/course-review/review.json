@@ -1,0 +1,548 @@
+{
+  "checks": {
+    "water-core-2027-food-webs-nutrients": {
+      "input_sha256": "d884dd603def3dfd1fa7ec7d59cc61284208ab847741735ae6230cccc950946d",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-food-webs-nutrients-check-1",
+            "index": 2,
+            "reason": "The +N treatment increases growth from 1.0 to 3.0, while +P (1.1) is essentially the same as the control within the stated uncertainty. The combined treatment (3.1) does not show a clear additional phosphorus effect beyond nitrogen."
+          },
+          {
+            "id": "water-core-2027-food-webs-nutrients-check-2",
+            "index": 1,
+            "reason": "Three transfers yield 100 \u00d7 0.20 \u00d7 0.10 \u00d7 0.10 = 0.20 units, so the chosen choice is index 1."
+          },
+          {
+            "id": "water-core-2027-food-webs-nutrients-check-3",
+            "index": 0,
+            "reason": "Nutrient enrichment can increase producer biomass; decomposition of the resulting dead material raises BOD and consumes dissolved oxygen, causing bottom-water DO to fall."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically coherent and the arithmetic, checkpoint keys, figure labeling, marine/estuary scope, and uncertainty interpretation are consistent.",
+          "The three scored MC checks do not directly assess the population-dynamics content (births, deaths, immigration, emigration, recruitment, and density dependence); this is acceptable for the stated limited checkpoint sampling but could be strengthened in a future revision.",
+          "The phrase \u201cenergy enters mainly through primary producers\u201d could be made more precise as \u201cenergy enters mainly as sunlight captured by primary producers.\u201d"
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-estuary-pathways": {
+      "input_sha256": "1ec3bec76a550a50fbe4272044673594d5ebcbb1029e0102beaa14efaa836424",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-estuary-pathways-check-1",
+            "index": 0,
+            "reason": "A progressive salinity gradient without an abrupt interface, together with measurable tidal exchange, supports partial mixing. A salt-wedge estuary would have a sharper boundary between fresher surface water and saltier bottom water."
+          },
+          {
+            "id": "water-core-2027-estuary-pathways-check-2",
+            "index": 3,
+            "reason": "Residence time equals volume divided by effective flushing flow: A = 2.40\u00d710^7 / 1.20\u00d710^6 = 20 days, while B = 2.40\u00d710^7 / 4.00\u00d710^5 = 60 days. B therefore may allow more time for biological processing."
+          },
+          {
+            "id": "water-core-2027-estuary-pathways-check-3",
+            "index": 1,
+            "reason": "Increased surface runoff can carry suspended sediment, explaining the turbidity increase. However, turbidity alone does not establish a unique source or prove the presence of a pathogen."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The gallery figure shows only surface and bottom values, whereas the worked example also uses mid-depth data; make the distinction explicit in the figure caption or label the mid-depth values as supplied in the text.",
+          "The lesson appropriately treats residence time and habitat effects as simplified and conditional; retain those qualifiers if the content is edited."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-pollution-management": {
+      "input_sha256": "506f77e58b28ac8519742a99d15f157eff9b4a0cdf991836e98f7c795e45441c",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-pollution-management-check-1",
+            "index": 1,
+            "reason": "Concentration increases by 1.5/0.6 = 2.5-fold, while nitrogen load (concentration \u00d7 flow) increases by (1.5 \u00d7 800)/(0.6 \u00d7 200) = 10-fold."
+          },
+          {
+            "id": "water-core-2027-pollution-management-check-2",
+            "index": 2,
+            "reason": "Storm-driven increases in nutrients, turbidity, and suspended solids indicate runoff and erosion as the delivery pathway. Vegetated riparian buffers and erosion controls intercept nutrient-laden runoff and reduce sediment transport."
+          },
+          {
+            "id": "water-core-2027-pollution-management-check-3",
+            "index": 0,
+            "reason": "Primary and secondary treatment should not be assumed to remove all PFAS. Downstream detection supports investigating upstream or industrial sources, source reduction, targeted advanced treatment, and safe disposal of concentrated wastes rather than assuming the plant created or destroyed the PFAS."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The synthetic monitoring figure is clear and properly labeled, but it is not directly used by any checkpoint or written task. Consider adding a brief interpretation prompt or explicitly labeling it as optional practice evidence.",
+          "The transfer self-check repeats baseline, repeated sampling, and comparison-design requirements across steps 5, 6, and 8; this is not scientifically wrong, but it could be streamlined for student usability.",
+          "The worked example appropriately identifies source and causal limitations, but the recommendation is based on one storm scenario; retain the stated repeated wet- and dry-weather follow-up emphasis when presenting the example."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-water-treatment": {
+      "input_sha256": "4928cd9068a9d88bfcb5ea39e5defb3c20f9abbdd3d39aaa05adeab778d53a6b",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-water-treatment-check-1",
+            "index": 3,
+            "reason": "The large BOD decrease supports removal of biodegradable organic matter, while the remaining nitrate-N and phosphate-P indicate that separate nutrient-removal treatment may still be necessary."
+          },
+          {
+            "id": "water-core-2027-water-treatment-check-2",
+            "index": 3,
+            "reason": "Coagulation/flocculation and sedimentation remove suspended particles, filtration removes remaining particles, and disinfection targets microorganisms. Dissolved nitrate generally requires a targeted treatment process rather than these conventional steps."
+          },
+          {
+            "id": "water-core-2027-water-treatment-check-3",
+            "index": 0,
+            "reason": "A validated microbial-reduction result supports the specified treatment outcome for Y, but clarity and BOD alone do not establish potability, especially without testing for PFAS, pharmaceuticals, and other contaminants."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and the three MC answer keys are unambiguous. For maximum precision, replace \u201cvalidated microbiological disinfection results\u201d with \u201cvalidated microbiological results demonstrating the required microbial reduction,\u201d since microbiological testing verifies an outcome rather than constituting disinfection itself.",
+          "The lesson does not provide numerical drinking-water or discharge limits; this is acceptable for the stated conceptual scope, but any lesson claiming to teach contaminant limits should identify that limits are jurisdiction- and use-specific and require supplied standards or data.",
+          "The phrase \u201cwastewater treatment starts with sewage\u201d is appropriate for municipal wastewater but is somewhat broader than all wastewater sources; consider \u201cmunicipal wastewater treatment commonly starts with sewage\u201d if industrial wastewater is also in scope."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-salinity-oxygen": {
+      "input_sha256": "e4df6ebd4a568148dd6a2897149d60b3c4252a1e194c065458c115606e318633",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-salinity-oxygen-check-1",
+            "index": 3,
+            "reason": "The warm, fresher surface water is less dense than the colder, saltier deep water, creating stratification that limits mixing and oxygen exchange. Respiration in the deeper water can then reduce DO from 7.5 to 2.0 mg/L."
+          },
+          {
+            "id": "water-core-2027-salinity-oxygen-check-2",
+            "index": 1,
+            "reason": "Percent saturation is measured DO divided by the saturation-table DO, multiplied by 100: 6.0 \u00f7 8.0 \u00d7 100 = 75%."
+          },
+          {
+            "id": "water-core-2027-salinity-oxygen-check-3",
+            "index": 1,
+            "reason": "Percent saturation is DO divided by the stipulated saturation concentration: X = 6.0/8.0 = 75%, while Y = 6.0/7.5 = 80%."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Consider revising \u201cgroundwater input\u201d to \u201coxygenated groundwater input,\u201d since groundwater can also introduce low-oxygen water depending on its source and residence time.",
+          "The lesson is scientifically cautious and appropriately limits conclusions from endpoint measurements, synthetic data, and single DO profiles."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-carbonate-chemistry": {
+      "input_sha256": "bdd4b6b834ab4015f34e2efe3bfcb4f4dc19043a9fa64d277a64654e8062c0ae",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-carbonate-chemistry-check-1",
+            "index": 3,
+            "reason": "The data show pH and DO rising together during daylight to a maximum near 16 hours, then declining overnight. Photosynthesis removes dissolved CO2 and releases oxygen, which tends to raise both pH and DO; respiration contributes to nighttime decline."
+          },
+          {
+            "id": "water-core-2027-carbonate-chemistry-check-2",
+            "index": 1,
+            "reason": "The data show that lower pH corresponds to lower \u03a9 across the three stations, but pH alone is insufficient to calculate \u03a9 or determine a biological dissolution rate."
+          },
+          {
+            "id": "water-core-2027-carbonate-chemistry-check-3",
+            "index": 3,
+            "reason": "Treatment 1 has higher alkalinity, so it has greater acid-neutralizing and buffering capacity. With the same acid addition and equal initial pH, it will generally undergo the smaller pH decrease, all else being equal."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The image-gallery body refers to organism photographs, but this lesson contains only two synthetic data figures; revise the wording to avoid confusing learners.",
+          "The worked example could explicitly state that salinity and pressure are not reported or matched. Add that these variables, along with dissolved inorganic carbon or sufficient carbonate-system measurements, must be considered before attributing the pH or \u03a9 difference to CO2.",
+          "Checkpoint 3 is scientifically defensible under its \u201call else being equal\u201d condition, but the explanation could clarify that alkalinity is not identical to buffer intensity and that carbonate-system composition also affects the exact pH response."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-monitoring-methods": {
+      "input_sha256": "3ed3f817395e12be5dcd794203ca7a66282116c8f44f9ce3957d34affe794829",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-monitoring-methods-check-1",
+            "index": 2,
+            "reason": "The decreased salinity and increased turbidity and nitrate are consistent with storm-driven freshwater runoff carrying suspended material and nutrients; the sharp DO decline indicates potential oxygen stress whose effects depend on physical conditions and biological responses."
+          },
+          {
+            "id": "water-core-2027-monitoring-methods-check-2",
+            "index": 2,
+            "reason": "Unadjusted BOD is the decrease in dissolved oxygen: 8.4 \u2212 2.9 = 5.5 mg O2/L. It measures oxygen consumed during the 5-day incubation by microbial and related oxidation processes."
+          },
+          {
+            "id": "water-core-2027-monitoring-methods-check-3",
+            "index": 2,
+            "reason": "Calculating aragonite saturation state \u03a9 requires carbonate-system information and relevant environmental parameters, with activity corrections; pH or turbidity alone is insufficient."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically strong, but the distinction between practical salinity/PSU and approximate salinity in g/kg could be added if greater measurement precision is desired.",
+          "The written self-check has stepwise requirements rather than a formal rubric; this is appropriate because written work is explicitly unscored and unsaved.",
+          "No diagram is included, but none is necessary for the stated matching-and-interpretation objectives."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-health": {
+      "input_sha256": "67afc6d183afa2141992450f5710e2b52cadc2ac03ab1a8b0be567855161c5cc",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-health-check-1",
+            "index": 2,
+            "reason": "Reef X has substantially more living tissue and less algal cover, supporting a more favorable snapshot, while the data do not establish dissolved oxygen, bleaching, or pollution causes."
+          },
+          {
+            "id": "water-core-2027-reef-health-check-2",
+            "index": 0,
+            "reason": "Responsive polyps with white tissue indicate bleaching but living coral; bare skeleton covered by attached algae is likely dead substrate; rapidly expanding tissue loss is suspicious for disease and warrants follow-up."
+          },
+          {
+            "id": "water-core-2027-reef-health-check-3",
+            "index": 0,
+            "reason": "The first site's density is 40/100 = 0.40 fish/m\u00b2, while the second site's density is 12/20 = 0.60 fish/m\u00b2. Thus, the second site has 0.60/0.40 = 1.5 times the grazer density."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The coral\u2013symbiont explanation that the coral provides \u201cnutrients\u201d is broadly defensible but could be more precise: the host supplies carbon dioxide and recycled inorganic nutrients or waste products, while the symbionts provide photosynthate and some oxygen. Avoid implying a fixed, universal exchange ratio.",
+          "The written field-design task contains performance criteria but no formal rubric. This is acceptable because it is explicitly an unsaved, unscored self-check; it must not be presented as evidence of written mastery or used to award device credit.",
+          "No diagrams are included, but the lesson\u2019s text and synthetic data are sufficient for the stated review context. Any attached teaching photos should continue to retain source/license metadata and should not be treated as secure exam items."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-fishes": {
+      "input_sha256": "e208bb30ec8d39b6b347caada95d673059392faeded6d72acbc751783501e842",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-fishes-check-1",
+            "index": 0,
+            "reason": "Habitat connectivity can increase snapper abundance independently of fishing pressure, so the observed counts do not uniquely identify fishing as the cause."
+          },
+          {
+            "id": "water-core-2027-reef-fishes-check-2",
+            "index": 0,
+            "reason": "The >30 cm category includes 2 groupers in 500 m\u00b2. Scaling to 100 m\u00b2: (2/500)\u00d7100 = 0.4 per 100 m\u00b2."
+          },
+          {
+            "id": "water-core-2027-reef-fishes-check-3",
+            "index": 1,
+            "reason": "Repeating standardized surveys at comparable sites while accounting for shelter, species activity, and appropriate crevice-focused or nighttime observations best reduces detection bias caused by midday timing, poor visibility, and hidden fish."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The two Sweetlips gallery entries appear to be closely related teaching images of the same representative species; consider replacing one with a clearly different life stage or adding an explicit adult-versus-juvenile comparison label.",
+          "The statement that many sweetlips feed mainly at night on benthic invertebrates is scientifically plausible, but the listed Sweetlips source excerpt does not document feeding behavior. Add a direct diet/behavior source or identify it explicitly as a generalization supported by another reference.",
+          "The written investigation is appropriately marked unsaved and unscored, but it has no formal rubric; this is acceptable under the stated app design, provided it is never presented as evidence of written mastery."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-grazers": {
+      "input_sha256": "a7993e89437cc7ecb1bc28a7b6bec9f415f29d26f673797934e99c282510ba5c",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-grazers-check-1",
+            "index": 1,
+            "reason": "Both transects have equal area, so Site Y has three times the Diadema density (15 versus 5). The ecological interpretation requires considering disease, predators, habitat, and grazing context; the count alone does not establish causation."
+          },
+          {
+            "id": "water-core-2027-reef-grazers-check-2",
+            "index": 3,
+            "reason": "The image can support provisional identification of parrotfish morphology, but pixel length without a ruler, scale bar, or measured distance cannot establish that the fish exceeds 20 cm."
+          },
+          {
+            "id": "water-core-2027-reef-grazers-check-3",
+            "index": 3,
+            "reason": "Reduced grazing by fewer Diadema and large parrotfish can allow fleshy algae to expand, but the observed grazer pattern may also reflect disease, fishing, recruitment, and habitat differences; it does not establish a single cause."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The Laminaria life-cycle description is accurate but would be more instructionally complete if it explicitly stated that the diploid sporophyte produces haploid spores by meiosis.",
+          "The gallery alt text is mostly just the organism label (for example, \u201cPencil urchins\u201d); adding brief distinguishing visual features would improve accessibility and independent identification practice.",
+          "The worked example redundantly states that Reef B is in the Indo-Pacific after already stating both reefs share the same Indo-Pacific ecoregion; this is harmless but could be edited for clarity.",
+          "The supplied organism photographs are appropriately labeled as teaching examples rather than size evidence, but the pencil-urchin close-up and some algae images may not alone support confident identification without the written feature cards."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-regional-reef-fishes": {
+      "input_sha256": "f8ed19076d5b3626074574dee95a84392cb8a44a6f4fbc614373bf82d66dc035",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-regional-reef-fishes-check-1",
+            "index": 3,
+            "reason": "The five dark vertical bars, tail saddle, and Caribbean spawning aggregation identify the fish as a Nassau grouper. Fishing at spawning aggregations can reduce the number of individuals reproducing and thus lower reproductive output."
+          },
+          {
+            "id": "water-core-2027-regional-reef-fishes-check-2",
+            "index": 1,
+            "reason": "Habitat differences and fish life stage can explain why adults were observed at one site while many small unidentified fish occurred at the nursery; standardized repeat surveys are needed before drawing stronger conclusions."
+          },
+          {
+            "id": "water-core-2027-regional-reef-fishes-check-3",
+            "index": 1,
+            "reason": "The pronounced forehead hump, thick lips, large size, and crushing teeth identify a Humphead wrasse. Its presence alone does not establish low fishing pressure; the claim that every individual must change sex is too absolute."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The second Barramundi cod/Humpback grouper photograph includes several other fish and its source filename uses \u201cPanther grouper\u201d; retain the explicit species label and consider adding a caption identifying which fish is the subject to prevent visual ambiguity.",
+          "The Nassau grouper photograph does not clearly show the five-bar and tail-saddle cues emphasized in the text. Because it is labeled as a teaching example rather than an identification exam figure, this is acceptable, but a more diagnostic image or a note explaining color-pattern variation would improve usability.",
+          "The lesson appropriately treats indicator interpretations as conditional and does not claim that the written self-check demonstrates mastery or that the timing estimate is empirically calibrated."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-invertebrates": {
+      "input_sha256": "11dce32614d0391eeb439edb40a00076336ae3d2b9f86b63b2c5897aee8664f2",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-invertebrates-check-1",
+            "index": 2,
+            "reason": "Equal survey areas support a fourfold difference in measured density (4 versus 1), but daylight counts may miss lobsters sheltering, so the true population difference is uncertain."
+          },
+          {
+            "id": "water-core-2027-reef-invertebrates-check-2",
+            "index": 2,
+            "reason": "Triton removal could reduce predation on crown-of-thorns starfish, but the observation alone does not establish a sole cause; recruitment, food supply, fishing, disease, and habitat conditions may also contribute."
+          },
+          {
+            "id": "water-core-2027-reef-invertebrates-check-3",
+            "index": 2,
+            "reason": "Spiny lobsters have long antennae, forward-pointing spines, and lack the large front claws characteristic of clawed lobsters."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The worked-example phrase \u201clower observed target invertebrate abundance\u201d is slightly ambiguous; specify that it refers to the banded coral shrimp, spiny lobster, and triton counts, not all reef invertebrates.",
+          "The crown-of-thorns recognition wording \u201cvenomous-looking spines\u201d is cautious but less scientifically informative than stating that the spines are sharp and can deliver venom; avoid implying that appearance alone establishes toxicity.",
+          "The gallery alt text repeats organism names but does not describe diagnostic visual features. Adding concise feature-based alt text would improve accessibility and reinforce identification.",
+          "The field-comparison activity is appropriately disclosed as an unsaved, unscored written self-check; it should not be presented as evidence of written mastery or as a calibrated assessment."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-survey": {
+      "input_sha256": "f166381e66bb6265f62ddadaa09d39493978aefb5b68cbd03202394f203d63cd",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-survey-check-1",
+            "index": 2,
+            "reason": "Reduced scraping by herbivorous Scarinae (parrotfish) could allow algae to occupy space needed by coral recruits, but the observations alone do not establish a single cause or stressor."
+          },
+          {
+            "id": "water-core-2027-reef-survey-check-2",
+            "index": 3,
+            "reason": "Density is count divided by surveyed area: 12/600 \u00d7 100 = 2.0 groupers per 100 m\u00b2, while 10/250 \u00d7 100 = 4.0 groupers per 100 m\u00b2. Therefore, the second site has greater density."
+          },
+          {
+            "id": "water-core-2027-reef-survey-check-3",
+            "index": 2,
+            "reason": "The observed pattern is consistent with fishing pressure and food-web change, but it does not prove a single cause; sediment, disease, warming, habitat differences, and observation effects should also be investigated."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The image alt text, \u201cSynthetic reef_survey data, variant 1,\u201d does not convey the table values or structure to screen-reader users. Add a concise data-table description or an accessible HTML table equivalent.",
+          "The cited older coral-reef handout uses superseded taxonomy and regional classifications for some corrected entries (for example, lobsters, parrotfish, and sea cucumbers). Retain the official 2027 correction as the controlling source and label the older handout as historical/background material to prevent confusion.",
+          "The lesson describes the synthetic examples as sites and the transfer task as regions. Clarify that these are hypothetical survey locations representing regions, or use consistent terminology throughout."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-reef-colonies-clams": {
+      "input_sha256": "6c487c0315bf573666d3df435e22013f12049031dfaaa73004af7b4d72fdd965",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-reef-colonies-clams-check-1",
+            "index": 0,
+            "reason": "The organism is a hard or stony coral: its polyps deposit a calcium-carbonate skeleton, the planula settles on hard substrate, and the attached colony expands by budding. The images also show reef-building stony coral forms."
+          },
+          {
+            "id": "water-core-2027-reef-colonies-clams-check-2",
+            "index": 0,
+            "reason": "The lower clam count at the higher-turbidity site is consistent with reduced light and impaired particle handling, but the observational comparison does not establish causation; repeated surveys and controls are needed."
+          },
+          {
+            "id": "water-core-2027-reef-colonies-clams-check-3",
+            "index": 1,
+            "reason": "A flamingo-tongue gastropod has a patterned mantle that can cover its shell; when disturbed or touched, the mantle retracts and exposes the differently colored shell."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The flamingo-tongue snail claims about feeding, mantle pattern, and host association are not directly supported by the listed scientific citations; add a species-specific authoritative source such as a museum, conservation, or taxonomic reference. The lesson appropriately labels only its life-cycle description as generalized.",
+          "Replace \u201cgrazes on octocoral tissue or surface material\u201d with the more precise \u201cfeeds primarily on living octocoral tissue, including soft corals and sea fans,\u201d since \u201csurface material\u201d could imply detritus or algae.",
+          "The synthetic worked example is clear and arithmetically correct: (18\u22127)/18 \u00d7 100 = 61.1% lower linear coral cover. Continue labeling these observations as cross-site differences and plausible mechanisms rather than causal effects, as currently done."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-salinometer": {
+      "input_sha256": "e678372b8be168cda74ad4c0f8ffd31c124332eae47e47ba83188aaeb81c02de",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-salinometer-check-1",
+            "index": 3,
+            "reason": "The concentration is (12.0 g \u00f7 300 mL) \u00d7 100 = 4.0% m/v, so choice index 3 is correct."
+          },
+          {
+            "id": "water-core-2027-salinometer-check-2",
+            "index": 3,
+            "reason": "19.5 mm lies halfway between 15 mm (3.0% m/v) and 21 mm (5.0% m/v), so linear interpolation gives 4.5% m/v."
+          },
+          {
+            "id": "water-core-2027-salinometer-check-3",
+            "index": 2,
+            "reason": "Temperature can affect the calibration and the unknown reading, so validity is best improved by recalibrating or bringing the standards and unknown to the same controlled temperature before comparison."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The gallery figure is labeled as a 20 \u00b0C calibration and shows a different synthetic data set from the 22.0 \u00b0C worked example. Because the figure is not used by a specific question, this is not a scoring defect, but label it explicitly as an independent variant or remove it to avoid confusion.",
+          "The transfer prompt says the unknown \u201cgives 25 mm in three trials,\u201d although the three readings are 24, 25, and 28 mm. Revise to \u201cgives readings of 24, 25, and 28 mm\u201d for unambiguous wording.",
+          "The lesson states that a range or half-range can be used as a simple uncertainty estimate. Clarify that this is an instructional approximation, not a formal uncertainty analysis, if the course expects strict metrology terminology."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "water-core-2027-monitoring-evidence": {
+      "input_sha256": "61e0691eb10f9743bce4fee0fefa5042cee6f4b73bfcdbeab40a948f2e3ca73e",
+      "blind": {
+        "answers": [
+          {
+            "id": "water-core-2027-monitoring-evidence-check-1",
+            "index": 3,
+            "reason": "Nitrate load is proportional to concentration \u00d7 discharge: before storm, 0.4 \u00d7 2 = 0.8; after storm, 1.2 \u00d7 6 = 7.2, which is a ninefold increase."
+          },
+          {
+            "id": "water-core-2027-monitoring-evidence-check-2",
+            "index": 3,
+            "reason": "Repeated matched samples showing higher BOD\u2085 with lower DO, while temperature and salinity remain similar, directly supports oxygen consumption from organic decomposition rather than sediment resuspension alone."
+          },
+          {
+            "id": "water-core-2027-monitoring-evidence-check-3",
+            "index": 2,
+            "reason": "Nitrate load equals concentration times discharge: before, 1.0 \u00d7 2,000 = 2,000 mg N/s; after, 0.6 \u00d7 10,000 = 6,000 mg N/s. Thus nitrate delivery increased despite the lower concentration."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The gallery figure's alt text (\u201cSynthetic monitoring data, variant 1\u201d) does not convey the table values or structure to screen-reader users. Because the same data are reproduced in the worked example, this does not make the lesson scientifically unusable, but an accessible text alternative or explicit table caption should be added.",
+          "The phrase \u201cmixing and photosynthesis add oxygen\u201d is understandable educational shorthand, but mixing primarily promotes gas exchange and redistributes oxygen rather than generating it. Consider revising to \u201cmixing promotes oxygen exchange with the atmosphere and redistributes oxygen.\u201d",
+          "The lesson appropriately treats the numerical dataset as synthetic and avoids universal DO or BOD thresholds, empirical difficulty claims, and claims of written mastery. All three MC keys and calculations are unambiguous and correct."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,2593 @@
+{
+  "required_leaf_entries": 128,
+  "covered_leaf_entries": 128,
+  "witnesses": {
+    "actinolite": [
+      {
+        "paper": 492,
+        "question": 50,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "agate-chalcedony": [
+      {
+        "paper": 495,
+        "question": 45,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "alabaster-massive-gypsum": [
+      {
+        "paper": 495,
+        "question": 62,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "albite": [
+      {
+        "paper": 484,
+        "question": 73,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 491,
+        "question": 49,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "almandine-garnet": [
+      {
+        "paper": 486,
+        "question": 51,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 494,
+        "question": 70,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "amazonite": [
+      {
+        "paper": 495,
+        "question": 51,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "amethyst": [
+      {
+        "paper": 490,
+        "question": 57,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 71,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "amphibolite": [
+      {
+        "paper": 495,
+        "question": 23,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "andesite-igneous": [
+      {
+        "paper": 484,
+        "question": 15,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 486,
+        "question": 12,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 25,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 3,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 4,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "anthracite": [
+      {
+        "paper": 485,
+        "question": 13,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 12,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 19,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 25,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "apophyllite": [
+      {
+        "paper": 488,
+        "question": 68,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 58,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 69,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "aragonite": [
+      {
+        "paper": 484,
+        "question": 62,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 489,
+        "question": 76,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "arkose": [
+      {
+        "paper": 484,
+        "question": 1,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 38,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 4,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 3,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 36,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 12,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 11,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 10,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 20,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 33,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "augite": [
+      {
+        "paper": 489,
+        "question": 51,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 52,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 51,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "aventurine": [
+      {
+        "paper": 495,
+        "question": 44,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "azurite": [
+      {
+        "paper": 485,
+        "question": 72,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 65,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 491,
+        "question": 41,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 56,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "banded-iron-formation": [
+      {
+        "paper": 486,
+        "question": 66,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 15,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "barite": [
+      {
+        "paper": 485,
+        "question": 49,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 69,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 492,
+        "question": 59,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 65,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "basalt-igneous": [
+      {
+        "paper": 485,
+        "question": 4,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 15,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 38,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 2,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 2,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 4,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "bauxite": [
+      {
+        "paper": 484,
+        "question": 27,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 32,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 490,
+        "question": 20,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 494,
+        "question": 21,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "beryl": [
+      {
+        "paper": 486,
+        "question": 50,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 82,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 490,
+        "question": 59,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 69,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "biotite": [
+      {
+        "paper": 485,
+        "question": 62,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 490,
+        "question": 50,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "bituminous-coal": [
+      {
+        "paper": 487,
+        "question": 30,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 5,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 18,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "bornite": [
+      {
+        "paper": 484,
+        "question": 49,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 49,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 492,
+        "question": 41,
+        "draft_source_exam_id": 467
+      }
+    ],
+    "breccia-sedimentary": [
+      {
+        "paper": 484,
+        "question": 2,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 37,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 3,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 5,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 34,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 14,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 10,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 11,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 19,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 32,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "calcite": [
+      {
+        "paper": 484,
+        "question": 61,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 85,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 489,
+        "question": 77,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 34,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 43,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 63,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "celestite-celestine": [
+      {
+        "paper": 486,
+        "question": 39,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 50,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 60,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "chalcopyrite": [
+      {
+        "paper": 484,
+        "question": 47,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 489,
+        "question": 90,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 43,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 492,
+        "question": 42,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 54,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "chalk": [
+      {
+        "paper": 486,
+        "question": 63,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 12,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "chert-sedimentary": [
+      {
+        "paper": 485,
+        "question": 14,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 11,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 1,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 11,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 19,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "chrysocolla": [
+      {
+        "paper": 485,
+        "question": 75,
+        "draft_source_exam_id": 460
+      }
+    ],
+    "citrine": [
+      {
+        "paper": 484,
+        "question": 90,
+        "draft_source_exam_id": 457
+      }
+    ],
+    "conglomerate-sedimentary": [
+      {
+        "paper": 484,
+        "question": 3,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 36,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 5,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 2,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 35,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 16,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 9,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 12,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 18,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 31,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "copper": [
+      {
+        "paper": 486,
+        "question": 23,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 491,
+        "question": 33,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 53,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "coquina": [
+      {
+        "paper": 485,
+        "question": 15,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 485,
+        "question": 40,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 28,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 490,
+        "question": 19,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 22,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 35,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "corundum": [
+      {
+        "paper": 486,
+        "question": 73,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 92,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 490,
+        "question": 60,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 70,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "diamond": [
+      {
+        "paper": 484,
+        "question": 86,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 92,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 64,
+        "draft_source_exam_id": 464
+      }
+    ],
+    "diatomite": [
+      {
+        "paper": 484,
+        "question": 25,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 31,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 2,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 10,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 22,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "dioptase": [
+      {
+        "paper": 495,
+        "question": 54,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "diorite-igneous": [
+      {
+        "paper": 484,
+        "question": 13,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 488,
+        "question": 26,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 2,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 5,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "dolomite": [
+      {
+        "paper": 487,
+        "question": 66,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 78,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 44,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "dolostone": [
+      {
+        "paper": 486,
+        "question": 65,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 14,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "epidote": [
+      {
+        "paper": 487,
+        "question": 81,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 494,
+        "question": 73,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "fluorapatite": [
+      {
+        "paper": 495,
+        "question": 61,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "fluorite": [
+      {
+        "paper": 484,
+        "question": 60,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 48,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 489,
+        "question": 80,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 33,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "fossil-limestone": [
+      {
+        "paper": 484,
+        "question": 24,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 12,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 489,
+        "question": 4,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 20,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "gabbro-igneous": [
+      {
+        "paper": 486,
+        "question": 14,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 23,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 1,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 5,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "galena": [
+      {
+        "paper": 486,
+        "question": 27,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 51,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 490,
+        "question": 41,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 492,
+        "question": 44,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 52,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "garnet-schist": [
+      {
+        "paper": 484,
+        "question": 38,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 25,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 492,
+        "question": 19,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 39,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "gneiss-metamorphic": [
+      {
+        "paper": 484,
+        "question": 36,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 28,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 87,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 40,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 5,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 29,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 27,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 26,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 37,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 37,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 495,
+        "question": 24,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "goethite-limonite": [
+      {
+        "paper": 486,
+        "question": 74,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 80,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 36,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "gold": [
+      {
+        "paper": 484,
+        "question": 48,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 489,
+        "question": 94,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 34,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 54,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "granite-igneous": [
+      {
+        "paper": 484,
+        "question": 16,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 17,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 490,
+        "question": 1,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 1,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 3,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "graphite": [
+      {
+        "paper": 484,
+        "question": 51,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 489,
+        "question": 92,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 495,
+        "question": 75,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "greywacke": [
+      {
+        "paper": 484,
+        "question": 5,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 39,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 1,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 4,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 37,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 15,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 9,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 495,
+        "question": 34,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "grossular": [
+      {
+        "paper": 484,
+        "question": 75,
+        "draft_source_exam_id": 457
+      }
+    ],
+    "halite": [
+      {
+        "paper": 488,
+        "question": 48,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 490,
+        "question": 36,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 64,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "hematite": [
+      {
+        "paper": 485,
+        "question": 73,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 79,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 490,
+        "question": 44,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 492,
+        "question": 34,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 55,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 74,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "hornblende": [
+      {
+        "paper": 485,
+        "question": 59,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 491,
+        "question": 51,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 52,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "jasper": [
+      {
+        "paper": 495,
+        "question": 71,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "kaolinite": [
+      {
+        "paper": 485,
+        "question": 63,
+        "draft_source_exam_id": 460
+      }
+    ],
+    "kyanite": [
+      {
+        "paper": 488,
+        "question": 94,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 57,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "labradorite": [
+      {
+        "paper": 486,
+        "question": 52,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 491,
+        "question": 50,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "lepidolite": [
+      {
+        "paper": 488,
+        "question": 64,
+        "draft_source_exam_id": 463
+      }
+    ],
+    "lignite": [
+      {
+        "paper": 484,
+        "question": 23,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 488,
+        "question": 13,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 17,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 26,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "magnesite": [
+      {
+        "paper": 484,
+        "question": 63,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 489,
+        "question": 79,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "magnetite": [
+      {
+        "paper": 486,
+        "question": 24,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 50,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 78,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 33,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 56,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 495,
+        "question": 73,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "malachite": [
+      {
+        "paper": 484,
+        "question": 64,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 88,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 491,
+        "question": 42,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 55,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "marble-metamorphic": [
+      {
+        "paper": 495,
+        "question": 22,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "mica-schist": [
+      {
+        "paper": 486,
+        "question": 88,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 39,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 4,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 26,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 26,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 27,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 36,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 39,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "milky-quartz": [
+      {
+        "paper": 495,
+        "question": 42,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "muscovite-mica": [
+      {
+        "paper": 489,
+        "question": 50,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 49,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "obsidian-igneous": [
+      {
+        "paper": 484,
+        "question": 12,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 16,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 36,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 3,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 3,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "olivine": [
+      {
+        "paper": 491,
+        "question": 58,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 73,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "oolitic-limestone": [
+      {
+        "paper": 485,
+        "question": 16,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 14,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 12,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 18,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "opal": [
+      {
+        "paper": 487,
+        "question": 96,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 66,
+        "draft_source_exam_id": 464
+      }
+    ],
+    "orthoclase-feldspar": [
+      {
+        "paper": 487,
+        "question": 78,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 91,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 490,
+        "question": 52,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "pegmatite": [
+      {
+        "paper": 485,
+        "question": 5,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 13,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 24,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 4,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "peridotite": [
+      {
+        "paper": 485,
+        "question": 1,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 18,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 37,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 4,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 3,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 495,
+        "question": 5,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "phyllite-metamorphic": [
+      {
+        "paper": 484,
+        "question": 37,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 27,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 86,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 42,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 3,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 27,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 25,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 28,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 492,
+        "question": 20,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 35,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "prehnite": [
+      {
+        "paper": 495,
+        "question": 52,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "pumice-igneous": [
+      {
+        "paper": 484,
+        "question": 14,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 19,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 39,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 4,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 4,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "pyrite": [
+      {
+        "paper": 484,
+        "question": 50,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 486,
+        "question": 26,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 490,
+        "question": 42,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 53,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "pyrolusite": [
+      {
+        "paper": 486,
+        "question": 76,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "pyromorphite": [
+      {
+        "paper": 485,
+        "question": 47,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 52,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "quartz-sandstone": [
+      {
+        "paper": 484,
+        "question": 4,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 486,
+        "question": 2,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 1,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 38,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 13,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 12,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 9,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 21,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "quartzite-metamorphic": [
+      {
+        "paper": 484,
+        "question": 39,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 26,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 85,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 43,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 488,
+        "question": 2,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 28,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 28,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 491,
+        "question": 25,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 38,
+        "draft_source_exam_id": 481
+      },
+      {
+        "paper": 494,
+        "question": 38,
+        "draft_source_exam_id": 482
+      },
+      {
+        "paper": 495,
+        "question": 25,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "rhodochrosite": [
+      {
+        "paper": 485,
+        "question": 84,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 487,
+        "question": 67,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "rhodonite": [
+      {
+        "paper": 489,
+        "question": 52,
+        "draft_source_exam_id": 464
+      }
+    ],
+    "rhyolite-igneous": [
+      {
+        "paper": 495,
+        "question": 1,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "rock-crystal": [
+      {
+        "paper": 495,
+        "question": 41,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "rock-gypsum-sedimentary": [
+      {
+        "paper": 487,
+        "question": 29,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 3,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 17,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 492,
+        "question": 27,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 20,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "rock-salt-halite": [
+      {
+        "paper": 484,
+        "question": 26,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 488,
+        "question": 15,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 490,
+        "question": 18,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 492,
+        "question": 28,
+        "draft_source_exam_id": 467
+      }
+    ],
+    "rose-quartz": [
+      {
+        "paper": 495,
+        "question": 55,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "rutile": [
+      {
+        "paper": 488,
+        "question": 77,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 35,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "satin-spar-fibrous-gypsum": [
+      {
+        "paper": 486,
+        "question": 36,
+        "draft_source_exam_id": 461
+      }
+    ],
+    "scoria": [
+      {
+        "paper": 486,
+        "question": 16,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 22,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 494,
+        "question": 1,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "selenite-crystalline-gypsum": [
+      {
+        "paper": 485,
+        "question": 46,
+        "draft_source_exam_id": 460
+      }
+    ],
+    "serpentinite": [
+      {
+        "paper": 484,
+        "question": 35,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 485,
+        "question": 24,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 1,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 17,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 35,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "shale-sedimentary": [
+      {
+        "paper": 486,
+        "question": 62,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 11,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "siderite": [
+      {
+        "paper": 485,
+        "question": 87,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "silver": [
+      {
+        "paper": 487,
+        "question": 53,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 91,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 35,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "slate-metamorphic": [
+      {
+        "paper": 495,
+        "question": 21,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "smoky-quartz": [
+      {
+        "paper": 495,
+        "question": 43,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "sodalite": [
+      {
+        "paper": 485,
+        "question": 86,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "sphalerite": [
+      {
+        "paper": 485,
+        "question": 74,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 76,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 492,
+        "question": 43,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 52,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "spodumene": [
+      {
+        "paper": 485,
+        "question": 71,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 66,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 49,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "staurolite": [
+      {
+        "paper": 484,
+        "question": 76,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 491,
+        "question": 60,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "stibnite": [
+      {
+        "paper": 486,
+        "question": 72,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 52,
+        "draft_source_exam_id": 462
+      }
+    ],
+    "stilbite": [
+      {
+        "paper": 488,
+        "question": 67,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "sulfur": [
+      {
+        "paper": 486,
+        "question": 25,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 489,
+        "question": 93,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 491,
+        "question": 36,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "syenite": [
+      {
+        "paper": 485,
+        "question": 2,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 489,
+        "question": 35,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 1,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 2,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "talc": [
+      {
+        "paper": 485,
+        "question": 60,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 488,
+        "question": 90,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 491,
+        "question": 59,
+        "draft_source_exam_id": 466
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "talc-schist-soapstone": [
+      {
+        "paper": 486,
+        "question": 89,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 41,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 25,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 18,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 36,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "tiger-s-eye": [
+      {
+        "paper": 495,
+        "question": 72,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "topaz": [
+      {
+        "paper": 484,
+        "question": 74,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 486,
+        "question": 53,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 94,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 489,
+        "question": 67,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 490,
+        "question": 58,
+        "draft_source_exam_id": 465
+      },
+      {
+        "paper": 493,
+        "question": 72,
+        "draft_source_exam_id": 481
+      }
+    ],
+    "tourmaline": [
+      {
+        "paper": 486,
+        "question": 49,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 487,
+        "question": 79,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 494,
+        "question": 72,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "travertine": [
+      {
+        "paper": 486,
+        "question": 64,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 495,
+        "question": 13,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "tremolite": [
+      {
+        "paper": 488,
+        "question": 65,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 489,
+        "question": 48,
+        "draft_source_exam_id": 464
+      },
+      {
+        "paper": 492,
+        "question": 49,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "tuff": [
+      {
+        "paper": 485,
+        "question": 3,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 15,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 492,
+        "question": 2,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 494,
+        "question": 3,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "tuff-breccia": [
+      {
+        "paper": 495,
+        "question": 2,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "turquoise": [
+      {
+        "paper": 484,
+        "question": 88,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 486,
+        "question": 37,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 49,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "ulexite": [
+      {
+        "paper": 485,
+        "question": 50,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 486,
+        "question": 38,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 488,
+        "question": 51,
+        "draft_source_exam_id": 463
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "vanadinite": [
+      {
+        "paper": 486,
+        "question": 40,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "willemite": [
+      {
+        "paper": 485,
+        "question": 61,
+        "draft_source_exam_id": 460
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "wollastonite": [
+      {
+        "paper": 495,
+        "question": 53,
+        "draft_source_exam_id": "new-13"
+      }
+    ],
+    "zincite": [
+      {
+        "paper": 486,
+        "question": 75,
+        "draft_source_exam_id": 461
+      },
+      {
+        "paper": 494,
+        "question": 86,
+        "draft_source_exam_id": 482
+      }
+    ],
+    "zircon": [
+      {
+        "paper": 484,
+        "question": 77,
+        "draft_source_exam_id": 457
+      },
+      {
+        "paper": 487,
+        "question": 80,
+        "draft_source_exam_id": 462
+      },
+      {
+        "paper": 492,
+        "question": 57,
+        "draft_source_exam_id": 467
+      },
+      {
+        "paper": 493,
+        "question": 86,
+        "draft_source_exam_id": 481
+      }
+    ]
+  },
+  "definition": "Exclude 12 parent/group rows and 10 additional gem/organic-use rows; includes starred State/National entries.",
+  "difficulty_status": "Not yet student-calibrated; use fresh unassisted attempts before claiming real-paper difficulty equivalence.",
+  "published_plan_hashes": {
+    "484": "b2734ce4a64212a357d27f5835137190aa46d076734a694deb09e69eb85307fb",
+    "485": "39a19abdb479d32f6c62b2a6818eedc9adbae3fafb022af37576297611d2a4bf",
+    "486": "5885b6f3a2309b26081f43e260dc278b3099b0ee319196db63c8b65862e10719",
+    "487": "5f9ad96214e20309e7ab831aa214d6973fbb2cce082ea67f21339a9c348ab4e7",
+    "488": "292ceb249b863213b63ae32a4738153da763c7b1f2d5f3a54555e9afa3becde3",
+    "489": "cabe4126405c1218bea3e5dfc9885a980763fb8765d99090431fa2b94f1d2b01",
+    "490": "25199aca729f5d3bc200577ea62fc44567dd93472aa10b1a141afa996d927dc1",
+    "491": "e530604eff61aeb8399f710b5664b7762873633a606521511fbc2fbbf4f1aac3",
+    "492": "68f6d7fb619951ed4c4cd729776df44fcfd1ef047f97b395825b633988731fb6",
+    "493": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "494": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "495": "83cdd124a8c526193e36e5314e54cad8ade706917d6a578dbf26ef9d2cb04bcb"
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "sha256": "79e475fee1ff6b07e633f7bdc0ebefea8e38a3f31fce10a3ba876998407c5fb2",
+ "text": [
+  "size ladder",
+  "positive control",
+  "no-template control",
+  "sample A",
+  "sample B",
+  "Fragment size (bp); schematic migration scale",
+  "100",
+  "200",
+  "300",
+  "400",
+  "500",
+  "Synthetic PCR gel: controls are part of the evidence",
+  "Cycle temperatures: 95\u00b0C \u2192 58\u00b0C \u2192 72\u00b0C. Ideal amplification case: 5 starting double-stranded templates, 6 cycles."
+ ]
+}

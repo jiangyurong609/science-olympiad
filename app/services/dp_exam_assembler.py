@@ -19,7 +19,7 @@ from app.services import dp_kinds_fig as kf
 from app.services import dp_kinds_more as km
 from app.services.dp_core import Refuse, rng_for
 
-GENERATOR_VERSION = "dp-original-hydrology-v1"
+GENERATOR_VERSION = "dp-original-hydrology-v3"
 ROOT = Path(__file__).resolve().parent.parent.parent
 REVIEW_DIR = ROOT / "data" / "review" / "dp-generated-hydrology"
 SPEC_PATH = REVIEW_DIR / "tests.json"
@@ -174,6 +174,16 @@ def assemble_test(plan: dict, taken: set | None = None) -> dict:
         it = calc.concept_item(cid, rng)
         it["scenario"] = None
         items.append(it)
+
+    from app.services.dp_written_responses import use_written_responses
+    use_written_responses(items)
+    scenario_data = {s["scenario"]: s for s in scenarios}
+    for item in items:
+        if item["question_type"] == "short_answer" and item.get("scenario"):
+            sc = scenario_data[item["scenario"]]
+            item["grading_context"] = {"figure_kind": sc["kind"], "data": sc["data"],
+                                       "method_key": item["explanation"],
+                                       "instruction": "Verify any claimed intermediate measurement or method against these figure data. Do not invent evidence for method credit."}
 
     # order: manual section order; within a topic the figure scenarios first, then the other items
     def sec_key(it):

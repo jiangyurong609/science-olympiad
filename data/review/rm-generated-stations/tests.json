@@ -1738,7 +1738,7 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 3C: Identify the rock/mineral shown.",
+     "stem": "Specimen 3C: Identify the rock/mineral shown. (Test result: it is composed mainly of microscopic silica remains of diatoms.)",
      "asset_slugs": [
       "diatomite"
      ],
@@ -1756,7 +1756,7 @@
      "spec": {
       "kind": "identify",
       "specimen": "diatomite",
-      "hint": false
+      "hint": true
      },
      "position": 25,
      "section": "Station 3: Shells, Salts and Coal: Chemical and Organic Rocks",
@@ -6246,6 +6246,7 @@
      "rank": 0.061,
      "recall": 0.245
     },
+    "identification_point_share": 0.301,
     "type_share": {
      "short_answer": 0.949,
      "single_choice": 0.051
@@ -6867,11 +6868,11 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 1B: Identify the rock/mineral shown.",
+     "stem": "Specimen 1B: Identify the rock/mineral shown. (Test result: it is a coarse-grained intrusive igneous rock with abundant pink and white grains and few transparent grains.)",
      "asset_slugs": [
       "syenite"
      ],
-     "points": 1.0,
+     "points": 2.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
@@ -6884,10 +6885,11 @@
      "spec": {
       "kind": "identify",
       "specimen": "syenite",
-      "hint": false
+      "hint": true
      },
      "position": 2,
      "section": "Station 1: Fire and Melt: Igneous Rocks",
+     "point_note": "Two points for the correct specimen identification.",
      "assets": [
       {
        "kind": "figure",
@@ -6909,7 +6911,7 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 1C: Identify the rock/mineral shown.",
+     "stem": "Specimen 1C: Identify the rock/mineral shown. (Test result: it is made of consolidated volcanic ash and other pyroclastic fragments.)",
      "asset_slugs": [
       "tuff"
      ],
@@ -6926,7 +6928,7 @@
      "spec": {
       "kind": "identify",
       "specimen": "tuff",
-      "hint": false
+      "hint": true
      },
      "position": 3,
      "section": "Station 1: Fire and Melt: Igneous Rocks",
@@ -10549,11 +10551,11 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 6C: Identify the rock/mineral shown.",
+     "stem": "Specimen 6C: Identify the rock/mineral shown. (Test result: it has the zinc-silicate formula Zn2SiO4.)",
      "asset_slugs": [
       "willemite"
      ],
-     "points": 1.0,
+     "points": 2.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
@@ -10566,10 +10568,11 @@
      "spec": {
       "kind": "identify",
       "specimen": "willemite",
-      "hint": false
+      "hint": true
      },
      "position": 64,
      "section": "Station 6: Flakes and Fibers: Micas, Amphiboles, Pyroxenes and Zeolites",
+     "point_note": "Two points for the correct specimen identification.",
      "assets": [
       {
        "kind": "figure",
@@ -11100,21 +11103,23 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What term describes how much light passes through a mineral (transparent, translucent or opaque)?",
+     "stem": "What name is given to the series that gives the order in which minerals crystallize from a cooling magma?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "hard",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Diaphaneity",
+     "reference_answer": "Bowen's reaction series",
      "accepted": [
-      "diaphaneity",
-      "transparency"
+      "bowen reaction series",
+      "bowen's reaction series",
+      "bowen's series",
+      "bowens reaction series"
      ],
-     "rubric": "Concept fact 'diaphaneity' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'bowen' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "diaphaneity"
+      "fact_id": "bowen"
      },
      "position": 73,
      "label": "6.7",
@@ -11886,6 +11891,32 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
+     "stem": "Which mineral on the list is the principal ore of lead?",
+     "asset_slugs": [],
+     "points": 1.0,
+     "tier": "easy",
+     "choices": [],
+     "correct_index": null,
+     "reference_answer": "Galena",
+     "accepted": [
+      "galena"
+     ],
+     "rubric": "Concept fact 'galena-ore' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "spec": {
+      "kind": "recall_concept",
+      "fact_id": "galena-ore"
+     },
+     "position": 85,
+     "label": "7.7",
+     "section": "Station 7: Metals in Waiting: Oxides, Hydroxides and Ore Minerals",
+     "assets": []
+    },
+    {
+     "station": 7,
+     "theme": "oxides_ores",
+     "kind": "recall_concept",
+     "category": "recall",
+     "question_type": "short_answer",
      "stem": "Minerals made of a single element, such as copper or sulfur, belong to which mineral family?",
      "asset_slugs": [],
      "points": 1.0,
@@ -11902,32 +11933,6 @@
      "spec": {
       "kind": "recall_concept",
       "fact_id": "native-elements"
-     },
-     "position": 85,
-     "label": "7.7",
-     "section": "Station 7: Metals in Waiting: Oxides, Hydroxides and Ore Minerals",
-     "assets": []
-    },
-    {
-     "station": 7,
-     "theme": "oxides_ores",
-     "kind": "recall_concept",
-     "category": "recall",
-     "question_type": "short_answer",
-     "stem": "Which mineral on the list is the principal ore of lead?",
-     "asset_slugs": [],
-     "points": 1.0,
-     "tier": "easy",
-     "choices": [],
-     "correct_index": null,
-     "reference_answer": "Galena",
-     "accepted": [
-      "galena"
-     ],
-     "rubric": "Concept fact 'galena-ore' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
-     "spec": {
-      "kind": "recall_concept",
-      "fact_id": "galena-ore"
      },
      "position": 86,
      "label": "7.8",
@@ -12716,23 +12721,22 @@
      "kind": "recall_concept",
      "category": "recall",
      "question_type": "short_answer",
-     "stem": "What sedimentary structure forms small wavy ridges that record the direction of a past current?",
+     "stem": "What name is given to sedimentary rocks that form when water evaporates and leaves dissolved minerals behind?",
      "asset_slugs": [],
      "points": 1.0,
      "tier": "medium",
      "choices": [],
      "correct_index": null,
-     "reference_answer": "Ripple marks",
+     "reference_answer": "Evaporites",
      "accepted": [
-      "current ripples",
-      "ripple mark",
-      "ripple marks",
-      "ripples"
+      "evaporite",
+      "evaporite deposits",
+      "evaporites"
      ],
-     "rubric": "Concept fact 'ripples' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
+     "rubric": "Concept fact 'evaporites' (standard geology/mineralogy textbook fact (Mohs scale, Bowen...).",
      "spec": {
       "kind": "recall_concept",
-      "fact_id": "ripples"
+      "fact_id": "evaporites"
      },
      "position": 99,
      "label": "8.8",
@@ -12743,9 +12747,9 @@
    "profile": {
     "items": 99,
     "stations": 8,
-    "total_points": 136.0,
+    "total_points": 138.0,
     "items_per_station": 12.38,
-    "avg_points_per_item": 1.374,
+    "avg_points_per_item": 1.394,
     "photo_share": 0.838,
     "single_choice_share": 0.051,
     "free_response_share": 0.949,
@@ -12757,6 +12761,7 @@
      "rank": 0.071,
      "recall": 0.242
     },
+    "identification_point_share": 0.304,
     "type_share": {
      "short_answer": 0.949,
      "single_choice": 0.051
@@ -12955,15 +12960,21 @@
      "why": "its giveaway term 'sediment' is printed in a classify_one stem"
     },
     {
+     "station": 6,
+     "old": "diaphaneity",
+     "new": "bowen",
+     "why": "its giveaway term 'transparen' is printed in a identify stem"
+    },
+    {
      "station": 7,
      "old": "luster-def",
-     "new": "native-elements",
+     "new": "galena-ore",
      "why": "it has the same answer as a explain item"
     },
     {
      "station": 7,
      "old": "ore-def",
-     "new": "galena-ore",
+     "new": "native-elements",
      "why": "its answer is printed in a application stem"
     },
     {
@@ -12975,7 +12986,7 @@
     {
      "station": 8,
      "old": "fingernail",
-     "new": "ripples",
+     "new": "evaporites",
      "why": "its answer is printed in a identify stem"
     }
    ]
@@ -14113,7 +14124,7 @@
      "kind": "identify",
      "category": "identify",
      "question_type": "short_answer",
-     "stem": "Specimen 2D: Identify the rock/mineral shown.",
+     "stem": "Specimen 2D: Identify the rock/mineral shown. (Test result: it is made of consolidated volcanic ash and other pyroclastic fragments.)",
      "asset_slugs": [
       "tuff"
      ],
@@ -14130,7 +14141,7 @@
      "spec": {
       "kind": "identify",
       "specimen": "tuff",
-      "hint": false
+      "hint": true
      },
      "position": 15,
      "section": "Station 2: Fire and Melt: Igneous Rocks",
@@ -18981,6 +18992,7 @@
      "rank": 0.062,
      "recall": 0.25
     },
+    "identification_point_share": 0.31,
     "type_share": {
      "short_answer": 0.948,
      "single_choice": 0.052

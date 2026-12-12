@@ -1,0 +1,18 @@
+{
+  "scope": "Exact2027DivisionB Observable Earth; old tests inform format, never expand the syllabus.",
+  "cautions": [
+    "Only wave equation, Wien law and radar-altimetry range quantitative. Snell, inverse-square, Stefan\u2013Boltzmann and Kepler qualitative only.",
+    "Radiometric resolution limited to signal-to-noise/sensitivity; avoid bit-depth arithmetic.",
+    "No required NDVI formula or calculation; spectral vegetation evidence is in scope.",
+    "Only the exact listed missions. Modern mission pages include Sentinel1C/D,2C and other missions that are not authorized exam satellites.1B historical imagery remains eligible despite end of operations.",
+    "A radar altimeter ranges to reflecting surface, not directly through deep water to the seabed.",
+    "SAR backscatter depends on geometry, moisture, roughness, polarization and cover; dark is not uniquely water. InSAR LOS displacement is not automatically vertical motion.",
+    "Natural/false colors require specified channel mappings and legends. A false-color pixel is not a unique material diagnosis.",
+    "Native spatial resolution is not necessarily delivered pixel size; resampling adds no native detail.",
+    "Cloud, shadow, registration, season, sensor/band and processing differences can confound apparent change.",
+    "Current NLCD pages may include later epochs/products; label exact supplied product/class legend rather than claim timeless metadata.",
+    "2026 Rickards63entries109pts has58points in optics/detectors (~53%);2027 requires25\u201335%concepts and65\u201375%imagery. Do not reproduce that imbalance.",
+    "Past questions include JASON, hypothetical satellites, hyperspectral acquisition modes, seafloor claims and trigonometry: not automatically2027eligible.",
+    "Government host alone does not license third-party photographs. Retain exact creator and usage evidence for every actual image."
+  ]
+}

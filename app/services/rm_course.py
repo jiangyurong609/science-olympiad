@@ -1390,6 +1390,17 @@ def build_group_lesson(group: dict, rows: dict, log: BuildLog) -> dict:
     tail = sorted(chosen, key=lambda c: (needs.get(c.spec["gen"], 1), c.gen))
     for i, c in enumerate(tail):
         c.block["id"] = f"{slug}-check-{i + 1}"
+        # Keep the visual evidence beside the prompt. The previous lesson layout put a labelled
+        # gallery many screens before a text-only check, forcing students to navigate away while
+        # answering. These checks ask about named comparison specimens, so the names are kept.
+        shown = sorted(referenced(c.spec))
+        if shown:
+            check_images = [photo_record(s, rows[s]) for s in shown if s in rows]
+            # Keep credits and accessible specimen names, but omit extra diagnostic prose here:
+            # a note can reveal the answer or repeat a property the source table marks uncertain.
+            for image in check_images:
+                image["note"] = ""
+            c.block["images"] = check_images
     # A check may only ask about facts the student was shown. Specimens that come from other lessons as choices get
     # their own cards here, placed before the first check.
     needed: set[str] = set()

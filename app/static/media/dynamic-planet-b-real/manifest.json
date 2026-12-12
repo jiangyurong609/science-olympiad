@@ -2215,6 +2215,55 @@
      "license": "from published past test \u2014 internal practice use"
     }
    ]
+  },
+  "exam-2026-ut-invitational-dynamic-planet": {
+   "paper": "[EXAM] 2026 UT Invitational Dynamic Planet",
+   "source_pdf": "[EXAM] 2026 UT Invitational Dynamic Planet.pdf",
+   "event_slug": "dynamic-planet-b",
+   "license": "from published past test \u2014 internal practice use",
+   "prompt_version": "vision-import-v1",
+   "figures": [
+    {
+     "id": "p11.F1",
+     "file": "exam-2026-ut-invitational-dynamic-planet-p11-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-2026-ut-invitational-dynamic-planet-p11-F1.jpg",
+     "page": 11,
+     "bbox_pt": [
+      165.0,
+      344.8,
+      447.0,
+      616.3
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "579c4935797bbf790e9c69e102db749d61b1f40027288f0f4fc729c6dcb22835",
+     "width": 715,
+     "height": 688,
+     "source_paper": "[EXAM] 2026 UT Invitational Dynamic Planet",
+     "license": "from published past test \u2014 internal practice use",
+     "crop_note": "Original PDF crop; no added label overlay."
+    },
+    {
+     "id": "p13.F1",
+     "file": "exam-2026-ut-invitational-dynamic-planet-p13-F1.jpg",
+     "url": "/static/media/dynamic-planet-b-real/exam-2026-ut-invitational-dynamic-planet-p13-F1.jpg",
+     "page": 13,
+     "bbox_pt": [
+      73.5,
+      461.0,
+      541.5,
+      689.0
+     ],
+     "kind": "embedded",
+     "specimen_label": "",
+     "sha256": "3ed55f5a29b736bf77a8d9609aec02c6932a32ff19e277dc356e7e9a71a68ded",
+     "width": 1180,
+     "height": 580,
+     "source_paper": "[EXAM] 2026 UT Invitational Dynamic Planet",
+     "license": "from published past test \u2014 internal practice use",
+     "crop_note": "Original PDF crop; no added label overlay."
+    }
+   ]
   }
  }
 }

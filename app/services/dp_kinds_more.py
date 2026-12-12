@@ -71,7 +71,7 @@ def items_potentio(d, rng):
 
     pre = (f"{FIG} The map shows three monitoring wells in one unconfined aquifer. The number beside each well is the "
            "hydraulic head (water-level elevation in m above sea level); the lines are contours of the water table. "
-           "Well coordinates (m) are printed in the table. ")
+           "Well coordinates (m) are printed in the table. Assume a homogeneous, isotropic aquifer and water levels measured at the same time. ")
 
     def downgrad():
         a = sorted(others, key=angle)
@@ -106,11 +106,13 @@ def items_potentio(d, rng):
         ("darcy", lambda: numeric_item(
             kind="potentio", topic="measurement_maps", ask="darcy", points=3, tier="hard",
             stem=pre + f"The aquifer's hydraulic conductivity K is {d['K_m_per_day']} m/day. Using the hydraulic gradient "
-                       f"between {wa['name']} and {wb['name']} (head difference / distance), calculate the specific discharge "
-                       "q = K x i. Give the number only, in m/day, rounded to 2 decimal places.",
+                       f"between {wa['name']} and {wb['name']} (head difference / straight-line distance), calculate the magnitude of the "
+                       "Darcy-flux component along that well-pair line: |q_parallel| = K x |i_parallel|. "
+                       "This is not the total flux magnitude, because the line need not follow groundwater flow. "
+                       "Give the number only, in m/day, rounded to 2 decimal places.",
             key=d["K_m_per_day"] * i_pair, d=2,
             errors=[(d["K_m_per_day"] * dh, "K x head difference"), (d["K_m_per_day"] * 1000 * i_pair, "gradient in m/km")],
-            why=f"q = {d['K_m_per_day']} x {fnum(i_pair, 4)}.")),
+            why=f"Directional component magnitude = {d['K_m_per_day']} x {fnum(i_pair, 4)}; the full head-gradient vector determines total flux.")),
     ])
 
 
@@ -761,7 +763,7 @@ def items_paleoflood(d, rng):
             why=f"({a0} - {a1}) / ({n} - 1).")),
         ("thickest", lambda: mc_item(
             kind="paleoflood", topic="paleohydrology", ask="thickest", rng=rng, points=2, tier="medium",
-            stem=pre + "Which bed is the thickest, recording the largest flood?",
+            stem=pre + "Which preserved flood bed is thickest? Thickness alone does not establish which flood had the greatest peak discharge.",
             key_text=f"Bed {thick + 1}", key_value=thick + 1, sort=lambda t: int(t.split()[-1]),
             wrong=[(f"Bed {i + 1}", "other") for i in sorted(range(n), key=lambda i: -th[i])[1:5]],
             why=f"Thickness (cm) by bed: {th}.")),

@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "url": "https://appliedsciences.nasa.gov/sites/default/files/2023-02/Fundamentals_of_RS.pdf",
+      "finding": "Retired training URL redirects to unrelated Earth Action landing page. The cached HTTP200 is not substantive training material; do not cite this as a PDF."
+    },
+    {
+      "key": "atmospheric-windows",
+      "finding": "NASA source caption identifies adaptation from Casey et al2012. Withheld from publication; use original approximate schematic."
+    },
+    {
+      "key": "reflectance-spectra",
+      "finding": "Caption shares an explicit copyright statement for a separate photograph. Candidate retained but omitted from course to avoid relying on ambiguous rights context."
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+      "finding": "1999overview supports physical principles. Historical operation and bit-depth details do not expand exact2027scope."
+    }
+  ]
+}

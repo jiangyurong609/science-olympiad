@@ -27,7 +27,7 @@ def _parse_due(value) -> datetime | None:
         return None
 
 
-def build_daily_plan(db: Session, user: User, event_slug: str | None = None) -> dict:
+def build_daily_plan(db: Session, user: User, event_slug: str | None = None, *, targeted_assignments: list[dict] | None = None) -> dict:
     now = datetime.now(timezone.utc)
     event = db.scalar(select(Event).where(
         Event.slug == event_slug, Event.active.is_(True)
@@ -44,11 +44,11 @@ def build_daily_plan(db: Session, user: User, event_slug: str | None = None) -> 
         overdue = bool(due and due <= now)
         candidates.append({
             "type": "remediation", "entity_id": case.id,
-            "title": "Resolve an Error You Already Found",
+            "title": "Review a Missed Question",
             "summary": (case.plan or {}).get("explanation") or "Repair the reasoning, then prove the correction on an unseen problem.",
-            "why": "This review is due now." if overdue else "Finishing an open error loop has the highest expected learning value.",
+            "why": "This review is due now." if overdue else "This question is ready for review.",
             "estimated_minutes": 10, "priority": 100 if overdue else 94,
-            "urgency": "overdue" if overdue else "high", "action_label": "Continue Error Repair",
+            "urgency": "overdue" if overdue else "high", "action_label": "Continue Review",
             "route": "/#errors", "event_slug": event.slug if event else None,
         })
 
@@ -58,7 +58,26 @@ def build_daily_plan(db: Session, user: User, event_slug: str | None = None) -> 
     assignments = db.scalars(select(Assignment).where(
         Assignment.team_id.in_(team_ids)
     ).order_by(Assignment.due_at)).all() if team_ids else []
+    from app.services.targeted_assignments import for_student
+    individual = for_student(db, user.id) if targeted_assignments is None else targeted_assignments
     pending_assignment_count = 0
+    for assignment in individual:
+        if assignment['submitted'] or not assignment['startable']:
+            continue
+        exam = db.get(Exam, assignment['exam_id'])
+        if event and exam.event_id != event.id:
+            continue
+        pending_assignment_count += 1
+        due = _parse_due(assignment['due_at'])
+        candidates.append({
+            "type": "assignment", "entity_id": assignment['id'], "exam_id": exam.id,
+            "title": assignment['title'], "summary": assignment['instructions'] or "Retry selected questions from your previous exams.",
+            "why": "Your teacher selected these questions from your missed answers.",
+            "estimated_minutes": exam.duration_minutes, "priority": 98 if due and due <= now + timedelta(days=1) else 88,
+            "urgency": "overdue" if due and due < now else "high",
+            "due_at": due.isoformat() if due else None, "action_label": "Start Assigned Review",
+            "route": f"/#practice?event={exam.event.slug}", "event_slug": exam.event.slug,
+        })
     for assignment in assignments:
         attempted = db.scalar(select(Attempt.id).where(
             Attempt.user_id == user.id, Attempt.exam_id == assignment.exam_id,
@@ -67,7 +86,7 @@ def build_daily_plan(db: Session, user: User, event_slug: str | None = None) -> 
         if attempted:
             continue
         exam = db.get(Exam, assignment.exam_id)
-        if not exam or not exam.published:
+        if not exam or not exam.published or (exam.blueprint or {}).get('target_student_id') not in {None, user.id}:
             continue
         pending_assignment_count += 1
         due = _parse_due(assignment.due_at)

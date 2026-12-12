@@ -27,7 +27,7 @@ TEACHING_TYPES = {"property_cards", "steps", "worked_example", "image_gallery", 
 # referring to a figure that was never imported. Normal pedagogical voice ("this lesson shows")
 # is not this, and is deliberately excluded.
 UNAVAILABLE_SOURCE = re.compile(
-    r"\b(the source packet|the source's|from the source|according to the source|"
+    r"\b(the source packet|the source's(?! (?:positive|negative)\b)|from the source|according to the source|"
     r"in the source|the provided (?:stations|packet)|the source station)\b", re.I)
 
 

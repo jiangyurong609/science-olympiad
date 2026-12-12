@@ -1,0 +1,2888 @@
+{
+  "checks": {
+    "ap-2027-regional-evidence-1/ap_digest_structure": {
+      "input_sha256": "e48b238090e4217d7cc5961facf60ade47ac65ea07e70dff2d7a792677f8e6c4",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 31,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "C",
+            "reasoning": "The bolus is in the esophagus, where coordinated peristaltic contractions propel it from the pharynx toward the stomach.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The bolus is mixed with gastric secretions and becomes acidic chyme.",
+            "reasoning": "Region D is the stomach. Gastric mixing mechanically churns the meal, while gastric secretions acidify it and begin chemical digestion, producing chyme before it enters region E.",
+            "ambiguous": false
+          },
+          {
+            "position": 33,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Pancreatic bicarbonate helps raise pH, while pancreatic enzymes continue chemical digestion.",
+            "reasoning": "Region E is the small intestine, where alkaline pancreatic bicarbonate helps neutralize acidic chyme from the stomach and pancreatic enzymes digest carbohydrates, proteins, and lipids.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "E has surface adaptations for extensive absorption; F primarily recovers water and forms feces.",
+            "reasoning": "The small intestine in E has villi and microvilli that provide a large absorptive surface. The large intestine in F mainly reclaims water and electrolytes and compacts the remaining material into feces.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Bile increases the exposed surface of fat droplets, and pancreatic lipase chemically digests the triglycerides.",
+            "reasoning": "Bile emulsifies fat into smaller droplets, increasing surface area for enzyme action. Pancreatic lipase hydrolyzes triglycerides into absorbable products such as fatty acids and monoglycerides.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The first case localizes near the appendix and the second implicates an accessory digestive organ.",
+            "reasoning": "The appendix is a projection attached near the beginning of the large intestine, region F. Yellowing and abnormal liver-function observations concern the liver, an accessory digestive organ; the stated observations alone do not establish a diagnosis.",
+            "ambiguous": false
+          },
+          {
+            "position": 37,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Voluntary control of the external anal sphincter can permit defecation.",
+            "reasoning": "At the end of the digestive route, feces leave through the anus. The external anal sphincter is under voluntary control and can be relaxed to permit defecation.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Mechanical effect: muscular contractions churn and mix the bolus with gastric secretions, breaking it into smaller particles and increasing contact with the secretions. Chemical effect: hydrochloric acid lowers the pH and activates pepsin, allowing proteins to begin being digested into smaller peptides. Together, mixing improves exposure to enzymes and acid/enzyme activity advances chemical digestion.",
+            "reasoning": "Slowing the bolus in the stomach increases the time available for mechanical churning and contact with gastric juice. Churning reduces particle size and distributes secretions, while acid and pepsin initiate protein digestion.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Without bile, fats would not be emulsified into small droplets, so the surface area available to lipase would decrease and fat digestion would be less efficient. Without pancreatic juice, pancreatic lipase and other digestive enzymes would be absent, and bicarbonate would not neutralize acidic chyme; the less favorable pH would further impair enzyme activity. Consequently, digestion and absorption of fats and other nutrients would be reduced.",
+            "reasoning": "Bile contributes physical emulsification, whereas pancreatic juice supplies both digestive enzymes and bicarbonate. These are distinct effects: reduced fat surface area from loss of bile and loss of enzymatic digestion plus neutralization from loss of pancreatic juice.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Nutrient absorption in E would decrease because removing villi and microvilli greatly reduces the epithelial surface area available for transport, even though the cells can still secrete digestive enzymes. Digestion may continue, but fewer digested molecules can contact and cross the absorptive epithelium. This differs from F, whose primary role is recovery of water and electrolytes and concentration of the remaining material, not extensive nutrient absorption.",
+            "reasoning": "Villi and microvilli amplify the small-intestinal absorptive surface. Their removal impairs nutrient uptake structurally, while the large intestine primarily reclaims water and electrolytes.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The blind response for position 38 says hydrochloric acid activates pepsin rather than pepsinogen to pepsin; this is imprecise wording, but its stated chemical effect and causal reasoning satisfy the intended criterion.",
+          "The shared schematic is intentionally functional rather than anatomically scaled, and its ordered labels provide sufficient mapping for all ten items."
+        ],
+        "item_checks": [
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_digest_processes": {
+      "input_sha256": "81a9ad6b7e13577389180490bd5fa783528882cb6e6d32e25732b32433463d8e",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 51,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "pH 2",
+            "reasoning": "Protein assay A has measured activities of 85, 35, 3, and 0 relative units at pH 2, 4, 6, and 8, respectively. The greatest value is 85 at pH 2.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Assay B shows greater measured protein-digestion activity at pH 8 than assay A.",
+            "reasoning": "At pH 8, assay B measures 90 relative units while assay A measures 0 relative units under the same conditions. This supports a comparison at pH 8 only, not conclusions about other substrates or every possible pH.",
+            "ambiguous": false
+          },
+          {
+            "position": 53,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Bile salts disperse lipid into smaller droplets, increasing the surface area available to lipase.",
+            "reasoning": "Emulsification by bile salts increases lipid surface area accessible to pancreatic lipase. Bile salts are not the triglyceride-hydrolyzing enzyme.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Bicarbonate helps buffer acidic chyme, and pancreatic amylase hydrolyzes starch.",
+            "reasoning": "Pancreatic bicarbonate raises the pH of acidic chyme, while pancreatic amylase catalyzes starch digestion.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Amylase acts on starch, proteases act on proteins, and lipase acts on triglycerides.",
+            "reasoning": "These are the appropriate enzyme-substrate relationships for digestion of the three macronutrients. Bile salts assist lipid emulsification but do not hydrolyze triglycerides.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "pH 8",
+            "reasoning": "The fat-assay values without bile are 1, 3, 12, and 28 relative units at pH 2, 4, 6, and 8. The greatest value is 28 at pH 8.",
+            "ambiguous": false
+          },
+          {
+            "position": 57,
+            "correct_index": null,
+            "numeric_answer": 85,
+            "answer": "|85 - 0| = 85 relative assay units.",
+            "reasoning": "From Figure 6, protein assay A is 85 relative units at pH 2 and 0 relative units at pH 8. The absolute difference is |85 - 0| = 85 relative assay units.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": null,
+            "numeric_answer": 70,
+            "answer": "[(40 - 12) / 40] \u00d7 100% = (28 / 40) \u00d7 100% = 70%.",
+            "reasoning": "The activity absent after bile removal is the decrease from 40 to 12 relative units, or 28 units. Relative to the with-bile activity, this is 28/40 \u00d7 100% = 70%.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Pancreatic bicarbonate neutralizes or buffers the acidic chyme arriving from the stomach, creating a more suitable pH for intestinal and pancreatic enzymes. Bile salts emulsify triglyceride into smaller droplets, increasing the lipid surface area available to lipase. Neither bicarbonate nor bile salts is the enzyme that hydrolyzes the nutrient: digestive enzymes catalytically break chemical bonds, such as amylase acting on starch, proteases on proteins, and lipase on triglycerides.",
+            "reasoning": "Bicarbonate changes the chemical environment, and bile salts physically disperse lipid; catalytic hydrolysis is performed by digestive enzymes.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Glucose and amino acids cross the apical membrane of intestinal epithelial cells, pass through the cells, and exit across the basolateral membrane into intestinal blood capillaries. They travel in the hepatic portal vein to the liver and then leave through the hepatic veins to the systemic circulation. Long-chain triglyceride digestion products, mainly fatty acids and monoglycerides, are carried in micelles to the epithelial surface, enter the cells, and are reassembled into triglycerides. They are packaged with other lipids into chylomicrons, exocytosed into intestinal lacteals, and transported through lymphatic vessels to the thoracic duct, which empties into the left subclavian vein and then the bloodstream.",
+            "reasoning": "Water-soluble monosaccharides and amino acids use the intestinal blood route and portal circulation, whereas long-chain lipid products use chylomicrons and the lymphatic route before entering systemic blood.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied figure image itself does not visibly display the label \u201cFigure 6.\u201d Because it is the only supplied figure, the reference is identifiable here, but the final paper layout should visibly label it Figure 6 or otherwise provide an explicit mapping."
+        ],
+        "item_checks": [
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_digest_disorders": {
+      "input_sha256": "7691b6abf92e2077476fc261c4a9144263442e8613860de86c3ee5d667383fc8",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Intestinal villi project toward the lumen and increase the surface available for absorption.",
+            "reasoning": "The visible fingerlike mucosal projections extend into an open lumen, matching intestinal villi. Villi increase epithelial surface area and therefore support nutrient absorption.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Region B, because stratified squamous cells provide protection from mechanical abrasion during passage of the bolus.",
+            "reasoning": "Region B is identified as having nonkeratinized stratified squamous epithelium, which protects the passageway from abrasion during swallowing. It is not specialized as a major site of nutrient absorption or gastric secretion.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Muscularis externa.",
+            "reasoning": "The muscularis externa contains the principal circular and longitudinal smooth-muscle layers. Their coordinated contractions produce peristalsis and segmentation.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Region C is specialized more for residual water and electrolyte absorption, while region A is specialized more for nutrient absorption.",
+            "reasoning": "Region A has villi and crypts, providing extensive surface area for nutrient absorption. Region C has crypts but no villi, matching the large intestine\u2019s greater role in recovering residual water and electrolytes.",
+            "ambiguous": false
+          },
+          {
+            "position": 45,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Recovery of residual water and electrolytes.",
+            "reasoning": "Region C has crypts but no villi and corresponds structurally to a region specialized for recovering water and electrolytes. Damage there could leave intestinal contents more watery.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The finding is consistent with a peptic ulcer because region D has the gastric-pit pattern and the sore affects the stomach lining.",
+            "reasoning": "The schematic identifies region D by simple columnar epithelium with gastric pits and glands, a stomach-associated pattern. An ulcer extending from mucosa into submucosa is consistent with injury to the gastric lining, although the fictional record alone does not establish a clinical diagnosis.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Undigested lactose can pass onward to the large intestine, where bacterial metabolism can produce gas and the retained solute can contribute to extra water in the intestinal contents.",
+            "reasoning": "Lactase normally hydrolyzes lactose in the small intestine. With low lactase activity, lactose remains osmotically active and can reach the large intestine, where bacterial fermentation produces gas and contributes to loose stools by retaining water.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Injury extending from the mucosa into the submucosa can disrupt epithelial protection, glandular tissue, local blood vessels, and possibly sensory or inflammatory tissue, impairing the stomach lining\u2019s barrier and promoting inflammation or bleeding. If the ulcer progresses through the full wall, it could perforate the stomach, causing leakage of contents into the peritoneal cavity and potentially severe peritonitis; erosion into a larger vessel could also cause major hemorrhage.",
+            "reasoning": "The mucosa provides the epithelial barrier and contains glands, while the submucosa contains connective tissue and blood vessels. Extending injury can therefore impair protection and produce bleeding or inflammation. Full-thickness progression creates the serious possibility of perforation and peritonitis.",
+            "ambiguous": false
+          },
+          {
+            "position": 49,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Watery stools can shorten intestinal contact time and dilute or carry nutrients through the gut before adequate digestion and absorption, causing reduced nutrient uptake and lower blood concentrations. The record does not prove that region A was damaged because watery stools and low nutrient concentrations can result from other causes, such as disease elsewhere in the digestive tract, altered motility, pancreatic or biliary problems, diet, or infection; no localization or tissue evidence is provided.",
+            "reasoning": "A physiological link is rapid transit or impaired intestinal handling: less time and effective contact for digestion and absorption can increase nutrient loss in stool. The findings are nonspecific and do not localize injury to region A.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The evidence supports an association: in this study, physically active adults with obesity reported fewer constipation reports and fewer pancreatic inflammation events. It does not justify concluding that physical activity caused either reduction. Participants self-selected activity, and diet, medications, prior digestive disease, and other confounders were incompletely measured, so the groups may have differed in important ways apart from activity.",
+            "reasoning": "The observational comparison can describe a relationship between reported activity and the recorded outcomes. Self-selection and incomplete control of confounding prevent a strong causal conclusion.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 42 is answerable as written, but the initial condition also broadly fits the large intestine; the added false anatomical claim in choice C makes the intended esophageal answer unique. For greater precision, explicitly mention passage from the pharynx toward the stomach or abrasion during swallowing.",
+          "The source cited for position 50 directly supports obesity-associated pancreatitis risk but does not independently establish the fictional activity\u2013constipation comparison. This is acceptable because that comparison is stipulated as synthetic study evidence and the item asks for an association rather than an externally established causal effect."
+        ],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_immune_organization": {
+      "input_sha256": "db8976b9ad7a6e5215a17445d13723d8818d6c5daaabfce45310fbdb6ff8b725",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 61,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A",
+            "reasoning": "The supplied table explicitly identifies label A as the structure that samples blood-borne antigens, matching the tracer's location in the bloodstream.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "B",
+            "reasoning": "T-cell precursors originate from blood-forming cells and migrate to the thymus, where T-cell maturation occurs. The table identifies T-cell maturation as label B.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "C",
+            "reasoning": "The abrasion disrupts a protective body surface, so the relevant barrier is the one providing barrier and local immune defense. In the table, that function is labeled C, increasing the opportunity for microbes to enter deeper tissue.",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "D",
+            "reasoning": "B-cell precursors mature in the bone marrow, which is the site of blood cell production. The table identifies this function as label D.",
+            "ambiguous": false
+          },
+          {
+            "position": 65,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "E",
+            "reasoning": "The structure that samples tissue-drained lymph is a lymph node. In the supplied table, label E is identified as sampling tissue-drained lymph, so choice index 1 is correct.",
+            "ambiguous": false
+          },
+          {
+            "position": 66,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The receptor initiates intracellular signaling that can alter macrophage activity and promote cytokine or chemokine release.",
+            "reasoning": "Toll-like receptors recognize conserved pathogen-associated molecular patterns and activate innate immune signaling pathways. This rapidly changes macrophage activity and can induce release of cytokines and chemokines; it does not generate antibodies or transform the macrophage into another cell type.",
+            "ambiguous": false
+          },
+          {
+            "position": 67,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Improved phagocyte attachment to the bacterium and chemical recruitment of phagocytes",
+            "reasoning": "Surface-bound C3b acts as an opsonin, enhancing phagocyte attachment to the bacterium. Soluble complement fragments with chemotactic activity recruit phagocytes toward the site.",
+            "ambiguous": false
+          },
+          {
+            "position": 68,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "E first, then A. E samples tissue-drained lymph in regional lymph nodes. Lymph from the injured forearm travels through lymphatic vessels and nodes, then enters the venous circulation via a lymphatic duct; once in the blood, the tracer can be sampled by A, the blood-sampling organ (spleen). This order does not indicate how much antigen either organ retains.",
+            "reasoning": "The table identifies E as sampling tissue-drained lymph and A as sampling blood-borne antigens. Thus the route is forearm tissue \u2192 lymphatic vessels/nodes (E) \u2192 lymphatic duct \u2192 venous blood \u2192 A. The observations establish sampling order, not antigen retention.",
+            "ambiguous": false
+          },
+          {
+            "position": 69,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Record R: rheumatoid arthritis\u2014immune-mediated inflammation primarily targets synovial joint tissues, with potential damage to cartilage and bone. Record M: multiple sclerosis\u2014immune-mediated attack targets myelin in the central nervous system. Normally, immune defenses recognize and eliminate pathogen-associated foreign antigens while maintaining tolerance to the body's own tissues; in these disorders, self-tolerance is impaired and host tissues are targeted.",
+            "reasoning": "Persistent autoimmune inflammation of joint tissues corresponds to rheumatoid arthritis, whereas autoimmune damage to central-nervous-system myelin corresponds to multiple sclerosis. The disorders differ by the self-tissue targeted: joint synovium and associated structures versus CNS myelin.",
+            "ambiguous": false
+          },
+          {
+            "position": 70,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "(1) Toll-like receptor recognition activates innate immune signaling, causing release of cytokines and chemokines that promote nearby inflammation, increase blood-vessel adhesion/permeability, and recruit additional immune cells to the infected area. (2) Neutrophils phagocytose bacteria and destroy them using antimicrobial enzymes, reactive oxygen species, and other granule contents, thereby reducing the bacterial population.",
+            "reasoning": "Pattern-recognition receptors detect conserved microbial molecules and coordinate local defense through inflammatory mediators. Neutrophils directly remove and kill bacteria by phagocytosis and intracellular antimicrobial mechanisms.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "All ten items are answerable from the supplied table, stems, choices, and cited scientific material. The blind answers agree with the keyed answers for every position. Position 69 is adequately supported by the supplemental NIAMS and MedlinePlus sources, although the cited OpenStax section alone does not specifically establish rheumatoid arthritis and multiple sclerosis. Position 68 appropriately tests sampling order and lymph-to-blood route without inferring unsupported antigen retention."
+        ],
+        "item_checks": [
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 65,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 66,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 67,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 68,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 69,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 70,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_immune_disorders": {
+      "input_sha256": "264af7bf641aa1e206d432fdcbaabc92862c9195fb78b5c9315e49df563af8fd",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 71,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The second exposure has the shorter interval to its first measured increase.",
+            "reasoning": "After the day-0 exposure, the first value above baseline is 6 AU on day 7, an interval of 7 days. After the day-42 exposure, the first value above the day-42 value of 10 AU is 150 AU on day 45, an interval of 3 days.",
+            "ambiguous": false
+          },
+          {
+            "position": 72,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The second response has the higher maximum.",
+            "reasoning": "The first response peaks at 70 AU on day 14, whereas the second response peaks at 440 AU on day 49.",
+            "ambiguous": false
+          },
+          {
+            "position": 73,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The first response is declining after its maximum.",
+            "reasoning": "The value falls from 42 AU on day 21 to 10 AU on day 35. The first response had already reached its maximum of 70 AU on day 14, so these values show decline after the peak.",
+            "ambiguous": false
+          },
+          {
+            "position": 74,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "MHC class I with a CD8 cytotoxic T cell.",
+            "reasoning": "Virus-infected body cells generally present intracellular viral peptides on MHC class I, which is recognized by CD8 cytotoxic T cells.",
+            "ambiguous": false
+          },
+          {
+            "position": 75,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The measured antibody value rises rapidly after the second exposure.",
+            "reasoning": "The antibody measurement increases from 10 AU on day 42 to 440 AU on day 49. This supports a rapid measured rise, but does not directly count memory B cells or prove complete protection.",
+            "ambiguous": false
+          },
+          {
+            "position": 76,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "An acquired infection progressively damages CD4 helper T-cell function and weakens coordination of adaptive responses.",
+            "reasoning": "HIV infection can reduce CD4 helper T-cell number and function, impairing coordination of cellular and humoral adaptive immune responses.",
+            "ambiguous": false
+          },
+          {
+            "position": 77,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Common variable immune deficiency.",
+            "reasoning": "Common variable immune deficiency is characterized by B cells being present but producing inadequate immunoglobulin levels, commonly causing recurrent respiratory infections.",
+            "ambiguous": false
+          },
+          {
+            "position": 78,
+            "correct_index": null,
+            "numeric_answer": 44,
+            "answer": "440 AU \u00f7 10 AU = 44-fold.",
+            "reasoning": "The day-49 measurement is 440 AU and the day-42 measurement is 10 AU. Dividing gives 440/10 = 44, so the rounded result is 44-fold.",
+            "ambiguous": false
+          },
+          {
+            "position": 79,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Profile X: severe combined immunodeficiency (SCID). Profile Y: common variable immune deficiency (CVID). The key distinction is that SCID involves severe defects in T-cell development together with impaired B-cell-mediated immunity, whereas CVID has B cells present but inadequate antibody production, with T-cell development not described as severely abnormal.",
+            "reasoning": "Profile X describes early, severe infections with abnormal T-cell development and combined impairment of adaptive immunity, matching SCID. Profile Y describes recurrent respiratory infections with B cells present but insufficient immunoglobulin production, matching CVID.",
+            "ambiguous": false
+          },
+          {
+            "position": 80,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The day-42 response is consistent with a secondary antibody response because the measured increase begins sooner after exposure\u2014150 AU by day 45, only 3 days later, compared with the first increase at day 7 after the day-0 exposure\u2014and it reaches a much higher peak, 440 AU on day 49 versus 70 AU after the first exposure. However, antibody measurements alone do not establish the presence or number of memory B cells and do not by themselves prove protection from infection.",
+            "reasoning": "The figure shows both a shorter apparent lag and a larger measured peak after the second exposure. These are characteristic patterns of a secondary response, while the assay values alone cannot identify the cellular mechanism or establish clinical protection.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 71,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 72,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 73,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 74,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 75,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 76,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 77,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 78,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 79,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 80,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_immune_hypersensitivity": {
+      "input_sha256": "3ce65d190c1e6874d04ec6dd1d3ddaeb5a7f0a32d54aecb9bd9af1083cbfe889",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 81,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Type III hypersensitivity",
+            "reasoning": "Soluble antigen-antibody immune complexes deposit in tissues, activate complement, and recruit inflammatory cells, which is the defining mechanism of type III hypersensitivity.",
+            "ambiguous": false
+          },
+          {
+            "position": 82,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Systemic release of mast-cell mediators after allergen cross-linking of IgE",
+            "reasoning": "Prebound allergen-specific IgE is cross-linked by the allergen, causing widespread mast-cell mediator release. This produces airway narrowing, swelling, and hypotension characteristic of systemic type I hypersensitivity.",
+            "ambiguous": false
+          },
+          {
+            "position": 83,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Contact dermatitis; type IV hypersensitivity",
+            "reasoning": "The delayed 48-hour response after metal contact and the involvement of antigen-specific T cells support contact dermatitis, a type IV, T-cell-mediated hypersensitivity reaction.",
+            "ambiguous": false
+          },
+          {
+            "position": 84,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "It is type II because antibody binding to a fixed target can alter function without cytolysis.",
+            "reasoning": "Type II hypersensitivity includes IgG antibodies directed against fixed cell-surface antigens or receptors. Such antibodies can block or stimulate receptor function without destroying the target cell.",
+            "ambiguous": false
+          },
+          {
+            "position": 85,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Person X has allergic type I urticaria, while Person Y cannot be classified as type I from hives alone.",
+            "reasoning": "Person X has rapid wheals and allergen-specific IgE on mast cells, supporting allergic type I hypersensitivity. Pressure-induced hives in Person Y lack evidence of allergen-specific IgE, so hives alone do not establish type I hypersensitivity.",
+            "ambiguous": false
+          },
+          {
+            "position": 86,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Arthus reaction",
+            "reasoning": "An Arthus reaction is a localized type III hypersensitivity reaction caused by immune-complex deposition at an antigen injection site, followed by complement activation and local inflammation.",
+            "ambiguous": false
+          },
+          {
+            "position": 87,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Serum sickness; unlike the localized Arthus reaction, it is a systemic type III hypersensitivity reaction.",
+            "reasoning": "Circulating immune complexes after soluble foreign-protein exposure, together with fever and joint discomfort, support serum sickness. Serum sickness involves immune complexes circulating and depositing in multiple body regions, whereas an Arthus reaction is localized to the injection site.",
+            "ambiguous": false
+          },
+          {
+            "position": 88,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Myasthenia gravis. Antibodies block acetylcholine receptors at neuromuscular junctions, reducing the response to released acetylcholine and causing weakened skeletal-muscle contraction, typically with fatigable weakness.",
+            "reasoning": "The record describes a fixed-receptor type II mechanism in which antibodies reduce acetylcholine-receptor signaling. Consequently, neuromuscular transmission and muscle activation are decreased.",
+            "ambiguous": false
+          },
+          {
+            "position": 89,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Case 1: myasthenia gravis. Case 2: Graves disease. In Case 1, antibodies inhibit or block acetylcholine-receptor signaling, reducing muscle activation. In Case 2, antibodies stimulate the thyroid-stimulating hormone receptor, increasing thyroid-cell activity and thyroid-hormone production.",
+            "reasoning": "Both cases involve antibodies altering fixed receptor function, but the effects are opposite: receptor blockade in myasthenia gravis versus receptor activation in Graves disease.",
+            "ambiguous": false
+          },
+          {
+            "position": 90,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Record 1: Hashimoto thyroiditis, causing hypothyroidism with reduced thyroid-hormone production. Record 2: Graves disease, causing hyperthyroidism with increased thyroid stimulation and thyroid-hormone production.",
+            "reasoning": "Progressive immune-mediated destruction of thyroid tissue reduces thyroid function, as in Hashimoto thyroiditis. Antibodies that mimic thyroid-stimulating hormone activate the receptor and increase thyroid function, as in Graves disease.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The OpenStax source simplifies type II hypersensitivity primarily as complement-mediated cell lysis and contains an oversimplified Hashimoto entry. The functional receptor effects used in positions 84, 89, and 90 are nevertheless supported by the figure, MedlinePlus, and NIDDK sources; adding a source explicitly describing stimulatory and blocking type II mechanisms would improve source alignment.",
+          "The shared Figure 9 is sufficient for all referenced records, and the written items request two independent components with appropriately separable rubric points."
+        ],
+        "item_checks": [
+          {
+            "position": 81,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 82,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 83,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 84,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 85,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 86,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 87,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 88,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 89,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 90,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_resp_transport": {
+      "input_sha256": "96120ff5ed609c945b609c043698651c41a0cee316a05ba99472ba1428208528",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 21,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Lower total atmospheric pressure lowers oxygen partial pressure.",
+            "reasoning": "Partial pressure equals the gas fraction multiplied by total atmospheric pressure. At altitude, total pressure decreases while the oxygen fraction remains approximately 21%, so oxygen partial pressure decreases.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Pulmonary artery; relatively deoxygenated blood.",
+            "reasoning": "The pulmonary artery carries blood away from the right side of the heart toward the pulmonary capillaries. Before gas exchange, that blood is relatively deoxygenated.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Curve B has lower saturation, consistent with easier oxygen unloading at that PO2.",
+            "reasoning": "At PO2 = 45 mmHg, the supplied table gives Curve A a saturation of 79.9% and Curve B a saturation of 73.2%. Thus Curve B has lower saturation and releases more oxygen at that tissue PO2.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "From alveolus to blood, because oxygen moves down its partial-pressure gradient.",
+            "reasoning": "Oxygen diffuses from the region of higher PO2 in the alveolus to the region of lower PO2 in incoming pulmonary-capillary blood.",
+            "ambiguous": false
+          },
+          {
+            "position": 25,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A rightward shift that promotes oxygen dissociation.",
+            "reasoning": "Increased temperature, carbon dioxide, and acidity shift the oxygen\u2013hemoglobin dissociation curve rightward, lowering hemoglobin affinity and promoting oxygen unloading to active muscle.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Hemoglobin requires a higher PO2 to reach 50% saturation and has lower oxygen affinity.",
+            "reasoning": "P50 is the PO2 at which hemoglobin is 50% saturated. Curve B has P50 = 31 mmHg versus 27 mmHg for Curve A, so it requires a higher PO2 to reach 50% saturation and has lower oxygen affinity.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 13.4134,
+            "answer": "Bound oxygen = 1.34 \u00d7 11 \u00d7 0.91 = 13.4134 mL/dL, approximately 13.41 mL/dL.",
+            "reasoning": "Substitute the hemoglobin concentration and decimal saturation into the supplied model: 1.34 mL/g \u00d7 11 g/dL \u00d7 0.91 = 13.4134 mL/dL.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Sample D: 1.34 \u00d7 8 \u00d7 0.94 = 10.0768 mL/dL, approximately 10.08 mL/dL. Sample E: 1.34 \u00d7 13 \u00d7 0.76 = 13.2392 mL/dL, approximately 13.24 mL/dL. Sample E has the greater calculated bound-oxygen content.",
+            "reasoning": "Applying the supplied model gives D = 10.0768 mL/dL and E = 13.2392 mL/dL. Although D has higher saturation, E has substantially more hemoglobin, producing the greater total bound-oxygen content.",
+            "ambiguous": false
+          },
+          {
+            "position": 29,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Curve B's higher P50 means that hemoglobin requires a higher PO2 to reach 50% saturation, indicating lower oxygen affinity than Curve A. At a given tissue PO2, Curve B therefore has lower saturation and can unload oxygen more readily, which can support oxygen delivery to active skeletal muscle.",
+            "reasoning": "P50 measures the PO2 corresponding to 50% hemoglobin saturation. A higher P50 represents reduced affinity; at tissue PO2, the lower-affinity curve gives up oxygen more easily.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Two acclimatization responses are increased ventilation and increased red-blood-cell/hemoglobin production. Increased ventilation helps raise alveolar PO2 and oxygen uptake despite the lower atmospheric pressure. Increased erythropoietin stimulates additional red blood cells, increasing hemoglobin and therefore the blood's oxygen-carrying capacity. A further possible response is increased 2,3-BPG, which shifts the dissociation curve rightward and promotes tissue unloading.",
+            "reasoning": "These changes compensate for reduced environmental oxygen partial pressure through improved pulmonary oxygen uptake, greater blood oxygen-carrying capacity, and, if included, enhanced unloading to tissues.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 30 accepts increased ventilation as an acclimatization mechanism, which is scientifically appropriate, but the supplied OpenStax excerpt explicitly supports increased erythrocyte production and 2,3-BPG more directly than chronic ventilatory acclimatization. Add a source passage supporting ventilatory adaptation or retain ventilation as an accepted equivalent based on broader course content."
+        ],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_resp_measurement": {
+      "input_sha256": "7edd6e49d289178b0b7b7115b799660b2475baad21179de0647ac46b9b230813",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": 3.6,
+            "answer": "3.6 L",
+            "reasoning": "Figure 2 shows Record A at 1 s with a cumulative expired volume of 3.6 L.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "VE is unchanged at 7.2 L/min, but VA falls from 5.4 to 3.6 L/min, creating relative hypoventilation.",
+            "reasoning": "Baseline VE = 0.600 L/breath \u00d7 12 breaths/min = 7.2 L/min, and VA = (0.600 \u2212 0.150) \u00d7 12 = 5.4 L/min. New VE = 0.300 \u00d7 24 = 7.2 L/min, while new VA = (0.300 \u2212 0.150) \u00d7 24 = 3.6 L/min.",
+            "ambiguous": false
+          },
+          {
+            "position": 13,
+            "correct_index": null,
+            "numeric_answer": 0.4444444444,
+            "answer": "0.4444",
+            "reasoning": "Record B's 1-s volume is 2.0 L and its final cumulative expired volume is 4.5 L. Ratio = 2.0 \u00f7 4.5 = 0.4444.",
+            "ambiguous": false
+          },
+          {
+            "position": 14,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Record A has a greater cumulative expired volume than Record B at 4 s.",
+            "reasoning": "At 4 s, Record A is 4.5 L and Record B is 4.2 L.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The air remaining in the lungs after maximal exhalation.",
+            "reasoning": "Residual volume (RV) is the air that remains in the lungs after maximal forced expiration.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": 2.6,
+            "answer": "2.6 L",
+            "reasoning": "Functional residual capacity = expiratory reserve volume + residual volume = 1.1 L + 1.5 L = 2.6 L.",
+            "ambiguous": false
+          },
+          {
+            "position": 17,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The narrowed lumen increases resistance and can reduce airflow, a mechanism consistent with asthma.",
+            "reasoning": "Airway smooth-muscle contraction decreases airway radius. This increases resistance and can reduce airflow; the mechanism is consistent with, but does not by itself establish, asthma.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Minute ventilation = 0.600 L/breath \u00d7 12 breaths/min = 7.2 L/min. Alveolar ventilation = (0.600 \u2212 0.150) L/breath \u00d7 12 breaths/min = 5.4 L/min.",
+            "reasoning": "Minute ventilation is tidal volume multiplied by respiratory rate. Alveolar ventilation subtracts anatomical dead-space volume from tidal volume before multiplying by respiratory rate.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Case A's loss of elastic recoil and enlarged, damaged air spaces reduce the expiratory driving force, promoting air trapping and impairing effective ventilation. Case B's sleep-related upper-airway obstruction during pharyngeal muscle relaxation causes repeated pauses or reductions in airflow and ventilation during sleep. Figure 2 shows only supplied forced-expiration volume-time data; it does not provide enough clinical, structural, or sleep-related evidence to identify either disorder.",
+            "reasoning": "The mechanisms are distinct: Case A is a loss of lung recoil with impaired emptying, whereas Case B is intermittent upper-airway obstruction during sleep. A forced-expiration curve alone is not diagnostic and cannot establish either condition.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "At 1 s, Record A has expired 3.6 L whereas Record B has expired 2.0 L, so Record A empties faster early in expiration. At 2 s, A is still ahead (4.2 L versus 3.0 L), supporting the same conclusion. Both records finish at 4.5 L, so their final cumulative expired volumes are equal. That final cumulative expired volume is the amount exhaled during the recorded maneuver, not residual volume; residual volume is the air left in the lungs after maximal exhalation and is supplied separately here as 1.5 L.",
+            "reasoning": "Comparing corresponding early time points demonstrates different emptying rates. The cumulative expired-volume endpoint cannot be relabeled as residual volume because it measures exhaled air, whereas residual volume measures air remaining after expiration.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 17 includes an unnecessary reference to nonexistent Figure 1 in a distractor; replacing it with 'the supplied figure' would reduce avoidable confusion.",
+          "The OpenStax source supports the respiratory concepts and definitions, although the ventilation calculations use standard equations that are not explicitly reproduced in the supplied source excerpt."
+        ],
+        "item_checks": [
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-1/ap_resp_structure": {
+      "input_sha256": "0053de59e764a0619a8a32482e0ca8fd02599de059b738c1d7e5427cf111a043",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "B",
+            "reasoning": "Label B identifies the main bronchus, the conducting airway branching from the trachea into a lung.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "It contains a branching airway passage and moves air toward more distal structures",
+            "reasoning": "The labeled conducting-region branches transport air toward the respiratory bronchioles and alveoli; alveoli are thin-walled gas-exchange sacs.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "They are made mainly of very thin cells next to pulmonary capillaries",
+            "reasoning": "Thin alveolar walls closely apposed to pulmonary capillaries minimize diffusion distance, allowing rapid gas exchange.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Mucus obstruction and reduced clearance promote retained microbes, inflammation and airflow limitation.",
+            "reasoning": "Reduced CFTR chloride transport dehydrates airway mucus. The thick mucus is difficult to clear, allowing microbial retention and inflammation that obstruct airflow.",
+            "ambiguous": false
+          },
+          {
+            "position": 5,
+            "correct_index": null,
+            "numeric_answer": 6,
+            "answer": "6",
+            "reasoning": "Initial carbon-dioxide difference = incoming-blood PCO2 \u2212 alveolar-air PCO2 = 46 \u2212 40 = 6 mmHg.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Oxygen initially moves from alveolar air toward blood, while carbon dioxide initially moves from blood toward alveolar air",
+            "reasoning": "Oxygen has a higher partial pressure in alveolar air (102 mmHg) than incoming blood (41 mmHg), whereas carbon dioxide is higher in incoming blood (46 mmHg) than alveolar air (40 mmHg).",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The lung can recoil inward because the normal pleural coupling is disrupted",
+            "reasoning": "Air in the pleural space disrupts the pressure coupling between visceral and parietal pleura, allowing the elastic lung to recoil inward.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": 61,
+            "answer": "102 \u2212 41 = 61 mmHg; net oxygen diffusion is from alveolar air into the incoming blood.",
+            "reasoning": "The oxygen partial-pressure gradient is the alveolar value minus the incoming-blood value: 102 mmHg \u2212 41 mmHg = 61 mmHg. Gas diffuses down its partial-pressure gradient, so oxygen moves toward the blood.",
+            "ambiguous": false
+          },
+          {
+            "position": 9,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Population X: type I alveolar cells (type I pneumocytes), which form the thin gas-exchange surface. Population Y: type II alveolar cells (type II pneumocytes), which secrete pulmonary surfactant to reduce surface tension and help prevent alveolar collapse.",
+            "reasoning": "Type I pneumocytes are thin and cover most of the alveolar surface, minimizing diffusion distance. Type II pneumocytes produce the phospholipid-rich surfactant lining.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Record P is most consistent with pneumonia; Record E is most consistent with emphysema. In pneumonia, inflammatory fluid and leukocytes filling air spaces increase diffusion distance and reduce effective ventilation, impairing gas exchange. In emphysema, destruction of alveolar walls reduces respiratory surface area and elastic recoil, impairing gas exchange and expiratory airflow.",
+            "reasoning": "P shows fluid-filled alveolar spaces with walls largely preserved, a pattern consistent with pneumonia. E shows enlarged irregular spaces from loss of intervening walls, consistent with emphysema.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Optional rubric clarification: for item 8, explicitly state whether the second point requires both the 61 mmHg magnitude and the diffusion direction, or whether either independently earns partial result credit. The current two-part criterion is scientifically sound but could be operationally clearer.",
+          "The supplied ten-item section is appropriately regional: it addresses respiratory anatomy, ventilation mechanics, gas exchange, and listed regional disorders. No State & National-only treatment or additional-disorder content is incorrectly classified."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_digest_processes": {
+      "input_sha256": "4f10ae6f5405faa98b93a72d5f479af49f3ca017f11f8c64ee9461b6cc85639b",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 51,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Assay A has greater measured activity than assay B at pH 2, whereas assay B has greater measured activity than assay A at pH 8.",
+            "reasoning": "The figure shows A = 85 and B = 0 at pH 2, but A = 0 and B = 85 at pH 8.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The preparation containing assay B came from the small intestine and produces smaller protein fragments from a protein substrate.",
+            "reasoning": "Tissue source consistent with digestion and direct evidence of protein-substrate cleavage would corroborate a digestive role more strongly than graph appearance or testing order.",
+            "ambiguous": false
+          },
+          {
+            "position": 53,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Under these conditions, bile is associated with greater measured fat-digestion activity, likely because it increases lipid access for lipase.",
+            "reasoning": "At pH 8, activity is 90 with bile versus 30 without bile. Bile aids emulsification and lipid access, but it is not itself the triglyceride-hydrolyzing enzyme.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Assay A decreases from 85 units at pH 2 to 0 units at pH 8, while assay B increases from 0 units at pH 2 to 85 units at pH 8.",
+            "reasoning": "The opposing activity trends across pH directly demonstrate different pH-dependent activity patterns.",
+            "ambiguous": false
+          },
+          {
+            "position": 55,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "They enter intestinal cells, are reassembled and packaged into chylomicrons, and enter lacteals.",
+            "reasoning": "Long-chain fatty-acid and monoacylglyceride products enter enterocytes, are reassembled into triglycerides, packaged into chylomicrons, and transported into intestinal lymphatic lacteals.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Starch \u2192 monosaccharides \u2192 villus capillary blood",
+            "reasoning": "Starch is digested to monosaccharides, which are absorbed into the blood capillaries of intestinal villi and enter the hepatic portal circulation.",
+            "ambiguous": false
+          },
+          {
+            "position": 57,
+            "correct_index": null,
+            "numeric_answer": 60,
+            "answer": "90 relative units \u2212 30 relative units = 60 relative assay units.",
+            "reasoning": "The increase with bile is calculated by subtracting the no-bile activity from the with-bile activity: 90 \u2212 30 = 60 relative assay units.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": null,
+            "numeric_answer": 200,
+            "answer": "[(90 \u2212 30) / 30] \u00d7 100% = 200%.",
+            "reasoning": "The no-bile value is the reference. The increase is 60 units, and 60/30 = 2, or a 200% increase.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The protein pattern shows pH-dependent activity, but pH preference alone does not identify a particular enzyme because different proteins can have similar pH profiles and the assay does not establish enzyme specificity. Stronger corroboration would include biochemical evidence such as identifying the reaction products or demonstrating cleavage of a specific substrate, and biological evidence such as detecting the preparation in the expected digestive tissue or confirming the activity with a specific inhibitor or purified enzyme comparison.",
+            "reasoning": "Assay A is most active at low pH and assay B at high pH, which supports different activity patterns but not a unique enzyme identity. Product/substrate specificity and tissue localization or inhibition provide independent kinds of evidence.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Bile physically emulsifies large fat droplets into smaller droplets and helps form mixed micelles, increasing the surface area and access of lipase to the lipid substrate. Pancreatic lipase catalytically hydrolyzes long-chain triglycerides into fatty acids and monoacylglycerides. These products enter intestinal epithelial cells, where they are reassembled into triglycerides and packaged into chylomicrons. The chylomicrons enter lacteals, travel through the lymphatic system, and then enter the bloodstream.",
+            "reasoning": "Bile provides physical emulsification and transport assistance rather than enzymatic hydrolysis. Pancreatic lipase performs the chemical digestion, after which the long-chain lipid products use the lymphatic route rather than entering villus blood capillaries directly.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No substantive defects found. Optional improvement: for item 59, the rubric could explicitly state that substrate/product evidence and anatomical localization or inhibitor/purified-enzyme comparison count as separate corroborating evidence types."
+        ],
+        "item_checks": [
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_digest_disorders": {
+      "input_sha256": "727b6c560f1d1c7e52c2edde5f8c563abf01741a3cc2f0de0971dcb7c20d9740",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Simple columnar epithelium with goblet cells that secrete protective lubricating mucus.",
+            "reasoning": "The normal colon is lined mainly by simple columnar epithelium and contains conspicuous goblet cells. Goblet cells release mucus that lubricates intestinal contents and protects the epithelial surface.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "D",
+            "reasoning": "The schematic identifies region D as simple columnar epithelium with villi and crypts. Villi greatly increase surface area for absorption of digested nutrients.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Beginning chemical digestion of proteins in gastric secretions.",
+            "reasoning": "Region B is labeled as simple columnar epithelium with gastric pits and glands, characteristic of the stomach. Gastric glands release secretions involved in beginning protein digestion, including pepsinogen that becomes pepsin in the acidic lumen.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "C; it provides resistance to abrasion during passage.",
+            "reasoning": "Region C is the schematic's stratified squamous, nonkeratinized epithelium. Multiple layers protect against mechanical abrasion as a swallowed bolus passes through.",
+            "ambiguous": false
+          },
+          {
+            "position": 45,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Serosa.",
+            "reasoning": "From the lumen outward, the wall layers are mucosa, submucosa, muscularis externa, and then the outer covering. When the organ has a serous peritoneal surface, serosa lies directly outside the muscularis externa.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "D has villi that increase absorptive surface area, whereas A lacks villi and is more specialized for handling residual water and electrolytes.",
+            "reasoning": "The schematic labels D as simple columnar epithelium with villi and crypts, supporting extensive nutrient absorption. Region A has crypts but no villi, matching a colon-like region that absorbs residual water and electrolytes rather than maximizing nutrient absorption with villi.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Undigested lactose reaches the colon, where it contributes to gas production and excess fluid.",
+            "reasoning": "Low small-intestinal lactase leaves lactose undigested. In the colon, bacteria ferment it and produce gas, while the unabsorbed solute increases luminal osmotic content and retains water, causing loose stools. The lack of an immune response supports lactose intolerance rather than an immune milk-protein reaction.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The ulcer can erode blood vessels and cause gastrointestinal bleeding, which may produce anemia and reduced oxygen delivery to tissues. It can also penetrate through the stomach or duodenal wall, causing perforation and leakage of contents into the abdominal cavity, potentially producing peritonitis. Other possible effects include pain that limits eating or scarring that narrows the passage and causes obstruction.",
+            "reasoning": "A localized epithelial injury can extend into deeper tissues. Vascular erosion causes blood loss and possible anemia, while full-thickness penetration can spill gastrointestinal contents into the peritoneal cavity and trigger inflammation or infection. These are two distinct effects beyond the original epithelial site.",
+            "ambiguous": false
+          },
+          {
+            "position": 49,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Rapid transit can cause excessive loss of water and electrolytes such as sodium and potassium in the stool, producing dehydration and electrolyte imbalance. It can also reduce the time available for digestion and contact with absorptive epithelium, so fewer nutrients are absorbed before the contents are expelled.",
+            "reasoning": "The fluid/electrolyte consequence results from inadequate time for intestinal reabsorption and increased stool losses. The nutrient consequence is separate: shortened transit limits enzymatic processing and epithelial uptake, potentially causing malabsorption.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The abnormal epithelial growth could form a mass that narrows or obstructs the colon, altering movement of intestinal contents; it could also bleed or disrupt normal absorption and secretion. The report justifies the limited conclusion that, in the described participant, increased physical activity increased daily energy expenditure. It does not establish that exercise universally prevents, causes, or treats digestive disease.",
+            "reasoning": "A colon epithelial mass can affect organ function through its size, location, bleeding, or effects on the mucosal surface and lumen. The exercise statement is an observation from one fictional report and supports only that reported relationship, not a universal clinical claim.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The micrograph in item 41 is somewhat fragmented and obliquely oriented, so the simple-columnar organization is less visually clear than the goblet cells. The stem's explicit identification of a normal colon specimen and the visible goblet-cell pattern make the intended answer sufficiently supported; a better-oriented field would be an optional improvement.",
+          "The supplied sources support the scientific claims and rubrics, but the provided primary-source excerpts do not independently validate the specimen identity in item 41 or the fictional report in item 50; those are appropriately established by the item stimuli rather than presented as external clinical evidence."
+        ],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_digest_structure": {
+      "input_sha256": "151ebce00d9a96cbd2c38c9cbf38fef6eb96207a34b07278c90f750578845f20",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 31,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "D",
+            "reasoning": "The route is G (mouth) \u2192 F (pharynx) \u2192 E (esophagus) \u2192 D (stomach) \u2192 C (duodenum/small intestine).",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "It is the stomach, where the bolus is mixed with gastric juice.",
+            "reasoning": "Region E is the esophagus, and the next region, D, is the stomach. The stomach churns the bolus and mixes it with gastric juice.",
+            "ambiguous": false
+          },
+          {
+            "position": 33,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Bicarbonate helps raise pH, and bile disperses fat into smaller droplets.",
+            "reasoning": "Pancreatic bicarbonate neutralizes acidic chyme, while bile emulsifies fats into smaller droplets. Bile is not itself a digestive enzyme.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "B is the large intestine, which absorbs water and helps form feces.",
+            "reasoning": "The absence of villi, abundance of goblet cells, and progressively firmer contents as water is removed are characteristic of the large intestine.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Peristalsis",
+            "reasoning": "Peristaltic waves propel material through the alimentary canal, including upward against gravity through the esophagus.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Tooth action is mechanical digestion, and salivary-enzyme action is chemical digestion.",
+            "reasoning": "Teeth physically break food into smaller pieces, whereas salivary enzymes chemically hydrolyze starch molecules.",
+            "ambiguous": false
+          },
+          {
+            "position": 37,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Mucosa, submucosa, muscularis, serosa",
+            "reasoning": "From the lumen outward, the basic alimentary-canal wall layers are mucosa, submucosa, muscularis, and serosa.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Record X is associated with region B, the large intestine, because the appendix is attached to the cecum. The appendix is a small, narrow, blind-ended tube connected to the cecum, whereas the liver is a large glandular accessory organ that produces bile and is not part of the alimentary canal.",
+            "reasoning": "The cecum and appendix are structures of the large-intestine region. Hepatitis involves liver tissue, while appendiceal inflammation involves the appendix attached to the cecum.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Tooth crushing in G and muscular churning in D are mechanical digestion. Pancreatic enzyme action in C is chemical digestion. Bile dispersal is nonenzymatic mechanical assistance rather than enzymatic digestion. Mechanical digestion increases the food's surface area and mixes it with digestive secretions; chemical digestion then uses enzymes to break large molecules into smaller absorbable molecules. These processes cooperate because physical breakdown and emulsification make substrates more accessible to enzymes.",
+            "reasoning": "The listed actions include physical size reduction and mixing, enzymatic hydrolysis, and bile emulsification. Bile disperses fat without chemically hydrolyzing it.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The final labeled region is A, the rectum/final outlet region. The small intestine accounts for most nutrient absorption because it has a very large surface area from folds, villi, and microvilli, along with a thin absorptive lining and extensive blood and lymphatic vessels.",
+            "reasoning": "Material passes from the small intestine through the large intestine and then to the final labeled region before leaving the body. The small intestine is specialized for absorption, whereas the large intestine primarily reclaims water and electrolytes and forms feces.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_immune_disorders": {
+      "input_sha256": "11c3b6957402da16edaf8a47bc90a4711c63fa52a067967f3a779ab11e71de37",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 71,
+            "correct_index": null,
+            "numeric_answer": 14,
+            "answer": "Day 14",
+            "reasoning": "After the first antigen exposure on day 0, the first antibody response reaches its highest plotted value at day 14 (100 assay units), before declining on subsequent measurements.",
+            "ambiguous": false
+          },
+          {
+            "position": 72,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The response after the second exposure rises more rapidly and reaches a higher plotted value.",
+            "reasoning": "After the first exposure, antibody levels increase gradually to about 100 assay units by day 14. After the second exposure, levels rise rapidly from about 16 units at day 42 to about 600 units by day 49, which is both a steeper increase and a higher peak.",
+            "ambiguous": false
+          },
+          {
+            "position": 73,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Neutralization by blocking attachment",
+            "reasoning": "The antibody binds the viral surface protein and prevents it from attaching to the host-cell receptor. This directly demonstrates neutralization by blocking viral attachment and entry.",
+            "ambiguous": false
+          },
+          {
+            "position": 74,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The average increase per day is greater during the day-42-to-day-49 interval.",
+            "reasoning": "From day 7 to day 14, the antibody assay value increases from 10 to 100, an increase of 90 units over 7 days (about 12.9 units/day). From day 42 to day 49, it increases from 16 to 600, an increase of 584 units over 7 days (about 83.4 units/day). Therefore, the day-42-to-day-49 interval has the greater average increase per day.",
+            "ambiguous": false
+          },
+          {
+            "position": 75,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "IgA",
+            "reasoning": "Secretory IgA is transported across mucosal epithelial cells and released into the lumen with a secretory component, where it provides protection at mucosal surfaces.",
+            "ambiguous": false
+          },
+          {
+            "position": 76,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Number of antigen-specific memory B cells.",
+            "reasoning": "The graph and table provide antibody assay values at labeled days and identify the two antigen exposures, so the exposure interval, day of the peak second response, and day-14 assay value can be read or calculated. Antibody assay measurements alone do not quantify the number of antigen-specific memory B cells.",
+            "ambiguous": false
+          },
+          {
+            "position": 77,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The higher second peak is consistent with a stronger secondary antibody response, but the figure alone does not prove complete protection from disease.",
+            "reasoning": "The day-14 peak is about 100 assay units, while the day-49 peak is about 600 assay units after exposure to the same antigen. A larger secondary response is consistent with immune memory, but antibody concentration alone does not directly measure memory B-cell number or establish complete protection from disease.",
+            "ambiguous": false
+          },
+          {
+            "position": 78,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Case 1: MHC class II; CD4+ helper T cell. The activated CD4+ T cell releases cytokines and provides costimulation to coordinate the immune response, including helping B cells produce antibody and activating macrophages. Case 2: MHC class I; CD8+ cytotoxic T cell. The activated CD8+ T cell recognizes the viral peptide\u2013MHC I complex and kills the infected nucleated cell, primarily by inducing apoptosis.",
+            "reasoning": "Material engulfed from outside the cell is exogenous antigen and is principally presented on MHC class II to CD4+ T cells. A viral protein synthesized in the cytoplasm is endogenous antigen and is presented on MHC class I to CD8+ cytotoxic T cells. The question states that prior T-cell activation has occurred, so the response functions described are those of activated cells.",
+            "ambiguous": false
+          },
+          {
+            "position": 79,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "B is common variable immunodeficiency (CVID); C is severe combined immunodeficiency (SCID). In A, HIV infection causes acquired loss or dysfunction of CD4-positive helper T cells. In B, CVID primarily involves inadequate antibody/immunoglobulin production by the B-cell system, causing recurrent respiratory infections, while T-cell function is not the defining principal failure. In C, SCID is an inherited, severe failure of both T-cell and B-cell adaptive immunity, producing serious infections early in life.",
+            "reasoning": "The stated evidence directly matches B to CVID because B cells are present but immunoglobulin production is inadequate. C matches SCID because both T-cell and B-cell adaptive immunity are severely impaired from an inherited condition. These differ from A, in which acquired HIV infection progressively impairs CD4-positive helper T-cell function.",
+            "ambiguous": false
+          },
+          {
+            "position": 80,
+            "correct_index": null,
+            "numeric_answer": 83.43,
+            "answer": "(600 AU \u2212 16 AU) \u00f7 (49 days \u2212 42 days) = 584 AU \u00f7 7 days = 83.43 relative antibody assay units per day.",
+            "reasoning": "From Figure 8, the antibody assay is 16 AU on day 42 and 600 AU on day 49. The average rate is change in assay divided by elapsed time: (600 \u2212 16)/(49 \u2212 42) = 584/7 = 83.43 relative antibody assay units per day.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Optional wording refinement: position 72 could say \u201cshows a greater sampled average rate of increase\u201d rather than simply \u201crises more rapidly,\u201d since the figure contains discrete observations and does not establish the continuous rate between them.",
+          "The synthetic-data limitation and non-diagnostic framing are appropriately stated; no clinical inference defect was found."
+        ],
+        "item_checks": [
+          {
+            "position": 71,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 72,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 73,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 74,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 75,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 76,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 77,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 78,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 79,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 80,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_immune_hypersensitivity": {
+      "input_sha256": "f1cffbe67b870c60efac5fa7f043ef43345c0cc4033fa38dc91aa6e980f1ffdc",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 81,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Case C",
+            "reasoning": "Type I hypersensitivity is mediated by allergen-specific IgE bound to mast cells, causing rapid mediator release. Figure 9 identifies these features in Case C.",
+            "ambiguous": false
+          },
+          {
+            "position": 82,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Case B",
+            "reasoning": "Case B shows IgG binding a cell receptor and altering receptor function while the cell remains intact, which directly matches the described mechanism.",
+            "ambiguous": false
+          },
+          {
+            "position": 83,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Anaphylaxis",
+            "reasoning": "Rapid, widespread mast-cell mediator release after allergen exposure, with airway smooth-muscle contraction and a major blood-pressure decrease, is characteristic of systemic anaphylaxis.",
+            "ambiguous": false
+          },
+          {
+            "position": 84,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The evidence supports allergic urticaria involving type I hypersensitivity.",
+            "reasoning": "Raised, itchy wheals appearing within minutes together with detected allergen-specific IgE support an IgE-mediated, mast-cell-associated type I reaction. The evidence does not establish that all urticaria is IgE-mediated.",
+            "ambiguous": false
+          },
+          {
+            "position": 85,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Timing can support classification, but the effector and target provide stronger mechanistic evidence.",
+            "reasoning": "Reaction timing is useful but not sufficient by itself. Identifying the effector, such as IgE, antibodies, immune complexes, or T cells, and the target mechanism provides stronger classification evidence.",
+            "ambiguous": false
+          },
+          {
+            "position": 86,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Arthus reaction",
+            "reasoning": "An Arthus reaction is a localized type III hypersensitivity reaction in which immune complexes form and activate complement near the site of antigen introduction.",
+            "ambiguous": false
+          },
+          {
+            "position": 87,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "This is a type IV, delayed hypersensitivity reaction, specifically allergic contact dermatitis. Prior sensitization to the metal generates antigen-specific T cells; on re-exposure, T-cell cytokines and recruited inflammatory cells produce the firm, red, swollen lesion after about 48 hours. It is not an immediate IgE/mast-cell reaction.",
+            "reasoning": "The delayed 48-hour response after repeat contact and the localized inflammatory patch support T-cell-mediated type IV hypersensitivity, also called allergic contact dermatitis.",
+            "ambiguous": false
+          },
+          {
+            "position": 88,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "In myasthenia gravis, autoantibodies bind and block acetylcholine receptors at the neuromuscular junction, reducing the number or function of receptors available to respond to released acetylcholine. Thus acetylcholine release can remain intact, but end-plate activation is insufficient and weakness worsens with repeated activity. This is an antibody-mediated type II hypersensitivity mechanism involving altered receptor function rather than destruction of the target cell.",
+            "reasoning": "The stated receptor-binding antibodies and reduced receptor activation match the type II mechanism represented by Figure 9 Case B.",
+            "ambiguous": false
+          },
+          {
+            "position": 89,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The soluble foreign antigens and antibodies form circulating immune complexes. These complexes deposit in blood-vessel walls, activate complement, and recruit inflammatory cells, producing fever, joint discomfort, and widespread inflammation. The systemic named condition is serum sickness, a type III hypersensitivity reaction. In contrast, an Arthus reaction is also immune-complex and complement mediated but is localized near the site of antigen injection rather than distributed throughout the body.",
+            "reasoning": "The ten-day delay, circulating immune complexes, complement activation, and widespread vascular deposition support systemic serum sickness rather than a localized Arthus reaction.",
+            "ambiguous": false
+          },
+          {
+            "position": 90,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Case 1 is Hashimoto thyroiditis, and Case 2 is Graves disease. In Hashimoto thyroiditis, autoimmune responses including anti-thyroid-peroxidase antibodies and substantial immune-cell infiltration progressively damage thyroid tissue, reducing hormone production. In Graves disease, thyroid-stimulating immunoglobulins bind and activate the TSH receptor, mimicking TSH and increasing thyroid-hormone production. Thus Case 1 is primarily destructive autoimmune injury, whereas Case 2 is antibody-mediated stimulation and altered receptor function.",
+            "reasoning": "The reduced hormone production with thyroid-cell damage identifies Hashimoto thyroiditis; receptor-stimulating immunoglobulins with excessive production identify Graves disease.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "OpenStax presents a simplified description of type II hypersensitivity that emphasizes complement-mediated lysis and includes an oversimplified Hashimoto entry. The supplied figure, MedlinePlus source for myasthenia gravis, and NIDDK sources adequately support the keyed mechanisms, so this is not a scoring defect."
+        ],
+        "item_checks": [
+          {
+            "position": 81,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 82,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 83,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 84,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 85,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 86,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 87,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 88,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 89,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 90,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_resp_structure": {
+      "input_sha256": "1662220de8d22c5486fccc21baaaae4a1a66eed39e7fd317cebd808aa78f1929",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "A",
+            "reasoning": "A labels an alveolar cluster. Alveoli are part of the respiratory zone, where gas exchange occurs; the trachea, main bronchus, and terminal bronchiole are conducting-zone structures.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Cilia move particle-containing mucus toward the pharynx",
+            "reasoning": "In the conducting airways, goblet cells produce mucus that traps particles, and cilia beat to move the mucus upward toward the pharynx for removal. The alveolar and pleural processes listed do not directly clear airway particles.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Region B; a narrower conducting-airway lumen increases resistance to airflow.",
+            "reasoning": "Bronchioles are the smaller conducting airways distal to the bronchi and proximal to the alveoli, shown as Region B. Mucus narrows their lumen, increasing resistance to airflow and obstructing ventilation.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Surface tension increases, making the alveoli harder to keep open",
+            "reasoning": "Type II alveolar cells produce and release pulmonary surfactant, which reduces alveolar surface tension and helps prevent alveolar collapse. Stopping surfactant release therefore immediately increases surface tension in region A.",
+            "ambiguous": false
+          },
+          {
+            "position": 5,
+            "correct_index": null,
+            "numeric_answer": 60,
+            "answer": "60 mmHg",
+            "reasoning": "Alveolar oxygen partial pressure minus incoming-blood oxygen partial pressure = 98 mmHg \u2212 38 mmHg = 60 mmHg.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Pleural fluid helps keep the pleural layers closely apposed, coupling lung movement to the thoracic wall",
+            "reasoning": "The visceral and parietal pleura are separated by a thin film of pleural fluid that reduces friction while maintaining adhesion between the layers. As the thoracic wall moves outward during inspiration, this coupling transmits the movement to the lungs, helping them expand.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "P is more consistent with pneumonia, whereas Q is more consistent with emphysema",
+            "reasoning": "Fluid-filled portions of alveolar spaces with fever and cough are consistent with pneumonia-like observations. Enlarged air spaces, destruction of alveolar walls, and reduced elastic recoil are characteristic observations of emphysema. Therefore, choice 3 is best supported.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": null,
+            "numeric_answer": 10,
+            "answer": "|98 \u2212 38| / |40 \u2212 46| = 60 / 6 = 10",
+            "reasoning": "The oxygen partial-pressure difference is |98 \u2212 38| = 60 mmHg. The carbon-dioxide partial-pressure difference is |40 \u2212 46| = 6 mmHg. Their ratio is 60 \u00f7 6 = 10, without units.",
+            "ambiguous": false
+          },
+          {
+            "position": 9,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Type I alveolar cells form the very thin respiratory surface across which oxygen and carbon dioxide diffuse. Losing many type I cells reduces the available gas-exchange surface area and therefore impairs diffusion of O2 into blood and CO2 out of blood. Type II cells secrete pulmonary surfactant, which reduces surface tension and helps keep alveoli open; surfactant does not replace the thin gas-permeable epithelial surface or provide the lost area for diffusion.",
+            "reasoning": "Type I cells are specialized for efficient gas exchange because they are extremely thin and cover most of the alveolar surface. Type II cells primarily produce surfactant and can contribute to repair, but their secretion cannot substitute for the missing type I cell layer needed for direct diffusion of respiratory gases.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Air in the pleural space breaks the normally airtight coupling between the lung and thoracic wall. Intrapleural pressure rises toward atmospheric pressure, reducing the distending pressure P_alv \u2212 P_pl (possibly toward zero), so the lung\u2019s elastic recoil can prevent normal expansion during inspiration even though its airways and alveoli are initially open.",
+            "reasoning": "The lung expands when alveolar pressure exceeds intrapleural pressure by a sufficient transpulmonary pressure. A pneumothorax removes the normal subatmospheric pleural pressure and lung\u2013chest-wall coupling; therefore P_pl increases and P_alv \u2212 P_pl decreases, allowing recoil and impaired expansion.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied schematic is intentionally simplified and not to scale; the stems provide explicit label mappings where needed, so no ambiguity affects scoring.",
+          "Items 1\u201310 are concentrated on respiratory anatomy, gas exchange, and ventilation mechanics. This is appropriate for a regional lesson slice, but it should not be treated as representative coverage of the entire event."
+        ],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_resp_transport": {
+      "input_sha256": "df4f5a63ef098ece80bfe3e17d75fabcc074f9b09c25e5cb52c6d18ebfa5a4d3",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 21,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Curve A has higher oxygen affinity than Curve B.",
+            "reasoning": "A lower oxygen partial pressure at 50% hemoglobin saturation means a lower P50. Lower P50 indicates that hemoglobin binds oxygen more strongly, so Curve A has higher oxygen affinity than Curve B.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": null,
+            "numeric_answer": 65,
+            "answer": "65 mmHg",
+            "reasoning": "Decrease in atmospheric PO\u2082 = 159 mmHg \u2212 94 mmHg = 65 mmHg.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Curve B has lower saturation and therefore a greater fraction of its oxygen-binding sites unoccupied.",
+            "reasoning": "At PO\u2082 = 30 mmHg, Figure 3 gives Curve A a saturation of 59.5% and Curve B a saturation of 41.6%. Therefore, Curve B has the lower saturation and the larger unoccupied fraction: 100% \u2212 41.6% = 58.4%.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": 6.0,
+            "answer": "6.0 percentage points",
+            "reasoning": "At PO\u2082 = 70 mmHg, Curve A is 93.5% saturated and Curve B is 87.5% saturated. Difference = 93.5 \u2212 87.5 = 6.0 percentage points.",
+            "ambiguous": false
+          },
+          {
+            "position": 25,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Curve A blood has greater hemoglobin saturation and therefore a greater fraction of available binding sites occupied by oxygen.",
+            "reasoning": "At PO\u2082 = 50 mmHg, Figure 3 shows Curve A at 85.4% saturation and Curve B at 73.9%. Therefore, Curve A has the greater hemoglobin saturation and fraction of occupied oxygen-binding sites.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A decrease in local pH",
+            "reasoning": "Active muscle produces more CO\u2082, which forms carbonic acid and lowers local pH. The resulting Bohr effect decreases hemoglobin\u2019s affinity for oxygen, promoting oxygen unloading to the muscle.",
+            "ambiguous": false
+          },
+          {
+            "position": 27,
+            "correct_index": null,
+            "numeric_answer": 14.2978,
+            "answer": "1.34 mL/g \u00d7 11 g/dL \u00d7 0.97 = 14.2978 mL/dL, approximately 14.3 mL/dL.",
+            "reasoning": "Substitute the hemoglobin concentration and saturation fraction into the supplied model: bound oxygen = 1.34 \u00d7 11 \u00d7 0.97 = 14.2978 mL/dL.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": null,
+            "numeric_answer": 6.7,
+            "answer": "6.70 mL/dL greater",
+            "reasoning": "Using the supplied model, bound O\u2082 content = 1.34 mL/g Hb \u00d7 [Hb] \u00d7 saturation fraction. Difference = 1.34 \u00d7 (16 \u2212 11) \u00d7 1.00 = 1.34 \u00d7 5 = 6.70 mL/dL. Therefore, Sample A has 6.70 mL/dL more bound oxygen than Sample B.",
+            "ambiguous": false
+          },
+          {
+            "position": 29,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "At PO\u2082 = 70 mmHg, Curve A is at about 93.5% saturation while Curve B is at about 87.5%, a vertical separation of 6 percentage points. Thus, hemoglobin in Curve A has more oxygen bound and is less ready to unload at that PO\u2082; hemoglobin represented by Curve B has less oxygen bound and is relatively more ready to unload. This comparison alone does not quantify net oxygen delivery because delivery depends on the arterial-to-venous oxygen-content difference and other factors such as hemoglobin concentration, blood flow, and dissolved oxygen\u2014not saturation at one PO\u2082 alone.",
+            "reasoning": "The table gives A = 93.5% and B = 87.5% at 70 mmHg. A higher saturation means more hemoglobin-bound oxygen at that PO\u2082, whereas the lower saturation of B indicates comparatively greater unloading potential. Net oxygen delivery requires comparing oxygen content before and after tissue exchange, including hemoglobin concentration and flow, rather than using a single saturation comparison.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "At 14,000 ft, atmospheric PO2 is only 94 mmHg versus 159 mmHg at sea level. This lowers the PO2 diffusion gradient from alveolar air into pulmonary capillary blood, so oxygen loads onto hemoglobin less readily and to a lower saturation at a given condition. During acclimatization, erythropoietin stimulation can increase red blood cell production and hemoglobin concentration (polycythemia), increasing the blood\u2019s oxygen-carrying capacity.",
+            "reasoning": "The reduced atmospheric PO2 decreases the driving gradient for oxygen diffusion into blood. A blood-related acclimatization response is increased erythropoiesis, which raises hematocrit/hemoglobin and helps compensate for reduced oxygen availability. Other acceptable blood responses could include increased 2,3-BPG causing a hemoglobin right shift and improved tissue unloading.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 21\u201325 repeatedly test closely related curve-reading facts; this is an optional variety improvement, not a correctness defect.",
+          "Position 22 supplies the altitude values directly in the stem rather than displaying them in the figure; wording could be clarified by saying 'the altitude data stated above,' but the stimulus is sufficient."
+        ],
+        "item_checks": [
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_immune_organization": {
+      "input_sha256": "329a6b248a64bd8c767aa0c9fbf2ec51e0793a62aab426b9b7545d8df1102dd2",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 61,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A continuous epithelial surface can reduce entry of microbes into underlying tissues.",
+            "reasoning": "An epithelial barrier physically limits microbial entry and can support local innate immune defenses.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "B provides an early blood-cell precursor, and E is associated with T-cell maturation.",
+            "reasoning": "The table identifies B with blood-cell production and E with T-cell maturation.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "C",
+            "reasoning": "C samples tissue-drained lymph, which is the fluid traveling from the inflamed skin through lymphatic vessels.",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "D",
+            "reasoning": "D is associated with sampling blood-borne antigens, so it is relevant to a particle that remains in the bloodstream.",
+            "ambiguous": false
+          },
+          {
+            "position": 65,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "T-cell maturation with development of self-tolerance.",
+            "reasoning": "Selection that removes strongly self-reactive developing lymphocytes is a function of T-cell maturation and central tolerance in E.",
+            "ambiguous": false
+          },
+          {
+            "position": 66,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The macrophage initiates signaling that can alter immune-cell activity and promote local defense.",
+            "reasoning": "Toll-like receptors detect conserved microbial patterns and trigger innate signaling, including inflammatory and defensive responses.",
+            "ambiguous": false
+          },
+          {
+            "position": 67,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "A complement fragment coats bacteria, and another fragment attracts phagocytes.",
+            "reasoning": "C3b promotes opsonization of microbes, while other complement fragments act as chemoattractants and support recruitment of phagocytes.",
+            "ambiguous": false
+          },
+          {
+            "position": 68,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The first trial concerns C, which samples tissue-drained lymph; blockage of lymphatic drainage prevents fluid from reaching it and causes protein-rich interstitial fluid to accumulate. The second trial concerns D, which samples blood-borne antigens. C and D monitor different materials because C receives lymph draining from peripheral tissues, whereas D monitors material circulating directly in blood.",
+            "reasoning": "The observed tissue accumulation is consistent with impaired lymphatic drainage toward the lymph-sampling structure C. A particle that remains in the bloodstream is instead relevant to the blood-monitoring structure D.",
+            "ambiguous": false
+          },
+          {
+            "position": 69,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The first mechanism is recognition and activation of innate defense: the macrophage detects a conserved bacterial pattern, and complement deposits C3b to opsonize the bacteria. The second mechanism is the inflammatory recruitment phase: increased vascular permeability allows defensive components to leave the vessels, and neutrophils migrate from blood into the infected tissue. Thus, local microbial recognition and complement activation initiate defense, while inflammatory vascular changes recruit additional effector cells.",
+            "reasoning": "Pattern recognition and C3b deposition are early innate-recognition and microbial-marking events. Vascular permeability and neutrophil movement are downstream inflammatory responses that deliver immune effectors to the site.",
+            "ambiguous": false
+          },
+          {
+            "position": 70,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Normal immune organization distinguishes self from nonself and coordinates barriers, innate defenses, lymphoid organs, antigen sampling, lymphocyte maturation, and immune regulation. Record R describes an autoimmune response directed against joint-associated tissues, whereas Record M describes an autoimmune response directed against myelin in the central nervous system. Therefore, the important difference is the affected target: connective/joint-associated tissues in rheumatoid arthritis versus CNS myelin in multiple sclerosis.",
+            "reasoning": "Both records describe immune activity misdirected toward the body's own tissues rather than appropriate protection against foreign material, but they involve different anatomical and molecular targets.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 65,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 66,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 67,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 68,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 69,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 70,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-2027-regional-evidence-2/ap_resp_measurement": {
+      "input_sha256": "e2c61aa7d87b9536d5a2d9d38fba09626a203822a1a636da37d7e6343257131f",
+      "protocol": "anatomy-blind-source-image-review-v3",
+      "blind": {
+        "answers": [
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": 2.4,
+            "answer": "2.4 L",
+            "reasoning": "From Figure 2, Record B has a cumulative exhaled volume of 2.4 L at 2 seconds.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": null,
+            "numeric_answer": 3.75,
+            "answer": "3.75 L",
+            "reasoning": "From Figure 2, Record A has a cumulative exhaled volume of 3.75 L at 3 seconds.",
+            "ambiguous": false
+          },
+          {
+            "position": 13,
+            "correct_index": null,
+            "numeric_answer": 0.4,
+            "answer": "0.40",
+            "reasoning": "Record B's volume at 1 second is 1.5 L and its final supplied volume at 6 seconds is 3.75 L. Ratio = 1.5 \u00f7 3.75 = 0.40.",
+            "ambiguous": false
+          },
+          {
+            "position": 14,
+            "correct_index": null,
+            "numeric_answer": 1.5,
+            "answer": "1.5 L",
+            "reasoning": "At 1 second, Record A is 3.0 L and Record B is 1.5 L. Difference = 3.0 \u2212 1.5 = 1.5 L.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": null,
+            "numeric_answer": 5,
+            "answer": "5 s",
+            "reasoning": "Record B first reaches its final supplied cumulative volume of 3.75 L at 5 seconds.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": null,
+            "numeric_answer": 7.2,
+            "answer": "7.2 L/min",
+            "reasoning": "Minute ventilation = tidal volume \u00d7 respiratory rate = 0.450 L/breath \u00d7 16 breaths/min = 7.2 L/min.",
+            "ambiguous": false
+          },
+          {
+            "position": 17,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Residual volume is the air remaining in the lungs after maximal exhalation, and it is not directly obtained from a simple spirometry trace.",
+            "reasoning": "Residual volume is the volume remaining after maximal expiration. Simple spirometry measures exhaled and inhaled volumes but cannot directly measure the trapped residual volume.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Record A: 0.80; Record B: 0.40. Record B shows slower early emptying. These synthetic records alone cannot establish a clinical diagnosis because diagnosis requires appropriate clinical context, validated testing, reference standards, and other evidence.",
+            "reasoning": "Record A ratio = 3.0 L \u00f7 3.75 L = 0.80. Record B ratio = 1.5 L \u00f7 3.75 L = 0.40. The lower early-to-final exhaled-volume ratio indicates slower early emptying in Record B. The figure is explicitly synthetic and educational, so it is not sufficient by itself to diagnose disease.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Minute ventilation: (450 mL/breath \u00d7 16 breaths/min) \u00f7 1000 = 7.2 L/min. Alveolar ventilation: [(450 \u2212 150) mL/breath \u00d7 16 breaths/min] \u00f7 1000 = 4.8 L/min.",
+            "reasoning": "Minute ventilation uses total tidal volume: 0.450 \u00d7 16 = 7.2 L/min. Alveolar ventilation uses tidal volume minus anatomical dead space: (0.450 \u2212 0.150) \u00d7 16 = 4.8 L/min.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Case A: asthma\u2014episodic airway narrowing increases airway resistance. Case B: emphysema\u2014a form of COPD involving alveolar-wall destruction, reduced elastic recoil, and difficult expiration. Case C: obstructive sleep apnea\u2014repeated sleep-related upper-airway obstruction occurs despite continued respiratory effort.",
+            "reasoning": "Case A describes reversible or episodic bronchial constriction characteristic of asthma. Case B describes emphysema, in which alveolar destruction and loss of elastic recoil impair expiration. Case C describes obstructive sleep apnea because upper-airway tissues obstruct airflow during sleep while respiratory effort persists.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Positions 11\u201316 repeatedly sample the same synthetic table and require relatively low-complexity retrieval or arithmetic; this is an optional design consideration, not a correctness defect.",
+          "For position 18, the first rubric criterion bundles two ratios with an interpretation. For maximum scoring transparency, those subcomponents could be explicitly listed as a calculation-and-interpretation unit, while retaining the second point for diagnostic limitations."
+        ],
+        "item_checks": [
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

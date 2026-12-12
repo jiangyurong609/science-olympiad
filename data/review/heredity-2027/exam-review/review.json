@@ -1,0 +1,2549 @@
+{
+  "checks": {
+    "heredity-2027-regional-evidence-1/expression": {
+      "input_sha256": "934f1502ab3404aedb959d93f4ac0d07d713829199699c6d7b3d2f5ad34a0bfd",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Condition A identifies promoter recognition/opening as an initiation requirement; condition B tests elongation.",
+            "reasoning": "Polymerase binding without RNA longer than 8 nucleotides until a promoter-opening factor is added implicates promoter opening during initiation. Blocking nucleotide addition after short RNAs form tests continued RNA-chain extension during elongation.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The mutation increases transcriptional read-through, indicating defective termination or terminator recognition.",
+            "reasoning": "In the mutant, polymerases continue past the terminator and downstream RNA is six times the normal level. This directly supports increased read-through caused by impaired termination or terminator recognition.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": null,
+            "numeric_answer": 3,
+            "answer": "3-fold",
+            "reasoning": "The fold change is regulator-X reporter mRNA divided by the no-regulator value: 60/20 = 3.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "N may have lower transcription-associated output but greater RNA stability, masking that difference at the protein level.",
+            "reasoning": "M has twice as much RNA as N, but both produce 8 protein units. Since N RNA remains stable twice as long, its lower production can be offset by slower decay, yielding similar protein output.",
+            "ambiguous": false
+          },
+          {
+            "position": 45,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "A 5\u2032 cap and a 3\u2032 poly(A) tail are added to transcript ends, while splicing removes introns and joins retained exons.",
+            "reasoning": "Eukaryotic primary transcripts undergo 5\u2032 capping, 3\u2032 polyadenylation, and intron removal with exon joining during splicing.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "5\u2032-GCUACCGUAA-3\u2032",
+            "reasoning": "The coding strand has the same sequence as the RNA except that RNA uses U instead of T. Therefore 5\u2032-GCTACCGTAA-3\u2032 becomes 5\u2032-GCUACCGUAA-3\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The inhibitor most directly disrupted the DNA-to-RNA step, and protein changes would be expected later.",
+            "reasoning": "A rapid decrease in newly synthesized mRNA after adding a DNA-binding inhibitor indicates an effect on transcription. Existing mRNA and protein initially remain unchanged because they were produced before inhibition; downstream protein effects would occur later.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Met-Phe-Pro-Glu",
+            "reasoning": "The displayed frame is AUG UUC CCG GAA UAA. AUG codes for Met, UUC for Phe, CCG for Pro, and GAA for Glu; UAA is the first in-frame stop and is not included as an amino acid.",
+            "ambiguous": false
+          },
+          {
+            "position": 49,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "3\u2032-CCA-5\u2032",
+            "reasoning": "The anticodon must be complementary and antiparallel to the mRNA codon 5\u2032-GGU-3\u2032. The complementary sequence is therefore 3\u2032-CCA-5\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A release factor recognizes the stop codon and promotes hydrolysis of the polypeptide\u2013tRNA linkage.",
+            "reasoning": "Stop codons are recognized by release factors rather than aminoacyl-tRNAs. The release factor promotes hydrolysis of the bond linking the completed polypeptide to the P-site tRNA.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Large-subunit joining blocks initiation; failure of one-codon movement blocks elongation.",
+            "reasoning": "Joining of the large ribosomal subunit is part of translation initiation. Movement of the mRNA and tRNAs by one codon after peptide-bond formation is translocation, an elongation step.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "5\u2032-AUGGAAGGUUAA-3\u2032; the lowercase segment, 5\u2032-gtctag-3\u2032, is removed as an intron during splicing.",
+            "reasoning": "The uppercase coding-DNA exons are ATGGAA and GGTTAA. Converting the coding-strand sequence to RNA changes T to U and joining the retained exons gives 5\u2032-AUGGAA GGUUAA-3\u2032. The lowercase gtctag segment is excluded from mature RNA as the intron.",
+            "ambiguous": false
+          },
+          {
+            "position": 53,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Compare newly synthesized RNA and RNA-decay rates in matched cells with and without the regulator.",
+            "reasoning": "Reduced transcription lowers the rate of newly synthesized RNA, whereas faster degradation increases the RNA-decay rate. Measuring both rates distinguishes these mechanisms despite the same lower steady-state mRNA level.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "After translocation, the peptidyl-tRNA moves from the A site to the P site, and the uncharged tRNA moves from the P site to the E site before exit. Peptide-bond formation is catalyzed by the peptidyl-transferase center of the large ribosomal subunit, whose rRNA provides the catalytic ribozyme activity.",
+            "reasoning": "Translocation shifts the A-site peptidyl-tRNA into the P site and the uncharged P-site tRNA into the E site. The large-subunit peptidyl-transferase center catalyzes peptide-bond formation.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-1/dna": {
+      "input_sha256": "957374a03af34b443100a3206024c513af4ecf58621661d41dc5e9ca84f4baa2",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 27,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The phosphate group of the next nucleotide",
+            "reasoning": "A phosphodiester bond links the 3\u2032 hydroxyl of one deoxyribose to the 5\u2032 carbon-bound phosphate of the next nucleotide.",
+            "ambiguous": false
+          },
+          {
+            "position": 29,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Nascent strand C",
+            "reasoning": "Template A runs 3\u2032 to 5\u2032 toward the right-moving fork, allowing its complementary nascent strand C to be synthesized continuously 5\u2032 to 3\u2032 toward the fork. Template B produces discontinuous fragments.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "There is no paired primer providing a free 3\u2032 OH for DNA polymerase.",
+            "reasoning": "DNA polymerase extends an existing strand but cannot initiate synthesis de novo. Without primase or pre-existing primers, no free 3\u2032 hydroxyl is available.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Reaction X retains nicks between adjacent DNA segments",
+            "reasoning": "DNA ligase seals nicks between Okazaki fragments after their RNA primers have been replaced with DNA. Inhibition therefore leaves adjacent DNA segments unjoined.",
+            "ambiguous": false
+          },
+          {
+            "position": 33,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The encoded amino acid remains glutamate",
+            "reasoning": "GAA and GAG both encode glutamate according to the supplied codon key, so the change is synonymous at the protein level.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Met only",
+            "reasoning": "Starting at ATG gives the start codon for methionine. The next altered coding triplet is TAA, which corresponds to the RNA stop codon UAA, so translation stops after Met.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "D can shift the frame, whereas T can preserve the original frame after the deletion",
+            "reasoning": "Deletion of one base changes the grouping of all downstream codons. Deletion of three bases removes one complete codon and can preserve the original reading frame afterward.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Inversion",
+            "reasoning": "The segment C-D has been reversed to D-C without any DNA block being gained or lost, which defines an inversion.",
+            "ambiguous": false
+          },
+          {
+            "position": 37,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Molecule 2 is the plasmid, an accessory DNA molecule",
+            "reasoning": "A small, separate circular DNA molecule carrying an antibiotic-resistance gene is a plasmid, whereas the larger circular molecule is the main bacterial chromosome.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "This is a one-base insertion after the first six coding bases. The sequence begins ATG-GAA-A..., so the first two codons remain ATG and GAA (Met and Glu), but the extra A shifts the reading frame for all codons after them. The downstream grouping becomes AGG-TTT-CTA, with the remaining final base incomplete.",
+            "reasoning": "The reference groups as ATG-GAA-GGT-TTC-TAA. Inserting one A after ATGGAA gives ATG-GAA-A..., leaving the first two complete codons unchanged. Because one base rather than a multiple of three was inserted, all subsequent codon boundaries are shifted.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Add active topoisomerase to relieve torsional strain.",
+            "reasoning": "Positive supercoils accumulating ahead of a replication fork create torsional stress. Topoisomerase relieves this strain by transiently breaking and resealing DNA.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Least compact to most compact: DNA \u2192 nucleosome \u2192 chromatin \u2192 condensed chromosome. Relatively open euchromatin is generally more accessible to transcription than compact heterochromatin.",
+            "reasoning": "DNA wraps around histone proteins to form nucleosomes; nucleosomes organize into chromatin, which becomes highly condensed in a condensed chromosome. Euchromatin is less densely packed and therefore generally more transcriptionally accessible.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "5\u2032-GTACTG-3\u2032",
+            "reasoning": "The original strand is 5\u2032-CAGTAC-3\u2032. Base pairing gives 3\u2032-GTCATG-5\u2032. Reversing that explicit character sequence gives 5\u2032-GTACTG-3\u2032.",
+            "ambiguous": false,
+            "method": "student-stem-genetics-computations-v2"
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": 4.8,
+            "answer": "4.8",
+            "reasoning": "Expected residual errors = 2400000 copied bases \u00d7 (2 errors / 1000000 bases) = 4.8. An expected count need not be an integer.",
+            "ambiguous": false,
+            "method": "student-stem-genetics-computations-v2:residual_replication_errors"
+          }
+        ],
+        "independent_computation_records": [
+          {
+            "protocol": "student-stem-genetics-computations-v2",
+            "model_response": [
+              {
+                "position": 28,
+                "correct_index": 0,
+                "numeric_answer": null,
+                "answer": "5\u2032-GTACTG-3\u2032",
+                "reasoning": "The antiparallel complement of 5\u2032-CAGTAC-3\u2032 is 3\u2032-GTCATG-5\u2032; reversing it to write 5\u2032 to 3\u2032 gives 5\u2032-GTACTG-3\u2032.",
+                "ambiguous": false
+              }
+            ],
+            "computed_response": {
+              "position": 28,
+              "correct_index": 0,
+              "numeric_answer": null,
+              "answer": "5\u2032-GTACTG-3\u2032",
+              "reasoning": "The original strand is 5\u2032-CAGTAC-3\u2032. Base pairing gives 3\u2032-GTCATG-5\u2032. Reversing that explicit character sequence gives 5\u2032-GTACTG-3\u2032.",
+              "ambiguous": false,
+              "method": "student-stem-genetics-computations-v2"
+            }
+          },
+          {
+            "protocol": "student-stem-genetics-computations-v2",
+            "model_response": [
+              {
+                "position": 32,
+                "correct_index": null,
+                "numeric_answer": 4.8,
+                "answer": "4.8 residual errors",
+                "reasoning": "Expected errors = 2,400,000 bases \u00d7 (2 errors / 1,000,000 bases) = 4.8 errors.",
+                "ambiguous": false
+              }
+            ],
+            "computed_response": {
+              "position": 32,
+              "correct_index": null,
+              "numeric_answer": 4.8,
+              "answer": "4.8",
+              "reasoning": "Expected residual errors = 2400000 copied bases \u00d7 (2 errors / 1000000 bases) = 4.8. An expected count need not be an integer.",
+              "ambiguous": false,
+              "method": "student-stem-genetics-computations-v2:residual_replication_errors"
+            }
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 40 uses a simplified linear compaction hierarchy; optionally phrase it as the usual packaging progression to clarify that nucleosomes are DNA\u2013protein units and chromatin contains nucleosomes."
+        ],
+        "item_checks": [
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-1/division": {
+      "input_sha256": "5d6b0e3623b8c0763b2bab101d8cdf1eb34637b5ae0d0ee4ebf0f2e3e340efdf",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 14,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The first meiotic division is positioned to separate homologs.",
+            "reasoning": "Cell A shows duplicated homologous chromosomes paired at the equator. In meiosis I, homologs align as pairs and are separated while sister chromatids remain joined.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Chromosomes at each end become enclosed as two nuclei form, followed by cell partitioning.",
+            "reasoning": "When homologs move apart with sister chromatids still joined, the division proceeds toward nuclear re-formation and cytokinesis, producing two cells.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Observation 1 is prophase; observation 2 is prometaphase.",
+            "reasoning": "In prophase the nuclear envelope remains intact while the spindle begins organizing. In prometaphase the envelope has broken down and spindle microtubules begin attaching to kinetochores before chromosome alignment.",
+            "ambiguous": false
+          },
+          {
+            "position": 17,
+            "correct_index": null,
+            "numeric_answer": 28,
+            "answer": "28 chromosomes",
+            "reasoning": "The starting cell has 2n = 14 chromosomes. After centromeres separate in mitotic anaphase, each of the 14 duplicated chromosomes contributes two chromosomes, so the entire cell contains 14 \u00d7 2 = 28 chromosomes.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Cytokinesis",
+            "reasoning": "The contractile ring constricts and divides the cytoplasm. Nuclear re-formation is part of telophase, whereas cytoplasmic partitioning is cytokinesis.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "DNA is copied during S phase, before the cell enters mitosis.",
+            "reasoning": "DNA replication occurs during the S phase of interphase. Mitosis then separates the duplicated sister chromatids.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The first image shows homolog association with crossing-over sites; the second shows sister association.",
+            "reasoning": "Chiasmata are visible sites of crossing over between paired homologs in meiotic prophase I. Two identical chromatids joined at one centromere represent sister chromatids, as in a mitotic chromosome.",
+            "ambiguous": false
+          },
+          {
+            "position": 21,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Two chromosome objects are present; this alone does not exclude a structural rearrangement.",
+            "reasoning": "The circled pair 17 visibly contains two chromosome objects. A count of two supports the expected copy number but cannot by itself rule out changes in chromosome structure.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Kinetochore-mediated spindle attachment",
+            "reasoning": "Protein K remains at the centromere, but spindle microtubules cannot attach after inhibition. Thus the disrupted function is the kinetochore's attachment function, not centromere localization itself.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "47,XX,+18",
+            "reasoning": "There are three copies of chromosome 18 instead of two, giving one extra chromosome and a total of 47. The sex chromosomes are XX, so the notation is 47,XX,+18.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "2n = 12, so n = 12 \u00f7 2 = 6 chromosomes per meiosis-I product. Because S phase has already duplicated the chromosomes, each product contains 6 duplicated chromosomes \u00d7 2 chromatids per chromosome = 12 chromatids.",
+            "reasoning": "Meiosis I separates homologous chromosomes, not sister chromatids. Therefore each product is haploid with 6 chromosomes, and each chromosome still has two sister chromatids, for 12 chromatids total.",
+            "ambiguous": false
+          },
+          {
+            "position": 25,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Collect metaphase cells with condensed chromosomes, spread/stain them, then pair homologs using size, centromere position and banding.",
+            "reasoning": "Metaphase chromosomes are maximally condensed and individually visible. Karyograms pair homologs based on observable chromosome size, centromere position, and staining-band patterns.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The series represents meiotic gamete production. The starting cells have 6 chromosomes, consistent with 2n = 6, and each starting cell produces four products with 3 chromosomes each, consistent with four haploid products of meiosis.",
+            "reasoning": "Mitotic growth normally produces two daughter cells retaining the parental chromosome number. Four products, each with half the starting chromosome number (3 rather than 6), provide the chromosome-set evidence for meiosis.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 16 uses a prophase/prometaphase boundary that can vary slightly among textbooks, but the explicit nuclear-envelope and kinetochore observations make the keyed distinction sufficiently unambiguous.",
+          "The division items are concentrated on standard stage identification and chromosome counting; this is an optional balance consideration, not a regional-scope defect."
+        ],
+        "item_checks": [
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-1/population": {
+      "input_sha256": "a66b44620234374350d4d7fb76966c341bbd5c0e0cf1310682b08ab08e2b9ab7",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 55,
+            "correct_index": null,
+            "numeric_answer": 0.725,
+            "answer": "0.725",
+            "reasoning": "There are 800 total allele copies: 2(210+160+30). B copies = 2(210)+160 = 580. Thus f(B) = 580/800 = 0.725.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": 0.48,
+            "answer": "0.48",
+            "reasoning": "Under Hardy\u2013Weinberg equilibrium, the expected heterozygote frequency is 2pq = 2(0.40)(0.60) = 0.48.",
+            "ambiguous": false
+          },
+          {
+            "position": 57,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The heterozygote frequency is expected to decrease because like-genotype mating increases homozygotes.",
+            "reasoning": "Positive assortative mating by genotype increases homozygosity and generally decreases the heterozygote frequency relative to the Hardy\u2013Weinberg expectation, without necessarily changing allele frequencies immediately.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The spread among otherwise comparable replicates is consistent with random sampling in genetic drift.",
+            "reasoning": "Small populations can show different allele-frequency changes because of chance sampling of alleles between generations. The differing frequencies do not by themselves prove mutation, different starting frequencies, or selection.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A few individuals colonize a previously unoccupied island, carrying an unusual subset of the source population's alleles.",
+            "reasoning": "A founder effect occurs when a new population is established by a small subset of a source population. A bottleneck instead reduces an already established population.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": 0.36,
+            "answer": "0.36",
+            "reasoning": "After mixing, p(T) = (0.85)(0.30) + (0.15)(0.70) = 0.255 + 0.105 = 0.360.",
+            "ambiguous": false
+          },
+          {
+            "position": 61,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Heterozygotes have the highest relative fitness and contribute disproportionately more offspring.",
+            "reasoning": "The relative reproductive contribution of Aa is 1.0, higher than the 0.6 values for both homozygotes. This is heterozygote advantage.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": null,
+            "numeric_answer": 0.01,
+            "answer": "0.01",
+            "reasoning": "For a completely penetrant recessive condition, prevalence = q\u00b2 = 1/10,000 = 0.0001. Therefore q = sqrt(0.0001) = 0.01.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The sample is compatible with Hardy\u2013Weinberg expectations, but the agreement does not establish that every assumption holds.",
+            "reasoning": "Observed frequencies close to p\u00b2, 2pq, and q\u00b2 are consistent with the model, but matching expected frequencies alone cannot prove that all Hardy\u2013Weinberg assumptions are satisfied.",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The deficit is evidence that at least one model condition may not hold, but it does not identify a unique cause.",
+            "reasoning": "A heterozygote deficit can result from several causes, including nonrandom mating, population subdivision, selection, or other departures from the model. The deficit alone does not identify one specific cause.",
+            "ambiguous": false
+          },
+          {
+            "position": 65,
+            "correct_index": null,
+            "numeric_answer": 0.572,
+            "answer": "Weighted survivors: CC = 90(0.8) = 72, Cc = 60(0.5) = 30, and cc = 50(1.0) = 50. Total weighted survivors = 152. Weighted C-allele count = 2(72) + 30 = 174; total weighted allele count = 2(152) = 304. Thus f(C) among survivors = 174/304 = 0.572 to three decimal places.",
+            "reasoning": "Apply each survival value to its genotype count, then count C alleles among the weighted survivors: [2(90)(0.8) + 60(0.5)] / [2(90(0.8) + 60(0.5) + 50(1.0))] = 174/304 = 0.572.",
+            "ambiguous": false
+          },
+          {
+            "position": 66,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The island frequency moves toward 0.80, but one migration event need not make the populations identical.",
+            "reasoning": "With 25% mainland migrants, the new island frequency is (0.75)(0.20) + (0.25)(0.80) = 0.35, which moves toward the mainland value but does not reach it.",
+            "ambiguous": false
+          },
+          {
+            "position": 67,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Create multiple independent replicate populations in both a small-population treatment and a large-population treatment. Start every replicate with the same allele-X frequency, and keep mutation, migration, environment, and selection conditions matched or absent. Measure allele-X frequency each generation for many generations. Drift would be supported if the small populations show larger among-replicate variance, with trajectories wandering in different directions and some replicates losing or fixing allele X by chance. Consistent selection would be supported if most or all replicates, especially in both population-size treatments, change in the same direction across generations; the large populations would show less random scatter around that directional trend.",
+            "reasoning": "Replication separates systematic directional change from random sampling effects. Genetic drift is stronger in small populations and produces divergent, stochastic trajectories, whereas selection produces a repeatable directional pattern under matched conditions.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 57 is scientifically sound but has low useful difficulty because the stem already states that heterozygotes are less frequent than expected and the keyed option largely restates that premise.",
+          "Position 59 would have stronger source support with an explicit bottleneck reference; the supplied sources clearly support the founder-effect half of the distinction but do not directly define bottlenecks."
+        ],
+        "item_checks": [
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 65,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 66,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 67,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-1/mendel": {
+      "input_sha256": "5732da549a22916af7e827d66dd4e7e03e8f9a6188460cab3eecdb21b8df728e",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The two alleles segregated during gamete formation.",
+            "reasoning": "A heterozygous diploid organism with genotype Rr produces gametes that receive either R or r. The nearly equal counts (49 R and 47 r) are consistent with Mendel\u2019s law of segregation; dominance affects phenotype, not the allele composition of gametes.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Pp",
+            "reasoning": "Crossing the unknown purple beetle with pp produces all purple offspring if the unknown is PP, but approximately 1:1 purple to nonpurple offspring if it is Pp. The observed 11 purple and 9 nonpurple offspring fit the expected 1:1 ratio, so the unknown parent is Pp.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 0.625,
+            "answer": "0.625",
+            "reasoning": "P(cc)=1/4 and P(dd)=1/2. Since the loci assort independently, P(cc and dd)=(1/4)(1/2)=1/8. Thus P(cc or dd)=1/4+1/2-1/8=5/8=0.625.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": 0.667,
+            "answer": "0.667",
+            "reasoning": "For two Nn parents, offspring probabilities are NN = 1/4, Nn = 1/2, and nn = 1/4. Given that the child is unaffected, exclude nn, leaving 3/4 unaffected. The conditional probability of being a carrier is (1/2) / (3/4) = 2/3 = 0.667.",
+            "ambiguous": false
+          },
+          {
+            "position": 5,
+            "correct_index": null,
+            "numeric_answer": 0.002,
+            "answer": "0.002",
+            "reasoning": "If the unknown parent were Qq, each offspring would have a 1/2 probability of being dominant when crossed with qq. Thus, the probability that all nine offspring are dominant is (1/2)^9 = 0.001953125, which rounds to 0.002 to three decimal places.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Autosomal recessive",
+            "reasoning": "Both unaffected parents have affected offspring of both sexes, including an affected daughter and son, while another son is unaffected. With complete penetrance and no new variants, this is compatible with both parents being heterozygous carriers (Aa \u00d7 Aa). The other models are incompatible: autosomal dominant and X-linked dominant traits would require an affected parent, and an X-linked recessive affected daughter would require an affected father.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": null,
+            "numeric_answer": 0.25,
+            "answer": "0.250",
+            "reasoning": "A son has a 1/2 probability of inheriting the Y chromosome from his father, and given that the child is a son, he has a 1/2 probability of inheriting the affected X\u207f allele from the carrier mother. Thus, (1/2) \u00d7 (1/2) = 1/4 = 0.250.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "An affected father directly transmits the causal allele to his son.",
+            "reasoning": "A father transmits his Y chromosome, not his X chromosome, to a son. Therefore, direct transmission of the causal allele from an affected father to his son would rule out a strictly X-linked model under the stated assumptions.",
+            "ambiguous": false
+          },
+          {
+            "position": 9,
+            "correct_index": null,
+            "numeric_answer": 0.25,
+            "answer": "0.250",
+            "reasoning": "For locus A, Aa \u00d7 aa produces aa with probability 1/2. For locus B, Bb \u00d7 Bb produces Bb with probability 1/2. Because the loci assort independently, P(aaBb) = (1/2)(1/2) = 1/4 = 0.250.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Sampling variation can produce deviations even when the assumed model is correct.",
+            "reasoning": "In a finite offspring sample, random sampling variation can make the observed phenotype ratio differ from the theoretical Mendelian ratio. Therefore, a deviation alone does not uniquely demonstrate linkage or another violated assumption.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Tt \u00d7 tt:\n\n|   | t | t |\n|---|---|---|\n| T | Tt | Tt |\n| t | tt | tt |\n\nAaBb \u00d7 aabb:\n\n| AaBb gamete | aabb gamete | Offspring |\n|---|---|---|\n| AB | ab | AaBb |\n| Ab | ab | Aabb |\n| aB | ab | aaBb |\n| ab | ab | aabb |",
+            "reasoning": "For Tt \u00d7 tt, the Tt parent produces T and t gametes, while the tt parent produces only t gametes. Combining them gives Tt, Tt, tt, and tt. For AaBb \u00d7 aabb, independent assortment gives AaBb gametes AB, Ab, aB, and ab; the aabb parent produces only ab. Combining each gamete with ab gives AaBb, Aabb, aaBb, and aabb.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "1/7",
+            "reasoning": "The four offspring genotypes begin equally likely. Assign each non-aabb genotype survival weight 1 and aabb weight 1/2. The total survivor weight is 3(1) + 1/2 = 7/2, so the fraction that is aabb is (1/2)/(7/2) = 1/7.",
+            "ambiguous": false
+          },
+          {
+            "position": 13,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The affected heterozygous mother (Aa) and unaffected father (aa) are the parents. Their first child is an affected daughter, who is the proband, and their second child is an unaffected son. The certain genotypes are: mother Aa, father aa, affected daughter Aa, and unaffected son aa.",
+            "reasoning": "Because A is a fully penetrant autosomal dominant allele, the affected mother is given as Aa and the unaffected father must be aa. The affected daughter must inherit A from the mother and a from the father, so she is Aa. The unaffected son cannot carry the fully penetrant dominant allele, so he is aa.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/dna": {
+      "input_sha256": "20e78756954e7139d287f44a2848a0b88c6b8bf3f0ab5a8326b26e9a72cc8728",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 27,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "A phosphate group",
+            "reasoning": "A phosphate group links the 3\u2032 hydroxyl of one deoxyribose to the 5\u2032 carbon of the next nucleotide, forming the sugar-phosphate backbone.",
+            "ambiguous": false
+          },
+          {
+            "position": 28,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "5\u2032-CGATTGCAATCG-3\u2032",
+            "reasoning": "The complementary bases to 3\u2032-GCTAACGTTAGC-5\u2032 are written antiparallel as 5\u2032-CGATTGCAATCG-3\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 29,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Its 3\u2032 end",
+            "reasoning": "The figure shows strand C being synthesized toward the moving fork. DNA synthesis proceeds 5\u2032 to 3\u2032, so the growing 3\u2032 end is nearest the fork.",
+            "ambiguous": false
+          },
+          {
+            "position": 30,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Reaction A produces DNA; Reaction B shows little or no new DNA",
+            "reasoning": "DNA polymerase requires a preexisting primer with a free 3\u2032 hydroxyl to begin synthesis. Without primers, Reaction B cannot efficiently produce new DNA.",
+            "ambiguous": false
+          },
+          {
+            "position": 31,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Many newly made DNA pieces remain separated by nicks",
+            "reasoning": "DNA ligase seals nicks between adjacent DNA fragments, especially Okazaki fragments. Blocking ligase leaves these newly synthesized pieces unjoined.",
+            "ambiguous": false
+          },
+          {
+            "position": 33,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A base replacement with no amino-acid change",
+            "reasoning": "GAA and GAG both encode glutamate according to the supplied codon meanings. The change is therefore a base substitution with no amino-acid change.",
+            "ambiguous": false
+          },
+          {
+            "position": 34,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Translation encounters a premature stop and ends earlier",
+            "reasoning": "The coding-strand change from GAA to TAA corresponds to an RNA stop codon, causing translation to terminate prematurely.",
+            "ambiguous": false
+          },
+          {
+            "position": 35,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The one-base loss can shift downstream codon grouping; the three-base loss can preserve the reading frame while deleting one codon",
+            "reasoning": "A one-nucleotide deletion changes the reading frame for downstream codons. A three-nucleotide deletion removes one codon but preserves the downstream reading frame.",
+            "ambiguous": false
+          },
+          {
+            "position": 36,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "An inversion",
+            "reasoning": "The segment C-D-E has been reversed to E-D-C without any DNA being gained or lost, which is an inversion.",
+            "ambiguous": false
+          },
+          {
+            "position": 37,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "An independently replicating plasmid",
+            "reasoning": "A small circular DNA molecule separate from the bacterial chromosome that carries an antibiotic-resistance gene is a plasmid.",
+            "ambiguous": false
+          },
+          {
+            "position": 38,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The altered sequence is 5\u2032-ATGGAAACCTGGTTAA-3\u2032. The first five codons are ATG, GAA, ACC, TGG, and TTA. The original final TAA does not remain a complete codon in the altered reading frame; its bases are shifted so the final sequence is out of frame.",
+            "reasoning": "Inserting one A after the first six bases shifts every subsequent base by one position. The codons from the initial ATG therefore become ATG-GAA-ACC-TGG-TTA, with one trailing A rather than a complete TAA codon.",
+            "ambiguous": false
+          },
+          {
+            "position": 39,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Add active topoisomerase to relieve torsional strain.",
+            "reasoning": "Positive supercoils ahead of a replication fork create torsional stress. Topoisomerase relieves this strain by transiently cutting and resealing DNA.",
+            "ambiguous": false
+          },
+          {
+            "position": 40,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "DNA wraps around histone proteins to form nucleosomes; nucleosomes pack into chromatin fibers, which form looped domains and further condense into a condensed chromosome. Euchromatin is generally less condensed and more accessible to transcription, whereas heterochromatin is more condensed and less accessible.",
+            "reasoning": "This gives the packaging progression from DNA-histone complexes through nucleosomes and higher-order chromatin organization to the condensed chromosome, followed by the usual accessibility comparison.",
+            "ambiguous": false
+          },
+          {
+            "position": 32,
+            "correct_index": null,
+            "numeric_answer": 5.0,
+            "answer": "5",
+            "reasoning": "Expected residual errors = 2000000 copied bases \u00d7 (2 errors / 800000 bases) = 5. An expected count need not be an integer.",
+            "ambiguous": false,
+            "method": "student-stem-genetics-computations-v2:residual_replication_errors"
+          }
+        ],
+        "independent_computation_records": [
+          {
+            "protocol": "student-stem-genetics-computations-v2",
+            "model_response": [
+              {
+                "position": 32,
+                "correct_index": null,
+                "numeric_answer": 5,
+                "answer": "5 errors",
+                "reasoning": "The rate is 2 errors per 800,000 bases. For 2,000,000 bases: (2/800,000) \u00d7 2,000,000 = 5 errors.",
+                "ambiguous": false
+              }
+            ],
+            "computed_response": {
+              "position": 32,
+              "correct_index": null,
+              "numeric_answer": 5.0,
+              "answer": "5",
+              "reasoning": "Expected residual errors = 2000000 copied bases \u00d7 (2 errors / 800000 bases) = 5. An expected count need not be an integer.",
+              "ambiguous": false,
+              "method": "student-stem-genetics-computations-v2:residual_replication_errors"
+            }
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 27,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 28,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 29,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 30,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 31,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 32,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 33,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 34,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 35,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 36,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 37,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 38,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 39,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 40,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/expression": {
+      "input_sha256": "6de00800cf3d17e7176a140bdbcd81b8d1af5afd500dffe18d9d7aa4fa05ddb1",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 41,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Transcription initiation",
+            "reasoning": "The polymerase is bound at the promoter and has opened a short DNA region, which characterizes initiation before movement along the gene begins.",
+            "ambiguous": false
+          },
+          {
+            "position": 42,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Termination is inefficient or defective at the altered site.",
+            "reasoning": "Transcript and polymerase extend beyond the normal termination site, directly supporting defective or inefficient termination.",
+            "ambiguous": false
+          },
+          {
+            "position": 43,
+            "correct_index": null,
+            "numeric_answer": 10,
+            "answer": "10:1",
+            "reasoning": "Activator-to-repressor output ratio = 30 assay units / 3 assay units = 10, or 10:1.",
+            "ambiguous": false
+          },
+          {
+            "position": 44,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The treatment primarily increased RNA stability rather than transcription initiation.",
+            "reasoning": "Newly synthesized RNA was equal in both cultures, while the treated culture had a twofold longer RNA half-life. Thus, the increased abundance is best explained by slower RNA degradation.",
+            "ambiguous": false
+          },
+          {
+            "position": 45,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Splicing removes introns and joins retained exons; capping and polyadenylation add end modifications.",
+            "reasoning": "Splicing changes the internal structure by removing introns and ligating exons. 5\u2032 capping and 3\u2032 polyadenylation modify the transcript ends.",
+            "ambiguous": false
+          },
+          {
+            "position": 46,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "5\u2032-CGU-AAA-GCU-3\u2032",
+            "reasoning": "The RNA is complementary and antiparallel to the template strand: 3\u2032-GCA-TTT-CGA-5\u2032 produces 5\u2032-CGU-AAA-GCU-3\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 47,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "DNA information is transcribed into mRNA, and mRNA is then translated into protein.",
+            "reasoning": "Blocking transcription prevents new mRNA production, while existing mRNA can still be translated temporarily. As existing mRNA declines, protein abundance also decreases.",
+            "ambiguous": false
+          },
+          {
+            "position": 48,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Met\u2013Gly\u2013Pro\u2013Phe",
+            "reasoning": "Reading from the displayed AUG gives AUG\u2013GGU\u2013CCA\u2013UUC\u2013UAA, which codes for Met\u2013Gly\u2013Pro\u2013Phe followed by a stop codon. The stop is not an amino acid.",
+            "ambiguous": false
+          },
+          {
+            "position": 49,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "3\u2032-CUU-5\u2032",
+            "reasoning": "The anticodon pairs complementarily and antiparallel to 5\u2032-GAA-3\u2032, so it is 3\u2032-CUU-5\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 50,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A release factor",
+            "reasoning": "UGA is a stop codon with no matching aminoacyl-tRNA. A release factor enters the A site and promotes release of the polypeptide.",
+            "ambiguous": false
+          },
+          {
+            "position": 51,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A: initiation; B: elongation",
+            "reasoning": "Failure of the large subunit to join the assembled small subunit, mRNA, and initiator tRNA blocks translation initiation. Failure of new charged tRNA to enter the A site blocks elongation.",
+            "ambiguous": false
+          },
+          {
+            "position": 52,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "5\u2032-AUGGCUCCAAUUGA-3\u2032. The bracketed lowercase segment 5\u2032-[uacga]-3\u2032 was removed as an intron during splicing, and the retained exon sequences were joined.",
+            "reasoning": "Joining the uppercase retained segments gives AUGGCU + CCAAU + UGA = AUGGCUCCAAUUGA. The lowercase bracketed sequence is excised as the intron.",
+            "ambiguous": false
+          },
+          {
+            "position": 53,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Compare newly synthesized RNA and RNA-decay rates in matched cells with and without the regulator.",
+            "reasoning": "Newly synthesized RNA assesses transcription, while decay-rate or half-life measurements assess RNA stability. Measuring both distinguishes reduced transcription from faster degradation.",
+            "ambiguous": false
+          },
+          {
+            "position": 54,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "After translocation, the peptidyl-tRNA moves from the A site to the P site and the deacylated tRNA moves from the P site to the E site. Peptide-bond formation is catalyzed by peptidyl transferase activity of the large ribosomal subunit's rRNA.",
+            "reasoning": "Following peptide-bond formation, translocation shifts the newly synthesized peptide-bearing tRNA A\u2192P and the empty tRNA P\u2192E. The catalytic center is the ribosomal peptidyl transferase, a ribozyme formed primarily by large-subunit rRNA.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 41,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 42,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 43,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 44,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 45,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 46,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 47,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 48,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 49,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 50,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 51,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 52,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 53,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 54,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/mendel": {
+      "input_sha256": "da8a76f2af96bc83dd00e7d3a034d638e955cdb185b8b8ea2c8b35f9bdb7afab",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 1,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The F1 alleles segregated during gamete formation, allowing some F2 offspring to receive two p alleles.",
+            "reasoning": "The true-breeding parental lines can be represented as PP and pp, so all F1 offspring are Pp and show the dominant P phenotype. During F1 gamete formation, the P and p alleles segregate. Some F2 offspring therefore inherit p from both parents (pp) and show phenotype p, while others inherit at least one P allele and show phenotype P.",
+            "ambiguous": false
+          },
+          {
+            "position": 2,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Tt",
+            "reasoning": "A cross between the unknown parent and tt produces half dominant and half recessive offspring only if the unknown dominant-phenotype parent contributes T half the time and t half the time. Therefore, the parent is heterozygous Tt.",
+            "ambiguous": false
+          },
+          {
+            "position": 3,
+            "correct_index": null,
+            "numeric_answer": 0.684,
+            "answer": "0.684",
+            "reasoning": "For each offspring from Rr \u00d7 Rr, P(rr) = 1/4, so P(not rr) = 3/4. The probability that none of four offspring is rr is (3/4)^4 = 81/256. Therefore, P(at least one rr) = 1 \u2212 81/256 = 175/256 = 0.68359375, which rounds to 0.684.",
+            "ambiguous": false
+          },
+          {
+            "position": 4,
+            "correct_index": null,
+            "numeric_answer": 1.0,
+            "answer": "1.000",
+            "reasoning": "From Aa \u00d7 aa, offspring can only be Aa (unaffected carrier) or aa (affected), each with probability 1/2. Given that the offspring is unaffected, the genotype must be Aa, so the conditional probability of being a carrier is 1.000.",
+            "ambiguous": false
+          },
+          {
+            "position": 5,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The result favors AA over Aa, but a finite sample cannot logically prove AA.",
+            "reasoning": "If the tested parent were Aa crossed with aa, each offspring would have a 1/2 probability of showing the dominant phenotype, so seven dominant offspring has probability (1/2)^7 = 1/128. This outcome therefore provides evidence favoring AA, but it cannot logically prove the parent is AA because such an outcome remains possible for Aa.",
+            "ambiguous": false
+          },
+          {
+            "position": 6,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "I-1 = Aa and I-2 = Aa",
+            "reasoning": "For a fully penetrant autosomal-recessive trait, affected children must be aa. Since both parents are unaffected, neither can be aa; each must carry one recessive allele, so both parents are Aa. This pairing can produce affected aa and unaffected offspring.",
+            "ambiguous": false
+          },
+          {
+            "position": 7,
+            "correct_index": null,
+            "numeric_answer": 0.5,
+            "answer": "0.500",
+            "reasoning": "A son receives the Y chromosome from his father and his X chromosome from his carrier mother, X\u1d3aX\u207f. Half of her X chromosomes carry the recessive allele X\u207f, so the probability that a son is affected is 1/2 = 0.500.",
+            "ambiguous": false
+          },
+          {
+            "position": 8,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "An affected father directly transmits the tracked causal allele to his son.",
+            "reasoning": "In strictly X-linked inheritance, a father passes his Y chromosome to sons, not his X chromosome. Therefore, direct transmission of an X-linked causal allele from an affected father to his son contradicts the model.",
+            "ambiguous": false
+          },
+          {
+            "position": 9,
+            "correct_index": null,
+            "numeric_answer": 0.125,
+            "answer": "0.125",
+            "reasoning": "At the A locus, Aa \u00d7 aa produces Aa with probability 1/2. At the B locus, Bb \u00d7 Bb produces bb with probability 1/4. By independent assortment, P(Aabb) = (1/2)(1/4) = 1/8 = 0.125.",
+            "ambiguous": false
+          },
+          {
+            "position": 10,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Sampling variation, altered viability or incomplete penetrance can each affect the observed ratio; the ratio alone is not diagnostic.",
+            "reasoning": "An observed phenotype ratio can differ from a simple Mendelian expectation for several reasons, including random sampling, differential viability, or incomplete penetrance. Therefore, the ratio alone cannot uniquely establish segregation failure, a lethal allele, or counting errors.",
+            "ambiguous": false
+          },
+          {
+            "position": 11,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Tt \u00d7 tt (2\u00d72):\n\n|   | t | t |\n|---|---|---|\n| T | Tt | Tt |\n| t | tt | tt |\n\nAaBb \u00d7 aabb (4\u00d71):\n\n| AaBb gamete | aabb gamete | Offspring genotype |\n|---|---|---|\n| AB | ab | AaBb |\n| Ab | ab | Aabb |\n| aB | ab | aaBb |\n| ab | ab | aabb |",
+            "reasoning": "For Tt \u00d7 tt, the Tt parent produces T and t gametes, while the tt parent produces only t gametes. For AaBb \u00d7 aabb, the AaBb parent produces AB, Ab, aB, and ab gametes; the aabb parent produces only ab gametes. Combining each gamete pair gives the listed offspring genotypes.",
+            "ambiguous": false
+          },
+          {
+            "position": 12,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "1/7",
+            "reasoning": "Each of the four genotypes initially has probability 1/4. Assign survival weights of 1/2 to AaBb and 1 to each other genotype: AaBb contributes (1/4)(1/2)=1/8, while the other genotypes contribute 3(1/4)=3/4. The total surviving proportion is 1/8+3/4=7/8, so among survivors the fraction that is AaBb is (1/8)/(7/8)=1/7.",
+            "ambiguous": false
+          },
+          {
+            "position": 13,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "I:   \u25a0 I-1 (Aa) \u2500\u2500\u2500 \u25cb I-2 (aa)\n                         \u2502\n                    \u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\n                    \u2192 \u25cf II-1 (Aa)   \u25a1 II-2 (aa)\n\nThe filled square is the affected father, the empty circle is the unaffected mother, the filled circle marked with an arrow is the affected female proband, and the empty square is the unaffected son. Generation labels I and II are shown.",
+            "reasoning": "Because the allele is fully penetrant and autosomal dominant, every unaffected individual must be aa. Thus I-2 and II-2 are aa. The affected father cannot be AA because he has an unaffected aa son; therefore I-1 is Aa. The affected daughter receives a from her unaffected mother and A from her father, so II-1 is Aa. The arrow identifies II-1 as the proband.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 1,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 2,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 3,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 4,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 5,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 6,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 7,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 8,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 9,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 10,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 11,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 12,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 13,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/pcr": {
+      "input_sha256": "a861d7abe7b05fc788a614e1a800d805a13acbec338d1912543b7367c116715f",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 68,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Each primer and its complementary sequence on a separated template strand",
+            "reasoning": "During annealing, primers base-pair with complementary sequences on the single-stranded DNA templates.",
+            "ambiguous": false
+          },
+          {
+            "position": 69,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Hydrogen bonding between complementary bases",
+            "reasoning": "Denaturation separates the strands by disrupting hydrogen bonds between complementary bases, while the covalent phosphodiester backbones remain intact.",
+            "ambiguous": false
+          },
+          {
+            "position": 70,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The same polymerase can remain functional through repeated high-temperature cycles",
+            "reasoning": "A thermostable polymerase remains folded and active during the high-temperature denaturation steps of repeated PCR cycles.",
+            "ambiguous": false
+          },
+          {
+            "position": 71,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Run the complete reaction, reaction X, and reaction Y in parallel and compare each with the complete reaction",
+            "reasoning": "Running all three reactions in parallel isolates the effects of omitting dNTPs versus omitting primers while keeping the other conditions equivalent.",
+            "ambiguous": false
+          },
+          {
+            "position": 72,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "400\u2013499 bp",
+            "reasoning": "The positive-control band in the supplied gel is just above the 400-bp ladder band and below 500 bp, placing it in the 400\u2013499 bp interval.",
+            "ambiguous": false
+          },
+          {
+            "position": 73,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The extraction and amplification steps worked for that sample, so the target was not detected under this assay",
+            "reasoning": "A present process-control band supports successful sample processing and PCR amplification. Therefore, the absent target band indicates that the target was not detected by this assay, without proving absolute absence.",
+            "ambiguous": false
+          },
+          {
+            "position": 74,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Target or amplicon contamination has entered the no-template reaction, so the run's positive sample results are not independently trustworthy",
+            "reasoning": "A target-sized band in the no-template control indicates contamination or nonspecific carryover, so the sample bands cannot be confidently interpreted as true positives.",
+            "ambiguous": false
+          },
+          {
+            "position": 75,
+            "correct_index": null,
+            "numeric_answer": 96,
+            "answer": "96 target molecules",
+            "reasoning": "Under perfect doubling, the amount after 5 cycles is 3 \u00d7 2^5 = 3 \u00d7 32 = 96 molecules.",
+            "ambiguous": false
+          },
+          {
+            "position": 76,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The intermediate temperature provides the best observed balance of target yield and specificity",
+            "reasoning": "At 55\u00b0C, yield is strong but extra products occur; at 63\u00b0C, specificity is high but the target is faint. The 59\u00b0C condition gives a target band without extra bands and is the best observed balance.",
+            "ambiguous": false
+          },
+          {
+            "position": 77,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Is the specified 180-bp DNA marker detectable in each extract?",
+            "reasoning": "Endpoint PCR can indicate whether a particular sequence is amplified and detectable, but it does not determine every sequence, organism source, or RNA transcription level.",
+            "ambiguous": false
+          },
+          {
+            "position": 78,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Forward primer: 5\u2032-GTTGCA-3\u2032. Reverse primer: 5\u2032-ATCGGA-3\u2032. The forward primer matches top-strand positions 4\u20139 directly; the reverse primer is the reverse complement of top-strand positions 22\u201327, whose sequence is 5\u2032-TCCGAT-3\u2032.",
+            "reasoning": "Top-strand positions 4\u20139 are GTTGCA. Positions 22\u201327 are TCCGAT; taking the complementary bases and reversing their orientation gives the 5\u2032\u21923\u2032 reverse primer ATCGGA.",
+            "ambiguous": false
+          },
+          {
+            "position": 79,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The sample result is invalid for target absence; the extract may inhibit amplification.",
+            "reasoning": "The positive control and no-template control show that the PCR system itself worked, but failure of the internal amplification control in the presence of sample extract indicates possible inhibition or another sample-specific failure. Therefore, a missing target band cannot establish target absence.",
+            "ambiguous": false
+          },
+          {
+            "position": 80,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The PCR may produce no target band even though the target segment is present, if the mutation prevents one primer from binding or greatly reduces its binding efficiency. A missing band alone cannot distinguish this primer-site mutation from absence of the target segment, because both conditions can prevent successful amplification. A separate assay using primers outside the mutated site, or sequencing/another independent test, would be needed to distinguish them.",
+            "reasoning": "PCR requires both primers to anneal sufficiently to their binding sites. A mutation in one binding site can block amplification of an otherwise intact intervening target, producing the same absent-band result as a genuinely absent target segment.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 78 uses six-base primer sequences, which are suitable for the stated sequence-construction exercise but not realistic standalone PCR primer designs; the stem does not require realistic primer length.",
+          "The supplied MIT lecture source contains some simplified or outdated PCR statements, but the claims used for these items are adequately supported by the combined sources."
+        ],
+        "item_checks": [
+          {
+            "position": 68,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 69,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 70,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 71,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 72,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 73,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 74,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 75,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 76,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 77,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 78,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 79,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 80,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/population": {
+      "input_sha256": "573e6bf599b4101efb005885ea8db90ca363e2e0cce940a8148ff358390d56ae",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 55,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "0.40",
+            "reasoning": "There are 2(250) + 300 = 800 copies of allele A among 2(250 + 300 + 450) = 2000 total allele copies. Thus f(A) = 800/2000 = 0.40.",
+            "ambiguous": false
+          },
+          {
+            "position": 56,
+            "correct_index": null,
+            "numeric_answer": -0.12,
+            "answer": "-0.12",
+            "reasoning": "Under Hardy\u2013Weinberg equilibrium, the expected Aa frequency is 2pq = 2(0.30)(0.70) = 0.42. Observed minus expected = 0.30 - 0.42 = -0.12.",
+            "ambiguous": false
+          },
+          {
+            "position": 57,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "A deficit of heterozygotes and an excess of both homozygotes",
+            "reasoning": "Like genotypes mate only with like genotypes. AA \u00d7 AA produces AA, aa \u00d7 aa produces aa, and Aa \u00d7 Aa produces 1/4 AA, 1/2 Aa, 1/4 aa. This increases homozygosity and decreases heterozygosity relative to Hardy\u2013Weinberg expectations.",
+            "ambiguous": false
+          },
+          {
+            "position": 58,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Random sampling can cause substantial allele-frequency differences among small populations",
+            "reasoning": "Each population has only 20 diploid individuals, so genetic drift can produce appreciable random differences in allele frequency among otherwise similar populations.",
+            "ambiguous": false
+          },
+          {
+            "position": 59,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Event 1: founder effect; Event 2: bottleneck",
+            "reasoning": "A few individuals establishing a new population produce a founder effect. A sharp reduction of an existing population followed by reproduction is a bottleneck.",
+            "ambiguous": false
+          },
+          {
+            "position": 60,
+            "correct_index": null,
+            "numeric_answer": 0.41,
+            "answer": "0.41",
+            "reasoning": "The mixed allele frequency is the weighted average: (0.70)(0.50) + (0.30)(0.20) = 0.35 + 0.06 = 0.41.",
+            "ambiguous": false
+          },
+          {
+            "position": 61,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The aa genotype is selected against more strongly than Aa",
+            "reasoning": "Relative selection against a genotype can be represented as 1 minus its relative fitness. Thus aa has selection disadvantage 1 - 0.2 = 0.8, whereas Aa has disadvantage 1 - 0.8 = 0.2.",
+            "ambiguous": false
+          },
+          {
+            "position": 62,
+            "correct_index": null,
+            "numeric_answer": 0.02,
+            "answer": "0.020",
+            "reasoning": "For a completely penetrant recessive phenotype, its frequency is q\u00b2 = 1/2500 = 0.0004. Therefore q = \u221a0.0004 = 0.020.",
+            "ambiguous": false
+          },
+          {
+            "position": 63,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The genotype data are compatible with Hardy\u2013Weinberg expectations, but the observations alone do not prove all model assumptions",
+            "reasoning": "Agreement between observed genotype frequencies and p\u00b2, 2pq, and q\u00b2 is consistent with the model, but it does not independently prove every Hardy\u2013Weinberg assumption.",
+            "ambiguous": false
+          },
+          {
+            "position": 64,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Several processes, including nonrandom mating or differential survival, can cause this pattern; the deficit alone does not identify one cause.",
+            "reasoning": "A heterozygote deficit is not unique to one mechanism. Nonrandom mating, population subdivision, selection, or other processes can produce it, so the pattern alone cannot identify the cause.",
+            "ambiguous": false
+          },
+          {
+            "position": 65,
+            "correct_index": null,
+            "numeric_answer": 0.486,
+            "answer": "Weighted survivors: CC = 120(0.5) = 60, Cc = 240(1.0) = 240, cc = 140(0.5) = 70. Therefore f(C) = [2(60) + 240]/[2(60 + 240 + 70)] = 360/740 = 0.486.",
+            "reasoning": "Weight each genotype count by its relative survival, then count C alleles among survivors. There are 360 C copies among 740 total allele copies, giving f(C) = 0.486 to three decimal places.",
+            "ambiguous": false
+          },
+          {
+            "position": 66,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The frequency falls toward 0.15 but need not equal the migrant frequency.",
+            "reasoning": "With 20% migrants, the preselection frequency is (0.80)(0.75) + (0.20)(0.15) = 0.63. Thus it moves toward, but does not reach, the migrant frequency of 0.15.",
+            "ambiguous": false
+          },
+          {
+            "position": 67,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Establish multiple replicate populations with identical initial genotype frequencies, matched effective population sizes, and identical environments. Maintain separate replicate lines without imposing a known fitness difference, and measure allele A over several generations. Drift would produce random, replicate-specific changes, including increases in some lines and decreases in others, with greater variation among smaller effective populations. Consistent selection would produce a similar directional change in allele A across replicates in the same environment; repeating the comparison in a reversed or contrasting environment could reverse the favored direction if selection is environment-dependent.",
+            "reasoning": "Replication and matched starting conditions, population sizes, and environments allow random sampling effects to be distinguished from repeatable directional changes. Drift is characterized by unpredictable divergence among replicates, whereas selection produces consistent directional allele-frequency change.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "item_checks": [
+          {
+            "position": 55,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 56,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 57,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 58,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 59,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 60,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 61,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 62,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 63,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 64,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 65,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 66,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 67,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-1/pcr": {
+      "input_sha256": "3da46b83de05305b823d39f5f214125ec71890199ae84f9d0ed59d056f09beaf",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 68,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The two primers",
+            "reasoning": "At 58\u00b0C, primers anneal by complementary base pairing to the exposed single-stranded template DNA.",
+            "ambiguous": false
+          },
+          {
+            "position": 69,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Hydrogen bonds between paired bases are disrupted, while the covalent sugar-phosphate backbones remain intact",
+            "reasoning": "Denaturation separates the strands by disrupting hydrogen bonds between complementary bases; it does not normally break the covalent phosphodiester backbones.",
+            "ambiguous": false
+          },
+          {
+            "position": 70,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Amplification largely fails beginning with the first cycle because primer extension cannot proceed after denaturation.",
+            "reasoning": "If the polymerase loses activity during the first heating step, it cannot extend primers during the extension steps of that cycle or later cycles.",
+            "ambiguous": false
+          },
+          {
+            "position": 71,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Neither reaction should produce the intended amplicon",
+            "reasoning": "Reaction X lacks dNTPs needed to synthesize DNA, while reaction Y lacks primers needed to initiate synthesis. Therefore neither can produce the intended amplicon normally.",
+            "ambiguous": false
+          },
+          {
+            "position": 72,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Sample A contains an amplicon of approximately 320 bp, consistent with the positive control",
+            "reasoning": "Sample A aligns horizontally with the known 320-bp positive-control band, so its product is approximately 320 bp.",
+            "ambiguous": false
+          },
+          {
+            "position": 73,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The sample contained no detectable target under the assay conditions",
+            "reasoning": "Successful amplification of the control sequence supports successful extraction and amplification capability. Thus the negative target result supports no detectable target under these assay conditions, without proving absolute absence.",
+            "ambiguous": false
+          },
+          {
+            "position": 74,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "Contamination of the reaction mixture or setup area with amplifiable DNA",
+            "reasoning": "A target-sized band in the no-template control indicates that amplifiable target DNA entered a reaction that should contain no template, most directly indicating contamination.",
+            "ambiguous": false
+          },
+          {
+            "position": 75,
+            "correct_index": null,
+            "numeric_answer": 48,
+            "answer": "48",
+            "reasoning": "With perfect doubling, the number after four cycles is 3 \u00d7 2^4 = 3 \u00d7 16 = 48 target molecules.",
+            "ambiguous": false
+          },
+          {
+            "position": 76,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "The higher temperature increased specificity but reduced efficient binding of the intended primer-template pair",
+            "reasoning": "The higher annealing temperature suppresses nonspecific primer binding, eliminating extra bands, but can also reduce binding or extension efficiency for the intended target, making its band faint.",
+            "ambiguous": false
+          },
+          {
+            "position": 77,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Whether a specified DNA sequence is present in a sample",
+            "reasoning": "Endpoint PCR can amplify a specified sequence, and the presence of the expected product can indicate that the sequence was detectable in the prepared sample.",
+            "ambiguous": false
+          },
+          {
+            "position": 78,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Forward primer: 5\u2032-CTTACG-3\u2032. Reverse primer: 5\u2032-TACTAG-3\u2032. The forward primer matches displayed-strand positions 3\u20138. The reverse primer is the reverse complement of displayed-strand positions 15\u201320, 5\u2032-CTAGTA-3\u2032.",
+            "reasoning": "Positions 3\u20138 are CTTACG, giving the forward primer directly. Positions 15\u201320 are CTAGTA on the displayed strand; taking its complement and reversing the orientation gives the reverse primer TACTAG written 5\u2032\u21923\u2032.",
+            "ambiguous": false
+          },
+          {
+            "position": 79,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The sample result is invalid for target absence; the extract may inhibit amplification.",
+            "reasoning": "The positive control and blank no-template control validate the assay setup, but failure of the internal amplification control in the sample extract indicates that the extract may inhibit amplification or otherwise be unsuitable. Therefore a missing target band cannot be interpreted as target absence.",
+            "ambiguous": false
+          },
+          {
+            "position": 80,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "The mutation would likely weaken or prevent primer annealing and extension, producing a much fainter band or no target band. A missing band alone cannot distinguish this from complete absence of the target segment because both situations can prevent formation of the expected amplicon; additional testing with primers outside the mutated binding site or sequence analysis would be needed.",
+            "reasoning": "Primer binding depends on complementary bases at the binding site. Two substitutions can create mismatches that reduce primer binding or extension efficiency. However, endpoint PCR showing no band cannot by itself identify whether the template is absent or whether the target is present but the primer-binding site has changed.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 80 is appropriately hedged with 'may,' but the exact effect of two substitutions depends on their locations and mismatch identities; an optional wording improvement would explicitly acknowledge that amplification could also remain detectable."
+        ],
+        "item_checks": [
+          {
+            "position": 68,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 69,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 70,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 71,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 72,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 73,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 74,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 75,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 76,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 77,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 78,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 79,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 80,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "heredity-2027-regional-evidence-2/division": {
+      "input_sha256": "6a0eec4304a744529ff28743eba326eed452ba14ec29c5039ef71bc53ecac5e2",
+      "protocol": "heredity-blind-source-image-review-v1",
+      "blind": {
+        "answers": [
+          {
+            "position": 14,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "Tetrads at metaphase I",
+            "reasoning": "Homologous chromosomes are paired as tetrads at the equator, and each chromosome still consists of two joined sister chromatids. This is characteristic of metaphase I of meiosis.",
+            "ambiguous": false
+          },
+          {
+            "position": 15,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The cell completes the first division and produces two cells with duplicated chromosomes",
+            "reasoning": "When homologs move apart while sister chromatids remain joined, the first meiotic division is ending. Cytokinesis produces two haploid cells, each containing chromosomes that are still duplicated.",
+            "ambiguous": false
+          },
+          {
+            "position": 16,
+            "correct_index": 1,
+            "numeric_answer": null,
+            "answer": "Prometaphase",
+            "reasoning": "Prometaphase includes partial breakdown of the nuclear envelope and initial spindle-microtubule attachment to kinetochores before chromosomes align at the equator.",
+            "ambiguous": false
+          },
+          {
+            "position": 17,
+            "correct_index": null,
+            "numeric_answer": 28,
+            "answer": "28 chromosomes",
+            "reasoning": "The starting cell has 2n = 14 chromosomes. During anaphase, sister chromatids separate and each separated chromatid is counted as a chromosome, so the entire cell temporarily contains 14 + 14 = 28 chromosomes before cytokinesis.",
+            "ambiguous": false
+          },
+          {
+            "position": 18,
+            "correct_index": 0,
+            "numeric_answer": null,
+            "answer": "The cell is in telophase, before cytokinesis is complete",
+            "reasoning": "Re-forming nuclei at opposite ends and the beginning of a cleavage furrow indicate telophase with cytokinesis underway but not yet finished.",
+            "ambiguous": false
+          },
+          {
+            "position": 19,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "DNA replication occurs in S phase before mitosis and before meiosis I, but not between meiosis I and meiosis II",
+            "reasoning": "DNA replication occurs during S phase before mitosis and before the first meiotic division. There is no additional S phase between meiosis I and meiosis II.",
+            "ambiguous": false
+          },
+          {
+            "position": 20,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Synapsis and chiasmata formed during prophase I",
+            "reasoning": "Pairing of homologs along their lengths is synapsis, and crossover junctions between nonsister chromatids are chiasmata. Both occur during meiotic prophase I.",
+            "ambiguous": false
+          },
+          {
+            "position": 21,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "The photograph is an unarranged metaphase spread; chromosomes must be paired using size, banding and centromere position.",
+            "reasoning": "The photograph visibly shows condensed chromosomes dispersed in an unarranged spread, unlike the labelled karyotype model. Constructing a karyogram requires arranging homologs by relative size, banding pattern and centromere position.",
+            "ambiguous": false
+          },
+          {
+            "position": 22,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "The chromosome cannot receive normal spindle-directed movement during division",
+            "reasoning": "A kinetochore is the chromosome structure that binds spindle microtubules. If it cannot bind them, the chromosome cannot undergo normal spindle-directed attachment and movement, even though its centromere and DNA are present.",
+            "ambiguous": false
+          },
+          {
+            "position": 23,
+            "correct_index": 3,
+            "numeric_answer": null,
+            "answer": "45,XY,-7",
+            "reasoning": "The record has the normal XY sex chromosomes and one fewer chromosome 7, giving 45 total chromosomes. The notation is therefore 45,XY,-7.",
+            "ambiguous": false
+          },
+          {
+            "position": 24,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Immediately after meiosis I: 9 chromosomes and 18 chromatids in one cell. In one final gamete: 9 chromosomes and 9 chromatids. Setup: 2n = 18, so n = 9; after meiosis I each chromosome remains duplicated (9 \u00d7 2 = 18 chromatids), while after meiosis II sister chromatids have separated (9 \u00d7 1 = 9 chromatids).",
+            "reasoning": "Meiosis I separates homologous chromosomes but preserves the joined sister chromatids, reducing the chromosome number from 18 to 9 while leaving 18 chromatids per resulting cell. Meiosis II separates the sister chromatids, producing gametes with 9 chromosomes and 9 chromatids.",
+            "ambiguous": false
+          },
+          {
+            "position": 25,
+            "correct_index": 2,
+            "numeric_answer": null,
+            "answer": "Collect metaphase cells with condensed chromosomes, spread/stain them, then pair homologs using size, centromere position and banding.",
+            "reasoning": "Metaphase chromosomes are maximally condensed and suitable for spreading and staining. Homologous chromosomes can then be matched by their size, centromere positions and banding patterns.",
+            "ambiguous": false
+          },
+          {
+            "position": 26,
+            "correct_index": null,
+            "numeric_answer": null,
+            "answer": "Mitotic growth. The chromosome-set observation is that the starting cell has 2n = 12 and each daughter cell retains 12 chromosomes; the subsequent divisions also preserve 12 chromosomes rather than reducing the number to n = 6.",
+            "reasoning": "Mitosis produces daughter cells with the same chromosome number as the parent and can repeat for growth. Meiosis would include a reduction from diploid 2n = 12 to haploid n = 6 during meiosis I and would produce gametes rather than repeatedly maintaining 12 chromosomes.",
+            "ambiguous": false
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 16 is scientifically well-posed, but some curricula fold prometaphase into prophase; retaining the explicit nuclear-envelope and kinetochore-attachment evidence helps preserve the intended distinction.",
+          "Position 21 could call the lower image a synthetic karyogram model rather than a karyotype model to distinguish it more sharply from the original photograph, although the visible contrast and keyed answer are sufficient."
+        ],
+        "item_checks": [
+          {
+            "position": 14,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 15,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 16,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 17,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 18,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 19,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 20,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 21,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 22,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 23,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 24,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 25,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          },
+          {
+            "position": 26,
+            "blind_agrees": true,
+            "grounding_supported": true,
+            "rubric_sound": true
+          }
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

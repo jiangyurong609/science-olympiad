@@ -24,7 +24,11 @@ const state = {
   lessonBlockIndex: 0,
   practiceSets: [],
   practiceSession: null,
-  materialFilter: 'all',
+  materialFilter: '',
+  materialSearch: '',
+  materialTopic: '',
+  materialPage: 1,
+  practiceCourseUnit: '',
   activeEventSlug: initialActiveEventSlug,
   activeTaxonomy: null,
   accommodation: null,
@@ -75,7 +79,7 @@ const state = {
 sessionStorage.setItem('fieldstoneExamClientSession', state.examClientSession);
 
 const $ = id => document.getElementById(id);
-const appViews = ['dashboard', 'learn', 'practice', 'results', 'errors', 'coach', 'content', 'parent'];
+const appViews = ['dashboard', 'learn', 'practice', 'assignments', 'results', 'errors', 'coach', 'content', 'parent'];
 const mainSections = ['auth', 'app-shell', 'exam', 'review'];
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -95,7 +99,7 @@ const categoryProfiles = {
 
 function eventExperience(event = activeEvent()) {
   const category = event?.category || 'Science Olympiad';
-  const profile = categoryProfiles[category] || { icon: '◇', accent: 'forest', skill: 'competition-ready scientific reasoning' };
+  const profile = categoryProfiles[category] || { icon: '◇', accent: 'forest', skill: 'courses and practice exams' };
   const name = event?.name || 'Your Event';
   const focus = event?.topic_focus || event?.description || `${name} concepts, evidence, and competition strategy`;
   return {
@@ -190,7 +194,7 @@ function confirmDialog({ title = 'Are you sure?', body = '', confirmLabel = 'Con
     cancel.textContent = cancelLabel;
     const prevFocus = document.activeElement;
     modal.hidden = false;
-    ok.focus();
+    cancel.focus();
     const close = result => {
       modal.hidden = true;
       ok.removeEventListener('click', onOk);
@@ -204,8 +208,13 @@ function confirmDialog({ title = 'Are you sure?', body = '', confirmLabel = 'Con
     const onCancel = () => close(false);
     const onBackdrop = event => { if (event.target === modal) close(false); };
     const onKey = event => {
-      if (event.key === 'Escape') close(false);
-      else if (event.key === 'Enter') { event.preventDefault(); close(true); }
+      if (event.key === 'Escape') {event.preventDefault();close(false);}
+      else if (event.key === 'Tab') {
+        const first=cancel,last=ok;
+        if(event.shiftKey && document.activeElement===first) {event.preventDefault();last.focus();}
+        else if(!event.shiftKey && document.activeElement===last) {event.preventDefault();first.focus();}
+      }
+      // Enter and Space activate the focused button through its native click handler.
     };
     ok.addEventListener('click', onOk);
     cancel.addEventListener('click', onCancel);
@@ -286,7 +295,7 @@ function showSection(id) {
 // field. No data leaked, because every staff endpoint answers a student with 403, but the
 // student got staff chrome and a raw role error where their app should be. A hard page load
 // of the same URL redirected correctly; only in-SPA navigation slipped through.
-const STUDENT_VIEWS = ['dashboard', 'learn', 'practice', 'results', 'errors'];
+const STUDENT_VIEWS = ['dashboard', 'learn', 'practice', 'assignments', 'results', 'errors'];
 const VIEWS_BY_ROLE = {
   student: STUDENT_VIEWS,
   coach: [...STUDENT_VIEWS, 'coach'],
@@ -311,6 +320,9 @@ function viewAllowed(id) {
 function showView(id, updateHash = true) {
   if (!appViews.includes(id)) id = 'dashboard';
   if (!viewAllowed(id)) id = roleHomeView();
+  if(updateHash && !state.studentDataBooting && needsStudentCatalog(id)) {
+    selectSubject(state.activeEventSlug,id).catch(error=>toast(error.message));return;
+  }
   showSection('app-shell');
   appViews.forEach(view => { $(view).hidden = view !== id; });
   document.querySelectorAll('[data-view-link]').forEach(link => {
@@ -325,10 +337,21 @@ function showView(id, updateHash = true) {
   if (updateHash) {
     const route = id === 'dashboard' ? 'overview' : id;
     const eventSuffix = ['learn', 'practice'].includes(id) ? `?event=${encodeURIComponent(state.activeEventSlug)}` : '';
-    history.replaceState(null, '', `#${route}${eventSuffix}`);
+    const target = `/#${route}${eventSuffix}`;
+    if (location.pathname + location.hash !== target) history.pushState(null, '', target);
   }
+  const viewTitles={dashboard:'Home',learn:'Courses',practice:'Practice',results:'My Results',assignments:'Assignments',errors:'Review',coach:'Coach Overview',parent:'Materials',content:state.contentTab==='insights' ? 'Teaching Insights' : 'Content Review'};
+  document.title=`${viewTitles[id] || 'Fieldstone'} · Fieldstone`;
   if (id === 'results') loadResultsHistory();
+  if (id === 'assignments') loadStudentAssignments();
+  if (id === 'errors') renderNotebook();
+  if (id === 'practice' && Array.isArray(state.events) && activeEvent()) selectPracticeSection(new URLSearchParams(location.hash.split('?')[1] || '').get('section') || 'exams', {updateUrl:false});
   $(`${id === 'dashboard' ? 'welcome' : `${id}-title`}`)?.focus?.({ preventScroll: true });
+}
+
+function pushAppUrl(url) {
+  const target = new URL(url, location.origin);
+  if (location.pathname + location.hash !== target.pathname + target.hash) history.pushState(null, '', url);
 }
 
 function coursePath(event = activeEvent(), suffix = '') {
@@ -377,6 +400,14 @@ function clearAuth() {
   state.refreshToken = null;
   state.tokenExpiresAt = 0;
   state.attempt = null;
+  state.reviewAttemptId=null;state.answerKeyRows=[];state.resultsHistory=null;state.studentAssignments=[];state.studentAssignmentsLoaded=false;insightEvidenceRequest++;
+  state.insights=null;state.insightsDetail=null;state.insightEvidence=null;state.staffWorkspaceLoaded=false;staffWorkspacePromise=null;state.studentCatalog=null;state.studentDataBooting=false;
+  insightSubjects.clear();insightRecords.clear();insightWorkspaces.clear();activeInsightHash='';
+  state.lessonReviewQueue=[];state.questionReviewQueue=[];
+  sessionStorage.removeItem('studentView');
+  for(const id of ['login-password','register-password']) if($(id)) $(id).value='';
+  document.title='Sign in · Fieldstone';
+  history.replaceState(null,'','/');
   clearInterval(state.notificationTimer);
   state.notificationTimer = null;
   $('logout').hidden = true;
@@ -805,8 +836,9 @@ document.addEventListener('click', event => {
 
 document.querySelectorAll('[data-view-link]').forEach(link => {
   link.addEventListener('click', event => {
+    if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button>0) return;
     event.preventDefault();
-    showView(link.dataset.viewLink);
+    showView(link.dataset.viewLink,!link.dataset.contentTabLink);
     // Two sidebar entries open the same workspace on different tabs; the link says which.
     const tab = link.dataset.contentTabLink;
     if (tab) setContentTab(tab === 'insights' ? 'insights' : state.contentTab === 'insights' ? 'overview' : state.contentTab);
@@ -915,7 +947,7 @@ function renderStudentGuidance() {
   // The explorer is permanent, Khan Academy-style: for a new student it IS the home page;
   // for a returning one it sits below their subjects as the way to add another.
   $('explorer-kicker').textContent = hasEvent ? 'Explore' : 'Step 1 · Your interests';
-  $('explorer-title').textContent = hasEvent ? 'Add Another Subject' : 'What kind of science excites you?';
+  $('explorer-title').textContent = hasEvent ? 'Add Another Subject' : 'Choose a Subject';
   $('explorer-copy').textContent = hasEvent
     ? 'Browse by interest. Starting an event adds it to your subjects — nothing you already train is lost.'
     : 'Pick an interest to see matching events, or browse everything.';
@@ -1016,12 +1048,14 @@ async function openEventPractice(slug, eventName) {
 }
 
 function materialGroup(material) {
-  const purpose = material.purpose || 'reference_material';
-  if (purpose === 'official_video') return 'video';
-  if ([
-    'sample_test', 'answer_key_and_rubric', 'tournament_results',
-  ].includes(purpose)) return 'practice';
-  return 'guide';
+  const purpose = material.purpose || '';
+  const type = `${material.media_type || ''} ${material.content_type || ''}`.toLowerCase();
+  const url = String(material.url || '').toLowerCase();
+  if (purpose === 'official_video' || type.includes('video/') || /(?:youtube\.com|youtu\.be|vimeo\.com)/.test(url)) return 'video';
+  if (['sample_test', 'answer_key_and_rubric', 'tournament_results'].includes(purpose)) return 'practice';
+  if (type.includes('pdf') || /\.pdf(?:[?#]|$)/.test(url)
+      || ['training_handout', 'rules_manual', 'reference_sheet', 'workshop_slides'].includes(purpose)) return 'guide';
+  return 'article';
 }
 
 function materialTitle(material) {
@@ -1030,51 +1064,81 @@ function materialTitle(material) {
 }
 
 const materialGroupLabels = {
-  video: { title: 'Watch & Learn', description: 'Official introductions and demonstrations', icon: '▶' },
-  guide: { title: 'Guides & Handouts', description: 'Slides, worksheets, schedules, and reference material', icon: '▤' },
-  practice: { title: 'Tests & Practice', description: 'Sample tests, stations, answer resources, and past results', icon: '◎' },
+  article: { title: 'Articles', icon: '▤' }, guide: { title: 'PDFs & handouts', icon: '▤' },
+  video: { title: 'Videos', icon: '▶' }, practice: { title: 'Tests & keys', icon: '◎' },
 };
-
+const freshwaterReferenceTopics = [
+  ['water-cycle', 'Water cycle & budgets', ['water cycle', 'hydrologic', 'evaporation', 'transpiration', 'infiltration', 'residence', 'water budget']],
+  ['climate', 'Climate & precipitation', ['climat', 'precipitation', 'rain', 'arid', 'lake effect', 'snow']],
+  ['basins', 'Watersheds & drainage', ['watershed', 'drainage', 'stream order', 'strahler']],
+  ['sediment', 'Sediment & channels', ['sediment', 'grain', 'bedform', 'sorting', 'roundness', 'bed load', 'bedload']],
+  ['landforms', 'Rivers & landforms', ['river', 'meander', 'delta', 'alluvial', 'stream capture', 'waterfall', 'base level']],
+  ['floods', 'Streamflow & floods', ['flood', 'hydrograph', 'streamflow', 'discharge', 'manning']],
+  ['groundwater', 'Groundwater & karst', ['groundwater', 'ground water', 'aquifer', 'darcy', 'porosity', 'permeab', 'hydraulic', 'karst', 'sinkhole', 'cave', 'capillary']],
+  ['lakes', 'Lakes & wetlands', ['lake', 'wetland', 'marsh', 'swamp', 'bog', 'fen', 'thermocline']],
+  ['past-water', 'Geologic evidence', ['cross bedding', 'mudcrack', 'ripple', 'paleohydrolog', 'paleochannel', 'varve', 'lacustrine', 'graded bedding']],
+  ['quality', 'Water quality & human impacts', ['quality', 'pollution', 'contamina', 'treatment', 'dam', 'urban', 'eutroph', 'oxygen']],
+  ['maps', 'Maps & measurement', ['map', 'contour', 'gaug', 'rating curve', 'measurement', 'monitor']],
+];
+function referenceText(material) {
+  return `${materialTitle(material)} ${material.publisher || ''} ${material.url || ''}`.toLowerCase().replace(/[^a-z0-9]+/g, ' ');
+}
+function resourceCatalog(items, options = {}, eventSlug = '') {
+  const groups = ['guide', 'article', 'video', 'practice'].map(key => ({key, count: items.filter(m => materialGroup(m) === key).length})).filter(g => g.count);
+  const group = groups.some(g => g.key === options.group) ? options.group : groups[0]?.key || '';
+  const inGroup = items.filter(m => materialGroup(m) === group);
+  const matchesTopic = (m, topic) => topic[2].some(term => referenceText(m).includes(term));
+  const topics = eventSlug === 'dynamic-planet-b-2027'
+    ? freshwaterReferenceTopics.map(t => ({key:t[0], title:t[1], count:inGroup.filter(m => matchesTopic(m,t)).length})).filter(t => t.count) : [];
+  const topic = topics.some(t => t.key === options.topic) ? options.topic : '';
+  const query = String(options.query || '').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().split(/\s+/).filter(Boolean);
+  const filtered = inGroup.filter(m => (!topic || matchesTopic(m, freshwaterReferenceTopics.find(t => t[0] === topic)))
+    && query.every(word => referenceText(m).includes(word)));
+  const rank = m => /handbook|study guide|rules manual/i.test(materialTitle(m)) ? 0
+    : /geological survey|usgs|environmental protection|national park|science olympiad/i.test(m.publisher || '') ? 1
+    : /wikipedia/i.test(m.publisher || '') ? 3 : 2;
+  filtered.sort((a,b) => rank(a) - rank(b) || materialTitle(a).localeCompare(materialTitle(b)));
+  const pages = Math.max(1, Math.ceil(filtered.length / 12));
+  const page = Math.max(1, Math.min(Number(options.page) || 1, pages));
+  return {groups, group, topics, topic, page, pages, count:filtered.length, items:filtered.slice((page - 1) * 12, page * 12)};
+}
 function renderMaterials() {
   const block = $('materials-block');
   if (!block) return;
-  const items = (state.materials && state.materials.materials) || [];
-  $('practice-material-count').textContent = items.length;
-  if (!items.length) {
-    block.hidden = true;
-    $('materials-list').innerHTML = '';
-    return;
-  }
-  block.hidden = false;
-  document.querySelectorAll('[data-material-filter]').forEach(button => {
-    button.setAttribute('aria-pressed', String(button.dataset.materialFilter === state.materialFilter));
-  });
-  const visible = state.materialFilter === 'all'
-    ? items : items.filter(material => materialGroup(material) === state.materialFilter);
-  $('material-filter-count').textContent = `${visible.length} of ${items.length}`;
-  $('materials-filter-empty').hidden = visible.length > 0;
-  const groups = ['video', 'guide', 'practice']
-    .map(group => [group, visible.filter(material => materialGroup(material) === group)])
-    .filter(([, materials]) => materials.length);
-  $('materials-list').innerHTML = groups.map(([group, materials]) => {
-    const label = materialGroupLabels[group];
-    return `<section class="material-group" aria-labelledby="material-group-${group}">
-      <header><span class="material-group-icon" aria-hidden="true">${label.icon}</span><div><h3 id="material-group-${group}">${label.title}</h3><p>${label.description}</p></div><strong>${materials.length}</strong></header>
-      <div class="materials-grid ${materials.length === 1 ? 'is-single' : ''}">${materials.map(material => {
-    const url = material.url || '';
-    const isPdf = material.media_type?.includes('pdf') || new URL(safeUrl(url), location.origin).pathname.toLowerCase().endsWith('.pdf');
-    const kind = group === 'video' ? 'Video' : isPdf ? 'PDF' : material.has_text ? 'Article' : 'Link';
-    const size = material.has_text ? `${Math.round((material.text_chars || 0) / 1000)}k chars` : 'link only';
-    const guided = material.guided_lesson && state.lessons.some(lesson => lesson.id === material.guided_lesson.id)
-      ? material.guided_lesson : null;
-    return `<article class="material-card surface${guided ? ' material-card-guided' : ''}">
-      <div class="material-card-top"><span class="material-type">${guided ? 'GUIDED LESSON' : escapeHtml((material.purpose || 'reference').replaceAll('_', ' '))}</span><span class="material-format">${kind}</span></div>
+  const items = state.materials?.materials || [];
+  $('practice-material-count').textContent = state.materials?.deferred ? activeEvent()?.material_count || 0 : items.length;
+  block.hidden = state.practiceSection !== 'sources';
+  $('reference-practice-jump').hidden = !(items.length || activeEvent()?.material_count);
+  if (!items.length) { $('materials-list').innerHTML = ''; return; }
+  const catalog = resourceCatalog(items, {group:state.materialFilter, topic:state.materialTopic, query:state.materialSearch, page:state.materialPage}, state.activeEventSlug);
+  state.materialFilter = catalog.group; state.materialTopic = catalog.topic; state.materialPage = catalog.page;
+  $('materials-controls').innerHTML = catalog.groups.map(g => `<button type="button" data-material-filter="${g.key}" aria-pressed="${g.key === catalog.group}">${materialGroupLabels[g.key].title} <span>${g.count}</span></button>`).join('');
+  $('material-topic-wrap').hidden = !catalog.topics.length;
+  $('material-topic').innerHTML = '<option value="">Any topic</option>' + catalog.topics.map(t => `<option value="${t.key}" ${t.key === catalog.topic ? 'selected' : ''}>${escapeHtml(t.title)} (${t.count})</option>`).join('');
+  const event = activeEvent();
+  $('material-course-link').innerHTML = event?.lesson_count > 0
+    ? `<p>Want an ordered reading plan? <a href="${coursePath(event)}" data-open-course="${event.id}" data-course-slug="${escapeHtml(event.slug)}">Open the ${escapeHtml(event.name)} course →</a></p>` : '';
+  $('material-filter-count').textContent = catalog.count
+    ? `${(catalog.page-1)*12+1}–${Math.min(catalog.page*12,catalog.count)} of ${catalog.count} ${materialGroupLabels[catalog.group].title.toLowerCase()}` : 'No matching references';
+  $('materials-filter-empty').hidden = catalog.count > 0;
+  $('material-pagination').hidden = catalog.pages <= 1;
+  $('material-page-label').textContent = `Page ${catalog.page} of ${catalog.pages}`;
+  $('material-prev').disabled = catalog.page <= 1;
+  $('material-next').disabled = catalog.page >= catalog.pages;
+  $('materials-list').innerHTML = catalog.items.map(material => {
+    const group = materialGroup(material);
+    const kind = group === 'video' ? 'Video' : group === 'guide' ? 'PDF / handout' : group === 'practice' ? 'Practice resource' : 'Article';
+    const guided = material.guided_lesson && state.lessons.some(lesson => lesson.id === material.guided_lesson.id) ? material.guided_lesson : null;
+    const read = group === 'video' ? 'Watch video' : group === 'guide' ? 'Open document' : group === 'practice' ? 'Open practice resource' : 'Read article';
+    return `<article class="material-card surface">
+      <div class="material-card-top"><span class="material-format">${kind}</span></div>
       <h3>${escapeHtml(materialTitle(material))}</h3>
-      ${guided ? `<p class="material-plan"><strong>Guided lesson</strong> · ${guided.checkpoint_count || 0} quick checks</p><p class="material-summary">${escapeHtml(guided.summary || 'Watch the source, learn the key ideas, and check your understanding as you go.')}</p>` : `<p class="material-meta">${escapeHtml(material.publisher || 'Official resource')} · ${size}</p>`}
-      <div class="material-actions">${guided ? `<button type="button" class="button button-dark button-compact" data-start-guided-lesson="${guided.id}">Start Lesson <span aria-hidden="true">→</span></button>` : material.has_text ? `<button type="button" class="button button-dark button-compact" data-open-material="${material.source_id}">Open Transcript</button>` : ''}${material.url ? `<a class="button ${guided || material.has_text ? 'button-secondary' : 'button-dark'} button-compact" href="${safeUrl(material.url)}" target="_blank" rel="noopener noreferrer">${group === 'video' ? 'Watch Source Video' : isPdf ? 'Open PDF' : 'Open Resource'} <span aria-hidden="true">↗</span></a>` : ''}</div>
+      <p class="material-meta">${escapeHtml(material.publisher || 'Reference source')}</p>
+      ${guided ? `<p class="material-summary">${escapeHtml(guided.summary || '')}</p>` : ''}
+      <div class="material-actions">${guided ? `<button type="button" class="button button-dark button-compact" data-start-guided-lesson="${guided.id}">Start lesson →</button>` : ''}
+      ${material.url ? `<a class="button button-dark button-compact" href="${safeUrl(material.url)}" target="_blank" rel="noopener noreferrer">${read} ↗</a>` : ''}
+      ${material.has_text ? `<button type="button" class="button button-secondary button-compact" data-open-material="${material.source_id}">${group === 'video' ? 'Read transcript' : 'Read saved copy'}</button>` : ''}</div>
     </article>`;
-      }).join('')}</div>
-    </section>`;
   }).join('');
 }
 
@@ -1082,7 +1146,7 @@ async function openMaterial(sourceId) {
   try {
     const data = await api(`/materials/${sourceId}`);
     $('material-reader-title').textContent = data.title || 'Material';
-    $('material-reader-meta').textContent = `${new Intl.NumberFormat(navigator.language).format(data.text_chars || 0)} characters · collected reference`;
+    $('material-reader-meta').textContent = 'Saved text copy. Open the original resource for figures and formatting.';
     $('material-text').textContent = data.extracted_text || '';
     const link = $('material-source-link');
     if (data.url) { link.href = safeUrl(data.url); link.hidden = false; } else { link.hidden = true; }
@@ -1104,7 +1168,21 @@ $('materials-controls')?.addEventListener('click', event => {
   const button = event.target.closest('[data-material-filter]');
   if (!button) return;
   state.materialFilter = button.dataset.materialFilter;
+  state.materialTopic = ''; state.materialPage = 1;
   renderMaterials();
+  $('materials-controls').querySelector(`[data-material-filter="${state.materialFilter}"]`)?.focus();
+});
+$('material-search')?.addEventListener('input', event => {
+  state.materialSearch = event.target.value; state.materialPage = 1; renderMaterials();
+});
+$('material-topic')?.addEventListener('change', event => {
+  state.materialTopic = event.target.value; state.materialPage = 1; renderMaterials();
+});
+$('material-prev')?.addEventListener('click', () => { state.materialPage -= 1; renderMaterials(); });
+$('material-next')?.addEventListener('click', () => { state.materialPage += 1; renderMaterials(); });
+$('material-clear')?.addEventListener('click', () => {
+  state.materialSearch = ''; state.materialTopic = ''; state.materialPage = 1;
+  $('material-search').value = ''; renderMaterials(); $('material-search').focus();
 });
 $('close-material')?.addEventListener('click', () => {
   $('material-reader').hidden = true;
@@ -1113,7 +1191,7 @@ $('close-material')?.addEventListener('click', () => {
 
 document.addEventListener('click', event => {
   const courseButton = event.target.closest('[data-open-course]');
-  if (courseButton) openEventCourse(Number(courseButton.dataset.openCourse), courseButton.dataset.courseSlug, courseButton);
+  if (courseButton) { event.preventDefault(); openEventCourse(Number(courseButton.dataset.openCourse), courseButton.dataset.courseSlug, courseButton); }
   const examButton = event.target.closest('[data-open-exam-event]');
   if (examButton) openEventPractice(examButton.dataset.openExamEvent, examButton.dataset.eventName);
 });
@@ -1128,7 +1206,7 @@ function renderConcepts() {
   }
   $('concepts-block').hidden = concepts.length === 0;
   $('concept-list').innerHTML = concepts.map((concept, index) => `<article class="concept-row">
-    <span class="concept-index">${String(index + 1).padStart(2, '0')}</span><div><h3>${escapeHtml(concept.name)}</h3><p>${escapeHtml(concept.description || 'Core competition objective')}</p></div><small>${concept.mastery_probability != null ? `${Math.round(concept.mastery_probability * 100)}% mastery` : 'Ready to learn'}</small>
+    <span class="concept-index">${String(index + 1).padStart(2, '0')}</span><div><h3>${escapeHtml(concept.name)}</h3><p>${escapeHtml(concept.description || 'Core competition objective')}</p></div><small>${concept.evidence_count > 0 && concept.mastery_probability != null ? `${Math.round(concept.mastery_probability * 100)}% mastery` : 'Not yet practised'}</small>
   </article>`).join('');
 }
 
@@ -1238,13 +1316,16 @@ function renderEventContext(prefix, event, experience) {
 function renderSubjectShell() {
   const event = activeEvent();
   if (!event) return;
+  // Initial deep links hydrate state in loadApplication; in-app navigation uses
+  // selectSubject. Enforce the same map boundary for both entry paths.
+  state.lessons=courseCatalogLessons(state.lessons,state.courseMap);
   const experience = eventExperience(event);
   const completed = state.lessons.filter(lesson => lesson.progress.status === 'completed').length;
   const progress = state.lessons.length ? Math.round((completed / state.lessons.length) * 100) : 0;
   const nextLesson = state.lessons.find(lesson => lesson.progress.status === 'in_progress')
     || state.lessons.find(lesson => lesson.progress.status !== 'completed')
     || state.lessons[0];
-  const eventExams = state.exams.filter(exam => exam.event_id ? exam.event_id === event.id : exam.event === event.name);
+  const eventExams = state.exams.filter(exam => (exam.event_id ? exam.event_id === event.id : exam.event === event.name) && exam.release_class !== 'targeted_practice' && (exam.startable !== false || examPaperPreviewUrl(exam)));
   const resourceOnly = event.material_count > 0
     && state.practiceSets.length === 0
     && eventExams.length === 0;
@@ -1271,7 +1352,7 @@ function renderSubjectShell() {
   $('course-preview-staff-link').hidden = !STAFF_ROLES.includes(state.user?.role);
   if (previewMode === 'unreviewed_practice') {
     $('course-preview-label').textContent = 'Practice course';
-    $('course-preview-copy').textContent = 'These lessons were written from cited sources and checked by automated review, but no subject expert has signed them off yet. Use Give feedback in any lesson if something looks wrong.';
+    $('course-preview-copy').textContent = 'Checked automatically against cited sources; not yet reviewed by a subject expert.';
   } else if (previewMode === 'student_preview') {
     $('course-preview-label').textContent = 'Student preview';
     $('course-preview-copy').textContent = 'This early course preview is not graded and does not affect mastery. Use Give feedback in any lesson to help us improve it.';
@@ -1292,11 +1373,14 @@ function renderSubjectShell() {
     : nextLesson?.progress.status === 'completed' ? 'Review Lesson →' : nextLesson ? 'Start Lesson →' : 'Browse Resources →';
 
   $('practice-title').textContent = resourceOnly ? `${event.name} Learning Path` : `${event.name} Practice`;
+  const practiceOptions = [
+    eventExams.length ? 'Choose a timed mock exam.' : '',
+    state.practiceSets.length ? 'Use topic drills for focused practice.' : 'Use the course checkpoints to review a topic.',
+    event.material_count > 0 ? 'Rules and study sources are available for further reading.' : '',
+  ].filter(Boolean).join(' ');
   $('practice-lede').textContent = resourceOnly
     ? 'Start with a guided lesson, then use the source materials when you want to go deeper.'
-    : event.material_count > 0
-    ? `Learn the idea, check your understanding, then practice ${experience.skill} with feedback and competition timing.`
-    : `Train ${experience.skill} with feedback, station timing, and full mock exams.`;
+    : practiceOptions;
   $('practice-material-count').textContent = event.material_count || 0;
   $('practice-set-count').textContent = state.practiceSets.length;
   $('practice-exam-count').textContent = eventExams.length;
@@ -1316,9 +1400,18 @@ function renderSubjectShell() {
     : '';
   $('subject-scope-note').hidden = !scopeMessage;
   $('subject-scope-note').textContent = scopeMessage || '';
+  renderMaterials();
+  if (!$('practice').hidden) selectPracticeSection(new URLSearchParams(location.hash.split('?')[1] || '').get('section') || 'exams', {updateUrl:false});
 }
 
-async function selectSubject(slug, destination = 'learn') {
+function needsStudentCatalog(view) {
+  if(!['learn','practice'].includes(view) || !Array.isArray(state.events)) return false;
+  const event=activeEvent();
+  if(!event) return false;
+  return state.studentCatalog?.slug!==event.slug || !state.studentCatalog?.[view];
+}
+
+async function selectSubject(slug, destination = 'learn', {updateUrl=true}={}) {
   const event = resolveEvent(slug);
   if (!event) { toast('This subject is not available yet.'); return; }
   const requestId = ++state.eventRequestId;
@@ -1326,42 +1419,48 @@ async function selectSubject(slug, destination = 'learn') {
   setAppLoading(true);
   const subjectKey = subjectKeyOf(event.slug);
   try {
-    const [lessons, practiceSets, taxonomy, materials, dashboard, courseMap] = await Promise.all([
+    const practice = destination==='practice';
+    const needsMap = destination==='learn' || (practice && subjectKey === 'dynamic-planet');
+    const [lessons, practiceSets, taxonomy, materials, dashboard, courseMap, exams] = await Promise.all([
       api(`/events/${event.id}/lessons`),
       api(`/events/${event.id}/practice-sets`).catch(() => []),
-      subjectKey === 'entomology' ? api(`/events/${event.id}/taxonomy`).catch(() => null) : Promise.resolve(null),
-      api(`/events/${event.id}/materials`).catch(() => ({ materials: [] })),
+      practice && subjectKey === 'entomology' ? api(`/events/${event.id}/taxonomy`).catch(() => null) : Promise.resolve(null),
+      Promise.resolve({materials:[],deferred:true}),
       api(`/student/dashboard?event_slug=${encodeURIComponent(event.slug)}`),
-      api(`/courses/${event.season}/${encodeURIComponent(event.slug)}`).catch(error => {
-        if (error.status === 404) return null;
-        throw error;
-      }),
+      needsMap ? api(`/courses/${event.season}/${encodeURIComponent(event.slug)}`).catch(error => {
+        if(error.status===404) return null;throw error;
+      }) : Promise.resolve(null),
+      practice ? api(`/exams?event_id=${event.id}`) : Promise.resolve([]),
     ]);
     if (requestId !== state.eventRequestId) return;
     state.activeEventSlug = event.slug;
     localStorage.setItem('activeEventSlug', event.slug);
-    state.lessons = lessons;
+    state.lessons = courseCatalogLessons(lessons,courseMap);
     state.practiceSets = practiceSets;
     state.activeTaxonomy = taxonomy;
     state.materials = materials;
-    state.materialFilter = 'all';
+    state.materialFilter = '';
+    state.materialSearch = ''; state.materialTopic = ''; state.materialPage = 1;
+    state.practiceCourseUnit = '';
+    $('material-search').value = '';
     state.dashboard = dashboard;
-    state.courseMap = courseMap;
+    state.courseMap = courseMap;state.exams=exams;
+    state.studentCatalog={slug:event.slug,learn:needsMap,practice};
     updateDashboard();
     renderSubjectShell();
-    renderMaterials();
     showView(destination, false);
     $('learn-catalog').hidden = false;
     $('lesson-reader').hidden = true;
     $('practice-catalog').hidden = false;
     $('practice-runner').hidden = true;
     $('material-reader').hidden = true;
+    if (!updateUrl) return;
     if (destination === 'learn' && courseMap) {
-      history.replaceState(null, '', coursePath(event));
+      pushAppUrl(coursePath(event));
     } else {
       const route = destination === 'dashboard' ? 'overview' : destination;
       const eventSuffix = ['learn', 'practice'].includes(destination) ? `?event=${encodeURIComponent(event.slug)}` : '';
-      history.replaceState(null, '', `/#${route}${eventSuffix}`);
+      pushAppUrl(`/#${route}${eventSuffix}`);
     }
   } finally {
     if (requestId === state.eventRequestId) {
@@ -1427,11 +1526,29 @@ function masteryLabel(level = 'not_started') {
   }[level] || 'Not started';
 }
 
+function courseCatalogLessons(lessons,courseMap) {
+  if(!courseMap) return lessons;
+  const ids=new Set((courseMap.units || []).flatMap(u=>(u.skills || []).flatMap(s=>(s.lessons || []).map(l=>l.id))));
+  return lessons.filter(l=>ids.has(l.id));
+}
+
+function courseLessonCompletion(units = []) {
+  const lessons = new Map();
+  for (const unit of units) for (const skill of unit.skills || []) {
+    const lesson = skill.lessons.find(item => item.is_primary) || skill.lessons[0];
+    if (lesson) lessons.set(lesson.id, lesson);
+  }
+  const total = lessons.size;
+  const completed = [...lessons.values()].filter(lesson => lesson.progress?.status === 'completed').length;
+  return {total, completed, percent: total ? Math.round(completed / total * 100) : 0};
+}
+
 function renderCourseMap() {
   const course = state.courseMap;
   const unitList = $('course-unit-list');
   const legacyList = $('lesson-list');
   if (!course?.units?.length) {
+    if ($('course-reference-section')) $('course-reference-section').hidden = true;
     unitList.innerHTML = '';
     unitList.hidden = true;
     legacyList.hidden = false;
@@ -1443,10 +1560,30 @@ function renderCourseMap() {
   legacyList.hidden = true;
   $('lessons-empty').hidden = true;
   $('learning-path-title').textContent = 'Course content';
-  $('course-scope').textContent = `${course.progress.mastered_skills} of ${course.progress.total_skills} skills mastered`;
+  const completion = courseLessonCompletion(course.units);
+  $('course-scope').textContent = `${completion.completed} of ${completion.total} lessons complete`;
   $('learn-module-count').textContent = course.units.length;
   $('learn-module-count').parentElement.hidden = false;
-  $('learn-progress-value').textContent = `${course.progress.percent}%`;
+  $('learn-progress-value').textContent = `${completion.percent}%`;
+  const referenceSection = $('course-reference-section');
+  if (referenceSection) {
+    referenceSection.hidden = !course.has_references;
+    const specimenCourse=activeEvent()?.slug==='rocks-and-minerals-b-2027';
+    if($('course-reference-title')) $('course-reference-title').textContent=specimenCourse ? 'Specimen reference & earlier lessons' : 'Earlier lessons';
+    if($('course-reference-description')) $('course-reference-description').textContent=specimenCourse ? 'Look up a specimen or return to saved work. This optional material is outside core course progress.' : 'Return to your saved work from the earlier course. These optional lessons do not count toward the current core.';
+    $('course-reference-kind').parentElement.hidden=!specimenCourse;
+    $('course-reference-search').placeholder=specimenCourse ? 'Search a mineral, rock or topic' : 'Search an earlier lesson…';
+    const referenceKey = `${state.user?.id}:${activeEvent()?.id}:${course.version}`;
+    if (state.courseReferenceKey !== referenceKey) {
+      state.courseReferenceKey = referenceKey;
+      state.courseReferences = null;
+      state.courseReferencePage = 0;
+      referenceSection.open = false;
+      $('course-reference-list').innerHTML = '';
+      $('course-reference-search').value = '';
+      $('course-reference-kind').value=specimenCourse ? 'specimens' : 'history';
+    }
+  }
 
   const activeUnitIndex = Math.max(0, course.units.findIndex(unit => (
     unit.skills.some(skill => {
@@ -1455,8 +1592,8 @@ function renderCourseMap() {
     })
   )));
   unitList.innerHTML = course.units.map((unit, unitIndex) => {
-    const mastered = unit.skills.filter(skill => skill.mastery.level === 'mastered').length;
-    const unitPercent = unit.skills.length ? Math.round((mastered / unit.skills.length) * 100) : 0;
+    const unitCompletion = courseLessonCompletion([unit]);
+    const unitPercent = unitCompletion.percent;
     const skills = unit.skills.map(skill => {
       const primaryLesson = skill.lessons.find(lesson => lesson.is_primary) || skill.lessons[0];
       const lessonStatus = primaryLesson?.progress?.status || 'not_started';
@@ -1466,12 +1603,12 @@ function renderCourseMap() {
         ? `<a class="skill-action" href="${coursePath(activeEvent(), `/lesson/${encodeURIComponent(primaryLesson.slug)}`)}" data-start-lesson="${primaryLesson.id}" aria-label="${actionLabel} ${escapeHtml(primaryLesson.title)}">${actionLabel}<span aria-hidden="true">›</span></a>`
         : '<span class="skill-coming-soon">Lesson in review</span>';
       return `<li class="course-skill">
-        <span class="mastery-dot mastery-${escapeHtml(skill.mastery.level)}" aria-hidden="true"></span>
+        <span class="mastery-dot mastery-${lessonStatus === 'completed' ? 'mastered' : lessonStatus === 'in_progress' ? 'attempted' : 'not_started'}" aria-hidden="true"></span>
         <div class="course-skill-copy">
           <span class="course-skill-type">Lesson</span>
           <h4>${escapeHtml(skill.name)}</h4>
           ${skill.description ? `<p>${escapeHtml(skill.description)}</p>` : ''}
-          <span class="mastery-label">${escapeHtml(masteryLabel(skill.mastery.level))}</span>
+          <span class="mastery-label">${lessonStatus === 'completed' ? 'Lesson completed' : lessonStatus === 'in_progress' ? 'In progress' : 'Not started'}</span>
         </div>
         ${action}
       </li>`;
@@ -1487,7 +1624,7 @@ function renderCourseMap() {
       <summary class="course-unit-header">
         <span class="unit-number" aria-hidden="true">${unitIndex + 1}</span>
         <div><span>Unit ${unitIndex + 1}</span><h3>${escapeHtml(unit.title)}</h3>${unit.summary ? `<p>${escapeHtml(unit.summary)}</p>` : ''}</div>
-        <div class="unit-progress"><strong>${mastered}/${unit.skills.length} skills</strong><span><i style="width:${unitPercent}%"></i></span></div>
+        <div class="unit-progress"><strong>${unitCompletion.completed}/${unitCompletion.total} lessons</strong><span><i style="width:${unitPercent}%"></i></span></div>
       </summary>
       <ol class="course-skill-list">${skills}</ol>
       ${assessments}
@@ -1495,44 +1632,121 @@ function renderCourseMap() {
   }).join('');
 }
 
+async function loadCourseReferences() {
+  if (!$('course-reference-section')?.open || !activeEvent()) return;
+  if (state.courseReferences) { renderCourseReferences(); return; }
+  const referenceKey = state.courseReferenceKey;
+  if (state.courseReferencesLoading && state.courseReferenceRequestKey === referenceKey) return;
+  const eventId = activeEvent().id;
+  $('course-reference-status').textContent = 'Loading references…';
+  $('course-reference-retry').hidden = true;
+  state.courseReferencesLoading = true;
+  state.courseReferenceRequestKey = referenceKey;
+  try {
+    const rows = await api(`/events/${eventId}/lessons?collection=reference`);
+    if (activeEvent()?.id !== eventId || state.courseReferenceKey !== referenceKey) return;
+    state.courseReferences = rows;
+    renderCourseReferences();
+  } catch (error) {
+    $('course-reference-status').textContent = error.message;
+    $('course-reference-retry').hidden = false;
+  } finally { if (state.courseReferenceRequestKey === referenceKey) state.courseReferencesLoading = false; }
+}
+
+function renderCourseReferences() {
+  const kind = $('course-reference-kind').value;
+  const query = $('course-reference-search').value.trim().toLowerCase();
+  const rows = (state.courseReferences || []).filter(row => (
+    kind === 'history' ? row.progress?.status !== 'not_started' : row.slug.startsWith('photo-lab-')
+  )).filter(row => `${row.title} ${row.summary}`.toLowerCase().includes(query));
+  const pageSize = 8;
+  state.courseReferencePage = Math.min(state.courseReferencePage || 0, Math.max(0, Math.ceil(rows.length / pageSize) - 1));
+  const start = state.courseReferencePage * pageSize;
+  $('course-reference-status').textContent = rows.length
+    ? `${start + 1}–${Math.min(start + pageSize, rows.length)} of ${rows.length} ${kind === 'history' ? 'earlier lessons' : 'references'}`
+    : kind==='history' ? 'No matching earlier lessons.' : 'No matching references. Try another topic or choose My earlier lessons.';
+  $('course-reference-list').innerHTML = rows.slice(start, start + pageSize).map(row => {
+    const title = row.title.replace(/^Photo Lab:/, 'Specimen reference:');
+    const action = row.progress?.status === 'in_progress' ? 'Resume' : 'Open';
+    return `<article class="lesson-catalog-card"><div class="lesson-card-copy"><h3>${escapeHtml(title)}</h3><p>${escapeHtml(row.summary)}</p>${row.progress?.status === 'completed' ? '<span>Previously completed</span>' : ''}</div><a class="button button-secondary" href="${coursePath(activeEvent(), `/lesson/${encodeURIComponent(row.slug)}`)}" data-start-lesson="${row.id}">${action}<span class="sr-only"> ${escapeHtml(title)}</span></a></article>`;
+  }).join('');
+  $('course-reference-prev').disabled = start === 0;
+  $('course-reference-next').disabled = start + pageSize >= rows.length;
+}
+
+$('course-reference-section')?.addEventListener('toggle', loadCourseReferences);
+$('course-reference-retry')?.addEventListener('click', loadCourseReferences);
+for (const id of ['course-reference-search', 'course-reference-kind']) {
+  $(id)?.addEventListener(id.endsWith('search') ? 'input' : 'change', () => { state.courseReferencePage = 0; renderCourseReferences(); });
+}
+$('course-reference-prev')?.addEventListener('click', () => { state.courseReferencePage--; renderCourseReferences(); });
+$('course-reference-next')?.addEventListener('click', () => { state.courseReferencePage++; renderCourseReferences(); });
+
 // The card used to describe anything that was not competition-ready or foundational as
 // "Reviewed competition-style practice" — which called AI-authored, unreviewed content
-// reviewed, directly contradicting the "Not Expert Reviewed" badge beside it. Each class now
+// reviewed, directly contradicting its release badge. Each class now
 // says what it actually is.
 function examBlurb(releaseClass, exam) {
+  if (exam?.corrected_edition) return 'Corrected B086 practice edition with 86 scored questions and 375 points. Includes clearly identified wording repairs and supplementary observations.';
+  if (releaseClass === 'machine_practice' && exam?.difficulty_calibration === 'not_yet_student_calibrated') return 'Original practice paper with automatic grading. Difficulty is not yet calibrated against student results; subject-expert review is pending.';
   // Experimental Design and Write It Do It have no written test. Their practice is a drill of
   // what the scoring instrument rewards, and must not be described as a real paper's format.
   if (/\bDrill$/.test(exam?.title || '')) {
-    return 'A skills drill written and machine-checked from the official scoring materials. This event has no written test, and no subject expert has read these items.';
+    return 'Practice the skills assessed by the official scoring sheet. This drill does not replace the event’s practical performance.';
   }
   return {
     competition_ready: 'Calibrated current-season simulation.',
     foundational_practice: 'Foundational practice with guided review.',
     imported_practice: 'Transcribed from a real past paper. Answer key not expert-reviewed.',
     study_pack_practice: 'Sample paper from a 2027 study pack. Its key was checked against the rules, not by a subject expert.',
-    machine_practice: 'Written and machine-checked, in the format of a real paper. No subject expert has read it.',
+    ungraded_paper_preview: 'Original source paper with images. Some source text and answers are unresolved; this preview is ungraded and saves no responses.',
+    source_paper_practice: 'Original past paper with saved answers, submission and repeat attempts. Items marked Not scored are excluded from your grade while their source issues are reviewed.',
+    machine_practice: 'Original practice paper with automatic scoring and answer explanations after submission.',
     past_test: 'Past test, transcribed and not yet reviewed.',
   }[releaseClass] || 'Competition-style practice. Not expert-reviewed.';
 }
 
+function examPaperPreviewUrl(exam) {
+  const url = exam?.paper_preview_url;
+  return exam?.release_class === 'ungraded_paper_preview'
+    && typeof url === 'string'
+    && /^\/static\/papers\/[a-z0-9-]+\/index\.html$/.test(url) ? url : '';
+}
+
 function renderExams() {
   const event = activeEvent();
-  const exams = state.exams.filter(exam => !event || (exam.event_id ? exam.event_id === event.id : exam.event === event.name));
-  $('exam-empty').hidden = exams.length > 0;
-  $('practice-exam-count').textContent = exams.length;
-  $('exam-list').innerHTML = exams.map(exam => `<article class="exam-card surface">
+  const exams = state.exams.filter(exam => exam.release_class !== 'targeted_practice' && (!event || (exam.event_id ? exam.event_id === event.id : exam.event === event.name)));
+  const available = exams.filter(exam => exam.startable !== false || examPaperPreviewUrl(exam));
+  const held = exams.filter(exam => exam.startable === false && !examPaperPreviewUrl(exam));
+  $('exam-empty').hidden = available.length > 0;
+  $('practice-exam-count').textContent = available.length;
+  const card = exam => `<article class="exam-card surface">
     <div class="exam-card-main"><header><span class="event-label">${escapeHtml(exam.event)} · Div ${escapeHtml(exam.event_division || event?.division || '')}</span><span class="exam-badge release-${escapeHtml(exam.release_class)}">${escapeHtml(exam.release_label)}</span></header>
-    <h3>${escapeHtml(exam.title)}</h3><p>${examBlurb(exam.release_class, exam)}</p></div>
-    <dl><div><dt>Questions</dt><dd>${exam.question_count}</dd></div><div><dt>Time</dt><dd>${exam.effective_duration_minutes || exam.duration_minutes} min</dd></div></dl>
-    ${exam.startable === false
+    <h3>${escapeHtml(exam.title)}</h3><p>${examBlurb(exam.release_class, exam)}</p>${exam.instructions ? `<details><summary>Format &amp; permitted materials</summary><p>${escapeHtml(exam.instructions)}</p></details>` : ''}</div>
+    <dl><div><dt>Questions</dt><dd>${exam.question_count}</dd></div><div><dt>Time</dt><dd>${examPaperPreviewUrl(exam) ? 'Untimed' : `${exam.effective_duration_minutes || exam.duration_minutes} min`}</dd></div></dl>
+    ${examPaperPreviewUrl(exam)
+      ? `<a class="button button-dark" href="${escapeHtml(examPaperPreviewUrl(exam))}">Open paper</a>
+         <p class="exam-blocked-reason">Ungraded preview · answers are not saved.</p>`
+      : exam.startable === false
       ? `<button class="button" type="button" disabled aria-disabled="true">Held For Review</button>
          <p class="exam-blocked-reason">${escapeHtml(exam.blocked_reason || 'This exam is not open for new attempts.')}</p>`
+      : exam.open_attempt?.expired
+        // "Resume" on an attempt whose time is gone used to grade it and open a blank paper
+        // without saying so. Say what will happen, and let the student choose.
+        ? `<button class="button button-dark" type="button" data-collect-result="${exam.open_attempt.attempt_id}">See your result</button>
+           <button class="button button-secondary" type="button" data-start-exam="${exam.id}">Start again</button>
+           <p class="exam-open-attempt">${escapeHtml(openAttemptNote(exam.open_attempt))}</p>`
       : exam.open_attempt
         ? `<button class="button button-dark" type="button" data-start-exam="${exam.id}">Resume Exam</button>
            <p class="exam-open-attempt">${escapeHtml(openAttemptNote(exam.open_attempt))}</p>`
         : `<button class="button button-dark" type="button" data-start-exam="${exam.id}">Start Exam</button>`}
     <div class="exam-last-result" data-last-result="${exam.id}"></div>
-  </article>`).join('');
+  </article>`;
+  $('exam-list').innerHTML = available.map(card).join('') + (held.length
+    ? `<details class="surface"><summary>Earlier papers awaiting review (${held.length})</summary><p>These papers are closed to new attempts. Saved submissions remain available here and in Results.</p>${held.map(card).join('')}</details>` : '');
+  const assigned = (state.dashboard?.targeted_assignments || []).filter(a => !event || a.event_id === event.id);
+  if (assigned.length) $('exam-empty').hidden = true;
+  if (assigned.length) $('exam-list').insertAdjacentHTML('afterbegin', `<section class="assigned-reviews"><h3>Your assigned reviews</h3>${assigned.map(a => `<article class="exam-card surface"><div><p class="kicker">Individual assignment · strict timer</p><h3>${escapeHtml(a.title)}</h3><p>${escapeHtml(a.instructions)}</p><p>${a.question_count} questions · ${state.exams.find(e => e.id === a.exam_id)?.effective_duration_minutes || a.duration_minutes} min · ${escapeHtml(a.status.replaceAll('_',' '))}${a.due_at ? ` · Due ${escapeHtml(formatDate(a.due_at))}` : ''}</p></div>${a.startable ? `<button class="button button-dark" type="button" data-start-exam="${a.exam_id}">${a.submitted ? 'Retry assigned review' : a.status === 'not_started' ? 'Start assigned review' : 'Resume assigned review'}</button>` : '<p>Retired or awaiting content review.</p>'}</article>`).join('')}</section>`);
   loadResultsHistory();
 }
 
@@ -1556,15 +1770,31 @@ async function loadResultsHistory() {
     });
     $('results-empty').hidden = rows.length > 0;
     $('results-history-list').innerHTML = rows.map(a => {
-      const pct = a.ratio == null ? '—' : `${Math.round(a.ratio * 100)}%`;
+      const pending = a.status === 'submitted' && a.score == null;
+      const pct = pending ? 'Grading pending' : a.ratio == null ? '—' : `${Math.round(a.ratio * 100)}%`;
       return `<article class="result-row surface">
-        <div class="result-meta"><strong>${escapeHtml(a.exam_title)}</strong><small>${escapeHtml(a.event)} · ${escapeHtml(formatDate(a.submitted_at))}</small></div>
-        <div class="result-score"><span class="result-pct">${pct}</span><small>${a.score ?? 0} / ${a.max_score ?? 0} pts</small></div>
+        <div class="result-meta"><strong>${escapeHtml(a.exam_title)}</strong><small>${escapeHtml(a.event)} · ${escapeHtml(formatDate(a.submitted_at))} · Attempt #${Number(a.attempt_id)}</small></div>
+        <div class="result-score"><span class="result-pct">${pct}</span><small>${pending ? 'Your answers are saved' : `${a.score ?? 0} / ${a.max_score ?? 0} pts`}</small></div>
         <button class="button button-secondary" type="button" data-review-attempt="${a.attempt_id}" data-score="${a.score ?? 0}" data-max="${a.max_score ?? 0}">${a.open_fixes ? `Review · ${a.open_fixes} to fix` : 'Review'}</button>
       </article>`;
     }).join('');
   }
 }
+
+document.addEventListener('click', async event => {
+  const btn = event.target.closest('[data-collect-result]');
+  if (!btn) return;
+  const attemptId = Number(btn.dataset.collectResult);
+  setBusy(btn, true, 'Grading\u2026');
+  try {
+    const result = await api(`/attempts/${attemptId}/submit`, {
+      method: 'POST', headers: { 'X-Exam-Client-Session': state.examClientSession },
+    });
+    state.resultsHistory = null;
+    state.exams = await api('/exams');
+    await loadReview(attemptId, { score: result.score ?? 0, max_score: result.max_score ?? 0 });
+  } catch (error) { toast(error.message); setBusy(btn, false); }
+});
 
 document.addEventListener('click', event => {
   const btn = event.target.closest('[data-review-attempt]');
@@ -1594,30 +1824,108 @@ async function generateMockExam() {
 
 $('generate-mock')?.addEventListener('click', generateMockExam);
 
+// Only offer the visible primary lessons from the current freshwater course.
+// This is a route to existing teaching/checkpoints, not a separate skill-lab session.
+function guidedPracticeUnits(course, lessons) {
+  const visible = new Set(lessons.map(lesson => lesson.id));
+  return (course?.units || []).map((unit, index) => ({
+    key: String(index), title: unit.title,
+    lessons: (unit.skills || []).flatMap(skill => {
+      const lesson = skill.lessons.find(item => item.is_primary) || skill.lessons[0];
+      return lesson && visible.has(lesson.id) ? [lesson] : [];
+    }),
+  })).filter(unit => unit.lessons.length);
+}
+function renderGuidedPractice() {
+  const block = $('guided-practice-block');
+  const units = state.activeEventSlug === 'dynamic-planet-b-2027'
+    ? guidedPracticeUnits(state.courseMap, state.lessons) : [];
+  block.hidden = !units.length || state.practiceSection !== 'guided';
+  $('guided-practice-jump').hidden = !units.length;
+  if (!units.length) { $('guided-practice-lessons').innerHTML = ''; return; }
+  const unit = units.find(item => item.key === state.practiceCourseUnit)
+    || units.find(item => item.lessons.some(lesson => lesson.progress?.status === 'in_progress'))
+    || units[0];
+  state.practiceCourseUnit = unit.key;
+  $('guided-practice-unit').innerHTML = units.map(item => `<option value="${item.key}"${item.key === unit.key ? ' selected' : ''}>${escapeHtml(item.title)}</option>`).join('');
+  $('guided-practice-lessons').innerHTML = unit.lessons.map(lesson => {
+    const status = lesson.progress?.status;
+    const action = status === 'in_progress' ? 'Resume lesson' : status === 'completed' ? 'Review lesson' : 'Open lesson';
+    return `<li><div><strong>${escapeHtml(lesson.title)}</strong><span>${status === 'completed' ? 'Completed' : status === 'in_progress' ? 'In progress' : 'Ready to study'}</span></div><a class="button button-secondary button-compact" href="${coursePath(activeEvent(), `/lesson/${encodeURIComponent(lesson.slug)}`)}" data-start-lesson="${lesson.id}" aria-label="${action}: ${escapeHtml(lesson.title)}">${action} →</a></li>`;
+  }).join('');
+}
+function selectPracticeSection(section = 'exams', {updateUrl = true} = {}) {
+  const sections = {exams:'mock-exams-block',drills:'practice-labs-block',guided:'guided-practice-block',sources:'materials-block'};
+  if (!sections[section]) section = 'exams';
+  state.practiceSection = section;
+  for (const [key,id] of Object.entries(sections)) $(id).hidden = key !== section;
+  $('topic-practice-jump').hidden = !state.practiceSets.length;
+  $('guided-practice-jump').hidden = !(state.activeEventSlug === 'dynamic-planet-b-2027' && guidedPracticeUnits(state.courseMap,state.lessons).length);
+  document.querySelectorAll('[data-practice-section]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.practiceSection===section)));
+  if (updateUrl) pushAppUrl(`/#practice?event=${encodeURIComponent(state.activeEventSlug)}${section === 'exams' ? '' : `&section=${section}`}`);
+  if (section === 'sources') ensurePracticeSources();
+}
+async function ensurePracticeSources() {
+  const event = activeEvent();
+  if (!event || !state.materials?.deferred) return;
+  const pending = state.practiceMaterialsPending;
+  if (pending?.slug === event.slug) return pending.promise;
+  const userId = state.user?.id;
+  $('materials-load-status').hidden=false;$('materials-load-status').textContent='Loading rules and study sources…';$('materials-retry').hidden=true;
+  const promise = (async () => {
+    try {
+      const materials = await api(`/events/${event.id}/materials`);
+      if (state.user?.id !== userId || activeEvent()?.slug !== event.slug) return;
+      state.materials=materials;renderMaterials();
+      $('materials-load-status').textContent=(materials.materials || []).length ? '' : 'No study sources are available for this subject yet.';
+      $('materials-load-status').hidden=Boolean((materials.materials || []).length);
+    } catch (error) {
+      if (state.user?.id !== userId || activeEvent()?.slug !== event.slug) return;
+      $('materials-load-status').textContent=`Sources could not load. ${error.message}`;$('materials-retry').hidden=false;
+    } finally {
+      if (state.practiceMaterialsPending?.promise === promise) state.practiceMaterialsPending=null;
+    }
+  })();
+  state.practiceMaterialsPending={slug:event.slug,promise};
+  return promise;
+}
+$('materials-retry')?.addEventListener('click',ensurePracticeSources);
+$('practice-section-links')?.addEventListener('click', event => {
+  const button = event.target.closest('[data-practice-section]');
+  if (button) selectPracticeSection(button.dataset.practiceSection);
+});
+$('guided-practice-unit')?.addEventListener('change', event => {
+  state.practiceCourseUnit = event.target.value;
+  renderGuidedPractice();
+});
+
 function renderPracticeLab() {
+  renderGuidedPractice();
   const experience = eventExperience();
   const event = activeEvent();
   const hasPublishedExam = Boolean(event?.exam_count);
+  $('practice-labs-block').hidden = state.practiceSets.length === 0 || state.practiceSection !== 'drills';
+  $('practice-labs-metric').hidden = state.practiceSets.length === 0;
   $('practice-set-count').textContent = state.practiceSets.length;
   $('practice-sets-empty').hidden = state.practiceSets.length > 0;
   if (!state.practiceSets.length) {
     const title = $('practice-sets-empty').querySelector('h3');
     const copy = $('practice-sets-empty').querySelector('p');
-    title.textContent = event?.material_count ? 'Guided practice is being calibrated' : 'Labs are in review';
-    copy.textContent = event?.material_count
-      ? `Start with the ${event.material_count} official resources above. Preview practice will be added after the first review pass.`
-      : 'Targeted practice will appear here after the course content is reviewed.';
+    title.textContent = 'No topic drills available';
+    copy.textContent = 'Use the course checkpoints or choose a mock exam.';
   }
   const mockButton = $('generate-mock');
+  const curatedEvents = ['rocks-and-minerals-b-2027', 'dynamic-planet-b-2027', 'meteorology-b-2027', 'anatomy-and-physiology-b-2027', 'heredity-b-2027', 'disease-detectives-b-2027'];
+  mockButton.hidden = curatedEvents.includes(state.activeEventSlug);
   mockButton.disabled = !hasPublishedExam;
-  mockButton.textContent = hasPublishedExam ? 'Generate Mock Exam ✦' : 'Mock Exam In Review';
+  mockButton.textContent = hasPublishedExam ? 'Mix practice questions' : 'Practice questions in review';
   const multiplier = state.accommodation?.time_multiplier || 1;
   const stationSeconds = Math.ceil(45 * multiplier);
   $('practice-set-list').innerHTML = state.practiceSets.map((practiceSet, index) => {
     const latest = practiceSet.latest_session;
-    const studyLabel = latest?.status === 'in_progress' && latest.mode === 'study' ? 'Resume Study' : 'Study Mode';
+    const studyLabel = latest?.status === 'in_progress' && latest.mode === 'study' ? 'Resume practice' : 'Practice with feedback';
     const sprintLabel = latest?.status === 'in_progress' && latest.mode === 'station'
-      ? 'Resume Sprint' : `Station · ${stationSeconds}s`;
+      ? 'Resume timed drill' : `Timed drill · ${stationSeconds}s each`;
     return `<article class="practice-set-card surface event-accent-${experience.accent}">
       <div class="practice-set-number" aria-hidden="true">${String(index + 1).padStart(2, '0')}</div>
       <div class="practice-set-copy"><span>${escapeHtml(practiceSet.practice_type.replaceAll('_', ' '))}</span><h3>${escapeHtml(practiceSet.title)}</h3><p>${escapeHtml(practiceSet.summary)}</p></div>
@@ -1650,11 +1958,11 @@ function renderNotebook() {
     } else if (item.status === 'delayed_check_in_progress') {
       action = `<button class="button button-primary" type="button" data-start-delayed="${item.id}">Resume Retention Check</button>`;
     } else if (item.student_reflection) {
-      action = `<button class="button button-primary" type="button" data-start-transfer="${item.id}">Start Unseen Transfer Check</button>`;
+      action = `<button class="button button-primary" type="button" data-start-transfer="${item.id}">Try a Related Question</button>`;
     } else {
-      action = `<label for="notebook-reflection-${item.id}"><strong>Which clue should drive your next decision—and why?</strong></label><textarea id="notebook-reflection-${item.id}" rows="4" minlength="10" placeholder="Example: I should test hardness before relying on color…">${escapeHtml(item.student_reflection || '')}</textarea><button class="button button-dark" type="button" data-save-reflection="${item.id}">Save Reflection & Continue</button>`;
+      action = `<label for="notebook-reflection-${item.id}"><strong>Which clue should drive your next decision—and why?</strong></label><textarea id="notebook-reflection-${item.id}" rows="4" minlength="10" placeholder="Example: I should test hardness before relying on color…">${escapeHtml(item.student_reflection || '')}</textarea><button class="button button-dark" type="button" data-save-reflection="${item.id}">Save Explanation & Continue</button>`;
     }
-    return `<article class="remediation repair-card surface" data-case-id="${item.id}"><header><div><span class="remediation-step">${escapeHtml(item.source_type === 'practice' ? 'Evidence Lab' : 'Mock Exam')} · ${escapeHtml(item.status.replaceAll('_', ' '))}</span><h2>${escapeHtml(item.error_type.replaceAll('_', ' '))}</h2></div><span class="repair-case-number">Case ${item.id}</span></header><p class="repair-prompt">${escapeHtml(item.question_stem || 'Review the original problem and identify the evidence that changes the answer.')}</p>${evidence ? `<ul class="repair-evidence" aria-label="Evidence from the original problem">${evidence}</ul>` : ''}<div class="repair-explanation"><p class="kicker">${item.explanation_source === 'answer_key' ? 'From the answer key' : 'Why this is the answer'}</p><p>${escapeHtml(plan.explanation || item.next_action || 'Rebuild the reasoning, then prove it on an unseen problem.')}</p></div><div class="repair-action">${action}<button class="button button-secondary" type="button" data-open-tutor="remediation" data-tutor-context-id="${item.id}">Get a Grounded Hint</button><div class="case-status" data-case-status aria-live="polite"></div></div></article>`;
+    return `<article class="remediation repair-card surface" data-case-id="${item.id}"><header><div><span class="remediation-step">${escapeHtml(item.source_type === 'practice' ? 'Evidence Lab' : 'Mock Exam')} · ${escapeHtml(item.status.replaceAll('_', ' '))}</span><h2>${escapeHtml(item.error_type.replaceAll('_', ' '))}</h2></div><span class="repair-case-number">Case ${item.id}</span></header><p class="repair-prompt">${escapeHtml(item.question_stem || 'Review the original problem and identify the evidence that changes the answer.')}</p>${evidence ? `<ul class="repair-evidence" aria-label="Evidence from the original problem">${evidence}</ul>` : ''}<div class="repair-explanation"><p class="kicker">${item.explanation_source === 'answer_key' ? 'From the answer key' : 'Why this is the answer'}</p><p>${escapeHtml(plan.explanation || item.next_action || 'Review the reference answer and explain which evidence supports it.')}</p></div><div class="repair-action">${action}<button class="button button-secondary" type="button" data-open-tutor="remediation" data-tutor-context-id="${item.id}">Ask for a hint</button><div class="case-status" data-case-status aria-live="polite"></div></div></article>`;
   }).join('');
 }
 
@@ -1663,8 +1971,8 @@ function updateDashboard() {
   const hasEvent = Boolean(activeEvent());
   $('welcome').textContent = hasEvent ? `Ready, ${firstName}?` : `Welcome, ${firstName}!`;
   $('today-copy').textContent = hasEvent
-    ? 'Build confidence one focused session at a time.'
-    : 'Two minutes to set up: pick a subject you like and your study plan is built around it.';
+    ? 'Continue your courses, assignments, or practice.'
+    : 'Choose a subject to see its courses and practice exams.';
   $('sidebar-name').textContent = state.user.full_name;
   // The student dashboard renders after configureRoleNavigation and used to relabel the
   // sidebar unconditionally, so a staff member previewing the student app was told they were
@@ -1686,8 +1994,9 @@ function updateDashboard() {
   $('mission-active-days').textContent = dailyPlan.signals.active_days_last_7 || 0;
   $('mission-due-reviews').textContent = dailyPlan.signals.due_reviews || 0;
   $('mission-pending-assignments').textContent = dailyPlan.signals.pending_assignments || 0;
+  $('nav-assignment-count').textContent = state.studentAssignmentsLoaded ? (state.studentAssignments || []).filter(row=>!['Completed','Retired'].includes(assignmentProgress(row))).length : dailyPlan.signals.pending_assignments || 0;
   $('mission-summary').textContent = dailyPlan.items.length
-    ? `${dailyPlan.items.length} focused step${dailyPlan.items.length === 1 ? '' : 's'}, ordered by learning value and urgency.`
+    ? `${dailyPlan.items.length} suggested step${dailyPlan.items.length === 1 ? '' : 's'}. Start with the first item.`
     : 'No required work is waiting. Choose a subject when you want to explore.';
   $('daily-plan-empty').hidden = dailyPlan.items.length > 0;
   const missionIcons = { remediation: '↻', assignment: '◷', spaced_review: '◎', lesson: '◇', timed_drill: '⌁' };
@@ -1716,8 +2025,59 @@ function updateDashboard() {
   renderCourseMap();
   renderExams();
   renderPracticeLab();
-  renderNotebook();
+  if (!$('errors').hidden) renderNotebook();
 }
+
+
+async function loadStudentAssignments(button = null) {
+  if (!state.user) return;
+  setBusy(button, true, 'Refreshing…');
+  const status = $('student-assignments-status');
+  status.textContent = 'Loading assignments…';
+  try {
+    const result = await api('/student/assignments');
+    state.studentAssignments = result.assignments || [];state.studentAssignmentsLoaded=true;
+    state.assignmentServerNow = result.server_now;
+    status.textContent = '';
+    renderStudentAssignments();
+  } catch (error) { status.textContent = `Could not load assignments. ${error.message}`; }
+  finally { setBusy(button, false); }
+}
+function assignmentProgress(row) {
+  if (row.status === 'content_hold') return 'Content review';
+  if (row.expired) return 'Time expired';
+  if (row.status === 'in_progress') return 'In progress';
+  if (row.submitted && row.score == null) return 'Grading pending';
+  if (row.submitted) return 'Completed';
+  if (row.retired) return 'Retired';
+  return 'Not started';
+}
+function renderStudentAssignments() {
+  const rows = state.studentAssignments || [];
+  const filter = $('student-assignments-filter').value || 'all';
+  const visible = rows.filter(row => filter === 'all' || (filter === 'completed'
+    ? assignmentProgress(row) === 'Completed' : !['Completed', 'Retired'].includes(assignmentProgress(row))));
+  const pending = rows.filter(row => !['Completed', 'Retired'].includes(assignmentProgress(row))).length;
+  $('nav-assignment-count').textContent = pending;
+  $('student-assignments-summary').textContent = `${pending} pending · ${rows.filter(r=>assignmentProgress(r)==='Completed').length} completed`;
+  $('student-assignments-empty').hidden = visible.length > 0;
+  $('student-assignments-empty').textContent = rows.length ? 'No assignments match this filter.' : 'No assignments yet. Reviews your teacher assigns will appear here.';
+  const now = new Date(state.assignmentServerNow || Date.now());
+  $('student-assignments-list').innerHTML = visible.map(row => {
+    const progress = assignmentProgress(row);
+    const overdue = row.due_at && new Date(row.due_at) < now && !row.submitted && !row.retired;
+    const resumable = row.status === 'in_progress' && !row.expired;
+    return `<article class="student-assignment-card surface"><header><div><p class="kicker">${escapeHtml(row.assignment_kind === 'individual' ? 'Individual review' : 'Team assignment')} · ${escapeHtml(row.event_name)} · Div ${escapeHtml(row.division || 'B')}</p><h2>${escapeHtml(row.title)}</h2></div><span class="insight-flag${overdue ? ' insight-flag-warn' : ''}">${escapeHtml(progress)}${overdue ? ' · Overdue' : ''}</span></header>
+      <p class="insight-prose">${escapeHtml(row.instructions || 'Complete this practice exam under timed conditions.')}</p>
+      <dl class="insight-metrics"><div><dt>Questions</dt><dd>${row.question_count}</dd></div><div><dt>Strict time limit</dt><dd>${row.effective_duration_minutes || row.duration_minutes} min</dd></div><div><dt>Due</dt><dd>${row.due_at ? escapeHtml(new Date(row.due_at).toLocaleString()) : 'No due date'}</dd></div>${row.submitted ? `<div><dt>Score</dt><dd>${row.score == null ? 'Grading pending' : `${row.score} / ${row.max_score}`}</dd></div>` : ''}</dl>
+      <p class="insights-status">The timer keeps running if you leave the exam. Your answers are saved automatically.</p>
+      ${row.expired ? '<p>Your previous time limit has ended. Starting again submits the expired attempt and begins a fresh timed attempt.</p>' : ''}
+      <div class="assignment-actions">${row.startable || resumable ? `<button type="button" class="button button-dark" data-start-exam="${row.exam_id}">${resumable ? 'Resume assignment' : row.submitted || row.expired ? 'Retry assignment' : 'Start assignment'}</button>` : `<p>${escapeHtml(row.blocked_reason || 'This assignment is awaiting content review.')}</p>`}${row.result_attempt_id ? `<button type="button" class="button button-secondary" data-review-attempt="${row.result_attempt_id}">View ${row.score == null ? 'submission' : 'result'}</button>` : ''}</div>
+    </article>`;
+  }).join('');
+}
+$('student-assignments-refresh')?.addEventListener('click', event => loadStudentAssignments(event.currentTarget));
+$('student-assignments-filter')?.addEventListener('change', renderStudentAssignments);
 
 function formatDate(value) {
   if (!value) return 'No due date';
@@ -1899,6 +2259,27 @@ const lessonReviewChecks = {
   ],
 };
 
+function lessonEvidenceMarkup(evidence) {
+  return evidence.length ? evidence.map(item => `<details class="lesson-evidence"><summary><span><strong>${escapeHtml(item.source_title)}</strong><small>${escapeHtml(item.locator)}</small></span><span>View passage</span></summary><blockquote>${escapeHtml(item.text || 'The retained passage is missing.')}</blockquote><footer><span translate="no">Snapshot ${escapeHtml((item.snapshot_hash || 'missing').slice(0,12))}</span>${item.source_url ? `<a href="${safeUrl(item.source_url)}" target="_blank" rel="noopener noreferrer">Open source ↗</a>` : ''}</footer></details>`).join('') : '<p class="citation-missing">No retained source passages are attached. Approval must remain blocked.</p>';
+}
+$('lesson-review-queue')?.addEventListener('toggle',async event=>{
+  const detail = event.target;
+  if (!detail.matches?.('[data-lesson-evidence]') || !detail.open || detail.dataset.loaded === '1' || detail.dataset.loading === '1') return;
+  const lesson = state.lessonReviewQueue.find(l=>String(l.id) === detail.dataset.lessonEvidence && String(l.version) === detail.dataset.version);
+  if (!lesson || lesson.evidence_loaded !== false) return;
+  detail.dataset.loading = '1';
+  const panel = detail.querySelector('.lesson-evidence-list');panel.innerHTML='<p role="status">Loading source passages…</p>';
+  try {
+    const result = await api(`/content/lessons/${lesson.id}/review-evidence?version=${lesson.version}`);
+    lesson.evidence=result.evidence;lesson.evidence_loaded=true;panel.innerHTML=lessonEvidenceMarkup(result.evidence);detail.dataset.loaded='1';
+  } catch(error) {panel.innerHTML=`<p role="alert">${escapeHtml(error.message)} Close and reopen this panel to retry.</p>`;}
+  finally {delete detail.dataset.loading;}
+},true);
+$('lesson-review-queue')?.addEventListener('click',event=>{
+  const button=event.target.closest('[data-lesson-review-page]');if(!button) return;
+  state.lessonReviewPage=Number(button.dataset.lessonReviewPage);renderLessonReviewQueue();$('lesson-review-queue').scrollIntoView({behavior:preferredScrollBehavior(),block:'start'});
+});
+
 function lessonFindingCount(lesson) {
   return (lesson.disputed_checkpoints || []).length
     + (lesson.absent_media_blocks || []).length
@@ -1914,7 +2295,7 @@ function renderLessonReviewQueue() {
   // merely removes the label. The single big number hid that only a handful were dark.
   const dark = waiting.filter(lesson => lesson.status !== 'published');
   $('lesson-editorial-count').textContent =
-    `${dark.length} dark · ${waiting.length - dark.length} live as practice · ${all.length} total`;
+    `${dark.length} not published · ${waiting.length - dark.length} published as practice · ${all.length} total`;
   const ready = all.filter(lesson => lessonFindingCount(lesson) === 0);
   const flagged = all.filter(lesson => lessonFindingCount(lesson) > 0);
   const counts = { ready: ready.length, findings: flagged.length, all: all.length };
@@ -1932,7 +2313,9 @@ function renderLessonReviewQueue() {
     .sort((a, b) => Number(a.status === 'published') - Number(b.status === 'published')
       || lessonFindingCount(a) - lessonFindingCount(b));
   $('lesson-review-empty').hidden = all.length > 0;
-  $('lesson-review-queue').innerHTML = lessons.map(lesson => {
+  const reviewPages = Math.max(1,Math.ceil(lessons.length / 10));
+  state.lessonReviewPage = Math.min(state.lessonReviewPage || 1,reviewPages);
+  $('lesson-review-queue').innerHTML = (!lessons.length && all.length ? '<p role="status">No lessons match this filter. Choose All to see the review queue.</p>' : '') + lessons.slice((state.lessonReviewPage-1)*10,state.lessonReviewPage*10).map(lesson => {
     const stage = lesson.next_stage;
     const sameEditor = stage === 'sme' && lesson.decisions.some(
       decision => decision.stage === 'editor'
@@ -1953,16 +2336,9 @@ function renderLessonReviewQueue() {
     const lessonBlocks = lesson.blocks.map((block, index) => (
       `<li><span>${index + 1}</span><div><strong>${escapeHtml(block.heading || block.type.replaceAll('_', ' '))}</strong><small>${escapeHtml(block.type.replaceAll('_', ' '))}${block.checkpoint ? ` · ${escapeHtml(block.checkpoint)}` : ''}</small></div></li>`
     )).join('');
-    const evidence = lesson.evidence.length ? lesson.evidence.map(item => {
-      const use = item.blocks.length
-        ? item.blocks.map(block => block.heading || block.type).filter(Boolean).join(' · ')
-        : 'Lesson citation';
-      return `<details class="lesson-evidence">
-        <summary><span><strong>${escapeHtml(item.source_title)}</strong><small>${escapeHtml(item.locator)} · ${escapeHtml(use)}</small></span><span>View passage</span></summary>
-        <blockquote>${escapeHtml(item.text || 'The retained passage is missing.')}</blockquote>
-        <footer><span translate="no">Snapshot ${escapeHtml((item.snapshot_hash || 'missing').slice(0, 12))}</span>${item.source_url ? `<a href="${safeUrl(item.source_url)}" target="_blank" rel="noopener noreferrer">Open source ↗</a>` : ''}</footer>
-      </details>`;
-    }).join('') : '<p class="citation-missing">No retained source passages are attached. Approval must remain blocked.</p>';
+    const evidence = lesson.evidence_loaded === false
+      ? '<p>Open this panel to load the retained source passages.</p>'
+      : lessonEvidenceMarkup(lesson.evidence);
     const decisionHistory = lesson.decisions.length
       ? `<ul class="lesson-review-history">${lesson.decisions.map(decision => `<li><strong>${escapeHtml(decision.stage)}</strong> · ${escapeHtml(decision.decision.replaceAll('_', ' '))}${decision.notes ? `<span>${escapeHtml(decision.notes)}</span>` : ''}</li>`).join('')}</ul>`
       : '<p class="review-waiting">No human decision has been recorded for this version.</p>';
@@ -1984,6 +2360,7 @@ function renderLessonReviewQueue() {
     // Automated findings, shown before the reviewer opens anything. These were already in
     // the API response and invisible on screen, which made a triaged queue read as a flat one.
     const findingChips = [];
+    if(!lesson.evidence.length) findingChips.push('<span class="review-flag review-flag-strong">No retained source passages</span>');
     const disputed = lesson.disputed_checkpoints || [];
     const danglingBlocks = lesson.unavailable_source_blocks || [];
     const absentMedia = lesson.absent_media_blocks || [];
@@ -2001,7 +2378,7 @@ function renderLessonReviewQueue() {
     // Collapsed by default. Twenty-four expanded cards is a page you scroll past rather than
     // read, which is how a reviewer ends up seeing "nothing to review": the work was below
     // the fold. The summary row carries enough to triage without opening anything.
-    const flagCount = disputed.length + absentMedia.length + danglingBlocks.length;
+    const flagCount = lessonFindingCount(lesson);
     return `<article class="lesson-review-card surface" data-lesson-review-card="${lesson.id}">
       <details class="lesson-review-shell">
       <summary class="lesson-review-summary">
@@ -2010,20 +2387,20 @@ function renderLessonReviewQueue() {
           <small>${escapeHtml(lesson.unit?.title || lesson.event.name)} · ${lesson.estimated_minutes} min · ${lesson.blocks.length} sections · ${lesson.evidence.length} source passage${lesson.evidence.length === 1 ? '' : 's'}</small>
         </span>
         <span class="lesson-review-summary-flags">
-          ${flagCount ? `<span class="review-flag review-flag-strong">${flagCount} finding${flagCount === 1 ? '' : 's'}</span>` : '<span class="review-flag review-flag-clear">clean</span>'}
+          ${flagCount ? `<span class="review-flag review-flag-strong">${flagCount} finding${flagCount === 1 ? '' : 's'}</span>` : '<span class="review-flag review-flag-clear">No automated findings</span>'}
           <span class="coverage-release ${stage === 'complete' ? 'ready' : 'blocked'}">${escapeHtml(stageLabel)}</span>
         </span>
       </summary>
       <header><div><span class="coverage-season">${escapeHtml(lesson.event.name)}${lesson.unit?.title ? ` · ${escapeHtml(lesson.unit.title)}` : ''} · Version ${lesson.version}</span><p>${escapeHtml(lesson.summary)}</p></div></header>
-      <div class="lesson-review-actions"><a class="button button-primary button-compact" href="${escapeHtml(safeActionUrl(lesson.preview_url))}" target="_blank" rel="noopener">Walk through as a student ↗</a><span>${lesson.evidence.length} source passages</span></div>
+      <div class="lesson-review-actions"><a class="button button-primary button-compact" href="${escapeHtml(safeActionUrl(lesson.preview_url))}" target="_blank" rel="noopener">Open lesson preview ↗</a><span>${lesson.evidence.length} source passages</span></div>
       ${findings}
       <details class="lesson-review-detail"><summary>Inspect lesson sequence</summary><ol class="lesson-review-blocks">${lessonBlocks}</ol></details>
-      <details class="lesson-review-detail"><summary>Inspect exact source evidence (${lesson.evidence.length})</summary><div class="lesson-evidence-list">${evidence}</div></details>
+      <details class="lesson-review-detail" data-lesson-evidence="${lesson.id}" data-version="${lesson.version}"><summary>Inspect exact source evidence (${lesson.evidence.length})</summary><div class="lesson-evidence-list">${evidence}</div></details>
       <details class="lesson-review-detail"><summary>Decision history (${lesson.decisions.length})</summary>${decisionHistory}</details>
       ${actions}<div class="review-status" role="status" aria-live="polite"></div>
       </details>
     </article>`;
-  }).join('');
+  }).join('') + `<nav class="insight-pagination" aria-label="Lesson review pages"><span>${lessons.length} lessons · Page ${state.lessonReviewPage} of ${reviewPages}</span><div><button type="button" class="button button-secondary button-compact" data-lesson-review-page="${state.lessonReviewPage-1}" ${state.lessonReviewPage === 1 ? 'disabled' : ''}>Previous</button><button type="button" class="button button-secondary button-compact" data-lesson-review-page="${state.lessonReviewPage+1}" ${state.lessonReviewPage === reviewPages ? 'disabled' : ''}>Next</button></div></nav>`;
 }
 
 // A pending question is "blocking" when nothing serves it — no published exam and no
@@ -2162,15 +2539,18 @@ function renderContentChallengeQueue() {
   }).join('');
 }
 
-function setContentTab(tab) {
+function setContentTab(tab, {updateRoute = true} = {}) {
+  if(tab!=='insights') insightEvidenceRequest++;
   state.contentTab = tab;
+  document.title=`${tab==='insights' ? 'Teaching Insights' : 'Content Review'} · Fieldstone`;
+  $('content').classList.toggle('is-teaching-view',tab === 'insights');
   document.querySelectorAll('#content [data-cr-panel]').forEach(panel => {
     panel.classList.toggle('cr-panel-hidden', panel.dataset.crPanel !== tab);
   });
   document.querySelectorAll('#content-tabs [data-cr-tab]').forEach(button => {
     const active = button.dataset.crTab === tab;
     button.classList.toggle('active', active);
-    button.setAttribute('aria-selected', String(active));
+    button.setAttribute('aria-selected', String(active));button.tabIndex=active ? 0 : -1;
   });
   // Switching tabs inside the workspace moves the sidebar highlight too, since Teaching
   // Insights is a destination there rather than only a tab.
@@ -2180,10 +2560,17 @@ function setContentTab(tab) {
     link.classList.toggle('active', active);
     if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
-  if (onWorkspace) history.replaceState(null, '', tab === 'insights' ? '#insights' : '#content');
+  if (updateRoute && onWorkspace && !(tab === 'insights' && location.hash.startsWith('#insights'))) {
+    const target = tab === 'insights' ? '#insights' : tab === 'overview' ? '#content' : `#content?tab=${tab}`;
+    if (location.hash !== target) history.pushState(null,'',`/${target}`);
+  }
   // Insights aggregates the whole activity history; compute it when someone looks,
   // not on every workspace load.
-  if (tab === 'insights' && !state.insights) loadContentInsights().catch(() => {});
+  if(tab!=='insights' && onWorkspace) ensureStaffWorkspace().catch(error=>toast(error.message));
+  if (tab === 'insights') {
+    if (!parseInsightRoute()?.eventId && !state.insights) loadContentInsights().catch(() => {});
+    syncInsightRoute().catch(error => toast(error.message));
+  }
 }
 
 async function loadContentInsights(button = null) {
@@ -2202,19 +2589,22 @@ async function loadContentInsights(button = null) {
 function renderContentInsights() {
   const data = state.insights;
   if (!data) return;
+  insightPageVisibility();
   $('insights-totals').textContent =
     `${data.totals.participating_students} of ${data.totals.active_students} students participating · ${data.totals.events_reported} subjects`;
-  // 56 subjects is too many to scan, so the table is filtered rather than paged: staff
-  // arrive knowing the subject they care about.
-  const query = ($('insights-search')?.value || '').trim().toLowerCase();
+  const route=parseInsightRoute() || {};
+  const query=(route.q || '').trim().toLowerCase();
+  if($('insights-search') && $('insights-search').value.toLowerCase().trim()!==query) $('insights-search').value=route.q || '';
   // "div c" is how staff say it, so the division reads as "div c" here rather than a bare "c"
   // that would match half the alphabet soup of slugs.
-  const rows = query
+  const filteredRows = query
     ? data.events.filter(row => `${row.event.name} div ${row.event.division} ${row.event.season} ${row.event.slug}`
       .toLowerCase().includes(query))
     : data.events;
+  const page=insightPaged(filteredRows,route);const rows=page.rows;
+  if($('insights-overview-pagination')) $('insights-overview-pagination').innerHTML=insightPagination(page);
   const count = $('insights-search-count');
-  if (count) count.textContent = query ? `${rows.length} of ${data.events.length} subjects match “${query}”` : '';
+  if (count) count.textContent = query ? `${filteredRows.length} of ${data.events.length} subjects match “${query}”` : '';
   $('insights-table').hidden = rows.length === 0;
   $('insights-status').hidden = rows.length > 0;
   if (!rows.length) {
@@ -2239,8 +2629,8 @@ function renderContentInsights() {
     const mix = row.questions.total
       ? `${row.questions.total}<small>${Math.round((row.questions.recall_share || 0) * 100)}% recall</small>`
       : '—';
-    return `<tr class="insights-row${state.insightsDetail?.event?.id === row.event.id ? ' is-open' : ''}" data-insight-event="${row.event.id}" tabindex="0" role="button" aria-label="Open ${escapeHtml(row.event.name)} Division ${escapeHtml(row.event.division)}">
-      <td><strong>${escapeHtml(row.event.name)}</strong><small>Div ${escapeHtml(row.event.division)} · ${row.event.season}</small>${flags ? `<div class="insight-flags">${flags}</div>` : ''}</td>
+    return `<tr class="insights-row${state.insightsDetail?.event?.id === row.event.id ? ' is-open' : ''}">
+      <td><a class="insight-link" href="${insightUrl(row.event.id)}">${escapeHtml(row.event.name)}</a><small>Div ${escapeHtml(row.event.division)} · ${row.event.season}</small>${flags ? `<div class="insight-flags">${flags}</div>` : ''}</td>
       <td>${row.participation.students}${row.participation.active_last_30d ? `<small>${row.participation.active_last_30d} this month</small>` : ''}</td>
       <td>${row.lessons.completions}${row.lessons.in_progress ? `<small>+${row.lessons.in_progress} in progress</small>` : ''}<small>${row.published.lessons} published</small></td>
       <td>${row.exams.attempts}${row.exams.submitted ? `<small>${row.exams.submitted} submitted</small>` : ''}</td>
@@ -2256,84 +2646,444 @@ function renderContentInsights() {
   }).join('');
 }
 
-async function openInsightDetail(eventId) {
+const INSIGHT_PAGE_SIZE = 10;
+const insightSubjects = new Map();
+const insightRecords = new Map();
+const insightWorkspaces = new Map();
+let activeInsightHash = '';
+function parseInsightRoute(hash = location.hash) {
+  const [path, query = ''] = hash.split('?');
+  const match = /^#insights(?:\/subjects\/([1-9]\d*)(?:\/(students|exams|lessons)\/([1-9]\d*))?)?$/.exec(path);
+  if (!match) return null;
+  const params = new URLSearchParams(query);
+  return { eventId: Number(match[1]) || null, kind: match[2] || null, id: Number(match[3]) || null,
+    tab: params.get('tab') || '', page: Math.max(1, Number.parseInt(params.get('page') || '1', 10) || 1),
+    exam: params.get('exam') || '', topic: params.get('topic') || '', status: params.get('status') || '',
+    q: (params.get('q') || '').slice(0, 200), course: params.get('course') || '', student: params.get('student') || '', collection: params.get('collection') || '' };
+}
+function insightUrl(eventId = null, kind = null, id = null, params = {}) {
+  let path = '#insights';
+  if (eventId) path += `/subjects/${Number(eventId)}`;
+  if (kind && id) path += `/${kind}/${Number(id)}`;
+  const query = new URLSearchParams();
+  for (const [key,value] of Object.entries(params)) if (value !== '' && value != null && !(key === 'page' && Number(value) === 1)) query.set(key, String(value));
+  return path + (query.toString() ? `?${query}` : '');
+}
+function currentInsightUrl(changes = {}) {
+  const route = parseInsightRoute() || {eventId:state.insightsDetail?.event.id};
+  return insightUrl(route.eventId, route.kind, route.id, {...route, eventId:undefined, kind:undefined, id:undefined, ...changes});
+}
+function insightWorkspace(data = state.insightEvidence) {
+  const key = `${data?.event_id || state.insightsDetail?.event.id}:${data?.kind}:${data?.id}`;
+  if (!insightWorkspaces.has(key)) insightWorkspaces.set(key,{selected:new Set(),draft:{},reviewed:false,requestKey:null,dirty:false});
+  return insightWorkspaces.get(key);
+}
+function saveInsightDraft() {
+  const form = $('individual-assignment-form');
+  if (!form || !state.insightEvidence) return;
+  const workspace = insightWorkspace();
+  if (!form.elements?.title) return;
+  workspace.draft = Object.fromEntries(['title','duration_minutes','due_at','instructions'].map(key=>[key,form.elements[key].value]));
+}
+function navigateInsight(url, {replace = false, refresh = false} = {}) {
+  saveInsightDraft();
+  if (location.hash !== url) history[replace ? 'replaceState' : 'pushState'](null,'',url);
+  return syncInsightRoute({refresh});
+}
+function openInsightDetail(eventId) { return navigateInsight(insightUrl(eventId)); }
+function openInsightEvidence(kind,id) { return navigateInsight(insightUrl(state.insightsDetail?.event.id,kind,id)); }
+async function refreshInsightEvidence(tab) {
+  const url = tab ? currentInsightUrl({tab,page:1}) : location.hash;
+  return navigateInsight(url,{replace:true,refresh:true});
+}
+function insightPageVisibility() {
+  const detail = Boolean(parseInsightRoute()?.eventId);
+  if ($('insights-overview')) $('insights-overview').hidden = detail;
+  $('insights-detail').hidden = !detail;
+}
+async function syncInsightRoute({refresh = false} = {}) {
+  const route = parseInsightRoute();
+  if (!route) {
+    $('insights-overview').hidden=true;$('insights-detail').hidden=false;
+    $('insights-detail').innerHTML='<h1>Insights page not found</h1><p>Use a subject or student link to open progress.</p><a href="#insights">All subjects</a>';return;
+  }
+  const request = ++insightEvidenceRequest;
+  insightPageVisibility();
+  if (!route.eventId) {
+    state.insightsDetail = null;state.insightEvidence = null;activeInsightHash = location.hash;
+    if (state.insights) renderContentInsights();
+    $('insights-overview')?.scrollIntoView({behavior:'instant',block:'start'});
+    document.title='Teaching Insights · Fieldstone';
+    return;
+  }
   const panel = $('insights-detail');
-  panel.hidden = false;
-  panel.innerHTML = '<p class="insights-status">Loading subject…</p>';
-  panel.scrollIntoView({ behavior: preferredScrollBehavior(), block: 'nearest' });
+  const loading = `<nav class="insight-breadcrumbs" aria-label="Insights navigation"><a href="#insights">All subjects</a><span aria-hidden="true">/</span><span>Loading…</span></nav><p role="status">Loading progress…</p>`;
+  const subjectKey = route.eventId;
+  const section = route.kind==='students' && (!route.tab || ['overview','exams'].includes(route.tab)) ? 'overview' : 'full';
+  const recordKey = `${route.eventId}:${route.kind}:${route.id}:${section}`;
+  const needsLoad = refresh || !insightSubjects.has(subjectKey) || (route.kind && !insightRecords.has(recordKey));
+  if (needsLoad) panel.innerHTML = loading;
   try {
-    state.insightsDetail = await api(`/content/insights/${eventId}`);
+    // A student summary and its subject navigation are independent; never waterfall them.
+    const recordUrl = route.kind ? `/content/insights/${route.eventId}/${route.kind}/${route.id}${route.kind==='students' ? `?section=${section}` : ''}` : null;
+    const [subject, data] = await Promise.all([
+      !refresh && insightSubjects.get(subjectKey) || api(`/content/insights/${route.eventId}`),
+      !recordUrl ? null : !refresh && insightRecords.get(recordKey) || api(recordUrl),
+    ]);
+    if (request !== insightEvidenceRequest) return;
+    insightSubjects.set(subjectKey,subject);state.insightsDetail = subject;
+    if (route.kind) {
+      if (request !== insightEvidenceRequest) return;
+      insightRecords.set(recordKey,data);state.insightEvidence = data;
+      if(refresh && section!=='overview') {
+        const workspace=insightWorkspace(data);const eligible=new Set((data.questions || []).filter(q=>q.assignable).map(q=>q.response_id));
+        workspace.selected=new Set([...workspace.selected].filter(id=>eligible.has(id)));workspace.reviewed=false;workspace.requestKey=null;
+      }
+      renderInsightEvidence();
+    } else {state.insightEvidence = null;renderInsightDetail();}
+    if (request !== insightEvidenceRequest) return;
+    const samePage = activeInsightHash.split('?')[0] === location.hash.split('?')[0];
+    activeInsightHash = location.hash;
+    panel.style.scrollMarginTop = `${($('content-tabs')?.getBoundingClientRect().height || 90) + 24}px`;
+    panel.scrollIntoView({behavior:'instant',block:'start'});
+    if (!samePage) panel.querySelector('h1, h3')?.focus({preventScroll:true});
+    document.title = `${state.insightEvidence?.title || subject.event.name} · Teaching Insights · Fieldstone`;
   } catch (error) {
-    panel.innerHTML = `<p class="insights-status">Could not open this subject. ${escapeHtml(error.message)}</p>`;
-    return;
+    if (request !== insightEvidenceRequest) return;
+    panel.innerHTML = `<nav class="insight-breadcrumbs"><a href="#insights">All subjects</a></nav><h3>Progress could not load</h3><p role="alert">${escapeHtml(error.message)}</p><button type="button" class="button button-secondary" data-insight-refresh>Try again</button>`;
   }
-  renderInsightDetail();
-  renderContentInsights();
 }
-
+function insightBreadcrumbs(data = null) {
+  const event = state.insightsDetail?.event;
+  const subject = event ? `${event.name} · Division ${event.division} · ${event.season}` : 'Subject';
+  return `<nav class="insight-breadcrumbs" aria-label="Insights navigation"><a href="#insights">All subjects</a><span aria-hidden="true">/</span>${data ? `<a href="${insightUrl(event?.id)}">${escapeHtml(subject)}</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(data.title)}</span>` : `<span aria-current="page">${escapeHtml(subject)}</span>`}<a class="insight-back-link" href="${data ? insightUrl(event?.id) : '#insights'}">← ${data ? 'Back to subject' : 'All subjects'}</a></nav>`;
+}
+function insightTabs(tabs, selected) {
+  return `<nav class="insight-local-tabs" aria-label="Progress sections">${tabs.map(([key,label])=>`<a href="${currentInsightUrl({tab:key,page:1,course:'',q:'',exam:'',topic:'',status:''})}" ${key === selected ? 'aria-current="page"' : ''}>${escapeHtml(label)}</a>`).join('')}</nav>`;
+}
+function insightPaged(rows, route = parseInsightRoute() || {}) {
+  const pages = Math.max(1,Math.ceil(rows.length/INSIGHT_PAGE_SIZE));
+  const page = Math.min(pages,route.page || 1);
+  return {rows:rows.slice((page-1)*INSIGHT_PAGE_SIZE,page*INSIGHT_PAGE_SIZE),page,pages,total:rows.length,start:(page-1)*INSIGHT_PAGE_SIZE};
+}
+function insightPagination(page) {
+  if (!page.total) return '';
+  return `<nav class="insight-pagination" aria-label="Results pages"><span role="status">${page.start+1}–${Math.min(page.start+INSIGHT_PAGE_SIZE,page.total)} of ${page.total}</span><div>${page.page > 1 ? `<a class="button button-secondary button-compact" href="${currentInsightUrl({page:page.page-1})}">← Previous</a>` : ''}<span>Page ${page.page} of ${page.pages}</span>${page.page < page.pages ? `<a class="button button-secondary button-compact" href="${currentInsightUrl({page:page.page+1})}">Next →</a>` : ''}</div></nav>`;
+}
+function insightNum(value) { return value == null ? '—' : Number(value).toLocaleString(undefined,{maximumFractionDigits:3}); }
+function insightStatus(row) {
+  if (row.status === 'content_hold') return 'Under review';
+  if (row.score != null) return 'Graded';
+  if (row.submitted_at || row.submitted || row.status === 'submitted') return 'Grading pending';
+  return row.status === 'in_progress' ? 'In progress' : row.status.replaceAll('_',' ');
+}
+function insightFilters(kind) {
+  const route = parseInsightRoute() || {};
+  return `<form class="insight-filters" data-insight-filter-form><label>Find ${kind}<input type="search" name="q" autocomplete="off" value="${escapeHtml(route.q || '')}" placeholder="Search by name…"></label><input type="hidden" name="tab" value="${escapeHtml(route.tab || '')}"><button class="button button-secondary button-compact" type="submit">Search</button>${route.q ? `<a href="${currentInsightUrl({q:'',page:1})}">Clear search</a>` : ''}</form>`;
+}
+function insightEmpty(message) { return `<p class="insights-status">${escapeHtml(message)}</p>`; }
 function renderInsightDetail() {
-  const data = state.insightsDetail;
-  const panel = $('insights-detail');
-  if (!data) { panel.hidden = true; return; }
-  const pct = value => (value == null ? '—' : `${value}%`);
-  const when = value => (value ? new Date(value).toLocaleDateString(undefined, { dateStyle: 'medium' }) : '—');
-
-  const students = data.students.length
-    ? `<table class="insights-subtable"><thead><tr><th scope="col">Student</th><th scope="col">Lessons done</th><th scope="col">Exam attempts</th><th scope="col">Avg score</th><th scope="col">Correct rate</th><th scope="col">Last active</th></tr></thead><tbody>${
-      data.students.map(s => `<tr>
-        <td><strong>${escapeHtml(s.name)}</strong><small>Div ${escapeHtml(s.division || '—')}</small></td>
-        <td>${s.lessons_completed}${s.lessons_in_progress ? `<small>+${s.lessons_in_progress} in progress</small>` : ''}</td>
-        <td>${s.attempts}</td><td>${pct(s.avg_score_pct)}</td><td>${pct(s.correct_pct)}</td><td>${when(s.last_active)}</td>
-      </tr>`).join('')}</tbody></table>`
-    : '<p class="insights-status">No student has started this subject yet.</p>';
-
-  const lessons = data.lessons.length
-    ? `<table class="insights-subtable"><thead><tr><th scope="col">Course</th><th scope="col">Status</th><th scope="col">Completed</th><th scope="col">In progress</th></tr></thead><tbody>${
-      data.lessons.map(l => `<tr>
-        <td><strong>${escapeHtml(l.title)}</strong><small>${l.estimated_minutes} min · v${l.version}</small></td>
-        <td><span class="insight-flag${l.status === 'published' ? '' : ' insight-flag-warn'}">${escapeHtml(l.status.replaceAll('_', ' '))}</span></td>
-        <td>${l.completions}</td><td>${l.in_progress}</td>
-      </tr>`).join('')}</tbody></table>`
-    : '<p class="insights-status">This subject has no courses yet.</p>';
-
-  const exams = data.exams.length
-    ? `<table class="insights-subtable"><thead><tr><th scope="col">Exam</th><th scope="col">Visibility</th><th scope="col">Questions</th><th scope="col">Attempts</th><th scope="col">Avg score</th></tr></thead><tbody>${
-      data.exams.map(x => `<tr>
-        <td><strong>${escapeHtml(x.title)}</strong>${x.disposition ? `<small>${escapeHtml(String(x.disposition).replaceAll('_', ' '))}</small>` : ''}</td>
-        <td><span class="insight-flag${x.published ? '' : ' insight-flag-warn'}">${x.published ? 'published' : 'draft'}</span></td>
-        <td>${x.items}</td><td>${x.attempts}</td><td>${pct(x.avg_score_pct)}</td>
-      </tr>`).join('')}</tbody></table>`
-    : '<p class="insights-status">This subject has no exams yet.</p>';
-
-  panel.innerHTML = `
-    <header class="insights-detail-head">
-      <div><p class="kicker">Subject detail</p><h3>${escapeHtml(data.event.name)}</h3>
-        <p>Division ${escapeHtml(data.event.division)} · ${data.event.season} season · ${data.students.length} student${data.students.length === 1 ? '' : 's'} · ${data.lessons.length} course${data.lessons.length === 1 ? '' : 's'} · ${data.exams.length} exam${data.exams.length === 1 ? '' : 's'}</p></div>
-      <button type="button" class="button button-secondary button-compact" data-close-insight-detail>Close</button>
-    </header>
-    <h4>Students</h4>${students}
-    <h4>Courses</h4>${lessons}
-    <h4>Exams</h4>${exams}`;
+  const data = state.insightsDetail;const panel = $('insights-detail');
+  if (!data) {panel.hidden = true;return;}
+  const route = parseInsightRoute() || {};
+  const tab = ['students','courses','exams'].includes(route.tab) ? route.tab : 'students';
+  const match = row => !route.q || `${row.name || row.title}`.toLowerCase().includes(route.q.toLowerCase());
+  const source = tab === 'students' ? data.students : tab === 'courses' ? data.lessons.filter(l=>route.collection==='history' ? l.status!=='published' : l.status==='published') : data.exams;
+  const page = insightPaged(source.filter(match),route);
+  const headers = tab === 'students' ? ['Student','Courses completed','Exam attempts','Average score','Last active'] : tab === 'courses' ? ['Course','Availability','Completed','In progress'] : ['Exam','Availability','Questions','Attempts','Average score'];
+  const when = value => value ? new Date(value).toLocaleDateString(undefined,{dateStyle:'medium'}) : '—';
+  const rows = page.rows.map(row => {
+    const kind = tab === 'students' ? 'students' : tab === 'courses' ? 'lessons' : 'exams';
+    const title = row.name || row.title;
+    const link = `<a class="insight-link" href="${insightUrl(data.event.id,kind,row.id)}">${escapeHtml(title)}</a>`;
+    return tab === 'students' ? `<tr><td>${link}</td><td>${row.core_lessons_completed ?? row.lessons_completed}${row.earlier_lessons_completed ? `<small>${row.earlier_lessons_completed} earlier completions</small>` : ''}${row.lessons_in_progress ? `<small>${row.lessons_in_progress} in progress</small>` : ''}</td><td>${row.attempts}</td><td>${insightPercent(row.avg_score_pct)}</td><td>${when(row.last_active)}</td></tr>` : tab === 'courses' ? `<tr><td>${link}</td><td>${escapeHtml(row.status.replaceAll('_',' '))}</td><td>${row.completions}</td><td>${row.in_progress}</td></tr>` : `<tr><td>${link}</td><td>${row.published ? 'Published' : 'Not published'}</td><td>${row.items}</td><td>${row.attempts}</td><td>${insightPercent(row.avg_score_pct)}</td></tr>`;
+  }).join('');
+  panel.innerHTML = `${insightBreadcrumbs()}<header class="insights-detail-head"><div><p class="kicker">Subject progress</p><h1 tabindex="-1">${escapeHtml(data.event.name)}</h1><p>Division ${escapeHtml(data.event.division)} · ${data.event.season} · ${data.students.length} student${data.students.length===1 ? '' : 's'}</p></div><button type="button" class="button button-secondary button-compact" data-insight-refresh>Refresh progress</button></header>${insightTabs([['students',`Students (${data.students.length})`],['courses',`Courses (${data.counts?.lessons ?? data.lessons.length})`],['exams',`Exams (${data.exams.length})`]],tab)}${tab==='courses' ? `<nav class="insight-pagination" aria-label="Lesson collection"><a href="${currentInsightUrl({collection:'',q:'',page:1})}" ${route.collection!=='history' ? 'aria-current="page"' : ''}>Core lessons (${data.lessons.filter(l=>l.status==='published').length})</a><a href="${currentInsightUrl({collection:'history',q:'',page:1})}" ${route.collection==='history' ? 'aria-current="page"' : ''}>Earlier and unpublished (${data.lessons.filter(l=>l.status!=='published').length})</a></nav>` : ''}${insightFilters(tab)}${rows ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr>${headers.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>` : insightEmpty('No matching results. Clear your search to see everything.')}${insightPagination(page)}`;
 }
 
-$('insights-search')?.addEventListener('input', () => renderContentInsights());
-
-$('content-insights')?.addEventListener('click', event => {
-  if (event.target.closest('[data-close-insight-detail]')) {
-    state.insightsDetail = null;
-    $('insights-detail').hidden = true;
-    renderContentInsights();
-    return;
+let insightEvidenceRequest = 0;
+const insightPercent = value => value == null ? '—' : `${value}%`;
+const insightSeconds = value => value == null ? 'Not recorded' : `${Math.floor(value / 60)}m ${Math.round(value % 60)}s`;
+function insightAnswer(answer, choices = []) {
+  if (!answer || !Object.keys(answer).length) return 'Unanswered';
+  if (Number.isInteger(answer.selected_index)) return choices[answer.selected_index] || `Option ${answer.selected_index + 1}`;
+  return answer.text || JSON.stringify(answer);
+}
+function insightGradingFeedback(response, spec) {
+  const diagnostic = response.diagnostic || {};
+  let html = escapeHtml(diagnostic.feedback || diagnostic.rationale || diagnostic.explanation || diagnostic.error_type || 'No written feedback recorded');
+  if(diagnostic.insight_exclusion) html=`<p>${escapeHtml(diagnostic.insight_exclusion)}</p>${html}`;
+  if (response.state === 'pending' || response.state === 'excluded') return html;
+  if (Array.isArray(diagnostic.criterion_credit)) {
+    html += `<ol>${diagnostic.criterion_credit.map((credit, index) => `<li><strong>${credit === 1 ? 'Credited' : 'Needs work'}:</strong> ${escapeHtml(spec?.rubric_criteria?.[index] || `Criterion ${index + 1}`)}${diagnostic.criterion_rationales?.[index] ? `<small>${escapeHtml(diagnostic.criterion_rationales[index])}</small>` : ''}</li>`).join('')}</ol>`;
   }
-  const row = event.target.closest('[data-insight-event]');
-  if (row) openInsightDetail(Number(row.dataset.insightEvent)).catch(error => toast(error.message));
-});
+  if (diagnostic.label_credit) {
+    html += `<ul>${Object.entries(diagnostic.label_credit).map(([label, credit]) => `<li>Part ${escapeHtml(label)}: ${Math.round(Number(credit) * 100)}% credit</li>`).join('')}</ul>`;
+  }
+  return html;
+}
+function insightStats(stats) {
+  return `<dl class="insight-metrics"><div><dt>Points earned</dt><dd>${stats.earned} / ${stats.possible}</dd></div><div><dt>Point accuracy</dt><dd>${insightPercent(stats.score_pct)}</dd></div><div><dt>Fully correct</dt><dd>${stats.correct} / ${stats.graded}</dd></div><div><dt>Partial / wrong / blank</dt><dd>${stats.partial} / ${stats.incorrect} / ${stats.unanswered}</dd></div><div><dt>Pending / excluded</dt><dd>${stats.pending} / ${stats.excluded}</dd></div></dl>`;
+}
+function insightReviewLink(data, params = {}, label = 'Review questions') {
+  return `<a class="button button-secondary button-compact" href="${insightUrl(data.event_id || state.insightsDetail?.event.id,data.kind === 'student' ? 'students' : 'exams',data.id,{tab:'questions',...params})}">${escapeHtml(label)}</a>`;
+}
+function insightTopicLabel(value) {
+  const text=String(value || '').trim();
+  const headings=[...text.matchAll(/(?:^|[.\n])\s*(Station\s+\d+:[^\n]+)/gi)];
+  const label=headings.length ? headings.at(-1)[1].trim() : text;
+  return label.length>160 ? label.slice(0,157)+'…' : label;
+}
+function insightCoachingSummary(data) {
+  const summary = data.summary;
+  const topics = data.topics || [];
+  const known = topics.filter(t=>t.topic !== 'Topic not recorded' && t.graded >= 3);
+  const priorities = known.filter(t=>t.assessment === 'priority').slice(0,3);
+  const strengths = known.filter(t=>t.assessment === 'strength').sort((a,b)=>b.score_pct-a.score_pct).slice(0,3);
+  const topicList = (rows,empty) => rows.length ? `<ul class="insight-priority-list">${rows.map(t=>`<li><div><strong>${escapeHtml(insightTopicLabel(t.topic))}</strong><small>${insightPercent(t.score_pct)} of points · ${t.graded} graded answers</small>${t.lesson ? `<a class="insight-link" href="${escapeHtml(t.lesson.url)}">Study: ${escapeHtml(t.lesson.title)}</a>` : ''}</div>${insightReviewLink(data,{topic:t.topic,status:'missed'},'See answers')}</li>`).join('')}</ul>` : `<p>${empty}</p>`;
+  const untagged = topics.find(t=>t.topic === 'Topic not recorded');
+  const latest = (data.attempts || []).find(a=>a.score != null);
+  return `${insightStats(summary)}${(data.evidence_notes || []).map(note=>`<p class="insight-data-note">${escapeHtml(note)}</p>`).join('')}${latest ? `<section class="insight-latest-result"><div><p class="kicker">Latest graded exam</p><h2>${escapeHtml(latest.title)}</h2><p>${insightNum(latest.score)} / ${insightNum(latest.max_score)} points · ${insightSeconds(latest.seconds)}</p></div>${insightReviewLink(data,{exam:latest.exam_id,status:'missed'},'Review missed questions')}</section>` : ''}<div class="insight-coaching-grid"><section class="insight-coaching-card"><h2>Areas to review</h2>${topicList(priorities,'No topic with enough recorded answers is below 60%.')}${summary.unanswered ? `<p><strong>${summary.unanswered} unanswered question${summary.unanswered===1 ? '' : 's'}.</strong> Review skipped items separately from wrong answers.</p>${insightReviewLink(data,{status:'unanswered'},'Review unanswered')}` : ''}${summary.partial ? `<p><strong>${summary.partial} partial-credit answer${summary.partial===1 ? '' : 's'}.</strong> Check which parts of the rubric were missed.</p>${insightReviewLink(data,{status:'partial'},'Review partial credit')}` : ''}</section><section class="insight-coaching-card"><h2>Doing well</h2>${topicList(strengths,'More topic evidence is needed before naming a strength.')}</section></div>
 
-$('content-insights')?.addEventListener('keydown', event => {
-  const row = event.target.closest('[data-insight-event]');
-  if (!row || (event.key !== 'Enter' && event.key !== ' ')) return;
-  event.preventDefault();
-  openInsightDetail(Number(row.dataset.insightEvent)).catch(error => toast(error.message));
+    ${untagged ? `<p class="insight-data-note">${untagged.graded} graded answers have no recorded topic. They count toward the totals, but cannot identify a topic strength or weakness. ${insightReviewLink(data,{topic:'Topic not recorded',status:'all'},'Review these answers')}</p>` : ''}
+    ${data.coverage?.length ? `<details class="insight-method"><summary>Topic coverage · ${data.coverage.filter(t=>t.graded>=3).length} of ${data.coverage.length} topics have enough evidence</summary><p>Fewer than three graded answers is too little evidence to name a strength or weakness. These topics may still need a diagnostic.</p><ul>${data.coverage.filter(t=>t.graded<3).map(t=>`<li>${escapeHtml(t.topic)}: ${t.graded} graded answers${t.lesson ? ` · <a href="${escapeHtml(t.lesson.url)}">Study lesson</a>` : ''}</li>`).join('') || '<li>Every topic has at least three graded answers. Check unfamiliar tasks before assuming mastery.</li>'}</ul></details>` : ''}
+    <details class="insight-method"><summary>How these numbers are calculated</summary><p>Latest submitted answer per student and question version. Pending and excluded items do not count toward accuracy. Topic summaries require at least 3 graded answers. Untested topics are not counted as strengths.</p></details>`;
+}
+function insightExamHistory(data, route) {
+  const search = (route.q || '').toLowerCase();
+  const rows = (data.attempts || []).filter(a=>!search || a.title.toLowerCase().includes(search));
+  const page = insightPaged(rows,route);
+  return `<h2>Exam history</h2>${insightFilters('exams')}<p class="insights-status">Each attempt stays in this history. Question review uses the latest submitted answers.</p>${page.rows.length ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr><th>Exam</th><th>When</th><th>Status</th><th>Score</th><th>Recorded time</th><th>Review</th></tr></thead><tbody>${page.rows.map(a=>`<tr><td>${escapeHtml(a.title)}<small>Attempt ${a.id}</small></td><td>${a.submitted_at || a.started_at ? escapeHtml(new Date(a.submitted_at || a.started_at).toLocaleDateString(undefined,{dateStyle:'medium'})) : '—'}</td><td>${escapeHtml(insightStatus(a))}</td><td>${insightNum(a.score)} / ${insightNum(a.max_score)}</td><td>${insightSeconds(a.seconds)}</td><td>${insightReviewLink(data,{exam:a.exam_id,status:'missed'},'Latest answers')}</td></tr>`).join('')}</tbody></table></div>` : insightEmpty('No matching exam attempts.')}${insightPagination(page)}`;
+}
+function insightStudentCourses(data, route) {
+  const courses = data.lessons || [];
+  const chosen = courses.find(c=>String(c.id) === route.course);
+  if (chosen) return `<a href="${currentInsightUrl({course:'',page:1})}" class="insight-link">← All courses for ${escapeHtml(data.title)}</a><h2>${escapeHtml(chosen.title)}</h2>${insightCourseChecks(chosen,route)}`;
+  const history=route.collection==='history';
+  const page = insightPaged(courses.filter(c=>Boolean(c.is_reference)===history).filter(c=>!route.q || c.title.toLowerCase().includes(route.q.toLowerCase())),route);
+  return `<h2>Course progress</h2><nav class="insight-pagination" aria-label="Lesson collection"><a href="${currentInsightUrl({collection:'',course:'',q:'',page:1})}" ${!history ? 'aria-current="page"' : ''}>Core lessons (${courses.filter(c=>!c.is_reference).length})</a><a href="${currentInsightUrl({collection:'history',course:'',q:'',page:1})}" ${history ? 'aria-current="page"' : ''}>Earlier lessons (${courses.filter(c=>c.is_reference).length})</a></nav>${insightFilters('courses')}${page.rows.length ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr><th>Course</th><th>Progress</th><th>First-try checks</th><th>Revealed answers</th><th>Hints used</th></tr></thead><tbody>${page.rows.map(course=>{
+    const checks = course.checkpoints || [];
+    return `<tr><td><a class="insight-link" href="${currentInsightUrl({course:course.id,page:1,q:''})}">${escapeHtml(course.title)}</a></td><td>${escapeHtml(course.learners[0]?.status?.replaceAll('_',' ') || 'No activity')}</td><td>${checks.reduce((s,c)=>s+c.first_try_correct,0)} / ${checks.reduce((s,c)=>s+c.answered,0)}</td><td>${checks.reduce((s,c)=>s+c.exhausted,0)}</td><td>${checks.reduce((s,c)=>s+c.hint_used,0)}</td></tr>`;
+  }).join('')}</tbody></table></div>` : insightEmpty('No matching course activity.')}${insightPagination(page)}<p class="insights-status">Course completion does not establish mastery. Active study time was not recorded for these courses.</p>`;
+}
+function insightCourseChecks(course,route) {
+  const page = insightPaged(course.checkpoints || [],route);
+  return `<p class="insights-status">${escapeHtml(course.time_note || 'Check first-try answers separately from retries.')}</p>${page.rows.length ? page.rows.map(c=>`<details class="insight-question"><summary><span class="insight-question-title">${escapeHtml(c.prompt)}</span><span class="insight-question-meta">${c.first_try_correct} / ${c.answered} correct first try · version ${c.version}</span></summary><p>Correct after retry: ${c.correct-c.first_try_correct} · Revealed after 2 misses: ${c.exhausted} · Hints used: ${c.hint_used}</p>${Number.isInteger(c.correct_index) ? `<p><strong>Reference answer:</strong> ${escapeHtml(c.choices[c.correct_index] || '')}</p>` : ''}<p>${escapeHtml(c.explanation || '')}</p><ul>${c.responses.map(r=>`<li><strong>${escapeHtml(r.student_name)}:</strong> ${escapeHtml(r.answer || 'No answer recorded')} · ${r.attempts} ${r.attempts === 1 ? 'try' : 'tries'} · ${r.correct ? 'correct' : r.exhausted ? 'answer revealed' : 'still practising'}</li>`).join('')}</ul></details>`).join('') : insightEmpty('No knowledge check results yet.')}${insightPagination(page)}`;
+}
+function insightLessonPanel(data,route,tab) {
+  if (tab === 'checks') return insightCourseChecks(data,route);
+  if (tab === 'students') {
+    const page = insightPaged(data.learners || [],route);
+    return `${page.rows.length ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr><th>Student</th><th>Progress</th><th>Version studied</th><th>Last active</th></tr></thead><tbody>${page.rows.map(l=>`<tr><td><a class="insight-link" href="${insightUrl(data.event_id,'students',l.student_id,{tab:'courses',course:data.id})}">${escapeHtml(l.student_name)}</a></td><td>${escapeHtml(l.status.replaceAll('_',' '))}</td><td>${l.version}</td><td>${l.last_active ? escapeHtml(new Date(l.last_active).toLocaleDateString()) : 'Not recorded'}</td></tr>`).join('')}</tbody></table></div>` : insightEmpty('No student activity yet.')}${insightPagination(page)}`;
+  }
+  const checks = data.checkpoints || [];
+  return `<dl class="insight-metrics"><div><dt>Students started</dt><dd>${data.learners.length}</dd></div><div><dt>Students completed</dt><dd>${data.learners.filter(l=>l.status === 'completed').length}</dd></div><div><dt>First-try checks</dt><dd>${checks.reduce((s,c)=>s+c.first_try_correct,0)} / ${checks.reduce((s,c)=>s+c.answered,0)}</dd></div><div><dt>Answers revealed</dt><dd>${checks.reduce((s,c)=>s+c.exhausted,0)}</dd></div></dl><p>Start with checks that needed repeated attempts or a revealed answer.</p><a class="button button-dark" href="${currentInsightUrl({tab:'checks',page:1})}">Review knowledge checks</a><p class="insights-status">${escapeHtml(data.time_note || '')}</p>`;
+}
+function filteredInsightQuestions(data,route = parseInsightRoute() || {}) {
+  const outcome = route.status || (data.kind === 'student' ? 'missed' : 'all');
+  const missed = ['incorrect','partial','unanswered'];
+  const selected = insightWorkspace(data).selected;
+  return (data.questions || []).filter(q=>{
+    const states = q.responses?.length ? q.responses.map(r=>r.state) : [q.state];
+    return (outcome === 'all' || outcome === 'selected' && selected.has(q.response_id) || outcome === 'missed' && states.some(s=>missed.includes(s)) || states.includes(outcome))
+      && (!route.exam || String(q.exam_id) === route.exam)
+      && (!route.topic || q.topic === route.topic)
+      && (!route.q || `${q.stem} ${q.exam_title || ''}`.toLowerCase().includes(route.q.toLowerCase()));
+  }).sort((a,b)=>data.kind === 'student' ? (Date.parse(b.submitted_at) || 0)-(Date.parse(a.submitted_at) || 0) || a.position-b.position : a.position-b.position);
+}
+function insightQuestionFilters(data,route) {
+  const questions = data.questions || [];
+  const exams = [...new Map(questions.map(q=>[q.exam_id,q.exam_title])).entries()].filter(([id])=>id);
+  const topics = [...new Set(questions.map(q=>q.topic))].filter(Boolean).sort();
+  const selectOptions = (rows,value) => rows.map(([id,label])=>`<option value="${escapeHtml(id)}" ${String(id) === String(value) ? 'selected' : ''}>${escapeHtml(label)}</option>`).join('');
+  const status = route.status || (data.kind === 'student' ? 'missed' : 'all');
+  return `<form class="insight-filters insight-question-filters" data-insight-filter-form><input type="hidden" name="tab" value="questions"><label>Result<select name="status">${selectOptions([['selected','Selected for assignment'],['missed','Incorrect, partial & unanswered'],['incorrect','Incorrect'],['partial','Partial credit'],['unanswered','Unanswered'],['correct','Correct'],['pending','Grading pending'],['excluded','Not scored'],['all','All results']],status)}</select></label>${data.kind === 'student' ? `<label>Exam<select name="exam"><option value="">All exams</option>${selectOptions(exams,route.exam)}</select></label>` : ''}<label>Topic or section<select name="topic"><option value="">All topics</option>${selectOptions(topics.map(t=>[t,t === 'Topic not recorded' ? 'Without topic tags' : insightTopicLabel(t)]),route.topic)}</select></label><label>Find a question<input type="search" name="q" value="${escapeHtml(route.q || '')}" autocomplete="off" placeholder="Search question text…"></label><button class="button button-secondary button-compact" type="submit">Apply filters</button><a href="${currentInsightUrl({tab:'questions',page:1,q:'',exam:'',topic:'',status:'all'})}">Clear filters</a></form>`;
+}
+function insightReferenceMarkup(q) {
+  const spec = q.answer_spec || {};
+  const reference = Number.isInteger(spec.correct_index) ? q.choices?.[spec.correct_index] : spec.answer || spec.accepted?.[0];
+  return `<details><summary>Reference answer & scoring</summary><p class="insight-prose">${escapeHtml(reference || 'No reference answer recorded.')}</p><p>${escapeHtml(q.explanation || '')}</p>${spec.rubric ? `<p>${escapeHtml(spec.rubric)}</p>` : ''}${spec.rubric_criteria ? `<ol>${spec.rubric_criteria.map(c=>`<li>${escapeHtml(c)}</li>`).join('')}</ol>` : ''}${spec.labeled_parts ? `<ul>${Object.entries(spec.labeled_parts).map(([key,part])=>`<li><strong>Part ${escapeHtml(key)}:</strong> ${escapeHtml(part.rubric)}</li>`).join('')}</ul>` : ''}</details>`;
+}
+function insightQuestionIdentity(question) {
+  return question.question_id == null ? `response:${question.response_id}` : `question:${question.question_id}`;
+}
+function uniqueAssignableInsightQuestions(questions) {
+  const seen=new Set();
+  return questions.filter(q=>{
+    const key=insightQuestionIdentity(q);
+    if(!q.assignable || seen.has(key)) return false;
+    seen.add(key);return true;
+  });
+}
+function selectInsightQuestions(workspace,questions,allQuestions=state.insightEvidence?.questions || questions) {
+  const seen=new Set(allQuestions.filter(q=>workspace.selected.has(q.response_id)).map(insightQuestionIdentity));
+  for(const q of questions) {
+    const key=insightQuestionIdentity(q);
+    if(!q.assignable || workspace.selected.has(q.response_id) || seen.has(key)) continue;
+    if(workspace.selected.size>=100) break;
+    workspace.selected.add(q.response_id);seen.add(key);
+  }
+}
+function insightQuestionPanel(data,route,workspace) {
+  const filtered = filteredInsightQuestions(data,route);const page = insightPaged(filtered,route);
+  const eligible=uniqueAssignableInsightQuestions(filtered);
+  const union=new Set([...data.questions.filter(q=>workspace.selected.has(q.response_id)).map(insightQuestionIdentity),...eligible.map(insightQuestionIdentity)]);
+  const allFit=union.size<=100;
+  const pageEligible=page.rows.filter(q=>q.assignable).length;
+  return `<h2>Question review</h2>${insightQuestionFilters(data,route)}${data.kind === 'student' && data.can_assign ? `<div class="insight-selection-bar"><span id="insight-selected-total" role="status">${workspace.selected.size} selected for an assignment</span><div><button type="button" class="button button-secondary button-compact" data-select-all-missed ${eligible.length ? '' : 'disabled'}>${allFit ? `Select all eligible questions (${eligible.length})` : `Select up to 100 eligible questions`}</button><button type="button" class="button button-secondary button-compact" data-select-missed ${pageEligible ? '' : 'disabled'}>Select this page (${pageEligible})</button><button type="button" class="button button-secondary button-compact" data-clear-missed>Clear selection</button><a class="button button-dark button-compact" data-build-assignment-link href="${currentInsightUrl({tab:'assignments',page:1})}">Build assignment (${workspace.selected.size})</a></div></div>${!allFit ? '<p class="insights-status">An assignment can contain up to 100 questions. Filter by exam or topic to select a smaller group.</p>' : ''}` : ''}${page.rows.length ? page.rows.map((q,index)=>insightQuestionMarkup(q,page.start+index,data,workspace)).join('') : `<p>No questions match these filters.</p><a href="${currentInsightUrl({status:'all',exam:'',topic:'',q:'',page:1})}" class="insight-link">Show all questions</a>`}${insightPagination(page)}`;
+}
+function insightAssignmentHistory(data) {
+  const assignments = data.assignments || [];
+  const page = insightPaged(assignments);
+  return `<h2>Assigned practice</h2>${page.rows.length ? page.rows.map(a=>`<article class="insight-assignment"><strong>${escapeHtml(a.title)}</strong><p>${escapeHtml(insightStatus(a))} · ${a.question_count} questions · ${a.duration_minutes} minutes${a.due_at ? ` · Due ${escapeHtml(new Date(a.due_at).toLocaleString())}` : ''}</p><p>${escapeHtml(a.instructions)}</p>${a.score!=null ? `<p><strong>${insightNum(a.score)} / ${insightNum(a.max_score)} points</strong></p>` : ''}${a.submitted_at || a.score!=null ? insightReviewLink(data,{exam:a.exam_id,status:'all'},'Review assignment answers') : ''}${a.startable && data.can_assign ? `<button type="button" class="button button-secondary button-compact" data-retire-individual="${a.id}">Retire assignment</button>` : ''}</article>`).join('') : '<p>No individual assignments yet.</p>'}${insightPagination(page)}`;
+}
+function renderInsightEvidence() {
+  const data = state.insightEvidence;if (!data) return;
+  const route = parseInsightRoute() || {};
+  const workspace = insightWorkspace(data);
+  const tabs = data.kind === 'student' ? [['overview','Overview'],['exams',`Exams (${data.counts?.attempts ?? data.attempts.length})`],['courses',`Courses (${data.counts?.lessons ?? data.lessons.length})`],['questions','Question review'],['assignments',`Assignments (${data.counts?.assignments ?? data.assignments.length})`]] : data.kind === 'exam' ? [['overview','Overview'],['questions',`Questions (${data.questions.length})`]] : [['overview','Overview'],['students',`Students (${data.learners.length})`],['checks',`Knowledge checks (${data.checkpoints.length})`]];
+  const tab = tabs.some(([key])=>key === route.tab) ? route.tab : 'overview';
+  let body = '';
+  if (data.kind === 'lesson') body = insightLessonPanel(data,route,tab);
+  else if (tab === 'overview') body = insightCoachingSummary(data);
+  else if (tab === 'exams') body = insightExamHistory(data,route);
+  else if (tab === 'courses') body = insightStudentCourses(data,route);
+  else if (tab === 'questions') body = insightQuestionPanel(data,route,workspace);
+  else if (tab === 'assignments') body = `${data.can_assign ? insightAssignmentBuilder(data,workspace) : ''}${insightAssignmentHistory(data)}`;
+  $('insights-detail').innerHTML = `${insightBreadcrumbs(data)}<header class="insights-detail-head"><div><p class="kicker">${data.kind === 'student' ? 'Student progress' : data.kind === 'exam' ? 'Exam progress' : 'Course progress'}</p><h1 tabindex="-1">${escapeHtml(data.title)}</h1></div><button type="button" class="button button-secondary button-compact" data-insight-refresh>Refresh progress</button></header>${insightTabs(tabs,tab)}<section class="insight-tab-panel" aria-label="${escapeHtml(tabs.find(([key])=>key === tab)[1])}">${body}</section>`;
+  if (tab === 'assignments' && workspace.reviewed) showInsightAssignmentPreview();
+}
+
+function insightStudentAnswerMarkup(q) {
+  return (q.responses || []).map(r=>`<div class="insight-student-answer"><p class="insights-status">Attempt ${r.attempt_id} · ${escapeHtml(r.state)} · ${r.state==='pending' || r.state==='excluded' ? 'Not included in accuracy' : `${r.earned} / ${r.possible} points`} · ${insightSeconds(r.seconds)}</p><h2>Student answer</h2><p class="insight-prose">${escapeHtml(insightAnswer(r.answer,q.choices))}</p><h2>Grading feedback</h2><div class="insight-prose">${insightGradingFeedback(r,q.answer_spec)}</div></div>`).join('');
+}
+function insightQuestionMarkup(q,index,data,workspace) { return `<details class="insight-question"><summary><span class="insight-question-title">${escapeHtml(q.stem)}</span><span class="insight-question-meta">${escapeHtml(q.exam_title || data.title)} · Question ${(q.position ?? index) + 1} · ${insightPercent(q.stats.score_pct)}</span></summary>
+      ${data.kind === 'student' && data.can_assign ? (q.assignable ? `<label class="insight-select"><input type="checkbox" name="targeted-response" value="${q.response_id}" ${workspace.selected.has(q.response_id) ? 'checked' : ''}> Add to assignment</label>` : `<p class="insights-status">Unavailable for assignment: ${escapeHtml(q.assignment_blocked_reason || 'No finalized missed answer')}</p>`) : ''}
+      ${renderQuestionAssets(q.assets)}${q.presentation?.context ? `<p class="insight-prose">${escapeHtml(q.presentation.context)}</p>` : ''}
+      ${q.presentation?.table ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr>${(q.presentation.table.headers || []).map(h=>`<th>${escapeHtml(h)}</th>`).join('')}</tr></thead><tbody>${(q.presentation.table.rows || []).map(r=>`<tr>${r.map(v=>`<td>${escapeHtml(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+      ${data.kind==='student' ? '' : insightStats(q.stats)}
+      ${data.kind!=='student' && q.wrong_answers?.length ? `<p><strong>Most common missed responses:</strong></p><ul>${q.wrong_answers.map(w=>`<li>${escapeHtml(w.answer)} — ${w.count} student${w.count === 1 ? '' : 's'}</li>`).join('')}</ul>` : ''}
+      ${data.kind==='student' ? insightStudentAnswerMarkup(q) : `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr><th>Student / source</th><th>Answer</th><th>Result</th><th>Time</th><th>Feedback</th></tr></thead><tbody>${q.responses.map(r => `<tr><td><button type="button" class="insight-link" data-insight-kind="students" data-insight-id="${r.student_id}">${escapeHtml(r.student_name)}</button><small>${escapeHtml(r.exam_title)} · Attempt ${r.attempt_id}</small></td><td class="insight-prose">${escapeHtml(insightAnswer(r.answer, q.choices))}</td><td>${escapeHtml(r.state)}<small>${r.state === 'pending' || r.state === 'excluded' ? 'Not included in accuracy' : `${r.earned} / ${r.possible}`}</small></td><td>${insightSeconds(r.seconds)}</td><td>${insightGradingFeedback(r, q.answer_spec)}</td></tr>`).join('')}</tbody></table></div>`}
+
+      ${insightReferenceMarkup(q)}</details>`; }
+function selectedInsightQuestions() {
+  const data = state.insightEvidence;
+  return (data?.questions || []).filter(q=>insightWorkspace(data).selected.has(q.response_id));
+}
+function insightAssignmentBuilder(data,workspace) {
+  const draft = workspace.draft;
+  const selected = selectedInsightQuestions();
+  return `<form id="individual-assignment-form" class="insight-builder"><h2>Assign practice to ${escapeHtml(data.title)}</h2><p id="individual-selection-count" role="status">${selected.length} questions selected</p>${workspace.notice ? `<p role="status">${escapeHtml(workspace.notice)}</p>` : ''}<p><a class="insight-link" href="${currentInsightUrl({tab:'questions',status:selected.length ? 'selected' : 'missed',page:1})}">${selected.length ? 'Review or change selected questions' : 'Choose missed questions'}</a></p><div class="insight-form-grid"><label>Assignment name<input name="title" autocomplete="off" value="${escapeHtml(draft.title || `${data.title} — review practice`)}" required minlength="3" maxlength="200"></label><label>Time limit (minutes)<input name="duration_minutes" type="number" inputmode="numeric" min="1" max="180" value="${escapeHtml(draft.duration_minutes || '20')}" required></label><label>Due date (optional)<input name="due_at" type="datetime-local" value="${escapeHtml(draft.due_at || '')}"><small>Your local time</small></label></div><label>Instructions<textarea name="instructions" rows="3" maxlength="5000" autocomplete="off" placeholder="For example: show calculation steps and explain your corrections…">${escapeHtml(draft.instructions || '')}</textarea></label><p class="insights-status">Only ${escapeHtml(data.title)} can open this assignment. Answers start blank, and the timer runs continuously.</p><button type="button" class="button button-secondary" data-preview-individual>Preview assignment</button><div id="individual-assignment-preview" ${workspace.reviewed ? '' : 'hidden'}></div><button type="submit" class="button button-dark" id="individual-assignment-submit" ${workspace.reviewed ? '' : 'hidden'}>Assign to ${escapeHtml(data.title)}</button><p id="individual-assignment-message" role="status"></p></form>`;
+}
+function invalidateIndividualPreview() {
+  const workspace = insightWorkspace();workspace.reviewed = false;workspace.requestKey = null;workspace.dirty = true;
+  const button = $('individual-assignment-submit');if(button) button.hidden = true;
+  if ($('individual-assignment-preview')) $('individual-assignment-preview').hidden = true;
+  if ($('individual-selection-count')) $('individual-selection-count').textContent = `${selectedInsightQuestions().length} questions selected`;
+  if ($('insight-selected-total')) $('insight-selected-total').textContent = `${workspace.selected.size} selected for an assignment`;
+  document.querySelectorAll('[data-build-assignment-link]').forEach(el=>{el.textContent=`Build assignment (${workspace.selected.size})`;});
+}
+function showInsightAssignmentPreview() {
+  const selected = selectedInsightQuestions();const workspace = insightWorkspace();
+  const index = Math.max(0,Math.min(workspace.previewIndex || 0,selected.length-1));
+  const q = selected[index];if(!q) return;
+  const preview = $('individual-assignment-preview');if(!preview) return;
+  preview.hidden = false;
+  preview.innerHTML = `<h2>Assignment preview</h2><p>${selected.length} questions · ${escapeHtml(workspace.draft.duration_minutes || '20')} minutes · ${insightNum(selected.reduce((sum,row)=>sum+row.possible,0))} points</p><p class="insight-prose">${escapeHtml(workspace.draft.instructions || '')}</p><div class="insight-preview-pager"><span>Question ${index+1} of ${selected.length}</span><div><button type="button" class="button button-secondary button-compact" data-preview-index="${index-1}" ${index ? '' : 'disabled'}>Previous question</button><button type="button" class="button button-secondary button-compact" data-preview-index="${index+1}" ${index < selected.length-1 ? '' : 'disabled'}>Next question</button></div></div><p><strong>${escapeHtml(q.stem)}</strong></p>${renderQuestionAssets(q.assets)}${q.presentation?.context ? `<p class="insight-prose">${escapeHtml(q.presentation.context)}</p>` : ''}${q.presentation?.table ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr>${(q.presentation.table.headers || []).map(h=>`<th>${escapeHtml(h)}</th>`).join('')}</tr></thead><tbody>${(q.presentation.table.rows || []).map(row=>`<tr>${row.map(value=>`<td>${escapeHtml(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}${q.choices?.length ? `<ol>${q.choices.map(c=>`<li>${escapeHtml(c)}</li>`).join('')}</ol>` : ''}<p class="insights-status">${q.possible} points · From ${escapeHtml(q.exam_title)}. Previous answers will not appear.</p>`;
+}
+$('content-insights')?.addEventListener('change',event=>{
+  const checkbox = event.target.closest('[name="targeted-response"]');
+  if (checkbox) {
+    const workspace = insightWorkspace();const id=Number(checkbox.value);
+    if (checkbox.checked && workspace.selected.size >= 100) {checkbox.checked=false;toast('Choose up to 100 questions per assignment.');return;}
+    if (checkbox.checked) {
+      const rows=state.insightEvidence?.questions || [];
+      const current=rows.find(q=>q.response_id===id);
+      const duplicate=current && rows.find(q=>q.response_id!==id && workspace.selected.has(q.response_id) && insightQuestionIdentity(q)===insightQuestionIdentity(current));
+      if(duplicate) {
+        workspace.selected.delete(duplicate.response_id);
+        const previous=document.querySelector(`[name="targeted-response"][value="${duplicate.response_id}"]`);
+        if(previous) previous.checked=false;
+      }
+      workspace.selected.add(id);
+    } else workspace.selected.delete(id);
+    invalidateIndividualPreview();
+  }
+});
+$('content-insights')?.addEventListener('input',event=>{
+  if(event.target.closest('#individual-assignment-form')) {saveInsightDraft();invalidateIndividualPreview();}
+});
+$('content-insights')?.addEventListener('click',async event=>{
+  const refresh = event.target.closest('[data-insight-refresh]');
+  if(refresh) {refresh.disabled=true;saveInsightDraft();await syncInsightRoute({refresh:true});return;}
+  const legacy = event.target.closest('[data-insight-kind]');
+  if(legacy) {event.preventDefault();await openInsightEvidence(legacy.dataset.insightKind,Number(legacy.dataset.insightId));return;}
+  if(event.target.closest('[data-insight-back]')) {await navigateInsight(insightUrl(state.insightsDetail?.event.id));return;}
+  if(event.target.closest('[data-close-insight-detail]')) {await navigateInsight('#insights');return;}
+  if(event.target.closest('[data-select-all-missed]')) {
+    const workspace=insightWorkspace();
+    const eligible=filteredInsightQuestions(state.insightEvidence).filter(q=>q.assignable);
+    selectInsightQuestions(workspace,eligible);
+    renderInsightEvidence();invalidateIndividualPreview();
+    toast(`${workspace.selected.size} questions selected for the assignment.`);return;
+  }
+  if(event.target.closest('[data-select-missed]')) {
+    const workspace=insightWorkspace();const data=state.insightEvidence;
+    const page=insightPaged(filteredInsightQuestions(data));
+    selectInsightQuestions(workspace,page.rows,data.questions);
+    renderInsightEvidence();invalidateIndividualPreview();return;
+  }
+  if(event.target.closest('[data-clear-missed]')) {insightWorkspace().selected.clear();renderInsightEvidence();invalidateIndividualPreview();return;}
+  const previewPage=event.target.closest('[data-preview-index]');
+  if(previewPage) {insightWorkspace().previewIndex=Number(previewPage.dataset.previewIndex);showInsightAssignmentPreview();return;}
+  if(event.target.closest('[data-preview-individual]')) {
+    const form=$('individual-assignment-form');const selected=selectedInsightQuestions();
+    if(!form.reportValidity() || !selected.length || selected.length>100) {$('individual-assignment-message').textContent='Choose 1–100 questions in Question review, then preview the assignment.';return;}
+    saveInsightDraft();const workspace=insightWorkspace();workspace.reviewed=true;workspace.previewIndex=0;
+    showInsightAssignmentPreview();$('individual-assignment-submit').hidden=false;
+    $('individual-assignment-message').textContent='Check the questions, then assign when ready.';return;
+  }
+  const retire=event.target.closest('[data-retire-individual]');
+  if(retire) {
+    if(!await confirmDialog({title:'Retire this assignment?',body:'No new attempts can start. Saved answers and results stay available.',confirmLabel:'Retire assignment',cancelLabel:'Keep assignment'})) return;
+    retire.disabled=true;
+    try {const data=state.insightEvidence;await api(`/content/insights/${data.event_id}/students/${data.id}/assignments/${retire.dataset.retireIndividual}/retire`,{method:'POST'});await refreshInsightEvidence('assignments');toast('Assignment retired. Saved work is preserved.');}
+    catch(error){toast(error.message);retire.disabled=false;}
+  }
+});
+$('content-insights')?.addEventListener('submit',async event=>{
+  const filter=event.target.closest('[data-insight-filter-form]');
+  if(filter) {
+    event.preventDefault();const values=new FormData(filter);
+    await navigateInsight(currentInsightUrl({tab:values.get('tab') || (parseInsightRoute()?.tab || 'students'),page:1,
+      q:String(values.get('q') || '').trim(),exam:String(values.get('exam') || ''),topic:String(values.get('topic') || ''),status:String(values.get('status') || '')}));return;
+  }
+  if(event.target.id !== 'individual-assignment-form') return;
+  event.preventDefault();const workspace=insightWorkspace();if(!workspace.reviewed) return;
+  const selected=selectedInsightQuestions();if(!selected.length) return;
+  const data=state.insightEvidence;saveInsightDraft();const draft=workspace.draft;
+  const button=$('individual-assignment-submit');setBusy(button,true,'Assigning…');
+  workspace.requestKey ||= crypto.randomUUID();
+  try {
+    await api(`/content/insights/${data.event_id}/students/${data.id}/assignments`,{method:'POST',body:JSON.stringify({
+      title:draft.title,duration_minutes:Number(draft.duration_minutes),instructions:draft.instructions,
+      due_at:draft.due_at ? new Date(draft.due_at).toISOString() : null,
+      response_ids:selected.map(q=>q.response_id),request_key:workspace.requestKey,
+    })});
+    workspace.selected.clear();workspace.draft={};workspace.dirty=false;workspace.reviewed=false;workspace.requestKey=null;
+    await refreshInsightEvidence('assignments');toast(`Assignment ready for ${data.title}.`);
+  }catch(error){$('individual-assignment-message').textContent=error.message;setBusy(button,false);}
+});
+$('content-insights')?.addEventListener('click',event=>{
+  const link=event.target.closest('a[href^="#insights"]');
+  if(!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button>0) return;
+  event.preventDefault();navigateInsight(link.getAttribute('href')).catch(error=>toast(error.message));
+});
+$('insights-search')?.addEventListener('input',()=>{
+  history.replaceState(null,'',insightUrl(null,null,null,{q:$('insights-search').value,page:1}));renderContentInsights();
+});
+window.addEventListener('beforeunload',event=>{
+  if([...insightWorkspaces.values()].some(workspace=>workspace.dirty)) {event.preventDefault();event.returnValue='';}
 });
 
 function updateContentTabBadges() {
@@ -2423,7 +3173,7 @@ async function loadContentOperations(button = null) {
     // review queue held 24 lessons and the page rendered none of them, because a scorecard
     // nobody was waiting for had not come back yet.
     const [coverage, lessons, queue, calibration, challenges] = (await Promise.allSettled([
-      api('/content/source-coverage'), api('/content/lessons/review-queue'),
+      api('/content/source-coverage'), api('/content/lessons/review-queue?compact=true'),
       api('/content/questions/review-queue?limit=1000'), api('/content/questions/calibration-queue'),
       api('/content/challenges'),
     ])).map(result => result.status === 'fulfilled' ? result.value : null);
@@ -2774,11 +3524,11 @@ function renderCoachDashboard() {
     <td>${student.completed_assignments} / ${student.total_assignments}</td>
     <td>${student.average_score_ratio == null ? '—' : `${Math.round(student.average_score_ratio * 100)}%`}</td>
     <td>${student.open_remediation_cases}</td>
-    <td><span class="status-pill${student.attention ? ' attention' : ''}">${student.attention ? 'Needs attention' : 'On track'}</span></td>
+    <td><span class="status-pill${student.attention ? ' attention' : ''}">${student.attention ? 'Needs attention' : student.average_score_ratio == null ? 'No graded exams yet' : 'On track'}</span></td>
     <td><button class="button button-secondary button-compact" type="button" data-manage-accommodation="${student.id}">${student.accommodation_active ? `${student.time_multiplier}× Plan` : 'Set Plan'}</button></td>
   </tr>`).join('');
   $('coach-assignment-empty').hidden = dashboard.assignment_rows.length > 0;
-  $('coach-assignment-list').innerHTML = dashboard.assignment_rows.map(assignment => `<article class="assignment-row surface"><div><h3>${escapeHtml(assignment.title)}</h3><p>Team assignment · Reviewed exam</p></div><span class="assignment-date">${escapeHtml(formatDate(assignment.due_at))}</span></article>`).join('');
+  $('coach-assignment-list').innerHTML = dashboard.assignment_rows.map(assignment => `<article class="assignment-row surface"><div><h3>${escapeHtml(assignment.title)}</h3><p>Team assignment</p></div><span class="assignment-date">${escapeHtml(formatDate(assignment.due_at))}</span></article>`).join('');
   $('assignment-team').innerHTML = state.teams.map(team => `<option value="${team.id}">${escapeHtml(team.name)} · Division ${escapeHtml(team.division)}</option>`).join('');
   $('assignment-exam').innerHTML = state.exams.map(exam => `<option value="${exam.id}">${escapeHtml(exam.release_label)} · ${escapeHtml(exam.event)} · ${escapeHtml(exam.title)}</option>`).join('');
   $('show-assignment-form').disabled = !state.teams.length || !state.exams.length;
@@ -2789,32 +3539,21 @@ function setAppLoading(on) {
   if (bar) bar.hidden = !on;
 }
 
-async function loadApplication() {
-  $('logout').hidden = false;
-  setAppLoading(true);
-  $('app-error').hidden = true;
-  loadNotifications().catch(error => toast(`Notifications could not load. ${error.message}`));
-  clearInterval(state.notificationTimer);
-  state.notificationTimer = setInterval(() => {
-    if (state.token) loadNotifications().catch(() => {});
-  }, 60_000);
-  const roleMode = configureRoleNavigation();
-  const pathCourse = coursePathEvent();
-  const contentPreview = roleMode === 'content' && Boolean(pathCourse);
-  const initialRoute = pathCourse ? 'learn' : location.hash.slice(1).split('?')[0];
-  showView(contentPreview ? 'learn' : roleMode === 'content' ? 'content' : roleMode === 'coach' ? 'coach' : roleMode === 'parent' ? 'parent' : initialRoute === 'learn' ? 'learn' : initialRoute === 'practice' ? 'practice' : initialRoute === 'errors' ? 'errors' : 'dashboard', false);
-  if (roleMode === 'student') $('today-copy').textContent = 'Loading your study plan…';
-  try {
-    if (roleMode === 'parent') {
-      await loadParentMaterials();
-      await loadParentRelationships();
-    } else if (roleMode === 'content' && !contentPreview) {
-      setContentTab(state.contentTab);
+let staffWorkspacePromise = null;
+async function ensureStaffWorkspace() {
+  if(state.staffWorkspaceLoaded) return;
+  if(staffWorkspacePromise) return staffWorkspacePromise;
+  const userId=state.user?.id;
+  if(!STAFF_ROLES.includes(state.user?.role)) return;
+  staffWorkspacePromise=(async()=>{
+    setAppLoading(true);
+    try {
       const [events, coverage, lessons, queue, calibration, challenges] = (await Promise.allSettled([
-        api('/events'), api('/content/source-coverage'), api('/content/lessons/review-queue'),
+        api('/events'), api('/content/source-coverage'), api('/content/lessons/review-queue?compact=true'),
         api('/content/questions/review-queue?limit=1000'), api('/content/questions/calibration-queue'),
         api('/content/challenges'),
       ])).map(result => result.status === 'fulfilled' ? result.value : null);
+      if(state.user?.id!==userId) return;
       state.events = events || state.events || [];
       state.sourceCoverage = coverage?.scorecards || [];
       state.lessonReviewQueue = lessons || [];
@@ -2842,6 +3581,41 @@ async function loadApplication() {
       if (state.user.role === 'admin') { $('people-workspace').hidden = false; await loadPeople(); }
       $('answerkey-workspace').hidden = false;
       await loadAnswerKeys();
+      state.staffWorkspaceLoaded=true;
+    } finally {setAppLoading(false);}
+  })();
+  try {await staffWorkspacePromise;} finally {staffWorkspacePromise=null;}
+}
+
+async function loadApplication() {
+  state.studentDataBooting=true;
+  $('logout').hidden = false;
+  setAppLoading(true);
+  $('app-error').hidden = true;
+  loadNotifications().catch(error => toast(`Notifications could not load. ${error.message}`));
+  clearInterval(state.notificationTimer);
+  state.notificationTimer = setInterval(() => {
+    if (state.token) loadNotifications().catch(() => {});
+  }, 60_000);
+  const roleMode = configureRoleNavigation();
+  const pathCourse = coursePathEvent();
+  const contentPreview = roleMode === 'content' && Boolean(pathCourse) && !/^#(?:content|insights)(?:[/?]|$)/.test(location.hash);
+  const hashRoute = location.hash.slice(1).split('?')[0];
+  const initialRoute = ['practice', 'learn'].includes(hashRoute) ? hashRoute : pathCourse ? 'learn' : hashRoute;
+  showView(contentPreview ? 'learn' : roleMode === 'content' ? 'content' : roleMode === 'coach' ? 'coach' : roleMode === 'parent' ? 'parent' : initialRoute === 'learn' ? 'learn' : initialRoute === 'practice' ? 'practice' : initialRoute === 'errors' ? 'errors' : initialRoute === 'assignments' ? 'assignments' : initialRoute.startsWith('results') ? 'results' : 'dashboard', false);
+  if (roleMode === 'student') {$('today-copy').textContent = 'Loading your study plan…';loadStudentAssignments();}
+  try {
+    if (roleMode === 'parent') {
+      await loadParentMaterials();
+      await loadParentRelationships();
+    } else if (roleMode === 'content' && !contentPreview) {
+      if (initialRoute.startsWith('insights')) state.contentTab = 'insights';
+      if (initialRoute === 'content') {
+        const wanted = new URLSearchParams(location.hash.split('?')[1] || '').get('tab');
+        if (['overview','lessons','intake','questions','videos','releases','coverage','ops'].includes(wanted)) state.contentTab=wanted;
+      }
+      setContentTab(state.contentTab,{updateRoute:false});
+      if(state.contentTab!=='insights') await ensureStaffWorkspace();
     } else if (roleMode === 'coach') {
       const [events, exams, coachDashboard, teams] = await Promise.all([api('/events'), api('/exams'), api('/coach/dashboard'), api('/teams')]);
       state.events = events || state.events || [];
@@ -2851,7 +3625,7 @@ async function loadApplication() {
       renderCoachDashboard();
     } else {
       const [events, exams, dashboard, accommodation] = await Promise.all([
-        api('/events'), api('/exams'), Promise.resolve(null), api('/me/accommodations'),
+        api('/events'), Promise.resolve([]), Promise.resolve(null), api('/me/accommodations'),
       ]);
       state.events = events || state.events || [];
       state.exams = exams;
@@ -2885,26 +3659,27 @@ async function loadApplication() {
       if (requestedEvent) localStorage.setItem('activeEventSlug', requestedEvent.slug);
       const selectedEvent = activeEvent();
       if (selectedEvent) {
-        [state.lessons, state.practiceSets, state.activeTaxonomy, state.materials, state.dashboard, state.courseMap] = await Promise.all([
+        const practice = initialRoute==='practice' || location.hash.startsWith('#lab=');
+        const needsMap = (practice && subjectKeyOf(selectedEvent.slug)==='dynamic-planet') || initialRoute==='learn' || Boolean(pathCourse) || location.hash.startsWith('#lesson=');
+        [state.lessons, state.practiceSets, state.activeTaxonomy, state.materials, state.dashboard, state.courseMap, state.exams] = await Promise.all([
           api(`/events/${selectedEvent.id}/lessons`),
           api(`/events/${selectedEvent.id}/practice-sets`),
-          subjectKeyOf(state.activeEventSlug) === 'entomology'
-            ? api(`/events/${selectedEvent.id}/taxonomy`)
-            : Promise.resolve(null),
-          api(`/events/${selectedEvent.id}/materials`).catch(() => ({ materials: [] })),
+          practice && subjectKeyOf(state.activeEventSlug)==='entomology' ? api(`/events/${selectedEvent.id}/taxonomy`) : Promise.resolve(null),
+          Promise.resolve({materials:[],deferred:true}),
           api(`/student/dashboard?event_slug=${encodeURIComponent(selectedEvent.slug)}`),
-          api(`/courses/${selectedEvent.season}/${encodeURIComponent(selectedEvent.slug)}`).catch(error => {
-            if (error.status === 404) return null;
-            throw error;
-          }),
+          needsMap ? api(`/courses/${selectedEvent.season}/${encodeURIComponent(selectedEvent.slug)}`).catch(error=>{
+            if(error.status===404) return null;throw error;
+          }) : Promise.resolve(null),
+          practice ? api(`/exams?event_id=${selectedEvent.id}`) : Promise.resolve([]),
         ]);
+        state.studentCatalog={slug:selectedEvent.slug,learn:needsMap,practice};
       } else {
         state.lessons = [];
         state.practiceSets = [];
         state.materials = { materials: [] };
         state.courseMap = null;
       }
-      $('today-copy').textContent = 'Build confidence one focused session at a time.';
+      $('today-copy').textContent = 'Continue your courses, assignments, or practice.';
       updateDashboard();
       renderSubjectShell();
       // Courses and Practice are scoped to the chosen subject; with none chosen yet they
@@ -2917,7 +3692,8 @@ async function loadApplication() {
           await openLesson(lessonId);
         }
       } else if (pathCourse?.contentType === 'lesson' && pathCourse.contentSlug) {
-        const lesson = state.lessons.find(item => item.slug === pathCourse.contentSlug);
+        const lesson = state.lessons.find(item => item.slug === pathCourse.contentSlug)
+          || await api(`/events/${selectedEvent.id}/lessons/lookup/${encodeURIComponent(pathCourse.contentSlug)}`);
         if (lesson) {
           showView('learn', false);
           await openLesson(lesson.id);
@@ -2933,12 +3709,14 @@ async function loadApplication() {
         }
       }
     }
+    if (viewAllowed('results') && /^#results\/attempts\/[1-9]\d*/.test(location.hash)) await loadReview(Number(location.hash.match(/attempts\/(\d+)/)[1]), null, {updateUrl:false});
   } catch (error) {
     if (state.token) {
       $('app-error-detail').textContent = ` ${error.message || 'Please try again.'}`;
       $('app-error').hidden = false;
     }
   } finally {
+    state.studentDataBooting=false;
     setAppLoading(false);
   }
 }
@@ -2950,7 +3728,7 @@ function setStudentView(on) {
   else sessionStorage.removeItem('studentView');
   // The route is part of the mode: staying on #content while previewing would show the review
   // workspace with student navigation around it.
-  window.location.hash = on ? '#overview' : '#content';
+  history.pushState(null,'',on ? '/#overview' : '/#content');
   loadApplication();
 }
 
@@ -3001,7 +3779,7 @@ $('subject-list').addEventListener('click', event => {
 $('lesson-review-filters').addEventListener('click', event => {
   const button = event.target.closest('[data-lesson-filter]');
   if (!button) return;
-  state.lessonFilter = button.dataset.lessonFilter;
+  state.lessonFilter = button.dataset.lessonFilter;state.lessonReviewPage=1;
   renderLessonReviewQueue();
 });
 $('question-review-controls').addEventListener('click', event => {
@@ -3131,7 +3909,7 @@ $('lesson-review-queue').addEventListener('click', async event => {
         notes,
       }),
     });
-    state.lessonReviewQueue = await api('/content/lessons/review-queue');
+    state.lessonReviewQueue = await api('/content/lessons/review-queue?compact=true');
     renderLessonReviewQueue();
     toast('Lesson review decision saved.');
   } catch (error) {
@@ -3347,10 +4125,7 @@ document.addEventListener('click', event => {
   }
   const lessonSection = event.target.closest('[data-lesson-block]');
   if (lessonSection && state.currentLesson) {
-    state.lessonStepIndex = stepForBlock(Number(lessonSection.dataset.lessonBlock));
-    saveCurrentLessonProgress(false)
-      .then(renderLessonBlock)
-      .catch(error => toast(error.message));
+    goToLessonBlock(Number(lessonSection.dataset.lessonBlock)).catch(error => toast(error.message));
   }
   const practiceButton = event.target.closest('[data-start-practice-set]');
   if (practiceButton) openPracticeLab(Number(practiceButton.dataset.startPracticeSet), practiceButton.dataset.practiceMode);
@@ -3381,7 +4156,7 @@ document.addEventListener('keydown', event => {
 $('start-featured-lesson').addEventListener('click', () => {
   if (state.featuredLessonId) return openLesson(state.featuredLessonId);
   selectSubject(state.activeEventSlug, 'practice').then(() => {
-    $('materials-block')?.scrollIntoView({ behavior: preferredScrollBehavior(), block: 'start' });
+    selectPracticeSection('sources');
   }).catch(error => toast(error.message));
 });
 $('lessons-empty')?.addEventListener('click', event => {
@@ -3396,12 +4171,12 @@ $('overview-practice-button').addEventListener('click', () => {
 });
 $('learn-resources-button')?.addEventListener('click', () => {
   selectSubject(state.activeEventSlug, 'practice').then(() => {
-    $('materials-block')?.scrollIntoView({ behavior: preferredScrollBehavior(), block: 'start' });
+    selectPracticeSection('sources');
   }).catch(error => toast(error.message));
 });
 $('dashboard-resources-button').addEventListener('click', () => {
   selectSubject(state.activeEventSlug, 'practice').then(() => {
-    $('materials-block')?.scrollIntoView({ behavior: preferredScrollBehavior(), block: 'start' });
+    selectPracticeSection('sources');
   }).catch(error => toast(error.message));
 });
 
@@ -3415,7 +4190,7 @@ async function openPracticeLab(id, mode = 'study') {
     });
     $('practice-catalog').hidden = true;
     $('practice-runner').hidden = false;
-    history.replaceState(null, '', `#lab=${id}&mode=${mode}&event=${encodeURIComponent(state.activeEventSlug)}`);
+    pushAppUrl(`/#lab=${id}&mode=${mode}&event=${encodeURIComponent(state.activeEventSlug)}`);
     renderPracticeItem();
   } catch (error) { toast(error.message); }
   finally { setBusy(opener, false); }
@@ -3477,7 +4252,7 @@ function renderPracticeItem() {
   }
   $('practice-item').className = 'practice-item surface';
   const experience = eventExperience();
-  $('practice-item').innerHTML = `<p class="kicker">${escapeHtml(experience.itemLabel)} ${session.current_index + 1}</p><h1 id="practice-runner-title">Analyze the Evidence</h1><p class="block-lede">${escapeHtml(item.prompt)}</p>${practiceFiguresMarkup(item)}<div class="evidence-board">${item.property_profile.map(property => `<div class="evidence-tile"><span>${escapeHtml(property.label)}</span><strong>${escapeHtml(property.value)}</strong></div>`).join('')}</div><form id="practice-answer-form"><fieldset class="choices"><legend>Choose the conclusion best supported by all the evidence.</legend>${item.choices.map((choice, index) => `<label class="choice"><input type="radio" name="practice-answer" value="${index}" required><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit">Commit Answer</button><div id="practice-feedback" class="practice-feedback" aria-live="polite" hidden></div></form>`;
+  $('practice-item').innerHTML = `<p class="kicker">${escapeHtml(experience.itemLabel)} ${session.current_index + 1}</p><h1 id="practice-runner-title">Analyze the Evidence</h1><p class="block-lede">${escapeHtml(item.prompt)}</p>${practiceFiguresMarkup(item)}<div class="evidence-board">${item.property_profile.map(property => `<div class="evidence-tile"><span>${escapeHtml(property.label)}</span><strong>${escapeHtml(property.value)}</strong></div>`).join('')}</div><form id="practice-answer-form"><fieldset class="choices"><legend>Choose the conclusion best supported by all the evidence.</legend>${item.choices.map((choice, index) => `<label class="choice"><input type="radio" name="practice-answer" value="${index}" required><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit">Check answer</button><div id="practice-feedback" class="practice-feedback" aria-live="polite" hidden></div></form>`;
   $('practice-item').focus({ preventScroll: true });
   window.scrollTo({ top: 0, behavior: preferredScrollBehavior() });
   startPracticeTimer();
@@ -3562,7 +4337,7 @@ async function closePracticeLab() {
   $('practice-runner').hidden = true;
   $('practice-catalog').hidden = false;
   state.practiceSession = null;
-  history.replaceState(null, '', `#practice?event=${encodeURIComponent(state.activeEventSlug)}`);
+  pushAppUrl(`/#practice?event=${encodeURIComponent(state.activeEventSlug)}`);
   const event = activeEvent();
   if (event) {
     try {
@@ -3581,6 +4356,7 @@ async function openLesson(id) {
   setBusy(button, true, 'Opening Lesson…');
   try {
     state.currentLesson = await api(`/lessons/${id}/start`, { method: 'POST' });
+    if ($('lesson-reference-note')) $('lesson-reference-note').hidden = !state.currentLesson.is_reference;
     state.lessonBlockIndex = state.currentLesson.progress.status === 'completed' ? 0 : Math.min(
       state.currentLesson.progress.current_block || 0,
       state.currentLesson.content.length - 1,
@@ -3595,11 +4371,7 @@ async function openLesson(id) {
     $('learn-catalog').hidden = true;
     $('lesson-reader').hidden = false;
     const lessonSlug = state.currentLesson.slug || String(id);
-    history.replaceState(
-      null,
-      '',
-      coursePath(activeEvent(), `/lesson/${encodeURIComponent(lessonSlug)}`),
-    );
+    pushAppUrl(coursePath(activeEvent(), `/lesson/${encodeURIComponent(lessonSlug)}`));
     renderLessonBlock();
     loadLessonVideo(id);
   } catch (error) { toast(error.message); }
@@ -3695,6 +4467,7 @@ function renderLessonBlock() {
     checkpoint: renderCheckpointBlock,
     steps: renderStepsBlock,
     image_gallery: renderImageGalleryBlock,
+    reading: renderReadingBlock,
     video: renderVideoBlock,
     summary: renderSummaryBlock,
   }[block.type];
@@ -3764,7 +4537,7 @@ async function loadReviewerContext(lessonId) {
     return;
   }
   try {
-    const queue = await api('/content/lessons/review-queue');
+    const queue = await api('/content/lessons/review-queue?compact=true');
     const rows = Array.isArray(queue) ? queue : queue.items || [];
     state.reviewingLesson = rows.find(row => row.id === lessonId) || null;
   } catch { state.reviewingLesson = null; }
@@ -3806,6 +4579,7 @@ function lessonBlockLabel(block, index) {
     worked_example: 'Try it',
     checkpoint: 'Check',
     image_gallery: 'Observe',
+    reading: 'Read',
     summary: 'Review',
   };
   return block.heading || block.title || labels[block.type] || `Part ${index + 1}`;
@@ -3880,7 +4654,7 @@ function renderCheckpointBlock(block) {
     const revealed = prior.revealed || {};
     priorNote = `<h3>Both tries used</h3>${checkpointAnswerLine(revealed.correct_index, block.choices)}${revealed.explanation ? `<p>${escapeHtml(revealed.explanation)}</p>` : ''}<p>This check is recorded as missed — review the answer, then continue.</p>`;
   }
-  return `<p class="kicker">Knowledge check</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1><p class="block-lede">${escapeHtml(block.question)}</p><form class="checkpoint-form" data-checkpoint-form="${escapeHtml(block.id)}"><fieldset class="choices"${resolved ? ' disabled' : ''}><legend class="sr-only">Select one answer</legend>${block.choices.map((choice, index) => `<label class="choice"><input type="radio" name="lesson-checkpoint" value="${index}" required${prior.exhausted && index === prior.revealed?.correct_index ? ' checked' : ''}><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit"${resolved ? ' disabled' : ''}>${prior.correct ? 'Correct' : 'Check My Answer'}</button><div class="checkpoint-feedback${prior.exhausted ? ' incorrect' : ''}" aria-live="polite" ${resolved ? '' : 'hidden'}>${priorNote}</div></form>`;
+  return `<p class="kicker">Knowledge check</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1><p class="block-lede">${escapeHtml(block.question)}</p>${renderLessonImages(block.images)}<form class="checkpoint-form" data-checkpoint-form="${escapeHtml(block.id)}"><fieldset class="choices"${resolved ? ' disabled' : ''}><legend class="sr-only">Select one answer</legend>${block.choices.map((choice, index) => `<label class="choice"><input type="radio" name="lesson-checkpoint" value="${index}" required${prior.exhausted && index === prior.revealed?.correct_index ? ' checked' : ''}><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset><button class="button button-primary" type="submit"${resolved ? ' disabled' : ''}>${prior.correct ? 'Correct' : 'Check My Answer'}</button><div class="checkpoint-feedback${prior.exhausted ? ' incorrect' : ''}" aria-live="polite" ${resolved ? '' : 'hidden'}>${priorNote}</div></form>`;
 }
 
 function renderStepsBlock(block) {
@@ -3888,7 +4662,21 @@ function renderStepsBlock(block) {
 }
 
 function renderImageGalleryBlock(block) {
-  return `<p class="kicker">${escapeHtml(block.kicker || 'Visual field guide')}</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1>${block.body ? `<p class="block-lede">${escapeHtml(block.body)}</p>` : ''}<div class="image-gallery">${(block.images || []).map(img => `<figure><img src="${mediaUrl(img.url)}" alt="${escapeHtml(img.alt || img.label || 'Specimen')}" width="760" height="570" loading="lazy" decoding="async"><figcaption><strong>${escapeHtml(img.label || '')}</strong>${img.note ? `<span>${escapeHtml(img.note)}</span>` : ''}${img.attribution ? `<small>${escapeHtml(img.attribution)}${img.license ? ` · ${escapeHtml(img.license)}` : ''}</small>` : ''}</figcaption></figure>`).join('')}</div>`;
+  const compare = block.images?.length > 1 && block.images.every(img => img.slug);
+  return `<p class="kicker">${escapeHtml(block.kicker || 'Visual field guide')}</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1>${block.body ? `<p class="block-lede">${escapeHtml(block.body)}</p>` : ''}${renderLessonImages(block.images, compare)}`;
+}
+
+function renderLessonImages(images, compare = false) {
+  if (!Array.isArray(images) || !images.length) return '';
+  return `<div class="image-gallery${compare ? ' image-gallery-compare' : ''}">${images.map((img, index) => `<figure><img src="${mediaUrl(img.url)}" alt="${escapeHtml(img.alt || img.label || 'Figure')}" width="${Math.max(1,Number(img.width)||760)}" height="${Math.max(1,Number(img.height)||570)}" loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async"><figcaption><strong>${escapeHtml(img.label || '')}</strong>${img.note ? `<span>${escapeHtml(img.note)}</span>` : ''}${img.attribution ? `<small>${escapeHtml(img.attribution)}${img.license ? ` · ${escapeHtml(img.license)}` : ''}</small>` : ''}<span><a href="${mediaUrl(img.url)}" target="_blank" rel="noopener noreferrer">Open full-size figure ↗</a>${img.source_url ? ` · <a href="${safeUrl(img.source_url)}" target="_blank" rel="noopener noreferrer">Image source</a>` : ''}${img.license_url ? ` · <a href="${safeUrl(img.license_url)}" target="_blank" rel="noopener noreferrer">License</a>` : ''}</span></figcaption></figure>`).join('')}</div>`;
+}
+
+function renderReadingBlock(block) {
+  return `<p class="kicker">Guided reading</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1><p class="block-lede">${escapeHtml(block.body || '')}</p><div class="property-grid">${(block.resources || []).map(resource => `<article class="property-card"><h3><a href="${readingResourceUrl(resource.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(resource.title)} ↗</a></h3><p>${escapeHtml(resource.note || '')}</p></article>`).join('')}</div>`;
+}
+
+function readingResourceUrl(value) {
+  try { return safeUrl(new URL(value, location.origin).href); } catch { return '#'; }
 }
 
 function renderVideoBlock(block) {
@@ -3900,7 +4688,7 @@ function renderVideoBlock(block) {
 
 function renderSummaryBlock(block) {
   const citations = state.currentLesson.citations || [];
-  return `<p class="kicker">Lesson summary</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1><ul class="summary-points">${block.points.map(point => `<li>${escapeHtml(point)}</li>`).join('')}</ul><div class="lesson-citations"><h3>Reviewed Sources</h3>${citations.map(citation => `<p><a href="${safeUrl(citation.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(citation.title)}</a> · ${escapeHtml(citation.publisher || '')}</p>`).join('')}</div>`;
+  return `<p class="kicker">Lesson summary</p><h1 id="lesson-reader-title">${escapeHtml(block.heading)}</h1><ul class="summary-points">${block.points.map(point => `<li>${escapeHtml(point)}</li>`).join('')}</ul><div class="lesson-citations"><h3>Sources</h3>${citations.map(citation => `<p><a href="${safeUrl(citation.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(citation.title)}</a> · ${escapeHtml(citation.publisher || '')}</p>`).join('')}</div>`;
 }
 
 $('lesson-block').addEventListener('submit', async event => {
@@ -3961,6 +4749,14 @@ $('lesson-block').addEventListener('submit', async event => {
   finally { if (!locked) setBusy(button, false); }
 });
 
+async function goToLessonBlock(blockIndex) {
+  const lesson = state.currentLesson;
+  state.lessonStepIndex = stepForBlock(blockIndex);
+  state.lessonBlockIndex = lessonSteps()[state.lessonStepIndex].blockIndex;
+  await saveCurrentLessonProgress(false);
+  if (state.currentLesson === lesson) renderLessonBlock();
+}
+
 async function saveCurrentLessonProgress(markCurrentComplete = false) {
   const lesson = state.currentLesson;
   const block = lesson.content[state.lessonBlockIndex];
@@ -4008,7 +4804,8 @@ async function moveLesson(delta) {
       completed.add(block.id);
       state.currentLesson.progress.completed_block_ids = [...completed];
     }
-    state.lessonStepIndex += delta;
+    state.lessonStepIndex = Math.min(Math.max(0, state.lessonStepIndex + delta), steps.length - 1);
+    state.lessonBlockIndex = steps[state.lessonStepIndex].blockIndex;
     await saveCurrentLessonProgress(false);
     renderLessonBlock();
   } catch (error) { toast(error.message); }
@@ -4019,7 +4816,7 @@ $('lesson-next').addEventListener('click', () => moveLesson(1));
 $('lesson-finish').addEventListener('click', async () => {
   if (state.currentLesson.progress.status !== 'completed') return;
   try { await saveCurrentLessonProgress(true); } catch (error) { toast(error.message); return; }
-  toast('Lesson complete. Your mastery record has been updated.');
+  toast(state.currentLesson.is_reference ? 'Reference lesson saved.' : 'Lesson complete.');
   closeLesson();
   loadApplication();
 });
@@ -4044,7 +4841,7 @@ function closeLesson() {
   $('lesson-reader').hidden = true;
   $('learn-catalog').hidden = false;
   state.currentLesson = null;
-  history.replaceState(null, '', coursePath(activeEvent()));
+  pushAppUrl(coursePath(activeEvent()));
   $('start-featured-lesson').focus();
 }
 
@@ -4087,10 +4884,11 @@ $('continue-button').addEventListener('click', event => {
 // no longer promises a "Report a problem" control that does not exist inside the runner —
 // reporting lives on the review screen after submission.
 const EXAM_PROVENANCE_NOTICES = {
-  machine_practice: '<strong>AI-generated practice.</strong> These questions were written and '
-    + 'checked by automated systems \u2014 a validator, an independent solver, and a verifier '
-    + '\u2014 but have not yet been read by a subject expert. Treat them as practice, not as an '
-    + 'answer key. After you submit you can report a problem on any question.',
+  source_paper_practice: '<strong>Past paper practice.</strong> Your answers are saved and you can submit and retake this exam. '
+    + 'The source and corrected keys have not been reviewed by a subject expert. Items marked Not scored do not count against you.',
+  targeted_practice: '<strong>Assigned review.</strong> These questions repeat selected items from previous practice papers. Their source review status is unchanged. Use a later unfamiliar problem to check transfer.',
+  machine_practice: '<strong>AI-generated practice.</strong> Automatic checks are complete; subject-expert review is pending. '
+    + 'After submission, review your answers, scoring criteria and explanations. You can report a problem on any question.',
   imported_practice: '<strong>Transcribed from a real past paper.</strong> These questions and '
     + 'their answer key were taken from a tournament paper and converted automatically. '
     + 'Transcription can introduce errors and no subject expert has checked this copy. After '
@@ -4102,8 +4900,19 @@ const EXAM_PROVENANCE_NOTICES = {
 };
 
 function setExamProvenanceNotice() {
+  const instructions = $('exam-instructions');
+  if (instructions) {
+    const text = String(state.exam?.instructions || '');
+    instructions.hidden = !text;
+    $('exam-instructions-text').textContent = text;
+  }
   const notice = $('exam-ai-notice');
   if (!notice) return;
+  if (state.exam?.corrected_edition) {
+    notice.textContent = state.exam.edition_note || 'Corrected practice edition: all 86 questions are scored.';
+    notice.hidden = false;
+    return;
+  }
   const text = EXAM_PROVENANCE_NOTICES[state.exam?.release_class];
   if (!text || !(state.exam.unreviewed || state.exam.release_class === 'machine_practice')) {
     notice.hidden = true;
@@ -4111,30 +4920,47 @@ function setExamProvenanceNotice() {
     return;
   }
   notice.innerHTML = text;
+  if (state.exam?.release_class === 'source_paper_practice' && state.exam.scoring_summary) {
+    const summary = state.exam.scoring_summary;
+    notice.innerHTML += ` <strong>${Number(summary.scored_points)} scored points</strong> out of ${Number(summary.original_points)} original points; ${Number(summary.unscored_count)} items are not scored.`;
+  }
   notice.hidden = false;
 }
 
 function openAttemptNote(attempt) {
   if (!attempt?.deadline_at) return 'You have an attempt in progress on this exam.';
+  if (attempt.paused) {
+    const left = Math.max(0, attempt.remaining_seconds || 0);
+    return `Paused \u2014 ${Math.floor(left / 60)} min ${left % 60}s left. Resume picks up where you stopped.`;
+  }
   const remaining = Math.floor((new Date(attempt.deadline_at).getTime() - Date.now()) / 1000);
-  if (remaining <= 0) return 'Your attempt on this exam has run out of time — open it to submit.';
+  if (attempt.expired || remaining <= 0) {
+    return 'Time ran out before this attempt was finished. Your saved answers count toward its result.';
+  }
   const minutes = Math.floor(remaining / 60);
-  return `Attempt in progress — ${minutes} min ${remaining % 60}s left on the clock.`;
+  return `Attempt in progress \u2014 ${minutes} min ${remaining % 60}s left on the clock.`;
 }
 
 async function startExam(id) {
+  state.examReturnView = !$('assignments').hidden || (Array.isArray(state.exams) ? state.exams : []).find(exam=>exam.id===id)?.release_class==='targeted_practice' ? 'assignments' : 'practice';
   const button = document.querySelector(`[data-start-exam="${id}"]`);
   setBusy(button, true, 'Preparing Exam…');
   try {
     // A refusal from /start used to reject with nothing shown: the button returned to
     // "Start Exam" and the student could click it forever. The server always sends a
     // `detail` explaining itself; show it.
+    const clockRequestStarted = performance.now();
     state.exam = await api(`/exams/${id}/start`, {
       method: 'POST', headers: { 'X-Exam-Client-Session': state.examClientSession },
     });
+    const clockResponseReceived = performance.now();
+    state.examClock = null;
+    clearTimeout(state.autoSubmitRetry);
     if (state.exam.previous_attempt_auto_submitted) {
       toast('Your earlier attempt reached its time limit and was submitted — this is a fresh attempt.');
     }
+    if(state.exam.release_class==='targeted_practice') state.examReturnView='assignments';
+    document.title=`${state.exam.title} · Exam · Fieldstone`;
     state.attempt = state.exam.attempt_id;
     state.answers = Object.fromEntries(state.exam.questions
       .filter(question => question.saved_answer?.selected_index != null || question.saved_answer?.text != null)
@@ -4191,7 +5017,8 @@ async function startExam(id) {
     } else if (state.exam.restored_response_count) {
       setExamSaveState(`${state.exam.restored_response_count} saved answer${state.exam.restored_response_count === 1 ? '' : 's'} restored`);
     }
-    startTimer(state.exam.deadline_at);
+    startTimer(state.exam.deadline_at, state.exam.server_now,
+      (clockResponseReceived - clockRequestStarted) / 2 + performance.now() - clockResponseReceived);
   } catch (error) { toast(error.message); }
   finally { setBusy(button, false); }
 }
@@ -4199,16 +5026,23 @@ async function startExam(id) {
 function renderQuestionAssets(assets) {
   if (!Array.isArray(assets) || !assets.length) return '';
   return `<figure class="question-figure">${assets.map(asset => `
-    <img src="${mediaUrl(asset.url)}" alt="${escapeHtml(asset.alt || 'Specimen image for identification')}" width="800" height="600" loading="lazy" decoding="async">
-    ${asset.attribution ? `<figcaption>${escapeHtml(asset.attribution)}${asset.license ? ` · ${escapeHtml(asset.license)}` : ''}${asset.source_url ? ` · <a href="${safeUrl(asset.source_url)}" target="_blank" rel="noopener noreferrer">source</a>` : ''}</figcaption>` : ''}
+    <img src="${mediaUrl(asset.url)}" alt="${escapeHtml(asset.alt || 'Specimen image for identification')}" width="${Math.max(1,Number(asset.width)||800)}" height="${Math.max(1,Number(asset.height)||600)}" loading="lazy" decoding="async">
+    ${asset.attribution || asset.label || asset.note ? `<figcaption>${asset.label ? `<strong>${escapeHtml(asset.label)}</strong> ` : ''}${asset.note ? `<span>${escapeHtml(asset.note)}</span> ` : ''}${escapeHtml(asset.attribution || '')}${asset.license ? ` · ${escapeHtml(asset.license)}` : ''}${asset.attribution_url || asset.source_url ? ` · <a href="${safeUrl(asset.attribution_url || asset.source_url)}" target="_blank" rel="noopener noreferrer">source</a>` : ''}${asset.license_url ? ` · <a href="${safeUrl(asset.license_url)}" target="_blank" rel="noopener noreferrer">license</a>` : ''}</figcaption>` : ''}
   `).join('')}</figure>`;
 }
 
 function renderExamQuestions() {
   $('exam-form').innerHTML = state.exam.questions.map((question, index) => `<section class="question surface" data-question-index="${index}" ${index === state.currentQuestion ? '' : 'hidden'}>
-    <div class="question-heading"><span class="question-number">${index + 1}</span><div><p class="kicker">Question ${index + 1} of ${state.exam.questions.length}</p><h2>${escapeHtml(question.stem)}</h2></div></div>
+    <div class="question-heading"><span class="question-number">${index + 1}</span><div><p class="kicker">Question ${index + 1} of ${state.exam.questions.length}${question.points != null ? ` · ${Number(question.points)} ${question.scored === false ? 'original points · Not scored' : 'points'}` : ''}${question.presentation?.tiebreaker ? ' · Tiebreaker' : ''}</p>
+    ${question.presentation?.section ? `<p>${escapeHtml(question.presentation.section)}</p>` : ''}
+    ${question.presentation?.figure_no ? `<p>Figure ${Number(question.presentation.figure_no)} · shared by questions ${(question.presentation.cluster_positions || []).map(Number).join(', ')}</p>` : ''}
+    <h2>${escapeHtml(question.stem)}</h2></div></div>
     ${renderQuestionAssets(question.assets)}
+    ${question.presentation?.context ? `<p class="specimen-observations" style="white-space:pre-line">${escapeHtml(question.presentation.context)}</p>` : ''}
+    ${question.presentation?.table ? `<div class="question-data-table"><table><thead><tr>${question.presentation.table.headers.map(v => `<th scope="col">${escapeHtml(v)}</th>`).join('')}</tr></thead><tbody>${question.presentation.table.rows.map(row => `<tr>${row.map(v => `<td>${escapeHtml(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+    ${question.question_type === 'numeric' ? '<p class="answer-guidance">Answer-only scoring: follow the requested units and rounding.</p>' : question.question_type === 'short_answer' ? '<p class="answer-guidance">Use the evidence and explain the process when asked. Written explanations can earn partial credit.</p>' : ''}
     ${question.figure_missing ? `<p class="figure-missing-note"><span aria-hidden="true">⚠</span> This question refers to a figure that isn't available in our copy of the test, so it won't be scored. You can still attempt it for practice.</p>` : ''}
+    ${question.scored === false && !question.figure_missing ? `<p class="figure-missing-note">${escapeHtml(question.scoring_note || 'This item is not scored because its source or answer key needs review. Your answer will still be saved.')}</p>` : ''}
     ${question.choices && question.choices.length
       ? `<fieldset class="choices"><legend class="sr-only">Select one answer</legend>${question.choices.map((choice, choiceIndex) => `<label class="choice"><input type="radio" name="q-${question.id}" value="${choiceIndex}" data-question-id="${question.id}"><span>${escapeHtml(choice)}</span></label>`).join('')}</fieldset>`
       : `<div class="text-answer"><label class="sr-only" for="qtext-${question.id}">Your answer</label>${question.question_type === 'numeric'
@@ -4306,9 +5140,15 @@ function accrueQuestionTime() {
   if (!state.exam || state.questionEnteredAt == null) return;
   const question = state.exam.questions[state.currentQuestion];
   if (!question) return;
-  const elapsed = Math.max(0, Math.round((Date.now() - state.questionEnteredAt) / 1000));
+  const elapsed = Math.max(0, (Date.now() - state.questionEnteredAt) / 1000);
   state.questionTimes[question.id] = Math.min(86_400, (state.questionTimes[question.id] || 0) + elapsed);
   state.questionEnteredAt = Date.now();
+}
+
+// The server has already graded this attempt (the clock ran out, or another tab handed it in).
+// Nothing more can be saved, so retrying only hammers the API until it answers 429.
+function attemptHandedIn(error) {
+  return error?.status === 409 && /time expired|not editable/i.test(error.message || '');
 }
 
 async function transmitSave(payload) {
@@ -4320,9 +5160,27 @@ async function transmitSave(payload) {
     setExamSaveState(result.duplicate ? 'Already synced' : 'Saved');
     return result;
   } catch (error) {
+    if (error.status === 422 && error.message === 'Unsupported client metadata' && payload.client_metadata?.timing_version) {
+      // A previously deployed API can still accept the answer after rollback.
+      // Drop only the additive telemetry marker; reports then leave dwell unknown.
+      payload.client_metadata = { ...payload.client_metadata };
+      delete payload.client_metadata.timing_version;
+      persistOfflinePayload(payload);
+      return transmitSave(payload);
+    }
     if (error.status === 409 && error.message.includes('Stale response')) {
       removeOfflinePayload(payload);
       return { stale: true };
+    }
+    if (attemptHandedIn(error)) {
+      removeOfflinePayload(payload);
+      setExamSaveState('Time ended \u2014 this test was submitted', 'offline');
+      throw error;
+    }
+    if (error.status === 409 && /paused/i.test(error.message)) {
+      // The attempt was paused from another tab. Retrying every 5 seconds would never succeed.
+      setExamSaveState('Paused \u2014 resume this test from Practice & Exams', 'offline');
+      throw error;
     }
     const online = navigator.onLine;
     setExamSaveState(online
@@ -4344,12 +5202,13 @@ async function saveAnswer(questionId) {
     question_id: questionId,
     answer: typeof raw === 'number' ? { selected_index: raw } : { text: String(raw ?? '') },
     confidence: state.confidences[questionId] ?? null,
-    time_spent_seconds: state.questionTimes[questionId] || 0,
+    time_spent_seconds: Math.round(state.questionTimes[questionId] || 0),
     sequence_number: sequence,
     idempotency_key: `${state.attempt}-${questionId}-${sequence}-${crypto.randomUUID()}`,
     client_metadata: {
       offline_replay: false, client_session_id: state.examClientSession,
       connection: navigator.onLine ? 'online' : 'offline',
+      timing_version: 'visible-dwell-v2',
     },
   };
   persistOfflinePayload(payload);
@@ -4393,6 +5252,8 @@ async function syncOfflineQueue() {
 function goToQuestion(index) {
   if (index < 0 || index >= state.exam.questions.length) return;
   accrueQuestionTime();
+  const leaving = state.exam.questions[state.currentQuestion];
+  if (leaving && index !== state.currentQuestion) saveAnswer(leaving.id).catch(() => {});
   state.currentQuestion = index;
   state.questionEnteredAt = Date.now();
   document.querySelectorAll('[data-question-index]').forEach(section => { section.hidden = Number(section.dataset.questionIndex) !== index; });
@@ -4400,6 +5261,21 @@ function goToQuestion(index) {
   $('exam-form').focus({ preventScroll: true });
   window.scrollTo({ top: 0, behavior: preferredScrollBehavior() });
 }
+
+document.addEventListener('visibilitychange', () => {
+  if (!state.exam || !state.attempt || state.submitting) return;
+  if (document.hidden) {
+    accrueQuestionTime();
+    state.questionEnteredAt = null;
+  } else {
+    state.questionEnteredAt = Date.now();
+    if (state.exam.strict_timer) syncExamClock().catch(() => {});
+  }
+});
+
+window.addEventListener('focus', () => {
+  if (state.exam?.strict_timer && state.attempt && !state.submitting) syncExamClock().catch(() => {});
+});
 
 function updateExamNavigation() {
   const total = state.exam.questions.length;
@@ -4434,32 +5310,134 @@ document.addEventListener('pointerdown', event => {
 }, true);
 
 async function exitExam() {
-  if (!(await confirmDialog({
-    title: 'Leave this test?',
-    body: 'Your answers are saved — you can resume it later from Practice & Exams. The timer keeps running.',
-    confirmLabel: 'Leave test', cancelLabel: 'Keep working',
-  }))) return;
-  clearInterval(state.timer);
-  state.exam = null;
-  state.attempt = null;  // clear attempt too, or the logout/brand exit guards keep thinking a test is open
-  showView('practice');
-  loadApplication();
+  // A second click while the dialog was open, or a click after the exam was torn down, used to
+  // read `state.exam.questions` on null — an unhandled rejection logged as
+  // "Cannot read properties of null (reading 'questions')" at the moment a student left.
+  if (!state.exam || state.leaving) return;
+  state.leaving = true;
+  try {
+    const pausable = state.exam.pausable !== false;
+    if (!(await confirmDialog({
+      title: pausable ? 'Save and pause this test?' : 'Leave this test?',
+      body: pausable
+        ? 'Your answers are saved and the clock stops while you are away. Resume it later from Practice & Exams with the time you have left. Closing the tab without using Save & Exit does not stop the clock.'
+        : `Your answers are saved. Resume from ${state.examReturnView==='assignments' ? 'Assignments' : 'Practice'}. The timer keeps running while you are away.`,
+      confirmLabel: pausable ? 'Save & exit' : 'Leave test', cancelLabel: 'Keep working',
+    }))) return;
+    if (!state.exam) return;
+    accrueQuestionTime();
+    state.questionEnteredAt = null;
+    const visited = state.exam.questions.filter(q => (state.questionTimes[q.id] || 0) > 0 || Object.hasOwn(state.answers, q.id));
+    state.saveQueue.forEach(timeout => clearTimeout(timeout));
+    state.saveQueue.clear();
+    await Promise.allSettled(visited.map(q => saveAnswer(q.id)));
+    await Promise.allSettled([...state.saveInflight.values()]);
+    let message = '';
+    if (pausable && state.attempt) {
+      // Only after every answer is flushed: a paused attempt refuses further saves.
+      try {
+        const paused = await api(`/attempts/${state.attempt}/pause`, {
+          method: 'POST', headers: { 'X-Exam-Client-Session': state.examClientSession },
+        });
+        const minutes = Math.floor((paused.remaining_seconds || 0) / 60);
+        message = `Saved and paused — ${minutes} min left when you resume.`;
+        clientLog('exam_pause', { attempt: state.attempt, remaining_seconds: paused.remaining_seconds });
+      } catch (error) {
+        message = `Saved, but the clock could not be paused: ${error.message}`;
+        clientLog('exam_pause_failed', { attempt: state.attempt, message: String(error.message) });
+      }
+    }
+    clearInterval(state.timer);
+    state.exam = null;
+    state.attempt = null;  // clear attempt too, or the logout/brand exit guards keep thinking a test is open
+    showView(state.examReturnView || 'practice');
+    loadApplication();
+    if (message) toast(message);
+  } finally { state.leaving = false; }
 }
 $('exit-exam').addEventListener('click', exitExam);
 
-function startTimer(deadlineAt) {
-  const deadline = new Date(deadlineAt).getTime();
+function examRemainingMilliseconds() {
+  const clock = state.examClock;
+  return clock ? Math.max(0, clock.remainingMs - (performance.now() - clock.anchoredAt)) : 0;
+}
+
+function lockExpiredExamInputs() {
+  document.querySelectorAll('#exam-form input, #exam-form textarea').forEach(field => { field.disabled = true; });
+}
+
+async function syncExamClock() {
+  if (!state.exam?.strict_timer || !state.attempt || state.clockSyncing || state.submitting) return;
+  if (!navigator.onLine) {
+    if (examRemainingMilliseconds() <= 0) {
+      lockExpiredExamInputs();
+      state.pendingAutoSubmit = true;
+      setExamSaveState('Time ended · reconnect to collect your submission', 'offline');
+    }
+    return;
+  }
+  const attempt = state.attempt;
+  state.clockSyncing = true;
+  try {
+    const clock = await api(`/attempts/${attempt}/clock`);
+    if (state.attempt !== attempt || !state.exam) return;
+    state.exam.server_now = clock.server_now;
+    state.exam.deadline_at = clock.deadline_at;
+    if (clock.expired || clock.status !== 'in_progress') {
+      clearInterval(state.timer);
+      lockExpiredExamInputs();
+      await submitExam(true);
+    } else {
+      startTimer(clock.deadline_at, clock.server_now);
+    }
+  } catch (error) {
+    if (state.attempt === attempt && state.exam && examRemainingMilliseconds() <= 0) {
+      state.pendingAutoSubmit = true;
+      clearTimeout(state.autoSubmitRetry);
+      state.autoSubmitRetry = setTimeout(() => syncExamClock().catch(() => {}), 5000);
+    }
+    throw error;
+  } finally { state.clockSyncing = false; }
+}
+
+function startTimer(deadlineAt, serverNow = null, networkAdjustment = 0) {
+  const deadline = Date.parse(deadlineAt);
+  const key = `${state.attempt}:${deadlineAt}`;
+  const server = Date.parse(serverNow || '');
+  if (Number.isFinite(server)) {
+    state.examClock = {key, remainingMs: Math.max(0, deadline - server - Math.max(0, networkAdjustment)),
+      anchoredAt: performance.now(), lastSyncedAt: performance.now()};
+  } else if (state.examClock?.key !== key) {
+    // Backwards compatibility for an older API. Current exams always supply server_now.
+    state.examClock = {key, remainingMs: Math.max(0, deadline - Date.now()),
+      anchoredAt: performance.now(), lastSyncedAt: performance.now()};
+  }
   clearInterval(state.timer);
   const tick = () => {
-    const remaining = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
+    const remainingMs = examRemainingMilliseconds();
+    const remaining = Math.ceil(remainingMs / 1000);
     const minutes = Math.floor(remaining / 60);
     const seconds = remaining % 60;
     $('timer').textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
     $('timer').classList.toggle('warning', remaining <= 300);
-    if (remaining <= 0) { clearInterval(state.timer); submitExam(true); }
+    if (remainingMs <= 0) {
+      clearInterval(state.timer);
+      lockExpiredExamInputs();
+      if (state.exam?.strict_timer) syncExamClock().catch(() => {
+        state.pendingAutoSubmit = true;
+        clearTimeout(state.autoSubmitRetry);
+        state.autoSubmitRetry = setTimeout(() => syncExamClock().catch(() => {}), 5000);
+      });
+      else submitExam(true);
+      return false;
+    }
+    if (state.exam?.strict_timer && performance.now() - state.examClock.lastSyncedAt >= 30000) {
+      state.examClock.lastSyncedAt = performance.now();
+      syncExamClock().catch(() => {});
+    }
+    return true;
   };
-  tick();
-  state.timer = setInterval(tick, 1000);
+  if (tick()) state.timer = setInterval(tick, 250);
 }
 
 async function submitExam(autoSubmit = false) {
@@ -4483,7 +5461,12 @@ async function submitExam(autoSubmit = false) {
   setBusy($('submit-exam'), true, 'Submitting…');
   let submitted = false;
   try {
-    const pendingQuestionIds = [...state.saveQueue.keys()].filter(id => Object.hasOwn(state.answers, id));
+    accrueQuestionTime();
+    state.questionEnteredAt = null;
+    const pendingQuestionIds = [...new Set([
+      ...state.saveQueue.keys(),
+      ...state.exam.questions.filter(q => (state.questionTimes[q.id] || 0) > 0 || Object.hasOwn(state.answers, q.id)).map(q => q.id),
+    ])];
     state.saveQueue.forEach(timeout => clearTimeout(timeout));
     state.saveQueue.clear();
     await Promise.all(pendingQuestionIds.map(id => saveAnswer(id)));
@@ -4514,6 +5497,26 @@ async function submitExam(autoSubmit = false) {
     await loadReview(state.attempt, result);
   } catch (error) {
     clientLog('submit_failed', { submitted, message: error.message, status: error.status || 0 });
+    if (!submitted && attemptHandedIn(error)) {
+      // Do not restart the clock: that re-fires the auto-submit in a loop. Collect the result.
+      clearInterval(state.timer);
+      state.submitting = false;
+      setBusy($('submit-exam'), false);
+      state.pendingAutoSubmit = false;
+      try { localStorage.removeItem(offlineStorageKey()); } catch { /* storage unavailable */ }
+      toast('Time ran out, so this test was submitted with your saved answers.');
+      try {
+        const result = await api(`/attempts/${state.attempt}/submit`, {
+          method: 'POST', headers: { 'X-Exam-Client-Session': state.examClientSession },
+        });
+        state.resultsHistory = null;
+        await loadReview(state.attempt, result);
+      } catch (loadError) {
+        clientLog('submit_collect_failed', { message: loadError.message, status: loadError.status || 0 });
+        toast('Your test was submitted. Open it from Practice & Exams to see your result.');
+      }
+      return;
+    }
     // Once the server has accepted the submit the exam IS handed in. A failure after that point
     // is only the review page failing to load: say so, and never restart the exam clock.
     toast(submitted
@@ -4521,37 +5524,94 @@ async function submitExam(autoSubmit = false) {
       : error.message);
     state.submitting = false;
     setBusy($('submit-exam'), false);
-    if (!submitted) startTimer(state.exam.deadline_at);
+    if (!submitted) {
+      state.questionEnteredAt = document.hidden ? null : Date.now();
+      if (examRemainingMilliseconds() <= 0 && state.exam?.strict_timer) {
+        lockExpiredExamInputs();
+        state.pendingAutoSubmit = true;
+        const expiredAttempt = state.attempt;
+        clearTimeout(state.autoSubmitRetry);
+        state.autoSubmitRetry = setTimeout(() => {
+          if (state.attempt === expiredAttempt && state.pendingAutoSubmit) syncExamClock().catch(() => {});
+        }, 5000);
+      } else startTimer(state.exam.deadline_at);
+    }
   }
 }
 
 async function renderAnswerKey(attemptId) {
   const panel = $('answer-key-panel');
+  panel.hidden = false;
+  $('answer-key-summary').textContent = 'Loading your answers and feedback…';
+  $('answer-key-list').innerHTML = '';
+  $('answer-key-pagination').innerHTML = '';
+  $('answer-key-filter').disabled = true;
   try {
     const data = await api(`/attempts/${attemptId}/answers`);
-    const rows = data.questions || [];
-    if (!rows.length) { panel.hidden = true; return; }
-    $('answer-key-list').innerHTML = rows.map(question => {
-      const answer = question.your_answer || {};
-      const your = answer.text != null && String(answer.text).trim() !== ''
-        ? escapeHtml(answer.text)
-        : (answer.selected_index != null ? `Option ${Number(answer.selected_index) + 1}` : '<em>No answer</em>');
-      const note = question.rationale || question.explanation || '';
-      const stateClass = question.scored === false ? 'is-unscored' : question.correct ? 'is-correct' : 'is-incorrect';
-      const mark = question.scored === false ? '—' : question.correct ? '✓' : '✕';
-      const pts = question.scored === false ? 'Not scored' : `${question.points_awarded}/${question.max_points} pt`;
-      return `<article class="answer-key-item ${stateClass}">
-        <header><span class="ak-status" aria-hidden="true">${mark}</span><span class="ak-pos">Q${question.position}</span><span class="ak-points">${pts}</span></header>
-        <p class="ak-stem">${escapeHtml(question.stem)}</p>
-        <p class="ak-line"><strong>Your answer:</strong> ${your}</p>
-        <p class="ak-line"><strong>Reference:</strong> ${escapeHtml(question.reference_answer || '—')}</p>
-        ${question.misconception ? `<p class="ak-misconception"><strong>Why that choice misleads:</strong> ${escapeHtml(question.misconception)}</p>` : ''}
-        ${note ? `<p class="ak-rationale">${escapeHtml(note)}</p>` : ''}
-      </article>`;
-    }).join('');
+    if (state.reviewAttemptId !== attemptId) return;
+    state.answerKeyRows = data.questions || [];
+    if (!state.answerKeyRows.length) { panel.hidden = true; return; }
+    $('answer-key-filter').value = reviewRoute()?.filter || 'all';
+    if($('answer-key-filter').value==='missed' && state.answerKeyRows.every(q=>q.grading_pending)) $('answer-key-filter').value='pending';
+    renderAnswerKeyRows();
     panel.hidden = false;
-  } catch { panel.hidden = true; }
+  } catch {
+    if (state.reviewAttemptId !== attemptId) return;
+    $('answer-key-summary').textContent = 'Your submission is saved. Answer feedback could not load.';
+    $('answer-key-list').innerHTML = '<button class="button button-secondary" type="button" data-retry-answer-feedback>Retry answer feedback</button>';
+  } finally {
+    if (state.reviewAttemptId === attemptId) $('answer-key-filter').disabled = false;
+  }
 }
+document.addEventListener('click', event => {
+  if (event.target.closest('[data-retry-answer-feedback]') && state.reviewAttemptId) renderAnswerKey(state.reviewAttemptId);
+});
+function reviewRoute() {
+  const match = /^#results\/attempts\/([1-9]\d*)(?:\?(.*))?$/.exec(location.hash);
+  if (!match) return null;
+  const query = new URLSearchParams(match[2] || '');
+  const filter = ['all','missed','unanswered','pending'].includes(query.get('filter')) ? query.get('filter') : 'missed';
+  return {id:Number(match[1]), filter, page:Math.max(1,parseInt(query.get('page') || '1',10) || 1)};
+}
+function reviewUrl(id,filter='missed',page=1) {
+  return `/#results/attempts/${Number(id)}?filter=${encodeURIComponent(filter)}${page>1 ? `&page=${page}` : ''}`;
+}
+function renderAnswerKeyRows() {
+  const rows = state.answerKeyRows || [];
+  const status = question => question.answer_state || (question.grading_pending ? 'pending' : question.scored === false ? 'excluded' : question.correct ? 'correct' : question.points_awarded > 0 ? 'partial' : 'incorrect');
+  const counts = rows.reduce((result,q) => { const key=status(q);result[key]=(result[key]||0)+1;return result; },{});
+  $('answer-key-summary').textContent = `${counts.correct || 0} correct · ${counts.partial || 0} partial · ${counts.incorrect || 0} incorrect · ${counts.unanswered || 0} unanswered${counts.pending ? ` · ${counts.pending} grading pending` : ''}`;
+  const filter = $('answer-key-filter').value || 'all';
+  const visible = rows.filter(q=>filter==='all' || filter==='missed' && ['incorrect','partial','unanswered'].includes(status(q)) || filter==='unanswered' && status(q)==='unanswered' || filter==='pending' && status(q)==='pending');
+  const pages=Math.max(1,Math.ceil(visible.length/10));
+  const page=Math.min(pages,reviewRoute()?.page || 1);
+  const pageRows=visible.slice((page-1)*10,page*10);
+  const pager=$('answer-key-pagination');
+  if(pager) pager.innerHTML=visible.length ? `<span role="status">${(page-1)*10+1}–${Math.min(page*10,visible.length)} of ${visible.length} questions</span><div>${page>1 ? `<a class="button button-secondary" href="${reviewUrl(state.reviewAttemptId,filter,page-1)}">← Previous</a>` : ''}<span>Page ${page} of ${pages}</span>${page<pages ? `<a class="button button-secondary" href="${reviewUrl(state.reviewAttemptId,filter,page+1)}">Next →</a>` : ''}</div>` : '';
+  $('answer-key-list').innerHTML = visible.length ? pageRows.map(question => {
+    const answer = question.your_answer || {};
+    const your = answer.text != null && String(answer.text).trim() !== '' ? escapeHtml(answer.text)
+      : answer.selected_index != null ? escapeHtml(question.choices?.[answer.selected_index] || `Option ${Number(answer.selected_index) + 1}`) : '<em>No answer</em>';
+    const result = status(question);
+    const stateClass = ['pending','excluded'].includes(result) ? 'is-unscored' : result==='correct' ? 'is-correct' : 'is-incorrect';
+    const mark = ['pending','excluded'].includes(result) ? '—' : result==='correct' ? '✓' : '✕';
+    const pts = question.grading_pending ? 'Grading pending' : question.scored === false ? 'Not scored' : `${question.points_awarded}/${question.max_points} pt`;
+    const context = question.presentation || {};
+    return `<article class="answer-key-item ${stateClass}"><header><span class="ak-status" aria-hidden="true">${mark}</span><span class="ak-pos">Q${question.position} · ${escapeHtml(result)}</span><span class="ak-points">${pts}</span></header>
+      <p class="ak-stem">${escapeHtml(question.stem)}</p>${renderQuestionAssets(question.assets)}
+      ${context.context ? `<p class="insight-prose">${escapeHtml(context.context)}</p>` : ''}
+      ${context.table ? `<div class="insight-table-scroll"><table class="insights-subtable"><thead><tr>${(context.table.headers||[]).map(v=>`<th>${escapeHtml(v)}</th>`).join('')}</tr></thead><tbody>${(context.table.rows||[]).map(row=>`<tr>${row.map(v=>`<td>${escapeHtml(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+      <p class="ak-line insight-prose"><strong>Your answer:</strong> ${your}</p><p class="ak-line"><strong>Reference:</strong> ${escapeHtml(question.reference_answer || '—')}</p>
+      ${question.misconception ? `<p class="ak-misconception"><strong>Why that choice misleads:</strong> ${escapeHtml(question.misconception)}</p>` : ''}
+      ${question.rationale ? `<p class="ak-rationale"><strong>Grading feedback:</strong> ${escapeHtml(question.rationale)}</p>` : ''}
+      ${question.explanation && question.explanation !== question.rationale ? `<p class="ak-rationale"><strong>Explanation:</strong> ${escapeHtml(question.explanation)}</p>` : ''}
+      ${question.grading_breakdown?.length ? `<h3>Where the points came from</h3><ul>${question.grading_breakdown.map(part=>`<li><strong>${escapeHtml(part.label)}: ${part.points} / ${part.max_points}</strong><p>${escapeHtml(part.criterion)}</p>${part.rationale ? `<p>${escapeHtml(part.rationale)}</p>` : ''}</li>`).join('')}</ul>` : ''}
+    </article>`;
+  }).join('') : '<p>No questions match this filter.</p>';
+}
+$('answer-key-filter')?.addEventListener('change', () => {
+  pushAppUrl(reviewUrl(state.reviewAttemptId,$('answer-key-filter').value));renderAnswerKeyRows();
+});
 
 // A case that has passed its transfer check (or is closed) is finished business. Reopening an
 // old review used to show every case as a fresh blank reflection form, as if nothing had been fixed.
@@ -4562,27 +5622,52 @@ function fixedCaseMarkup(item, index) {
   return `<article class="remediation surface is-fixed" data-case-id="${item.id}"><span class="remediation-step">Step ${index + 1} · ${escapeHtml(item.error_type.replaceAll('_', ' '))}</span><p><span aria-hidden="true">✓</span> ${note}</p><p>${escapeHtml(item.diagnosis?.question_stem || '')}</p></article>`;
 }
 
-async function loadReview(attemptId, result) {
+async function loadReview(attemptId, result, {updateUrl=true}={}) {
   const review = await api(`/attempts/${attemptId}/review`);
+  if(updateUrl) pushAppUrl(reviewUrl(attemptId));
   state.reviewAttemptId = attemptId;
   state.attempt = null;
   setExamSaveState('');
   showSection('review');
+  $('review-title').textContent=`Exam result · Attempt #${attemptId}`;
+  document.title=`Attempt #${attemptId} · Results · Fieldstone`;
+  window.scrollTo({top:0,behavior:preferredScrollBehavior()});
+  result = review.attempt;
+  const pending = result.status === 'submitted' && result.score == null;
   const max = result.max_score || 0;
   const percent = max ? Math.round((result.score / max) * 100) : 0;
-  $('score').textContent = `${result.score} of ${max} Points`;
-  $('score-percent').textContent = `${percent}%`;
+  $('score').textContent = pending ? 'Your answers are saved. Written-answer grading is pending.' : `${result.score} of ${max} Points`;
+  $('score-percent').textContent = pending ? 'Pending' : `${percent}%`;
+  let retry = $('retry-grading');
+  if (!retry) {
+    retry = document.createElement('button');
+    retry.id = 'retry-grading';
+    retry.className = 'button button-secondary';
+    retry.textContent = 'Retry grading';
+    $('score').after(retry);
+    retry.addEventListener('click', async () => {
+      setBusy(retry, true, 'Grading…');
+      try {
+        const graded = await api(`/attempts/${state.reviewAttemptId}/retry-grading`, { method: 'POST' });
+        state.resultsHistory = null;
+        await loadReview(state.reviewAttemptId, graded);
+        if (graded.score == null) toast('Your answers remain saved. Grading is still unavailable; please retry later.');
+      } catch (error) { toast(error.message); }
+      finally { setBusy(retry, false); }
+    });
+  }
+  retry.hidden = !pending;
   await renderAnswerKey(attemptId);
   $('challenge-question').innerHTML = review.challengeable_items.map(item => `<option value="${item.question_id}" ${item.challenge ? 'disabled' : ''}>Question ${item.position} · ${item.challenge ? `Report ${escapeHtml(item.challenge.status.replaceAll('_', ' '))}` : escapeHtml(item.stem)}</option>`).join('');
   $('student-challenge-form').querySelector('button[type="submit"]').disabled = review.challengeable_items.every(item => item.challenge);
   $('student-challenge-status').textContent = review.challengeable_items.some(item => item.challenge?.public_note) ? 'A correction decision is available in your content report history.' : '';
   $('remediation-list').innerHTML = review.remediation_cases.length ? review.remediation_cases.map((item, index) => fixedCaseMarkup(item, index) || `<article class="remediation surface" data-case-id="${item.id}">
     <span class="remediation-step">Step ${index + 1} · ${escapeHtml(item.error_type.replaceAll('_', ' '))}</span>
-    <h2>Understand What Happened</h2><p><strong>Question:</strong> ${escapeHtml(item.diagnosis.question_stem)}</p><p><strong>Targeted explanation:</strong> ${escapeHtml(item.plan.explanation)}</p>
+    <h2>Review Your Answer</h2><p><strong>Question:</strong> ${escapeHtml(item.diagnosis.question_stem)}</p><p><strong>Targeted explanation:</strong> ${escapeHtml(item.plan.explanation)}</p>
     <ol>${item.plan.steps.map(step => `<li>${escapeHtml(step)}</li>`).join('')}</ol>
-    <label for="reflection-${item.id}"><strong>Explain your original approach and where it changed course.</strong></label><textarea id="reflection-${item.id}" rows="5" minlength="10">${escapeHtml(item.student_reflection || '')}</textarea>
-    <div class="review-actions"><button class="button button-dark" type="button" data-save-reflection="${item.id}">Save Reflection & Continue</button><button class="button button-secondary" type="button" data-open-tutor="remediation" data-tutor-context-id="${item.id}">Ask Grounded Tutor</button></div><div class="case-status" data-case-status aria-live="polite">${item.status === 'guided_practice' ? `Reflection saved. <button class="button button-primary" type="button" data-start-transfer="${item.id}">Start Unseen Transfer Check</button>` : ''}</div>
-  </article>`).join('') : '<div class="empty-state surface"><span aria-hidden="true">✓</span><h2>Strong Work</h2><p>No remediation cases were created. Keep the knowledge fresh with your next review.</p></div>';
+    <label for="reflection-${item.id}"><strong>Explain what you would change in your answer.</strong></label><textarea id="reflection-${item.id}" rows="5" minlength="10">${escapeHtml(item.student_reflection || '')}</textarea>
+    <div class="review-actions"><button class="button button-dark" type="button" data-save-reflection="${item.id}">Save Explanation & Continue</button><button class="button button-secondary" type="button" data-open-tutor="remediation" data-tutor-context-id="${item.id}">Ask Grounded Tutor</button></div><div class="case-status" data-case-status aria-live="polite">${item.status === 'guided_practice' ? `Reflection saved. <button class="button button-primary" type="button" data-start-transfer="${item.id}">Try a Related Question</button>` : ''}</div>
+  </article>`).join('') : pending ? '<div class="empty-state surface"><h2>Grading pending</h2><p>Written answers awaiting grading are not marked wrong. Retry grading when the service is available.</p></div>' : '<div class="empty-state surface"><span aria-hidden="true">✓</span><h2>No related practice for this attempt</h2><p>Use the answer feedback above to review missed questions.</p></div>';
   state.submitting = false;
 }
 
@@ -4646,7 +5731,7 @@ async function saveReflection(id, button) {
   setBusy(button, true, 'Saving Reflection…');
   try {
     const result = await api(`/remediation/${id}/reflection`, { method: 'PUT', body: JSON.stringify({ reflection }) });
-    elements.status.innerHTML = `Reflection saved. Status: ${escapeHtml(result.status.replaceAll('_', ' '))}. <button class="button button-primary" type="button" data-start-transfer="${id}">Start Unseen Transfer Check</button>`;
+    elements.status.innerHTML = `Reflection saved. Status: ${escapeHtml(result.status.replaceAll('_', ' '))}. <button class="button button-primary" type="button" data-start-transfer="${id}">Try a Related Question</button>`;
   } catch (error) { elements.status.textContent = error.message; }
   finally { setBusy(button, false); }
 }
@@ -4747,8 +5832,11 @@ async function submitDelayedReview(transferId, caseId, button) {
 $('back-dashboard').addEventListener('click', async () => {
   state.attempt = null;
   state.resultsHistory = null;
-  await loadApplication();
   showView('results');
+  const userId=state.user?.id;
+  api(`/student/dashboard${activeEvent() ? `?event_slug=${encodeURIComponent(activeEvent().slug)}` : ''}`).then(dashboard=>{
+    if (state.user?.id === userId) {state.dashboard=dashboard;updateDashboard();}
+  }).catch(()=>{});
 });
 
 window.addEventListener('beforeunload', event => {
@@ -4771,28 +5859,63 @@ window.addEventListener('online', () => {
     .catch(error => { setExamSaveState('Sync pending · keep this page open', 'pending'); toast(error.message); });
 });
 
-window.addEventListener('hashchange', () => {
+async function routeAppLocation() {
   if (!state.token || state.attempt) return;
   const [routePart, queryPart] = location.hash.slice(1).split('?');
   const hashRoute = `#${routePart}`;
+  const resultRoute=reviewRoute();
+  if(resultRoute) {
+    if(!viewAllowed('results')) {showView(roleHomeView(),false);return;}
+    if(state.reviewAttemptId===resultRoute.id && state.answerKeyRows?.length) {
+      showSection('review');$('answer-key-filter').value=resultRoute.filter;renderAnswerKeyRows();
+      $('answer-key-title').scrollIntoView({block:'start',behavior:preferredScrollBehavior()});
+    } else await loadReview(resultRoute.id,null,{updateUrl:false});
+    return;
+  }
+  if (coursePathEvent() && !location.hash) {await loadApplication();return;}
+  if (location.hash.startsWith('#lab=')) {await loadApplication();return;}
+  if (routePart === 'insights' || routePart.startsWith('insights/')) {
+    if (!STAFF_ROLES.includes(state.user?.role)) { showView(roleHomeView(),false);return; }
+    showView('content',false);setContentTab('insights',{updateRoute:false});return;
+  }
   const requestedEvent = new URLSearchParams(queryPart || '').get('event');
   if (requestedEvent && requestedEvent !== state.activeEventSlug && ['learn', 'practice'].includes(routePart)) {
-    selectSubject(requestedEvent, routePart).catch(error => toast(error.message));
+    selectSubject(requestedEvent, routePart,{updateUrl:false}).catch(error => toast(error.message));
     return;
   }
   // Non-student roles have no student dashboard, so #overview (the brand logo)
   // must land them on their own home instead of an empty student view.
   const roleHome = roleHomeView();
-  let view = { '#learn': 'learn', '#practice': 'practice', '#results': 'results', '#errors': 'errors', '#coach': 'coach', '#content': 'content', '#insights': 'content', '#parent': 'parent' }[hashRoute] || roleHome;
+  let view = { '#learn': 'learn', '#practice': 'practice', '#assignments': 'assignments', '#results': 'results', '#errors': 'errors', '#coach': 'coach', '#content': 'content', '#insights': 'content', '#parent': 'parent' }[hashRoute] || roleHome;
   // A student who has not chosen a subject yet has nothing to see in Courses or
   // Practice — land them on the guided picker instead of an empty shell.
   if (['learn', 'practice'].includes(view) && roleHome === 'dashboard' && state.events.length && !activeEvent()) {
     view = 'dashboard';
   }
+  if(needsStudentCatalog(view)) {await selectSubject(state.activeEventSlug,view,{updateUrl:false});return;}
   showView(view, false);
   // #insights is a shareable link to the teaching view, not just a tab someone clicked.
-  if (hashRoute === '#insights' && view === 'content') setContentTab('insights');
+  if (hashRoute === '#content' && view === 'content') {
+    const tab = new URLSearchParams(queryPart || '').get('tab') || 'overview';
+    setContentTab(['overview','lessons','intake','questions','videos','releases','coverage','ops'].includes(tab) ? tab : 'overview',{updateRoute:false});
+  }
+  if (view==='learn') {$('learn-catalog').hidden=false;$('lesson-reader').hidden=true;}
+  if (view==='practice') {$('practice-catalog').hidden=false;$('practice-runner').hidden=true;$('material-reader').hidden=true;}
+}
+let routeChangeTimer;
+function scheduleAppRoute() {
+  clearTimeout(routeChangeTimer);
+  routeChangeTimer=setTimeout(()=>routeAppLocation().catch(error=>toast(error.message)),0);
+}
+$('content-tabs')?.addEventListener('keydown',event=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+  const tabs=[...document.querySelectorAll('#content-tabs [data-cr-tab]')];
+  const current=tabs.indexOf(event.target);if(current<0)return;event.preventDefault();
+  const index=event.key==='Home' ? 0 : event.key==='End' ? tabs.length-1 : (current+(event.key==='ArrowRight' ? 1 : -1)+tabs.length)%tabs.length;
+  tabs[index].focus();setContentTab(tabs[index].dataset.crTab);
 });
+window.addEventListener('hashchange',scheduleAppRoute);
+window.addEventListener('popstate',scheduleAppRoute);
 
 async function initialize() {
   // Google sign-in fails *open*. It used to be hidden by default and revealed only after

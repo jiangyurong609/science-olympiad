@@ -1,0 +1,2205 @@
+{
+  "plan_hashes": {
+    "457": "b2734ce4a64212a357d27f5835137190aa46d076734a694deb09e69eb85307fb",
+    "460": "39a19abdb479d32f6c62b2a6818eedc9adbae3fafb022af37576297611d2a4bf",
+    "461": "5885b6f3a2309b26081f43e260dc278b3099b0ee319196db63c8b65862e10719",
+    "462": "5f9ad96214e20309e7ab831aa214d6973fbb2cce082ea67f21339a9c348ab4e7",
+    "463": "292ceb249b863213b63ae32a4738153da763c7b1f2d5f3a54555e9afa3becde3",
+    "464": "cabe4126405c1218bea3e5dfc9885a980763fb8765d99090431fa2b94f1d2b01",
+    "465": "25199aca729f5d3bc200577ea62fc44567dd93472aa10b1a141afa996d927dc1",
+    "466": "e530604eff61aeb8399f710b5664b7762873633a606521511fbc2fbbf4f1aac3",
+    "467": "68f6d7fb619951ed4c4cd729776df44fcfd1ef047f97b395825b633988731fb6",
+    "481": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+    "482": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+    "new-13": "83cdd124a8c526193e36e5314e54cad8ade706917d6a578dbf26ef9d2cb04bcb"
+  },
+  "cases": [
+    {
+      "name": "457/Q93/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "Hardness is a valid property for distinguishing the specimens.",
+          "The answer identifies hardness but does not state how the labeled specimens differ in hardness."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "hardness: 8A (Diamond) is harder (Mohs 10) than 8B (Ruby (corundum)) (Mohs 9) | cleavage: 8A (Diamond) has 4 cleavage direction(s); 8B (Ruby (corundum)) has 0 | specific gravity: 8B (Ruby (corundum)) is denser (SG 3.9-4.1) than 8A (Diamond) (SG 3.5-3.53)"
+      },
+      "student_answer": "hardness"
+    },
+    {
+      "name": "457/Q7/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "grain roundedness: 1A (Arkose) has angular clasts; 1D (Quartz Sandstone) has rounded clasts | grain composition: 1A (Arkose) is made of feldspar and quartz; 1D (Quartz Sandstone) is made of quartz"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "457/Q7/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "grain roundedness: 1A (Arkose) has angular clasts; 1D (Quartz Sandstone) has rounded clasts | grain composition: 1A (Arkose) is made of feldspar and quartz; 1D (Quartz Sandstone) is made of quartz"
+    },
+    {
+      "name": "457/Q7/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "Grain roundedness is a valid distinguishing property between the specimens.",
+          "The answer names the property but does not state how the specimens differ in roundedness."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "grain roundedness: 1A (Arkose) has angular clasts; 1D (Quartz Sandstone) has rounded clasts | grain composition: 1A (Arkose) is made of feldspar and quartz; 1D (Quartz Sandstone) is made of quartz"
+      },
+      "student_answer": "grain roundedness"
+    },
+    {
+      "name": "457/Q7/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify a valid distinguishing property.",
+          "The response does not state the correct contrast in grain roundedness or composition."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "grain roundedness: 1A (Arkose) has angular clasts; 1D (Quartz Sandstone) has rounded clasts | grain composition: 1A (Arkose) is made of feldspar and quartz; 1D (Quartz Sandstone) is made of quartz"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "457/Q93/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "hardness: 8A (Diamond) is harder (Mohs 10) than 8B (Ruby (corundum)) (Mohs 9) | cleavage: 8A (Diamond) has 4 cleavage direction(s); 8B (Ruby (corundum)) has 0 | specific gravity: 8B (Ruby (corundum)) is denser (SG 3.9-4.1) than 8A (Diamond) (SG 3.5-3.53)"
+    },
+    {
+      "name": "460/Q8/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "crystal size: 1E (Pegmatite) has larger crystals (very coarse) than 1B (Syenite) (coarse)"
+    },
+    {
+      "name": "460/Q8/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student identifies crystal size as a valid distinguishing property.",
+          "The student does not state that Specimen 1E has larger crystals than Specimen 1B."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "crystal size: 1E (Pegmatite) has larger crystals (very coarse) than 1B (Syenite) (coarse)"
+      },
+      "student_answer": "crystal size"
+    },
+    {
+      "name": "460/Q8/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "crystal size: 1E (Pegmatite) has larger crystals (very coarse) than 1B (Syenite) (coarse)"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "460/Q8/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is off-topic and does not identify a valid distinguishing property.",
+          "The response does not state that Specimen 1E has larger crystals than Specimen 1B."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "crystal size: 1E (Pegmatite) has larger crystals (very coarse) than 1B (Syenite) (coarse)"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "460/Q91/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "hardness: 8C (Sodalite) is harder (Mohs 5.5-6) than 8A (Rhodochrosite) (Mohs 3.5-4) | specific gravity: 8A (Rhodochrosite) is denser (SG 3.4-3.7) than 8C (Sodalite) (SG 2.27-2.33)"
+    },
+    {
+      "name": "460/Q91/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "Hardness is a valid property for distinguishing the specimens.",
+          "The answer names hardness but does not state the required contrast that 8C is harder than 8A."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "hardness: 8C (Sodalite) is harder (Mohs 5.5-6) than 8A (Rhodochrosite) (Mohs 3.5-4) | specific gravity: 8A (Rhodochrosite) is denser (SG 3.4-3.7) than 8C (Sodalite) (SG 2.27-2.33)"
+      },
+      "student_answer": "hardness"
+    },
+    {
+      "name": "460/Q91/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "hardness: 8C (Sodalite) is harder (Mohs 5.5-6) than 8A (Rhodochrosite) (Mohs 3.5-4) | specific gravity: 8A (Rhodochrosite) is denser (SG 3.4-3.7) than 8C (Sodalite) (SG 2.27-2.33)"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "460/Q91/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify a valid distinguishing property.",
+          "The response does not state the correct hardness or specific-gravity contrast between the specimens."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "hardness: 8C (Sodalite) is harder (Mohs 5.5-6) than 8A (Rhodochrosite) (Mohs 3.5-4) | specific gravity: 8A (Rhodochrosite) is denser (SG 3.4-3.7) than 8C (Sodalite) (SG 2.27-2.33)"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "461/Q7/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "grain composition and matrix: 1A (Greywacke) is matrix-rich and commonly contains abundant rock fragments; 1D (Arkose) is a feldspar-rich sandstone, commonly with angular feldspar and quartz grains"
+    },
+    {
+      "name": "461/Q7/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student identifies grain composition and matrix as a valid distinguishing property.",
+          "The student names the property but does not state how Specimens 1A and 1D differ."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "grain composition and matrix: 1A (Greywacke) is matrix-rich and commonly contains abundant rock fragments; 1D (Arkose) is a feldspar-rich sandstone, commonly with angular feldspar and quartz grains"
+      },
+      "student_answer": "grain composition and matrix"
+    },
+    {
+      "name": "461/Q7/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "grain composition and matrix: 1A (Greywacke) is matrix-rich and commonly contains abundant rock fragments; 1D (Arkose) is a feldspar-rich sandstone, commonly with angular feldspar and quartz grains"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "461/Q7/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify a distinguishing property between the specimens.",
+          "The response does not state the correct contrast in grain composition or matrix between Specimens 1A and 1D."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "grain composition and matrix: 1A (Greywacke) is matrix-rich and commonly contains abundant rock fragments; 1D (Arkose) is a feldspar-rich sandstone, commonly with angular feldspar and quartz grains"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "461/Q91/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "foliation: 8B (Phyllite (metamorphic)) is foliated; 8A (Quartzite (metamorphic)) is not"
+    },
+    {
+      "name": "461/Q91/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "Foliation is a valid distinguishing property between the specimens.",
+          "The answer identifies foliation but does not state that 8B is foliated and 8A is not."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "foliation: 8B (Phyllite (metamorphic)) is foliated; 8A (Quartzite (metamorphic)) is not"
+      },
+      "student_answer": "foliation"
+    },
+    {
+      "name": "461/Q91/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "foliation: 8B (Phyllite (metamorphic)) is foliated; 8A (Quartzite (metamorphic)) is not"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "461/Q91/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify a distinguishing property.",
+          "The response does not state that 8B is foliated while 8A is not."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "foliation: 8B (Phyllite (metamorphic)) is foliated; 8A (Quartzite (metamorphic)) is not"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "462/Q12/full",
+      "kind": "full",
+      "points": 1.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "L mud 15%; M mud 55%; M has more fine sediment and is more compatible with quiet settling"
+    },
+    {
+      "name": "462/Q12/partial",
+      "kind": "partial",
+      "points": 0.333,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The student correctly states that sample L has 15% mud.",
+          "The student gives L 15%, but the correct mud percentage for M is 55%.",
+          "The student does not state that M has more fine sediment and is more compatible with quiet-water settling."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "L mud 15%; M mud 55%; M has more fine sediment and is more compatible with quiet settling"
+      },
+      "student_answer": "L mud 15%"
+    },
+    {
+      "name": "462/Q12/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "L mud 15%; M mud 55%; M has more fine sediment and is more compatible with quiet settling"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "462/Q12/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The response is off-topic and does not identify L as having 15% mud.",
+          "The response is off-topic and does not identify M as having 55% mud.",
+          "The response is off-topic and does not state that M has more fine sediment or is more compatible with quiet settling."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "L mud 15%; M mud 55%; M has more fine sediment and is more compatible with quiet settling"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "462/Q103/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Transparent; Translucent; Opaque"
+    },
+    {
+      "name": "462/Q103/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The student correctly identified the clear-image-transmitting diaphaneity as transparent.",
+          "The required diaphaneity for transmitting light without a clear image is translucent, not transparent.",
+          "The required diaphaneity for blocking visible light is opaque, not transparent."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Transparent; Translucent; Opaque"
+      },
+      "student_answer": "Transparent"
+    },
+    {
+      "name": "462/Q103/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Transparent; Translucent; Opaque"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "462/Q103/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The response does not identify the transparent diaphaneity.",
+          "The response does not identify the translucent diaphaneity.",
+          "The response does not identify the opaque diaphaneity."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Transparent; Translucent; Opaque"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "463/Q8/full",
+      "kind": "full",
+      "points": 1.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Grain-size factor 9; Contact metamorphism; Heat from the intrusion"
+    },
+    {
+      "name": "463/Q8/partial",
+      "kind": "partial",
+      "points": 0.333,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The student explicitly gives the correct grain-size factor of 9.",
+          "The response does not identify contact metamorphism.",
+          "The response does not identify heat from the intrusion."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Grain-size factor 9; Contact metamorphism; Heat from the intrusion"
+      },
+      "student_answer": "Grain-size factor 9"
+    },
+    {
+      "name": "463/Q8/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Grain-size factor 9; Contact metamorphism; Heat from the intrusion"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "463/Q8/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The answer is unrelated and does not state the grain-size factor of 9.",
+          "The answer is unrelated and does not identify contact metamorphism.",
+          "The answer is unrelated and does not identify heat from the intrusion."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Grain-size factor 9; Contact metamorphism; Heat from the intrusion"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "463/Q103/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Streak; Surface appearance can vary from powder color due to texture, weathering or impurities; Luster describes reflection from a surface, not powder color"
+    },
+    {
+      "name": "463/Q103/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The student correctly identifies the powder property as streak.",
+          "The response does not explain why surface appearance can differ from powder color.",
+          "The response does not distinguish luster as surface reflection from powder color."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Streak; Surface appearance can vary from powder color due to texture, weathering or impurities; Luster describes reflection from a surface, not powder color"
+      },
+      "student_answer": "Streak"
+    },
+    {
+      "name": "463/Q103/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Streak; Surface appearance can vary from powder color due to texture, weathering or impurities; Luster describes reflection from a surface, not powder color"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "463/Q103/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The response does not identify the powder property as streak.",
+          "The response does not explain why surface appearance can differ from powder color.",
+          "The response does not distinguish luster as surface reflection from powder color."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Streak; Surface appearance can vary from powder color due to texture, weathering or impurities; Luster describes reflection from a surface, not powder color"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "464/Q9/full",
+      "kind": "full",
+      "points": 1.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "P mass loss 12 g; P loss 25.00% (accept rounding within 0.1 percentage point); Calcite reacts with/dissolves in acid more readily than quartz"
+    },
+    {
+      "name": "464/Q9/partial",
+      "kind": "partial",
+      "points": 0.333,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The student explicitly states that P lost 12 g.",
+          "The response does not state P's percentage loss of 25.00%.",
+          "The response does not explain that calcite reacts with or dissolves in acid more readily than quartz."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "P mass loss 12 g; P loss 25.00% (accept rounding within 0.1 percentage point); Calcite reacts with/dissolves in acid more readily than quartz"
+      },
+      "student_answer": "P mass loss 12 g"
+    },
+    {
+      "name": "464/Q9/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "P mass loss 12 g; P loss 25.00% (accept rounding within 0.1 percentage point); Calcite reacts with/dissolves in acid more readily than quartz"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "464/Q9/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 1.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.3333333333333333,
+        "criterion_rationales": [
+          "The response is unrelated and does not state that P lost 12 g.",
+          "The response is unrelated and does not state P's percentage loss as 25.00%.",
+          "The response is unrelated and does not explain calcite's greater acid reactivity or dissolution."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "P mass loss 12 g; P loss 25.00% (accept rounding within 0.1 percentage point); Calcite reacts with/dissolves in acid more readily than quartz"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "464/Q103/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Native copper supplies copper for conductive wiring; Hematite or magnetite can supply iron for iron/steel manufacture; Copper conductivity and economically recoverable iron content support those uses"
+    },
+    {
+      "name": "464/Q103/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The student correctly identifies native copper as a source of copper for conductive wiring.",
+          "The answer does not identify hematite or magnetite as a source of iron for iron/steel manufacture.",
+          "The answer does not state copper's conductivity or the economically recoverable iron content supporting the uses."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Native copper supplies copper for conductive wiring; Hematite or magnetite can supply iron for iron/steel manufacture; Copper conductivity and economically recoverable iron content support those uses"
+      },
+      "student_answer": "Native copper supplies copper for conductive wiring"
+    },
+    {
+      "name": "464/Q103/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Native copper supplies copper for conductive wiring; Hematite or magnetite can supply iron for iron/steel manufacture; Copper conductivity and economically recoverable iron content support those uses"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "464/Q103/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify native copper as a source of copper for conductive wiring.",
+          "The response is unrelated and does not identify hematite or magnetite as sources of iron for iron or steel.",
+          "The response does not mention copper conductivity or economically recoverable iron content."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Native copper supplies copper for conductive wiring; Hematite or magnetite can supply iron for iron/steel manufacture; Copper conductivity and economically recoverable iron content support those uses"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "465/Q6/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "The first interval gives more time per degree; Its cooling-rate magnitude 30 C/min is lower than 47.5 C/min; Composition or nucleation conditions also affect grain size"
+    },
+    {
+      "name": "465/Q6/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student explicitly identifies the first interval as giving more time per degree.",
+          "The response does not state that the cooling rates are 30 \u00b0C/min versus 47.5 \u00b0C/min.",
+          "The response does not identify any other factor affecting final grain size."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "The first interval gives more time per degree; Its cooling-rate magnitude 30 C/min is lower than 47.5 C/min; Composition or nucleation conditions also affect grain size"
+      },
+      "student_answer": "The first interval gives more time per degree"
+    },
+    {
+      "name": "465/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "The first interval gives more time per degree; Its cooling-rate magnitude 30 C/min is lower than 47.5 C/min; Composition or nucleation conditions also affect grain size"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "465/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer is unrelated and does not identify the interval with more time per degree.",
+          "The answer does not provide or compare the cooling rates of 30 \u00b0C/min and 47.5 \u00b0C/min.",
+          "The answer does not name a factor affecting final grain size."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "The first interval gives more time per degree; Its cooling-rate magnitude 30 C/min is lower than 47.5 C/min; Composition or nucleation conditions also affect grain size"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "465/Q64/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Corundum is the host mineral; Trace elements/color centers can change color without changing the host species; Glass lacks the ordered crystalline structure of corundum"
+    },
+    {
+      "name": "465/Q64/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The student correctly identifies corundum as the host mineral.",
+          "The response does not address the role of trace elements or color centers in producing color.",
+          "The response does not state the distinction between glass and the ordered crystalline structure of corundum."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Corundum is the host mineral; Trace elements/color centers can change color without changing the host species; Glass lacks the ordered crystalline structure of corundum"
+      },
+      "student_answer": "Corundum is the host mineral"
+    },
+    {
+      "name": "465/Q64/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Corundum is the host mineral; Trace elements/color centers can change color without changing the host species; Glass lacks the ordered crystalline structure of corundum"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "465/Q64/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The answer does not identify corundum as the host mineral.",
+          "The answer does not explain how trace elements or color centers affect color.",
+          "The answer does not state that glass lacks corundum's ordered crystalline structure."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Corundum is the host mineral; Trace elements/color centers can change color without changing the host species; Glass lacks the ordered crystalline structure of corundum"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "466/Q6/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Later rate 50 C/min; Doubled-duration rate 25 C/min; Cooling rate alone does not establish mineral composition"
+    },
+    {
+      "name": "466/Q6/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly states the later interval rate as 50 C/min.",
+          "The student does not state the doubled-duration rate of 25 C/min.",
+          "The student does not explain that cooling rate alone does not establish mineral composition."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Later rate 50 C/min; Doubled-duration rate 25 C/min; Cooling rate alone does not establish mineral composition"
+      },
+      "student_answer": "Later rate 50 C/min"
+    },
+    {
+      "name": "466/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Later rate 50 C/min; Doubled-duration rate 25 C/min; Cooling rate alone does not establish mineral composition"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "466/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not state the later interval rate of 50 C/min.",
+          "The response is unrelated and does not state the doubled-duration rate of 25 C/min.",
+          "The response does not explain that cooling rate alone cannot establish mineral composition."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Later rate 50 C/min; Doubled-duration rate 25 C/min; Cooling rate alone does not establish mineral composition"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "466/Q64/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Hardness is between about 3 and 4; Mohs ranks scratch resistance and equal steps are not equal physical increments; Streak, cleavage, density or another diagnostic property adds evidence"
+    },
+    {
+      "name": "466/Q64/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The student correctly bounds the hardness between about 3 and 4.",
+          "The answer does not explain that Mohs scale intervals are not equal physical increments.",
+          "The answer does not name another diagnostic observation such as streak, cleavage, or density."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Hardness is between about 3 and 4; Mohs ranks scratch resistance and equal steps are not equal physical increments; Streak, cleavage, density or another diagnostic property adds evidence"
+      },
+      "student_answer": "Hardness is between about 3 and 4"
+    },
+    {
+      "name": "466/Q64/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Hardness is between about 3 and 4; Mohs ranks scratch resistance and equal steps are not equal physical increments; Streak, cleavage, density or another diagnostic property adds evidence"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "466/Q64/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The answer does not state that the hardness is between about 3 and 4.",
+          "The answer does not explain the non-linear nature of the Mohs scale.",
+          "The answer does not name a valid diagnostic mineral property."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Hardness is between about 3 and 4; Mohs ranks scratch resistance and equal steps are not equal physical increments; Streak, cleavage, density or another diagnostic property adds evidence"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "467/Q6/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "First 35 and later 52.5 C/min; Faster cooling generally allows less time for crystal growth; Composition or nucleation conditions must be comparable"
+    },
+    {
+      "name": "467/Q6/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly states the first interval rate is 35 C/min and the later rate is 52.5 C/min.",
+          "The response does not explain that faster cooling allows less time for crystal growth.",
+          "The response does not identify a condition that must be controlled, such as comparable composition or nucleation conditions."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "First 35 and later 52.5 C/min; Faster cooling generally allows less time for crystal growth; Composition or nucleation conditions must be comparable"
+      },
+      "student_answer": "First 35 and later 52.5 C/min"
+    },
+    {
+      "name": "467/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "First 35 and later 52.5 C/min; Faster cooling generally allows less time for crystal growth; Composition or nucleation conditions must be comparable"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "467/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not state the two cooling-rate magnitudes.",
+          "The response does not explain that faster cooling allows less time for crystal growth.",
+          "The response does not identify a condition that must be controlled."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "First 35 and later 52.5 C/min; Faster cooling generally allows less time for crystal growth; Composition or nucleation conditions must be comparable"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "467/Q64/full",
+      "kind": "full",
+      "points": 2.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Aragonite; Polymorphism; Different structures can share the same chemical formula"
+    },
+    {
+      "name": "467/Q64/partial",
+      "kind": "partial",
+      "points": 0.667,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "Aragonite is the CaCO3 mineral with an orthorhombic structure.",
+          "The answer does not identify the relationship between aragonite and calcite as polymorphism.",
+          "The answer does not explain that different structures can share the same chemical formula."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Aragonite; Polymorphism; Different structures can share the same chemical formula"
+      },
+      "student_answer": "Aragonite"
+    },
+    {
+      "name": "467/Q64/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Aragonite; Polymorphism; Different structures can share the same chemical formula"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "467/Q64/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 0.6666666666666666,
+        "criterion_rationales": [
+          "The response does not identify aragonite.",
+          "The response does not state that aragonite and calcite are polymorphs.",
+          "The response does not explain that different structures can share the same chemical formula."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Aragonite; Polymorphism; Different structures can share the same chemical formula"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "481/Q6/full",
+      "kind": "full",
+      "points": 6.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "First rate 30 C/min; Second rate 40 C/min; The later interval cooled faster; Show both difference quotients with units: (960-720) C/6 min and (1050-960) C/3 min"
+    },
+    {
+      "name": "481/Q6/partial",
+      "kind": "partial",
+      "points": 1.5,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The student explicitly gives the correct first cooling rate of 30 C/min.",
+          "The student gives the first rate instead of the required second rate of 40 C/min.",
+          "The student does not state that the later interval cooled faster.",
+          "The student does not show both required temperature-over-time difference quotients with units."
+        ],
+        "rationale": "1 of 4 independent criteria credited.",
+        "expected": "First rate 30 C/min; Second rate 40 C/min; The later interval cooled faster; Show both difference quotients with units: (960-720) C/6 min and (1050-960) C/3 min"
+      },
+      "student_answer": "First rate 30 C/min"
+    },
+    {
+      "name": "481/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "First rate 30 C/min; Second rate 40 C/min; The later interval cooled faster; Show both difference quotients with units: (960-720) C/6 min and (1050-960) C/3 min"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "481/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The response is off-topic and does not state the first cooling rate of 30 C/min.",
+          "The response is off-topic and does not state the second cooling rate of 40 C/min.",
+          "The response is off-topic and does not identify the later interval as cooling faster.",
+          "The response is off-topic and provides neither required difference quotient with units."
+        ],
+        "rationale": "0 of 4 independent criteria credited.",
+        "expected": "First rate 30 C/min; Second rate 40 C/min; The later interval cooled faster; Show both difference quotients with units: (960-720) C/6 min and (1050-960) C/3 min"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "481/Q85/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Amber is fossil resin; pearl is biologically produced layered material; Aragonite/calcium carbonate is principal crystalline pearl material; Amber lacks an ordered crystalline framework"
+    },
+    {
+      "name": "481/Q85/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response correctly identifies amber as fossil resin and pearl as biologically produced layered material.",
+          "The response does not identify aragonite or calcium carbonate as the principal crystalline material of pearl.",
+          "The response does not explain that amber lacks an ordered crystalline framework."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "Amber is fossil resin; pearl is biologically produced layered material; Aragonite/calcium carbonate is principal crystalline pearl material; Amber lacks an ordered crystalline framework"
+      },
+      "student_answer": "Amber is fossil resin; pearl is biologically produced layered material"
+    },
+    {
+      "name": "481/Q85/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Amber is fossil resin; pearl is biologically produced layered material; Aragonite/calcium carbonate is principal crystalline pearl material; Amber lacks an ordered crystalline framework"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "481/Q85/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer is unrelated and does not contrast amber and pearl origins.",
+          "The answer does not identify aragonite or calcium carbonate as pearl\u2019s principal crystalline material.",
+          "The answer does not explain that amber lacks an ordered crystalline framework."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "Amber is fossil resin; pearl is biologically produced layered material; Aragonite/calcium carbonate is principal crystalline pearl material; Amber lacks an ordered crystalline framework"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "482/Q6/full",
+      "kind": "full",
+      "points": 6.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "First rate 25 C/min; Second rate 42.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+    },
+    {
+      "name": "482/Q6/partial",
+      "kind": "partial",
+      "points": 2.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The student correctly gives the first interval cooling rate as 25 C/min.",
+          "The student gives the first rate instead of the required second rate of 42.5 C/min.",
+          "The student does not explain that the differing interval rates contradict a constant cooling rate."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "First rate 25 C/min; Second rate 42.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": "First rate 25 C/min"
+    },
+    {
+      "name": "482/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "First rate 25 C/min; Second rate 42.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "482/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 6.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not state the first cooling rate of 25 C/min.",
+          "The response is unrelated and does not state the second cooling rate of 42.5 C/min.",
+          "The response does not compare the interval rates or explain why they contradict constant cooling."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "First rate 25 C/min; Second rate 42.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "482/Q85/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "It can date crystallization of the zircon/older igneous source; A detrital grain predates its incorporation into the sandstone; Later uranium or lead loss/gain can disturb the isotopic record"
+    },
+    {
+      "name": "482/Q85/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer correctly states that the system can date crystallization of the zircon or older igneous source.",
+          "The answer does not state that the detrital zircon predates its incorporation into the sandstone.",
+          "The answer does not identify later uranium or lead loss or gain as a disturbance to the isotopic record."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "It can date crystallization of the zircon/older igneous source; A detrital grain predates its incorporation into the sandstone; Later uranium or lead loss/gain can disturb the isotopic record"
+      },
+      "student_answer": "It can date crystallization of the zircon/older igneous source"
+    },
+    {
+      "name": "482/Q85/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "It can date crystallization of the zircon/older igneous source; A detrital grain predates its incorporation into the sandstone; Later uranium or lead loss/gain can disturb the isotopic record"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "482/Q85/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not state that uranium-lead dating can date zircon or older igneous-source crystallization.",
+          "The response does not explain that a detrital zircon predates its incorporation into the sandstone.",
+          "The response does not identify uranium or lead loss or gain as a disturbance to the isotopic record."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "It can date crystallization of the zircon/older igneous source; A detrital grain predates its incorporation into the sandstone; Later uranium or lead loss/gain can disturb the isotopic record"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q6/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "First rate 40 C/min; Second rate 57.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+    },
+    {
+      "name": "457/Q93/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "hardness: 8A (Diamond) is harder (Mohs 10) than 8B (Ruby (corundum)) (Mohs 9) | cleavage: 8A (Diamond) has 4 cleavage direction(s); 8B (Ruby (corundum)) has 0 | specific gravity: 8B (Ruby (corundum)) is denser (SG 3.9-4.1) than 8A (Diamond) (SG 3.5-3.53)"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q6/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "First rate 40 C/min; Second rate 57.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "457/Q93/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify a valid distinguishing property.",
+          "The response does not state any correct contrast between Specimens 8A and 8B."
+        ],
+        "rationale": "0 of 2 independent criteria credited.",
+        "expected": "hardness: 8A (Diamond) is harder (Mohs 10) than 8B (Ruby (corundum)) (Mohs 9) | cleavage: 8A (Diamond) has 4 cleavage direction(s); 8B (Ruby (corundum)) has 0 | specific gravity: 8B (Ruby (corundum)) is denser (SG 3.9-4.1) than 8A (Diamond) (SG 3.5-3.53)"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q86/full",
+      "kind": "full",
+      "points": 4.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Gypsum is appropriate for plaster; Native copper is appropriate for conductive wiring; Gypsum dehydration and subsequent rehydration/recrystallization support plaster hardening; Copper electrical conductivity supports wiring"
+    },
+    {
+      "name": "new-13/Q86/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies gypsum as appropriate for plaster.",
+          "The response does not identify native copper as appropriate for conductive wiring.",
+          "The response does not describe gypsum dehydration followed by rehydration or recrystallization.",
+          "The response does not connect copper's electrical conductivity to wiring."
+        ],
+        "rationale": "1 of 4 independent criteria credited.",
+        "expected": "Gypsum is appropriate for plaster; Native copper is appropriate for conductive wiring; Gypsum dehydration and subsequent rehydration/recrystallization support plaster hardening; Copper electrical conductivity supports wiring"
+      },
+      "student_answer": "Gypsum is appropriate for plaster"
+    },
+    {
+      "name": "new-13/Q86/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Gypsum is appropriate for plaster; Native copper is appropriate for conductive wiring; Gypsum dehydration and subsequent rehydration/recrystallization support plaster hardening; Copper electrical conductivity supports wiring"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q6/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not state the first interval cooling rate of 40 C/min.",
+          "The response does not state the second interval cooling rate of 57.5 C/min.",
+          "The response does not explain that differing interval rates contradict a constant cooling rate."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "First rate 40 C/min; Second rate 57.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q81/full",
+      "kind": "full",
+      "points": 4.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "Porphyritic texture; Earlier growth is followed by faster cooling of remaining melt; Fractional crystallization requires effective removal/separation of early crystals from the remaining melt; Crystal size alone does not uniquely identify a mineral species"
+    },
+    {
+      "name": "new-13/Q6/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly states the first interval cooling rate is 40 C/min.",
+          "The student gives the first rate instead of the required second rate, 57.5 C/min.",
+          "The student does not explain that the differing interval rates contradict a constant cooling rate."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "First rate 40 C/min; Second rate 57.5 C/min; Different interval rates show that cooling changes over time; the later interval is faster here, contradicting a single constant cooling rate"
+      },
+      "student_answer": "First rate 40 C/min"
+    },
+    {
+      "name": "new-13/Q81/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "Porphyritic texture; Earlier growth is followed by faster cooling of remaining melt; Fractional crystallization requires effective removal/separation of early crystals from the remaining melt; Crystal size alone does not uniquely identify a mineral species"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q86/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not identify gypsum as suitable for plaster.",
+          "The response does not identify native copper as suitable for conductive wiring.",
+          "The response does not describe gypsum dehydration and rehydration supporting plaster hardening.",
+          "The response does not connect copper's electrical conductivity to wiring."
+        ],
+        "rationale": "0 of 4 independent criteria credited.",
+        "expected": "Gypsum is appropriate for plaster; Native copper is appropriate for conductive wiring; Gypsum dehydration and subsequent rehydration/recrystallization support plaster hardening; Copper electrical conductivity supports wiring"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q85/full",
+      "kind": "full",
+      "points": 4.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "The age can record crystallization in an older igneous source; Erosion and transport can move zircon into sediment; Deposition can occur after source crystallization; Later uranium/lead loss or gain can disturb the closed-system interpretation"
+    },
+    {
+      "name": "new-13/Q81/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify porphyritic texture.",
+          "The response does not describe earlier crystal growth followed by rapid cooling of the remaining melt.",
+          "The response does not state that early crystals must be removed or separated from the remaining melt.",
+          "The response does not address why crystal size alone cannot identify a mineral species."
+        ],
+        "rationale": "0 of 4 independent criteria credited.",
+        "expected": "Porphyritic texture; Earlier growth is followed by faster cooling of remaining melt; Fractional crystallization requires effective removal/separation of early crystals from the remaining melt; Crystal size alone does not uniquely identify a mineral species"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q85/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "The age can record crystallization in an older igneous source; Erosion and transport can move zircon into sediment; Deposition can occur after source crystallization; Later uranium/lead loss or gain can disturb the closed-system interpretation"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q81/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer correctly names the two-stage texture as porphyritic texture.",
+          "The answer does not describe earlier growth followed by faster cooling of the remaining melt.",
+          "The answer does not state that early crystals must be removed or separated from the remaining melt.",
+          "The answer does not reject identifying a mineral species from crystal size alone."
+        ],
+        "rationale": "1 of 4 independent criteria credited.",
+        "expected": "Porphyritic texture; Earlier growth is followed by faster cooling of remaining melt; Fractional crystallization requires effective removal/separation of early crystals from the remaining melt; Crystal size alone does not uniquely identify a mineral species"
+      },
+      "student_answer": "Porphyritic texture"
+    },
+    {
+      "name": "new-13/Q49/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "A: dodecahedral; B: octahedral; C: hexagonal"
+    },
+    {
+      "name": "new-13/Q85/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer explicitly identifies crystallization in an older igneous source as the earlier event.",
+          "The answer does not mention erosion and transport moving zircon into sediment.",
+          "The answer does not state that deposition can occur after source crystallization.",
+          "The answer does not identify uranium or lead loss or gain as a disturbance to the closed-system interpretation."
+        ],
+        "rationale": "1 of 4 independent criteria credited.",
+        "expected": "The age can record crystallization in an older igneous source; Erosion and transport can move zircon into sediment; Deposition can occur after source crystallization; Later uranium/lead loss or gain can disturb the closed-system interpretation"
+      },
+      "student_answer": "The age can record crystallization in an older igneous source"
+    },
+    {
+      "name": "new-13/Q49/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: dodecahedral; B: octahedral; C: hexagonal"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q85/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response is unrelated and does not identify crystallization in an older igneous source.",
+          "The response is unrelated and does not describe erosion and transport of zircon into sediment.",
+          "The response is unrelated and does not state that deposition can occur after source crystallization.",
+          "The response is unrelated and does not identify uranium or lead loss or gain as a disturbance."
+        ],
+        "rationale": "0 of 4 independent criteria credited.",
+        "expected": "The age can record crystallization in an older igneous source; Erosion and transport can move zircon into sediment; Deposition can occur after source crystallization; Later uranium/lead loss or gain can disturb the closed-system interpretation"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q59/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "A: doubly terminated; B: prismatic; C: micaceous"
+    },
+    {
+      "name": "new-13/Q49/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies record A as dodecahedral.",
+          "The response does not identify record B as octahedral.",
+          "The response does not identify record C as hexagonal."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "A: dodecahedral; B: octahedral; C: hexagonal"
+      },
+      "student_answer": "A: dodecahedral"
+    },
+    {
+      "name": "new-13/Q59/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: doubly terminated; B: prismatic; C: micaceous"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q49/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not identify record A as dodecahedral.",
+          "The response does not identify record B as octahedral.",
+          "The response does not identify record C as hexagonal."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "A: dodecahedral; B: octahedral; C: hexagonal"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q69/full",
+      "kind": "full",
+      "points": 3.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "A: geodic; B: hopper; C: pisolitic"
+    },
+    {
+      "name": "new-13/Q59/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies A as doubly terminated.",
+          "The response gives A rather than the required identification of B as prismatic.",
+          "The response gives A rather than the required identification of C as micaceous."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "A: doubly terminated; B: prismatic; C: micaceous"
+      },
+      "student_answer": "A: doubly terminated"
+    },
+    {
+      "name": "new-13/Q69/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: geodic; B: hopper; C: pisolitic"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q59/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not identify record A as doubly terminated.",
+          "The response does not identify record B as prismatic.",
+          "The response does not identify record C as micaceous."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "A: doubly terminated; B: prismatic; C: micaceous"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q84/full",
+      "kind": "full",
+      "points": 4.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      },
+      "student_answer": "A: tabular; B: massive; C: druzy; D: twinning"
+    },
+    {
+      "name": "new-13/Q69/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The response does not identify record A as geodic.",
+          "The response does not identify record B as hopper.",
+          "The response does not identify record C as pisolitic."
+        ],
+        "rationale": "0 of 3 independent criteria credited.",
+        "expected": "A: geodic; B: hopper; C: pisolitic"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    },
+    {
+      "name": "new-13/Q84/blank",
+      "kind": "blank",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: tabular; B: massive; C: druzy; D: twinning"
+      },
+      "student_answer": ""
+    },
+    {
+      "name": "new-13/Q69/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 3.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies record A as geodic.",
+          "Record B should be identified as hopper, but the student answered A: geodic.",
+          "Record C should be identified as pisolitic, but the student answered A: geodic."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "A: geodic; B: hopper; C: pisolitic"
+      },
+      "student_answer": "A: geodic"
+    },
+    {
+      "name": "new-13/Q84/partial",
+      "kind": "partial",
+      "points": 1.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies record A as tabular.",
+          "The response gives A: tabular instead of the required B: massive.",
+          "The response gives A: tabular instead of the required C: druzy.",
+          "The response gives A: tabular instead of the required D: twinning."
+        ],
+        "rationale": "1 of 4 independent criteria credited.",
+        "expected": "A: tabular; B: massive; C: druzy; D: twinning"
+      },
+      "student_answer": "A: tabular"
+    },
+    {
+      "name": "new-13/Q84/irrelevant",
+      "kind": "irrelevant",
+      "points": 0.0,
+      "max_points": 4.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The answer does not identify record A as tabular.",
+          "The answer does not identify record B as massive.",
+          "The answer does not identify record C as druzy.",
+          "The answer does not identify record D as twinning."
+        ],
+        "rationale": "0 of 4 independent criteria credited.",
+        "expected": "A: tabular; B: massive; C: druzy; D: twinning"
+      },
+      "student_answer": "Bananas orbit Jupiter because of purple music."
+    }
+  ],
+  "passed": true
+}

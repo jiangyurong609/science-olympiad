@@ -1,0 +1,246 @@
+{
+  "checks": {
+    "rm-2027-b-mock-7/station-1": {
+      "input_sha256": "9ffe790c73139f7d8307d1b464ecda0465e7ca9a37141c84f41bc1cea3ac31a9",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:49:58.581699+00:00"
+    },
+    "rm-2027-b-mock-7/station-3": {
+      "input_sha256": "4fff79dd8fc83c19d9c19a94ffe10da16a955b48ff739f8e058985d8f2bf0217",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:49:58.531503+00:00"
+    },
+    "rm-2027-b-mock-7/station-2": {
+      "input_sha256": "4e568a0982e6b64722c6f9af393457c278fd4e5031a87b1e6111d4e03e6c7a8d",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:31.143571+00:00"
+    },
+    "rm-2027-b-mock-7/station-4": {
+      "input_sha256": "2815bb947638e26e91dead4fa6058a050fbe93f7fe7862405dbb9bb0c84684fb",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:50:04.105051+00:00"
+    },
+    "rm-2027-b-mock-7/station-5": {
+      "input_sha256": "3a655bf251ef7def63f55dc0e44eee6c835863dd8c7c75add001e9aeec1218f3",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:50:04.354707+00:00"
+    },
+    "rm-2027-b-mock-7/station-6": {
+      "input_sha256": "5c144ae2e49e0b9a76a10d017a467bf44af41d97f10ce8c4ca0c7e6e32735cf0",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:50:09.539317+00:00"
+    },
+    "rm-2027-b-mock-7/station-8": {
+      "input_sha256": "6aea6aefa6281856155e64d854e85978041893e6577a097056dfe31d22b1f572",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:50:11.673020+00:00"
+    },
+    "rm-2027-b-mock-7/station-7": {
+      "input_sha256": "768740756b04f0c7c695c0db1d6bec3e27f66097148610b916b1aa3216fbed58",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:30.621298+00:00"
+    },
+    "rm-2027-b-mock-8/station-1": {
+      "input_sha256": "42e121211b6cb8b9d797f1938bbe250407f9e7326202484d3314101e778d61c0",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:31.141808+00:00"
+    },
+    "rm-2027-b-mock-8/station-4": {
+      "input_sha256": "663148f291272087a17c5ff94d21301e0f9153d0017e2b0a7271c19f5844f9fe",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:37.198411+00:00"
+    },
+    "rm-2027-b-mock-8/station-3": {
+      "input_sha256": "cae87471ffe1c3fc4659de5be9237b5b81ae56ebecfbeca67e675f138c26f385",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:39.528032+00:00"
+    },
+    "rm-2027-b-mock-8/station-2": {
+      "input_sha256": "9d3b7669f23ac7ae91d65fe765a6bfe8996caaf11d2e1b4fc4f533a9ca9a1320",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:35.987740+00:00"
+    },
+    "rm-2027-b-mock-8/station-6": {
+      "input_sha256": "9f963d8cd1f58012dbdd5d62e84e8e1ec88a4c8dfefd4841292486244a7c8571",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:50.446037+00:00"
+    },
+    "rm-2027-b-mock-8/station-7": {
+      "input_sha256": "f837667aa398c39c1201bd62818da2c7056f09aaceff6583d16d51af0cccb500",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:53.872865+00:00"
+    },
+    "rm-2027-b-mock-9/station-1": {
+      "input_sha256": "977355ad9bdf2363c8e668aef1782193d01ea27d0d848babdc5ccf9c2d572ca8",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:50.457842+00:00"
+    },
+    "rm-2027-b-mock-8/station-8": {
+      "input_sha256": "fa66bae252dd429a8fc8995141c59a8fa363c60c56d7aa4f2382964c846224ba",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:49.291481+00:00"
+    },
+    "rm-2027-b-mock-9/station-2": {
+      "input_sha256": "3ca61e53fb2cf4ef8a9e9c5a7aa150c6642d8d187e6e547ee16e9f010ccc15b8",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:55:55.912336+00:00"
+    },
+    "rm-2027-b-mock-9/station-3": {
+      "input_sha256": "8d378e67c6fae37cccaa823c4bf71dbcb7dea191544083574178a091eff1bade",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Item 17 is scientifically answerable from the image and context, but “mainly hydrated magnesium silicate minerals” is broader than the diagnostic composition of serpentinite and could overlap with talc-rich soapstone. For maximal sufficiency, specify serpentine-group minerals or provide an additional distinguishing observation such as characteristic green mesh/vein texture or very low hardness."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:57:05.678833+00:00"
+    },
+    "rm-2027-b-mock-9/station-5": {
+      "input_sha256": "526bf15f0a4d1f06fd5e69ecdc5895a16fa0fee1dd639873e9f708d4291d092c",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:01.344909+00:00"
+    },
+    "rm-2027-b-mock-9/station-6": {
+      "input_sha256": "16405229f8e06bd9a905ea0d337f34e36e6abd5b2c218df77e21a200c34b95d4",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:57:02.365734+00:00"
+    },
+    "rm-2027-b-mock-9/station-8": {
+      "input_sha256": "ef456e353bc4e8b3cfbdf03332dec35f9866554f556b39f02a9ab5c81a593401",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:08.324278+00:00"
+    },
+    "rm-2027-b-mock-9/station-7": {
+      "input_sha256": "44d0572fb0e34b190ce4f48f103ad20dc8809089d14ec7c888ecdfe22162c9fc",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:56:08.273735+00:00"
+    },
+    "rm-2027-b-mock-8/station-5": {
+      "input_sha256": "32c1d5262f1c0a5e314d14e0b673f170eaab6b9c9e406df8651afff8662c0814",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:51:41.624721+00:00"
+    },
+    "rm-2027-b-mock-9/station-4": {
+      "input_sha256": "12c4f280578388b682c5539d9f517d40f1d05bdffd6d0e72d778bcfd744ec65a",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-27T22:55:58.813532+00:00"
+    }
+  }
+}

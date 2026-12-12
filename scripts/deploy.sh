@@ -3,7 +3,7 @@
 #
 # Builds the container image with Cloud Build (upload context respects
 # .gcloudignore) and deploys it to the existing Cloud Run service, wiring the
-# LLM (Sunra) config. Idempotent and safe to re-run: Cloud Run keeps prior
+# LLM config. Idempotent and safe to re-run: Cloud Run keeps prior
 # revisions, so a bad deploy is an instant rollback (see the tip printed at the end).
 #
 # Usage:
@@ -16,11 +16,12 @@ PROJECT="video-agent-493605"
 REGION="us-central1"
 SERVICE="soplat-web"
 IMAGE_REPO="us-central1-docker.pkg.dev/${PROJECT}/soplat/web"
-# Azure OpenAI (resource soplat-llm, sub 8f3ae45d, eastus). Sunra ran dry 2026-08-15;
-# the old pair was SUNRA_KEY + https://api-llm.sunra.ai/v1 + openai/gpt-5.5.
-LLM_SECRET="AZURE_OPENAI_KEY"                  # Secret Manager secret -> OPENAI_API_KEY
-LLM_BASE_URL="https://soplat-llm.openai.azure.com/openai/v1"
-LLM_MODEL="gpt-5.6-luna"
+# Azure resource scienceolympiad, eastus, subscription f48f5b93 (jiangyurong609).
+# Keep its key separate from the disabled subscription's AZURE_OPENAI_KEY so
+# previous revisions retain their original endpoint/key pair for rollback.
+LLM_SECRET="${LLM_SECRET:-AZURE_OPENAI_SCIENCEOLYMPIAD_KEY}"
+LLM_BASE_URL="${LLM_BASE_URL:-https://scienceolympiad.openai.azure.com/openai/v1}"
+LLM_MODEL="${LLM_MODEL:-gpt-5.6-luna}"
 # The image bundles ClamAV and refreshes signatures during the build. Override
 # these only when using a separately provisioned scanner service.
 ANTIVIRUS_COMMAND="${ANTIVIRUS_COMMAND:-clamscan --no-summary -}"
@@ -64,7 +65,7 @@ cd "$(dirname "$0")/.."   # repo root
 
 if [[ "$SKIP_PREFLIGHT" != "1" ]]; then
   echo "==> Preflight: test suite"
-  python -m pytest -q -p no:warnings
+  python -m pytest -q -x -p no:warnings
 
   # A reference error in the reader breaks every view at once — "division is not defined"
   # blanked the whole workspace behind an error banner. This catches syntax only, which is
@@ -111,6 +112,29 @@ gcloud run deploy "$SERVICE" \
   --vpc-connector "${VPC_CONNECTOR:-soplat-connector}" \
   --vpc-egress private-ranges-only \
   --quiet
+
+# An earlier explicit rollback can pin traffic to a named revision. In that
+# state `run deploy` creates an image revision but leaves users on the old one.
+DEPLOYED_REVISION="$(gcloud run services describe "$SERVICE" --project "$PROJECT" --region "$REGION" --format='value(status.latestCreatedRevisionName)')"
+[[ -n "$DEPLOYED_REVISION" ]] || { echo "Deployment did not create a revision" >&2; exit 1; }
+gcloud run services update-traffic "$SERVICE" --project "$PROJECT" --region "$REGION" \
+  --to-revisions "${DEPLOYED_REVISION}=100" --quiet
+
+# Shared verification links use the production database too. Leaving their tags
+# on older code can hide newly registered exams or run an outdated grader.
+EXISTING_TAGS="$(gcloud run services describe "$SERVICE" --project "$PROJECT" --region "$REGION" \
+  --format='json(status.traffic)' | python -c 'import json,sys; print(",".join(sorted({r["tag"] for r in json.load(sys.stdin)["status"].get("traffic",[]) if r.get("tag")})))')"
+if [[ -n "$EXISTING_TAGS" ]]; then
+  TAG_UPDATES="$(python -c 'import sys; print(",".join(t+"="+sys.argv[2] for t in sys.argv[1].split(",")))' "$EXISTING_TAGS" "$DEPLOYED_REVISION")"
+  gcloud run services update-traffic "$SERVICE" --project "$PROJECT" --region "$REGION" \
+    --update-tags "$TAG_UPDATES" --quiet
+fi
+
+# Keep the deadline worker on the same verified code and configuration as the web.
+# Installation is explicit; subsequent normal deployments must not leave a stale grader.
+if gcloud run jobs describe soplat-deadlines --project "$PROJECT" --region "$REGION" >/dev/null 2>&1; then
+  SOPLAT_PROD_WRITE=1 python -m scripts.configure_deadline_job --apply
+fi
 
 URL="$(gcloud run services describe "$SERVICE" --project "$PROJECT" --region "$REGION" --format='value(status.url)')"
 echo "==> Deployed: ${URL}"

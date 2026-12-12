@@ -99,7 +99,7 @@ def test_an_unknown_release_class_never_claims_to_be_reviewed():
 
     assert "review" not in UNKNOWN_RELEASE_LABEL.lower() or \
         UNKNOWN_RELEASE_LABEL.lower().startswith("unreview")
-    assert RELEASE_LABELS["machine_practice"] == "AI Practice · Not Expert Reviewed"
+    assert RELEASE_LABELS["machine_practice"] == "AI Practice"
 
 
 def test_a_listed_exam_is_always_one_a_student_can_open():

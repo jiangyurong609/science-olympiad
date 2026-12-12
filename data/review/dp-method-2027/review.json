@@ -1,0 +1,3034 @@
+{
+ "checks": {
+  "dp-2027-freshwater-mock-4-working-v1/climatic_controls": {
+   "input_sha256": "d7842c8ab3bd7cdf80f1c8c122ee4b9b96db7f8907f6fda5d525fc3ed9e31c57",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The keyed answers, arithmetic, units, scope alignment, figure readability, and rubrics for positions 4\u20137 are correct. The shared figure provides sufficient information without disclosing answer metadata.",
+     "The listed science_source URL concerns lake-effect snow and does not directly support the mountain rain-shadow, aridity-index, or infiltration-capacity claims used here. Replace it with relevant sources on orographic precipitation, aridity classification, and infiltration-excess runoff, or omit the citation from the private metadata."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:04.101312+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/floods_hydrographs": {
+   "input_sha256": "4c222dd3b81494c58aabe377bb402e9b495d88d3bb807ca7ca69bb9925bd2ed3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 25 could explicitly state the usual independent/stationary annual-probability assumption, as position 24 does. Without that qualification, the rubric's claim that each subsequent year retains the same probability is slightly under-specified, although the question is still scientifically answerable as written.",
+     "The rainfall panel uses a downward-increasing y-axis (0 at the top), which is readable and supported by the data table but is less conventional than an upward-increasing rainfall axis. Consider using the conventional orientation for faster interpretation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:11.424279+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/groundwater": {
+   "input_sha256": "84b1bc777282156eef87bdb07c5bf56e54701234cb032e631db991ea98822e17",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:08.336295+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/drainage_networks": {
+   "input_sha256": "f85c9848778bfea849b1a38dfc91190a1c440a5f06896c567a437c50fcad2600",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:03.577055+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/karst": {
+   "input_sha256": "0b1d66d262331e2530a39cdcc8028c6fdc9aa9b457ac6a18aceb342241399c10",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is readable at the supplied resolution, and the labels for the conduit (A), spring (E), sinking stream (B), sinkhole (C), water table (F), and shale (D) are sufficiently distinguishable. The shared-figure questions do not improperly disclose their answers; each still requires interpreting the labeled diagram."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:10.392361+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/hydrologic_cycle": {
+   "input_sha256": "cb9ec4a643dd6b106bfe5a8da539c5717787ca4a7cd342fcc2cf2d69cd886498",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:29.882975+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/paleohydrology": {
+   "input_sha256": "d4f7226069fb61406265d13b9da0ce0efeb03cd5bf9d058f9bc3db6c6f9cab53",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains only positions 45\u201347, so whole-paper totals, topic distributions, timing estimates, and profile ratios cannot be independently validated from this excerpt."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:32.453919+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/lakes": {
+   "input_sha256": "deb183d389e5827c12392dce54450fe913299a0c47b78cea96bd206e5fe57b30",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six items are within the 2027 Division B Fresh Waters scope. Keys, arithmetic, unit conversions, rubrics, figure data, and figure readability are consistent. The shared Figure 6 cluster provides necessary data without literally disclosing answers, and no answer leakage was identified."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:17.912933+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/measurement_maps": {
+   "input_sha256": "817de3822e173e0da5b33aefb723ad06bb9c7d81d09ce59515e36fa002c5c817",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:21.619435+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/wetlands": {
+   "input_sha256": "86160ae16aa9c9058c8a9f4872de1233fc6ff3f2aee81788d778202b4a4ceda0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is readable and sufficient, although the Site X panel relies on alignment with the Site Y panel for month labels; repeating or adding shared month labels directly beneath the upper panel could slightly improve accessibility."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:28.985248+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/rivers_streams": {
+   "input_sha256": "efb14cdd571c33373c9431fdd9f35f7cdc757e7a56bd37aad7083b738044dd1f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:45.489144+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/climatic_controls": {
+   "input_sha256": "873a2df134afe4b225c22f7ddb05b12fdcbd4f7ab4a22dc4da05360766a64861",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The cited weather.gov lake-effect-snow source is not a direct authority for the arid-basin fine-sediment/evaporite explanation; consider using a source specifically addressing closed-basin lakes, evaporation, and evaporite precipitation. This does not affect the scientific correctness of the items.",
+     "The phrase \u201cdeepest in the rain shadow\u201d is somewhat informal, but the parenthetical definition (\u201cthe driest station downwind of the crest\u201d) and the figure data make S6 unambiguous."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:29.673973+00:00"
+  },
+  "dp-2027-freshwater-mock-4-working-v1/water_quality": {
+   "input_sha256": "d7e3e6b232c09518faed92fdafed0daf22d42f6055674a1db39a9f37913c61ed",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:23.246607+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/drainage_networks": {
+   "input_sha256": "6b757472b6e4d102a5f1460c06e0cc1ee2c328f1ec03d33d519da7347d4f9bf3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 12 is scientifically and arithmetically correct, with appropriate units and independent setup/result scoring. However, the stem explicitly supplies the defining formula ('total stream length divided by basin area'), so the setup point is largely disclosed; consider wording the definition less directly if assessing formula recall, though this is not a correctness issue.",
+     "Positions 13 and 14 are in scope and their keys and rubrics are scientifically adequate. Equivalent explanations should include the stated causal elements: omitted small channels for position 13, and resistant/nonresistant strata or parallel geologic structures for position 14."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:23.501655+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/floods_hydrographs": {
+   "input_sha256": "f5ed9823753949f30147ed1e95b2beca62d2a9c5c46e72f4a7b3390b2532b0b8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are within the 2027 Division B freshwater scope, and the figure is sufficiently readable: rainfall peaks at hour 5, Watershed A peaks at hour 6 at 171 m^3/s, and Watershed B peaks at hour 11 at 86 m^3/s. The ratio, lag times, rational-method result (26.7 m^3/s), and recurrence calculation (18%) are correct.",
+     "The causal wording in the position-22 key, \u201cimpervious surfaces prevent infiltration,\u201d is somewhat absolute. For greater scientific precision, use \u201cimpervious surfaces greatly reduce infiltration and increase rapid surface runoff\u201d; the rubric should continue accepting equivalent wording such as \u201creduce infiltration.\u201d",
+     "The shared figure supports both linked subparts without literally disclosing an answer in the visible stems or choices. The visible answer choice in position 23 is intentional and is not a key leak."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:32.064235+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/groundwater": {
+   "input_sha256": "3bdf710c010d72cff19b6b9185b667890438e4f2c82074700d1097aa9a6e08fb",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Positions 26\u201327 treat a measured water level of exactly 108.0 m as definitively zero drawdown. This is valid for the idealized dataset, but the rubric or stem could explicitly define \u201cno drawdown\u201d as equality to the stated pre-pumping value and \u201caffected\u201d as having a positive tabulated drawdown.",
+     "Position 32 is scientifically correct under the usual connected-stream model, but Statement II is somewhat categorical: a water table below the streambed permits losing conditions assuming hydraulic connection and a permeable streambed. Adding that qualification would improve precision without changing the key."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:36.998952+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/hydrologic_cycle": {
+   "input_sha256": "5e63b85c19fba9516a1d7ae9f059f9bb673f5dfb126c87dadcafb015ce879a3c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 3's wording, \u201cnumber of thousands of m^3,\u201d is mathematically interpretable but somewhat awkward and may cause confusion between 14,400,000 m^3, 14,400 \u00d7 10^3 m^3, and 14.4 million m^3. Consider revising to \u201cGive the result in units of 10^3 m^3\u201d or \u201cGive the number of thousands of cubic meters.\u201d",
+     "The shared figure and linked stems are sufficient and readable. They expose the required data, as intended, but do not literally disclose the keyed responses or create an answer-key leak."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:41.956448+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/karst": {
+   "input_sha256": "b43a8de8bd6d15dae0e8cbeff4b1551043523ec39633f25b14f173b9dedd0698",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:43.198238+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/lakes": {
+   "input_sha256": "9a1197329051f5ebd1f4471c1b085ecf209826e5b0b048a64c28a2011754634e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:50.238344+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/measurement_maps": {
+   "input_sha256": "cc0a04d03e7bc8bebb22075b4658a031002c9eb65625c16c73a70d0c4ba39922",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:52.120373+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/paleohydrology": {
+   "input_sha256": "459e0edb27dd3c9ea94afae879f3c649b41d10e05b442ddcdb340b93cedab094",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is sufficient and readable, including the exact dip-direction table. Question 46 is scientifically acceptable because cross-bed foreset dip directions are commonly used as paleocurrent indicators, although a brief qualifier such as \u201cin this simplified interpretation\u201d could acknowledge that local bedform geometry or bidirectional currents can complicate paleoflow inference.",
+     "Question 48\u2019s limitation rubric is appropriately broad; grading alone is not uniquely diagnostic of flood magnitude, duration, or depositional process."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:39.680954+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/rivers_streams": {
+   "input_sha256": "178da96ee021a8a55bbcf9f93f094a0c8a510e88b2421ceee51f6b9519dd2972",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:45.901157+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/water_quality": {
+   "input_sha256": "401dbe1493a701f3426c3ede33ddde7b3fa9f7f804f56367fb698d4baf0c79a0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 49 could be slightly more precise by referring to temperature-corrected specific conductance and noting that chloride/sodium patterns should be interpreted with hydrogeologically comparable background wells, but the existing key and rubric are scientifically sufficient.",
+     "Item 50 appropriately presents a possible causal pathway rather than asserting a single cause. The wording could optionally make sinking organic matter from the bloom explicit, but this is not necessary for credit because decomposition and respiration are identified.",
+     "The cited source for item 50 is groundwater-focused and is not an especially direct source for lake eutrophication or hypolimnetic oxygen depletion; this is a documentation improvement, not a flaw in the item or answer."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:58.687188+00:00"
+  },
+  "dp-2027-freshwater-mock-5-working-v1/wetlands": {
+   "input_sha256": "b8fd801921629614a4a1ad0846be5f4b638471ad11c6aa85acac9d563269df55",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:03.147595+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/climatic_controls": {
+   "input_sha256": "8059ba36fc4430285eeb0279554c2d79a754df4482a97ed58e640d2029f263df",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All five items are in scope, and the figure is readable and sufficient for the questions. The keys and arithmetic check: S6 is the driest leeward station, 2110/210 = 10.0476 (10.0 to one decimal place), and S2 has AI = 1160/850 = 1.36, which is humid. The written-answer rubrics provide independent, scientifically valid partial-credit elements. The cited weather.gov source concerns snow and may not directly substantiate every mountain-rain-shadow or aridity claim, so a more directly relevant source could be used if citations are retained."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:08.429838+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/drainage_networks": {
+   "input_sha256": "92a3f5900e009c53c1c74149bc56ed12497903184d00de0ea2b400c2b4d412ad",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:49.843068+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/floods_hydrographs": {
+   "input_sha256": "3a2fe1f4bb7522e29d916ca25120df8b73502cfbb61839279b69ad901f0456ee",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:55.070688+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/hydrologic_cycle": {
+   "input_sha256": "e0f1b472a72a187870d277cebe752a7ac4d648e6759d2bf580809fd3a2e04e53",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:59.219532+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/groundwater": {
+   "input_sha256": "9f9fca06d57f11b6ffa075f3556177552096b9c489d2459e3f1b9703227ef540",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:03.045198+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/karst": {
+   "input_sha256": "49273df65f0ca2801f041cc341599439294d9f25854d1fd731d122cf035f6c71",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The rubric for positions 33\u201335 refers to \u201csupplied observations,\u201d but no observations accompany these student-visible questions; revise the rubric to say \u201cfrom the diagram\u201d or provide the intended observations. The figure itself is sufficient for identifying C as a sinking stream, B as a sinkhole, and F as a spring.",
+     "The linked questions reuse the same feature choices, but this is not literal answer disclosure: the figure and choices require identifying the labeled locations. The shared-figure structure is acceptable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:05.321659+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/measurement_maps": {
+   "input_sha256": "0d01449e2435160fb84cd101fd0537eb5a16f07565904d566132563ace59d561",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:29.252327+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/lakes": {
+   "input_sha256": "a6fdd733c1032835432d977043e0eea866096bf3df67c00f843d26e18a38500d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:38.020625+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/paleohydrology": {
+   "input_sha256": "5a26a31838ad192084c690051a5a1f652a4056dfa158624ae7ee6d2adec22386",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:30.800432+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/water_quality": {
+   "input_sha256": "0976e5446bfce9e27642705f9aa1033b95ee49b7cc84ac48cb0cd054a610d468",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:32.452063+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/wetlands": {
+   "input_sha256": "3e47380dde7745f5e5356ad43994ba8c231fd4923f83d86abea8c6eaf2bad0c9",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:38.621251+00:00"
+  },
+  "dp-2027-freshwater-mock-6-working-v1/rivers_streams": {
+   "input_sha256": "d854af723103d5c3f16bdfe8ed79de6f64f3ca166c432e19b3dc59479adefeed",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is sufficient and readable at the supplied resolution; the embedded data table also makes all gradient calculations unambiguous.",
+     "The Manning equation, channel geometry, and required units are scientifically and arithmetically consistent. The stated result is approximately 0.902 m/s, correctly rounded to 0.90 m/s.",
+     "The levee and sediment-transport prompts appropriately request causal explanations and their rubrics award independent partial credit."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:11.271468+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/climatic_controls": {
+   "input_sha256": "e9d707e1ce237e2a4e2f87fb603ae7d1519bc931b16981febd6e037c835e31fc",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are within the 2027 Fresh Waters scope. Keys, arithmetic, units, figure readability, and partial-credit rubric criteria are consistent. The shared figure provides sufficient station locations, wind direction, elevations, precipitation, and PET data without exposing private answers."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:37.118257+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/drainage_networks": {
+   "input_sha256": "d51c4e4d9183f1bc00b05e22cdde46684e9cbac512cc4e8ed772da04cb8cea94",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:45.688309+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/floods_hydrographs": {
+   "input_sha256": "a7ecb0e26b2aec40ca6b836447d6691047b769b01534693b712f07650d5b3827",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six items are within the 2027 Division B Fresh Waters scope. The keys and arithmetic check: peak discharge = 178 m^3/s, lag time = 4 h, quickflow volume = 3283.2 thousand m^3, rational-method discharge = 29.2 m^3/s, and recurrence probability = 34%.",
+     "Figure 4 is sufficient and readable, including the exact discharge table and clearly identifiable rainfall and hydrograph peaks. The inverted rainfall axis is unconventional but labeled and does not create a material ambiguity.",
+     "The shared-figure questions are appropriately linked without exposing answers in the student-visible text."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:21.395883+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/hydrologic_cycle": {
+   "input_sha256": "3efabdd44deaa2e4acdc781e1b0b0e3c307e3c91687823853dc3fe6fe623f014",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:26.034618+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/groundwater": {
+   "input_sha256": "7e98822532c7eb8b2009eaf061d29fea0ffdc8043941e1451eeeed2563edbea3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six groundwater items are within the 2027 Division B scope, and the calculations, units, keys, and independent method-credit rubrics check out.",
+     "The private explanation for position 30 ('Below it, all pores are filled with water.') is incomplete relative to the requested distinction, although the answer and rubric correctly provide the needed water-table/capillary-fringe distinction. Consider revising that private explanation for consistency.",
+     "The capillary-fringe response at position 31 is scientifically adequate under the rubric; retaining explicit credit for both 'above the water table' and 'capillary forces draw water into small pores' is appropriate."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:21.957650+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/karst": {
+   "input_sha256": "266fb23974ef969b21ae6b7c664f61100ac6ffc8b78902741acf0297beee839c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:51.945993+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/paleohydrology": {
+   "input_sha256": "e0eac9589f2f2caf82c6397bc48d08d0227d865291194e8804f96bb254b88965",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:42.561694+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/lakes": {
+   "input_sha256": "4cdb6fffa4866bcfa43fac6c06f1bd814cabaa1e0120f8ba8b85b805eaafa1e7",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:34.268242+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/rivers_streams": {
+   "input_sha256": "1165c8fe1c5ecef388dcb902f39e286465438adfde83a1a3b47a92a36496e223",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The numeric tolerances of \u00b10.05 for the one-decimal answers could accept values such as 4.85 or 5.35 that do not round to the keyed values under ordinary rounding. If strict compliance with the stated one-decimal format is required, use rounding-aware validation or a slightly narrower tolerance."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:50.075574+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/wetlands": {
+   "input_sha256": "46ce721f03d8b24d630c60d7219feb4b8d9813d188007114c2fffca4412d864c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:11.926859+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/measurement_maps": {
+   "input_sha256": "f3de3e1e433e8e9fedd4ccf2f0d54abb142bf7223d2794dc34138971781d422a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:37.864069+00:00"
+  },
+  "dp-2027-freshwater-revised-1-working-v1/water_quality": {
+   "input_sha256": "1d64ea3a3c04fb490798e64ec48a7d1df5a6addda0be332b82304e227360693b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Figure 9 is readable and includes an exact data table, but the graph's y-axis is truncated rather than beginning at 0 mg/L. Consider marking the axis break or starting at 0 to avoid visually exaggerating the DO sag; this does not affect the keyed answers because the table supplies the values.",
+     "The 9.4 mg/L saturation value is not needed for either question and could be removed unless saturation interpretation is intended.",
+     "The cited USGS groundwater-contamination source is not an especially direct source for the reservoir sediment-starvation item at position 50; use a source addressing dams, sediment trapping, and downstream channel incision if a source citation is retained."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:55.606768+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/drainage_networks": {
+   "input_sha256": "2614a09c10e8e20b43a26a03f680a79c2ee661b34db5fa2bd93d4e9f465eba28",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:49.313344+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/climatic_controls": {
+   "input_sha256": "0f9c35e4d5d5e5b760fa1835f1ee0bd2115954cdb2ee653b919bf83af22ce019",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:16.882510+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/floods_hydrographs": {
+   "input_sha256": "7c520369c02633e8643685102250bb47bec8ba87579b3e5be28c6d949c953ace",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:55.252358+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/groundwater": {
+   "input_sha256": "9aec238e1517fe15d4de9d8bb13282ee1c087599ec2780b25c5b503b027db84f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:43.609363+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/karst": {
+   "input_sha256": "39e961e02bab977f1398098c09608dbc2f06ae62a4a83ae46727b2f237223d5f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are in scope, and the figure is readable and sufficient. Distances, velocities, unit conversions, rounding, and the S3 ranking are correct: S1 \u224869.34 m/h and 1.664 km/day, S2 \u2248111 m/h, and S3 \u2248206 m/h. The shared figure creates linked calculations but does not literally disclose an answer. The private explanation for position 33 states the distance and time but omits the explicit conversion from km/h to m/h; this is harmless because the item is answer-only, but the explanation could be made clearer by writing (3.606 km/52 h) \u00d7 1000 m/km = 69.3 m/h."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:53.969681+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/hydrologic_cycle": {
+   "input_sha256": "e7978fa0823e5cfac7d9acf762594bfd33927536194991fa5cfccf91d4feb51a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Figure 1 is sufficient and readable at the supplied resolution; the table and chart are consistent. The section is scientifically in scope and all answer keys and calculations are correct. The phrase \u201cnumber of thousands of m^3\u201d in position 3 is valid but somewhat unusual; optionally rephrase as \u201cGive the volume in 10^3 m^3\u201d to reduce unit-format confusion."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:49:47.055276+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/lakes": {
+   "input_sha256": "11b1e851501e2888676c56ecf8a46d0929e7d68f5dd76712e0124ef01c579bfd",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:00.849400+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/measurement_maps": {
+   "input_sha256": "de27084a8d9bd542b27b19fb6bf36de65dfc5679faddeb164077ac9d22d88380",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:06.828621+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/rivers_streams": {
+   "input_sha256": "fb1ee008805108750b09c3782e928f24b168c8dfb38cec7062603fdc17a62938",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:52.875712+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/water_quality": {
+   "input_sha256": "0bec909176039aaaf04069e8bef6c047bbc5eb18b03004c72eb682bfa1b97556",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:11.333749+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/paleohydrology": {
+   "input_sha256": "96d42a6d023baf32ae04779dea9b13a35ee8ff89b04722a6ce6e9d8d6a902bd8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:49:00.577328+00:00"
+  },
+  "dp-2027-freshwater-revised-2-working-v1/wetlands": {
+   "input_sha256": "e2f60c53e96a3376f0b0bcb259d518bdf3f93456bf40081dbc6a899f254be78e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:12.955958+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/climatic_controls": {
+   "input_sha256": "e65e42f18b54ba23dab77ffbb90a02f388023a523545cd16c192f489d640e43a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:13.312800+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/drainage_networks": {
+   "input_sha256": "835485f3b7bf5aa528d4c7b1c693ed17d91b19c02d208e96018ed22268bdb723",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:22.611589+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/hydrologic_cycle": {
+   "input_sha256": "364281e414a3847ebe5419dee312f60c00ead7dac5c473a9c229146a69a14c13",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:28.848593+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/karst": {
+   "input_sha256": "280c5c15c68853bc157d0e03b1e3c0e57316d1c208ee378928c859576e346f30",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is readable and sufficiently distinguishes D (sinking stream), E (sinkhole), C (conduit), A (spring), and F (low-permeability unit). The repeated shared-figure questions do not literally disclose their keys; the related feature descriptions are normal distractor construction.",
+     "Item 34 is scientifically conditional as written: a low-permeability unit can redirect groundwater and promote discharge only where hydraulic gradients and geometry permit. The keyed wording appropriately includes those conditions.",
+     "Item 36's statements are scientifically acceptable at this level: limestone is predominantly calcium carbonate, and mildly acidic water enhances dissolution, producing dissolved load."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:33.099209+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/groundwater": {
+   "input_sha256": "08780d554dd2a86a0f6a6efb489c9374f2c70cfc044911186bffcf3f87358665",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 25 could be phrased more precisely as \u201cthe water level in the well, or potentiometric surface, rises above the top of the aquifer,\u201d rather than implying that aquifer water physically rises through the confining layer. The keyed concept and figure are otherwise clear.",
+     "The shared figure is sufficient and readable at the supplied resolution; its note that the vertical scale is exaggerated appropriately cautions students not to use graphical distances for the numerical questions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:26.290756+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/lakes": {
+   "input_sha256": "5355c30835cd35d81734d1b2fa9ce1f538bb9bff9ed54b70276de70bd2e0c3b1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:34.462855+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/measurement_maps": {
+   "input_sha256": "6f3f8ff6941c80e7f8f4b22b9d61d8f9fce68547cd50b88c2ccc427648be828b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All five items are within the 2027 Division B Fresh Waters scope. Keys, arithmetic, units, tolerances, and figure-based reasoning check out. Figure 11 supports the southward flow direction and the W2 selection; Figure 12 supports the 110.2 m^3/s increase and 586% percentage increase. The shared figures create legitimate linked subparts without exposing answer metadata. Minor editorial improvement: the rating-curve questions could state that the tabulated values, rather than graphical interpolation, should be used, although the current table makes the intended calculation clear."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:35.977940+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/paleohydrology": {
+   "input_sha256": "d8c86df86ae47f18532f3c0f6bc87aeed980acb2e4216f30f3b75be77e319bf4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:38.787906+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/rivers_streams": {
+   "input_sha256": "736d0d9e6d5093ec1a8c5d16c6eccdd961aab7597fc94e7481f1e87000574fff",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:39.717187+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/water_quality": {
+   "input_sha256": "2d12689018756bcbc7bbc276e8fa26819b0aa0ab212f1ee6ed427d78e7ede1a8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:41.387849+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/wetlands": {
+   "input_sha256": "0c07f3c9b1aa73883a8f0a8546b98fdcb8dbfb1e2ec2b21cc8d701f3777456ff",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is sufficient and readable: all monthly values and month labels needed for positions 42\u201344 are visible. The three linked questions intentionally reuse the same dataset and do not literally disclose one another's answers.",
+     "The hydroperiod categories and positive-water-level threshold are exercise-specific operational definitions rather than universal wetland classification standards; the stem appropriately states this limitation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:44.566593+00:00"
+  },
+  "dp-2027-freshwater-revised-3-working-v1/floods_hydrographs": {
+   "input_sha256": "9f3cb37e6b6fef667fb5a6e82b79aa7dfcb72891922210bd5506c23d080ab1d5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All keys, rankings, arithmetic, units, rounding, and rubrics check out. Figure 4 is readable and sufficient for the three linked questions. The recurrence-interval and multi-year-risk formulas are explicitly supplied or defined, so their quantitative use is in scope and does not require formula memorization.",
+     "The channel-straightening explanation appropriately uses conditional wording because downstream attenuation also depends on floodplain storage and other routing conditions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:20.101599+00:00"
+  }
+ },
+ "history": [
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/hydrologic_cycle",
+   "input_sha256": "95323de474754242fd1e2b60af82131ebeab57389c99485d26b35601785de2e5",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 1,
+      "issue": "The second rubric criterion contains an unrelated and scientifically confusing clause: \u201ceither a signed value or an explicit rise/fall for lake-level change.\u201d The question asks for residence time, not lake-level change. This could permit credit for an irrelevant response or confuse graders about whether a residence time may be negative.",
+      "suggested_fix": "Replace the criterion with: \u201cGive the correct final result with units: 26.7 years. Accept equivalent units and scientifically appropriate extra precision; residence time should be nonnegative.\u201d"
+     }
+    ],
+    "warnings": [
+     "Positions 1\u20133 are scientifically in scope and their keys are correct. Position 2 correctly gives 60 mm: 100 mm total precipitation minus 10 mm/h \u00d7 4 h infiltration = 60 mm runoff.",
+     "Position 3 appropriately awards the two requested explanations independently: increased storage and an unmeasured flux or measurement error."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:19.392005+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/groundwater",
+   "input_sha256": "f74d7fe53aafe6aa3445d4c01b5536f0cbd0d12a4f41b0b20a4694abba902848",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six items are within the 2027 Division B Fresh Waters groundwater scope, and the calculations, units, keys, tolerances, and independent-step rubrics are scientifically and arithmetically correct.",
+     "The hydraulic-gradient item keys the answer as 3.0 m/km; the rubric should explicitly accept the equivalent dimensionless result of 0.003 m/m.",
+     "The repeated rubric phrase about a signed value or an explicit rise/fall for lake-level change is irrelevant to these groundwater items and should be removed for clarity.",
+     "For editorial polish, change 'Round the final value to 1 decimal places' to 'Round the final value to 1 decimal place.'"
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:12.245025+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/floods_hydrographs",
+   "input_sha256": "c4f81676258a118fa41e5bdb084a02223371cc2064dab75a1d21d11f4f35ee72",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 23,
+      "issue": "The setup rubric criterion awards the setup point for either a valid relationship or a correct numerical setup, while the substitution criterion awards a separate point for that same numerical setup. A response containing only \u201c0.2 \u00d7 20 \u00d7 12.0 / 3.6\u201d could therefore receive both points without demonstrating a distinct formula-selection/setup step.",
+      "suggested_fix": "Require criterion 1 to show the symbolic relationship, such as Q = CiA/3.6, or an equivalent formula. Reserve criterion 2 for substitution of the supplied values with consistent units."
+     },
+     {
+      "position": 24,
+      "issue": "The same setup/substitution overlap occurs: criterion 1 accepts a correct numerical setup, and criterion 2 requires the identical numerical substitution. This makes the intended independent three-point scoring ambiguous.",
+      "suggested_fix": "Require criterion 1 to state the symbolic exceedance-probability relationship, such as P(at least one) = 1 \u2212 (1 \u2212 1/T)^N. Award criterion 2 only for inserting T = 25 and N = 10, with the percent conversion if used."
+     },
+     {
+      "position": 23,
+      "issue": "The result rubric contains unrelated boilerplate: \u201ceither a signed value or an explicit rise/fall for lake-level change.\u201d This does not apply to rational-method peak discharge and could confuse graders or students.",
+      "suggested_fix": "Delete the lake-level language and specify only that the result must be 13.3 m^3/s, or an equivalent correctly unit-labeled discharge."
+     },
+     {
+      "position": 24,
+      "issue": "The result rubric again contains unrelated lake-level-change language. It is scientifically irrelevant to recurrence-probability calculations.",
+      "suggested_fix": "Delete that language and specify acceptance of 34%, 0.34 with an explicitly stated probability interpretation, or equivalent scientifically appropriate precision."
+     }
+    ],
+    "warnings": [
+     "Position 20 is probably unambiguous because the stem says the plotted points are stream discharge, but \u201cpeak discharge of the storm hydrograph\u201d can sometimes be interpreted as peak quickflow above baseflow. Consider changing it to \u201cpeak stream discharge, including baseflow\u201d to eliminate that possible interpretation.",
+     "The figure is readable and includes an exact data table, but the rainfall bars themselves have limited grid resolution. This does not impair the current answers because the relevant maximum is visually clear; a labeled rainfall table or data labels would improve accessibility and reproducibility.",
+     "The arithmetic and units are correct: the hydrograph quickflow sum is 403 m^3/s-hour, yielding 1,450.8 thousand m^3; the rational-method result is 13.3 m^3/s; and the recurrence calculation is 33.5167%, rounding to 34%.",
+     "The scientific content is within the supplied 2027 Fresh Waters scope, including flood frequency, hydrographs, discharge, and quantitative streamflow relationships."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:09.433715+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/lakes",
+   "input_sha256": "6483600eb7d6a813fd782629d69b09159bc341ffb6219e63a3fa246c65b86643",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 39,
+      "issue": "The requested response is the magnitude of the lake-level change, explicitly without a rise/fall direction, but the keyed answer, key_value, explanation, and rubric require or endorse the signed result \"-333 mm (fell).\" The magnitude is 333 mm; -333 mm is the signed change.",
+      "suggested_fix": "Either change the stem to request the signed lake-level change and direction, or retain the current stem and revise the final answer/key/rubric to 333 mm. The working may show -333 mm before converting to the requested magnitude."
+     },
+     {
+      "position": 38,
+      "issue": "The partial-credit rubric does not define how the three points are divided among identifying January, explaining the colder-over-warmer inverse stratification, and quoting the four requested temperatures. \"Partial (1-2)\" is too indeterminate for consistent scoring.",
+      "suggested_fix": "Specify independent criteria, for example: 1 point for January and the colder surface over warmer bottom explanation; 1 point for the January surface and bottom temperatures; 1 point for the July surface and bottom temperatures. State that equivalent temperature wording and units are accepted."
+     }
+    ],
+    "warnings": [
+     "The figure is readable and supplies sufficient data for all four linked subparts. The July thermocline, gradient, and epilimnion key values are correct.",
+     "The January inverse-stratification explanation is scientifically sound: 0.8 \u00b0C surface water overlies 3.8 \u00b0C bottom water, with freshwater density maximized near 4 \u00b0C.",
+     "The lake-budget setup and arithmetic are correct apart from the magnitude-versus-signed-answer conflict. The lake stratification and turnover items are within the stated 2027 freshwater scope."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:27.705008+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/water_quality",
+   "input_sha256": "8729dec1f31881fd539d5d6f971497db8ddbf18da864580a18c287862b3ba7b5",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 48,
+      "issue": "The private ask metadata is \"higher_load,\" but the student-visible stem asks only which unit expresses mass flux. The key is correct for the visible question, but the metadata does not match the item.",
+      "suggested_fix": "Change the ask metadata to something such as \"mass_flux_unit,\" or revise the stem and choices so the item actually asks which catchment has the higher load."
+     },
+     {
+      "position": 48,
+      "issue": "The quantity calculated by concentration multiplied by discharge is a constituent mass flow rate or load, with units of mass per time. \"Mass flux\" commonly means mass per area per time, so the terminology is scientifically imprecise even though the keyed unit and arithmetic are correct.",
+      "suggested_fix": "Use \"nitrate mass load (mass flow rate)\" throughout, or explicitly define \"mass flux\" in the stem as concentration times discharge and clarify that it is being reported as a mass rate."
+     },
+     {
+      "position": 49,
+      "issue": "The answer and arithmetic are correct: 8 mg/L \u00d7 2 m^3/s = 16 g/s and 4 mg/L \u00d7 6 m^3/s = 24 g/s. However, the item likewise labels these mass rates as \"mass fluxes,\" which is potentially misleading scientifically.",
+      "suggested_fix": "Replace \"mass fluxes\" with \"nitrate mass loads\" or \"nitrate transport rates,\" and revise the explanation to say that load equals concentration multiplied by discharge after unit conversion."
+     },
+     {
+      "position": 50,
+      "issue": "The conceptual answer is correct, but it repeats the same terminology issue: concentration times discharge gives a mass load or mass transport rate, whereas mass flux usually has area in its denominator.",
+      "suggested_fix": "Use \"nitrate mass load/rate\" in the stem, answer, rubric, and explanation, or define the nonstandard use of \"mass flux\" explicitly."
+     }
+    ],
+    "warnings": [
+     "The figure is sufficient and readable: both discharges, concentrations, labels, and units are provided, and the conversion results are correct.",
+     "The linked questions appropriately reuse the figure and do not create a literal answer-key leak. The water-quality content is within the 2027 Division B scope.",
+     "The three-point rubric for position 49 appropriately awards independent credit for the two calculated values, the comparison, and the causal explanation; equivalent wording should be accepted as stated."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:44.354038+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/rivers_streams",
+   "input_sha256": "257beaf008ed28da389b1fc61a143539d78eb24b0b2dc61964f9259894b89e1a",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 15,
+      "issue": "The requested answer is rounded to 1 decimal place (4.0), but the numeric key_value and tolerance are centered on the unrounded value 4.0253164557. With a \u00b10.05 tolerance, this can reject some valid entries such as 3.97 that round to 4.0 and accept values such as 4.08 that do not round to 4.0.",
+      "suggested_fix": "For answer-only numeric scoring, either set key_value to 4.0 with the existing tolerance or round the submitted value to 1 decimal place before comparison. Keep the unrounded 4.0253164557 only as an internal calculation/reference value."
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:38.981379+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/drainage_networks",
+   "input_sha256": "f34e106e8cebd0cf35e304ca96739b3b4c8449d804832f81708f755ef4a67b3d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 12,
+      "issue": "The second rubric criterion contains an unrelated template fragment: \u201ceither a signed value or an explicit rise/fall for lake-level change.\u201d This drainage-density question has no lake-level change, and the fragment could confuse grading or indicate an incorrect shared rubric.",
+      "suggested_fix": "Remove the lake-level language. State only that the final drainage density must be 2.33 km/km^2 (or an equivalent scientifically appropriate unit), with the stated tolerance and independent scoring."
+     },
+     {
+      "position": 12,
+      "issue": "The numeric tolerance is based on the unrounded value while the prompt explicitly requires rounding to two decimal places. A tolerance of \u00b10.00500001 would technically accept values such as 2.33500001, which do not round to 2.33 under ordinary rounding.",
+      "suggested_fix": "Either score the rounded response as exactly 2.33 (or use a tight tolerance around 2.33), or explicitly state that responses are compared to the unrounded value and remove the two-decimal-place requirement."
+     }
+    ],
+    "warnings": [
+     "Position 12 is scientifically correct: 210.0 km / 90.0 km^2 = 2.333... km/km^2, which rounds to 2.33 km/km^2. The setup/result rubric appropriately awards method and result independently.",
+     "Position 13 is scientifically sound and in scope. Consider accepting the additional equivalent explanation that finer mapping can alter channel detection and mapped channel segmentation, not only add previously omitted small channels.",
+     "Position 14 is scientifically sound and in scope: the described pattern supports trellis drainage, controlled by alternating resistant and less-resistant strata and/or parallel structural features. No figure is needed for these three items."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:46.320479+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/floods_hydrographs",
+   "input_sha256": "e7f81f4ad5e61935f096623837634d75dd6a2694b790fd58317fb11cc00def44",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 24,
+      "issue": "The final rubric criterion contains unrelated text about a signed value or an explicit rise/fall for lake-level change. That language does not apply to the probability of a flood occurring and could confuse grading.",
+      "suggested_fix": "Replace the criterion with: \"Give the correct final result with units: 18%; unrounded value 18.2927193112, within the stated tolerance. Accept equivalent probability notation such as 0.18, scientifically appropriate extra precision, and correct equivalent wording.\""
+     }
+    ],
+    "warnings": [
+     "Position 22 is scientifically acceptable, but \"impervious surfaces prevent infiltration\" is categorical. \"Reduce infiltration and route runoff more rapidly to the stream\" is more precise.",
+     "The figure is sufficient and readable: the table supplies exact values, and the plotted markers distinguish the two discharge curves. The peak values, lag times, rational-method arithmetic, and recurrence-probability calculation all key correctly.",
+     "All four items are within the supplied 2027 Division B Fresh Waters scope, and the provided formulas/assumptions appropriately make the quantitative work solvable with permitted calculators or binder reference."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:53.951508+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/groundwater",
+   "input_sha256": "96b09295451a3bbf3aaee4522c58d411c5da335c061d55a191510b99d4b36fc2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 28 rubric_criteria includes an unrelated clause about lake-level change; remove it for cleaner rubric text, although it does not affect the intended scoring.",
+     "Position 31 says \u201cRound the final value to 1 decimal places\u201d; revise to \u201c1 decimal place.\u201d",
+     "The three drawdown items intentionally share Figure 5 and its data. No literal answer disclosure or figure-readability problem was found; OW5 is clearly shown at the pre-pumping level, and the table supports all calculations."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:54.246976+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/hydrologic_cycle",
+   "input_sha256": "bd4fead4d11b59c196decc3973ae3892f52760e282451a4aa2ce8e5b7997122b",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 5,
+      "issue": "The result rubric contains an unrelated statement: \"accept ... either a signed value or an explicit rise/fall for lake-level change.\" Residence time is a positive timescale, not a lake-level change, so this could award credit for scientifically inappropriate responses.",
+      "suggested_fix": "Remove the lake-level language. State that the final response must be approximately 6.0 years, with scientifically equivalent time units accepted; do not accept a negative residence time."
+     },
+     {
+      "position": 6,
+      "issue": "The result rubric contains the same unrelated lake-level language and could imply that a signed runoff depth is acceptable. Runoff depth should be nonnegative under the stated conditions.",
+      "suggested_fix": "Replace that sentence with: \"Accept 35 mm, equivalent nonnegative depth units, or scientifically appropriate extra precision. Do not accept a negative runoff depth.\""
+     }
+    ],
+    "warnings": [
+     "Position 3 is keyed correctly: the largest storage loss is 120 mm, and 120 mm over 120 km\u00b2 equals 14,400,000 m\u00b3, or 14,400 thousands of m\u00b3. The explanation should explicitly state the requested reporting unit (14,400 thousand m\u00b3) to prevent confusion with the unconverted 14,400,000 m\u00b3.",
+     "Position 5 says \"1 decimal places\"; revise to \"1 decimal place.\"",
+     "Position 4's rubric allows a 1\u20132 point range but does not define which specific elements earn each partial-credit value. Consider explicitly assigning points for the balance relationship, numerical comparison, and correct positive change in storage.",
+     "The shared figure is readable and sufficient. The repeated table, formula, and scenario data do not literally disclose the keyed responses; the answers remain computable from the visible information.",
+     "All reviewed content is within the supplied 2027 Division B freshwater scope. The numerical keys and unit conversions for positions 1\u20137 are otherwise correct."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:01.352927+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/lakes",
+   "input_sha256": "496bcb552ef51e404cfead93e28ad8d9add7f50d0c03a9d3d42302bc543a8128",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 39,
+      "issue": "The stem asks for the July and January \"bottom temperatures,\" but the figure does not state that 20 m is the lake bottom; it only shows measurements through 20 m. This makes the requested reference point ambiguous.",
+      "suggested_fix": "Replace \"bottom temperatures\" with \"temperatures at 20 m (the deepest plotted measurement)\" throughout the stem, key, and rubric, or explicitly state that the lake bottom is at 20 m."
+     },
+     {
+      "position": 39,
+      "issue": "The partial-credit rubric is not sufficiently granular: \"names January with the idea but without the numbers\" could receive either 1 or 2 points without specifying which independent elements earn each point. This conflicts with consistent semantic partial scoring.",
+      "suggested_fix": "Define independent criteria, such as 1 point for identifying January, 1 point for explaining that colder, less-dense water overlies warmer, denser water, and 1 point for the requested temperature values, with the temperature requirement further specifying whether all four values or an equivalent complete comparison is needed."
+     }
+    ],
+    "warnings": [
+     "The first lakestrat item is scientifically and arithmetically correct. The 4\u20136 m interval has the largest 2 m temperature decrease: 22.4 \u00b0C to 15.7 \u00b0C, or 6.7 \u00b0C.",
+     "The epilimnion answer of 4 m is correct given the stated discrete-layer definition.",
+     "The January inverse-stratification explanation and all four temperatures are correct: January 0.8 \u00b0C at the surface and 3.8 \u00b0C at 20 m; July 22.6 \u00b0C at the surface and 10.8 \u00b0C at 20 m.",
+     "The lake-budget calculation is correct: (14\u22125) million m\u00b3 over 20 km\u00b2 equals 450 mm, then 700\u2212800 mm from direct precipitation and evaporation gives a net magnitude of 350 mm.",
+     "The ice-covered lake explanation is scientifically correct and in scope. The supplied figure is readable and includes a data table sufficient to resolve all plotted values."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:05.618696+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/rivers_streams",
+   "input_sha256": "aadde56d56d7b9d8cc37555a076539b3f07649ee27580a4bdbe2ce083d653ff3",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 15,
+      "issue": "The stem states that five reaches are being compared, but the answer choices list only Reaches A\u2013D and omit Reach E. Although Reach D is correctly keyed and Reach E is not the maximum, the options should exhaustively represent the entities in the comparison.",
+      "suggested_fix": "Add \"Reach E\" as a fifth choice. The key remains Reach D."
+     },
+     {
+      "position": 18,
+      "issue": "The third rubric criterion contains an irrelevant copied clause: \"either a signed value or an explicit rise/fall for lake-level change.\" This question concerns Manning velocity, not lake-level change, and the clause could confuse grading or indicate template contamination.",
+      "suggested_fix": "Replace the clause with velocity-specific language, such as: \"Accept equivalent units, scientifically appropriate extra precision, and a positive velocity magnitude.\""
+     }
+    ],
+    "warnings": [
+     "The numerical keys are correct: sinuosity values are A = 1.73, B = 1.58, C = 1.00, D = 2.28, and E = 1.29; Manning velocity is approximately 1.0647 m/s, rounding to 1.06 m/s.",
+     "The figure is readable and provides the necessary table data; the note that sketches are not to scale appropriately directs students to use the tabulated lengths.",
+     "The shared sinuosity items have related content but do not literally disclose one another's answers. The classification thresholds are explicitly supplied in the stem.",
+     "The deposition and base-level explanations are scientifically defensible and appropriately allow equivalent wording and partial credit.",
+     "No out-of-scope content is apparent in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:20.720949+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/floods_hydrographs",
+   "input_sha256": "8ba9907a1491736a53d649bf8948f22fbc1ef3d461c5207723d68734ddc6739f",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 20,
+      "issue": "The rubric_criteria contains unrelated text: \"either a signed value or an explicit rise/fall for lake-level change.\" This is copied from another calculation type and is scientifically irrelevant to rational-method peak discharge. It could confuse graders about what constitutes a valid result.",
+      "suggested_fix": "Remove the lake-level clause. Require only a correct peak-discharge value with appropriate discharge units, such as m^3/s, while accepting equivalent unit expressions."
+     },
+     {
+      "position": 21,
+      "issue": "The item says \"Give the number only\" but the calculation rubric requires the final result \"with units\" and gives the key as \"18 %\". It is unclear whether a submitted numeric answer must include the percent sign, particularly because the numeric field is answer-only scored.",
+      "suggested_fix": "State explicitly that the numeric response should be 18.0 (percentage points) and that the percent sign is optional or omitted by the answer field; alternatively change the stem to \"Give the percentage, including the % symbol.\" Also remove the unrelated lake-level clause from the rubric."
+     }
+    ],
+    "warnings": [
+     "Figure 4 is readable and sufficiently labeled; the plotted values support all three figure-based keys. The largest and second-largest peaks are correctly identified as 1998 and 2015, and the 2014 peak correctly ranks fifth.",
+     "The recurrence calculation, exceedance probability, rational-method discharge calculation, and 20-year independent-risk calculation are scientifically and arithmetically correct.",
+     "All content is within the supplied 2027 Fresh Waters scope. No oceanography, glaciology, or plate-tectonics material is required."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:36.931169+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/drainage_networks",
+   "input_sha256": "3528bd131e1a3c90a101a185c5e75d218b297d33fdff8978dd8af300e741afa9",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 11,
+      "issue": "The drainage-density rubric_criteria contains an unrelated phrase: \u201cand either a signed value or an explicit rise/fall for lake-level change.\u201d That language belongs to a lake-level-change item and is scientifically irrelevant to this question, creating avoidable grading ambiguity.",
+      "suggested_fix": "Remove the lake-level-change phrase. The result criterion should require 0.90 km/km^2 (or an equivalent unit such as km^-1), with the stated tolerance and appropriate precision."
+     }
+    ],
+    "warnings": [
+     "The Strahler answer, first-order-source count, order distribution, figure topology, and drainage-density arithmetic and units independently check out.",
+     "The shared Figure 2 is sufficiently clear and readable; the related Strahler subparts do not literally disclose one another\u2019s answers.",
+     "All three items are within the 2027 Division B drainage-basin/stream-network scope, and the permitted quantitative calculation is appropriate."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:34.553138+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/hydrologic_cycle",
+   "input_sha256": "5428afb12cc035c919d6103176ccd56316da5c2894f78596f9d7e9ec018a4f2e",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 1,
+      "issue": "The second rubric criterion contains an unrelated clause: \u201ceither a signed value or an explicit rise/fall for lake-level change.\u201d This residence-time question does not ask for lake-level change, so that language is scientifically and procedurally irrelevant and could confuse grading.",
+      "suggested_fix": "Replace the unrelated clause with: \u201cAccept equivalent units, scientifically appropriate extra precision, and a bare numerical result only when accompanied by units.\u201d"
+     },
+     {
+      "position": 2,
+      "issue": "The second rubric criterion repeats the same irrelevant lake-level-change language, which does not apply to runoff depth and could permit nonsensical responses to receive credit.",
+      "suggested_fix": "Replace it with: \u201cAccept equivalent units, scientifically appropriate extra precision, and a bare numerical result only when accompanied by units.\u201d"
+     }
+    ],
+    "warnings": [
+     "The instruction \u201cRound the final value to 1 decimal places\u201d in position 1 is grammatically incorrect; use \u201c1 decimal place.\u201d",
+     "The infiltration problem is scientifically solvable as written because the stated steady rainfall rate is 60/4 = 15 mm/h, exceeding the 10 mm/h infiltration capacity. Consider stating the rainfall intensity explicitly if the intended audience may not infer it.",
+     "The three science keys and arithmetic are otherwise correct, in scope, and appropriately supported by independent method/result scoring. No figure, answer leakage, unit-conversion, or scope problems were found."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:41.369607+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/groundwater",
+   "input_sha256": "413cd4003aa23ea524bba0a7b9ce9f956f9500d61025270fa8d47310a260903a",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 29,
+      "issue": "The requested quantity is the hydraulic gradient, which is conventionally dimensionless or reported as m/m. The key requires 4.5 m/km, while a scientifically correct response of 0.0045 m/m could be marked incorrect because the stem does not specify the requested unit.",
+      "suggested_fix": "State explicitly, \u201cGive the gradient in m/km,\u201d or accept both 4.5 m/km and 0.0045 m/m (dimensionless) in the numeric key and rubric. Also change \u201c1 decimal places\u201d to \u201c1 decimal place.\u201d"
+     },
+     {
+      "position": 32,
+      "issue": "The rubric assumes a hydraulically connected losing reach, but the stem does not state that assumption. A losing river can be hydraulically disconnected from the water table, in which case the simple river-stage-greater-than-groundwater-head relationship is not necessarily applicable.",
+      "suggested_fix": "Add \u201cAssume the river is hydraulically connected to the aquifer\u201d to the stem, or expand the rubric to accept the disconnected-losing-stream mechanism and its associated hydraulic explanation."
+     },
+     {
+      "position": 26,
+      "issue": "The result rubric contains unrelated text about accepting signed values or explicit rise/fall for lake-level change. This is copied from a different calculation type and is inappropriate for porosity; it could confuse grading or permit irrelevant responses.",
+      "suggested_fix": "Remove the lake-level-change language and limit the result criterion to 28% (or an equivalent porosity expression with appropriate percent units)."
+     },
+     {
+      "position": 29,
+      "issue": "The result rubric again contains unrelated lake-level-change language, which does not apply to hydraulic-gradient calculations.",
+      "suggested_fix": "Remove that sentence and specify the accepted representations for this item: 4.5 m/km or 0.0045 m/m, depending on the desired reporting unit."
+     }
+    ],
+    "warnings": [
+     "The figure and table are sufficient and readable, and the aquifer keys, arithmetic, units, scope alignment, and groundwater explanations are otherwise scientifically sound.",
+     "The rubric for position 25 says only \u201cComputed from the scenario data\u201d even though this is a conceptual multiple-choice question; a more specific rationale would improve auditability, although the keyed choice is unambiguous.",
+     "The single accepted prose strings are appropriate as positive-credit examples under the stated semantic-grading policy, provided the implementation actually applies the supplied rubrics rather than exact-string matching."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:41.800931+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/lakes",
+   "input_sha256": "a6af90c7405d5cc65c710ce7ce3adb1059dbfe75eb60c0c266b1f26c198bcb39",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 41,
+      "issue": "The stem effectively discloses the intended answer: \u201ccrescent-shaped\u201d plus \u201cabandoned river bend\u201d is nearly a definition of an oxbow lake formed by meander cutoff. It also supplies the evidence requested in the question, leaving little independent reasoning to assess.",
+      "suggested_fix": "Replace \u201coccupies an abandoned river bend\u201d with less conclusive evidence, such as \u201cA crescent-shaped lake lies on a floodplain near a meandering river,\u201d and require students to infer the cutoff origin and identify the relevant evidence. Alternatively, provide a map or figure showing the former channel."
+     }
+    ],
+    "warnings": [
+     "Position 40 is scientifically and arithmetically correct: the lake-level change is (14\u221212) million m\u00b3 / 12 km\u00b2 \u00d7 1000 mm per million m\u00b3 per km\u00b2 + 900\u2212800 = 266.7 mm, or 267 mm. However, the stem requests magnitude only and the keyed answer includes \u201c(rose)\u201d; use \u201c267 mm\u201d as the primary answer string, while retaining rise/fall as optional rubric credit if desired.",
+     "Figure 7 is sufficient and readable. The thermocline identification, gradient (3.4 \u00b0C/m), epilimnion thickness (6 m), and lake-budget calculation are correct and in scope.",
+     "The position-37 rubric\u2019s wording is slightly awkward: it says a correct identification earns 2 points while also describing a 1-point method pathway. Clarify that the identification earns 2 points directly, whereas an incomplete or incorrect final label can earn 1 point for relevant figure reading/method, with no additional method point when the full identification already earns 2 points."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:52.139587+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/water_quality",
+   "input_sha256": "7306541d784ee46e11d7f38a73dc7aa3c0d8a2a39018c105e4799dc1e809127d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 50,
+      "issue": "Answer leakage: item 51 explicitly requires the response \u201cB transports 21 g/s,\u201d which directly reveals the numeric answer to item 50. Because teams may move between questions, this remains leakage regardless of item order.",
+      "suggested_fix": "Remove or consolidate the duplicated calculation. For example, make item 51 ask only for the qualitative comparison and the role of discharge, or replace item 50 with an independent quantity whose answer is not required in item 51."
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:02.075651+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/rivers_streams",
+   "input_sha256": "a71974549d9c01fcc45b6cf71afe20b8dc57fd8fba35746f2daa262e5954d6be",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 14,
+      "issue": "The third rubric criterion contains an unrelated phrase about accepting a signed value or an explicit rise/fall for a lake-level change. This appears copied from another calculation item and is irrelevant to Manning velocity, creating avoidable grading ambiguity.",
+      "suggested_fix": "Replace the final criterion with language specific to this item, such as: \"Give the final velocity as 0.90 m/s, with scientifically appropriate units; accept equivalent units and reasonable extra precision. This point is independent of method.\""
+     }
+    ],
+    "warnings": [
+     "Position 15 is scientifically sound, and the levee consequence is appropriately qualified by design limits and reach-specific effects. However, \"behind it\" is spatially ambiguous; specify \"on the protected floodplain side\" or equivalent.",
+     "Position 15 asks for any downstream hydrologic consequence, while the rubric specifically targets increased or accelerated downstream flood stages from reduced floodplain storage or confinement. Consider revising the stem to request \"one possible downstream flood consequence\" or broaden the rubric to accept other scientifically valid downstream hydrologic effects.",
+     "The figure, station table, gradients, Manning calculation, scope alignment, units, and answer keys otherwise check out. The shared figure provides intended data rather than literal answer disclosure."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:03.154415+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/groundwater",
+   "input_sha256": "2d36d11ba2c57d2e87323895e5322f9bc6de78c7736fbd9ba82e9fda9e79f5fd",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 0,
+      "issue": "The whole_paper_profile topic counts sum to 53, not the declared 56 items (4+6+6+3+6+6+3+6+6+3+4 = 53). This makes the profile internally inconsistent even though the item-type counts and point total are consistent.",
+      "suggested_fix": "Correct one or more topic counts so that their total is 56, or revise the declared item count if three items are intentionally unclassified."
+     }
+    ],
+    "warnings": [
+     "All six supplied groundwater items are within the 2027 Division B scope, and their arithmetic, units, scientific keys, and independent method/result rubrics are substantively correct.",
+     "The Darcy-flow stem implicitly treats the stated cross-sectional area as perpendicular to flow. This is the standard interpretation, but adding \u201cperpendicular to the flow direction\u201d would remove any residual ambiguity.",
+     "The hydraulic-gradient answer is correctly given as 3.0 m/km, equivalent to 0.003 dimensionless. The rubric should explicitly retain both forms, as it currently does conceptually.",
+     "The capillary-fringe answer and rubric correctly distinguish the fringe from the water table and award the causal explanation rather than generic identification credit.",
+     "Several groundwater calculation rubric entries contain an irrelevant templated phrase about \u201ca signed value or an explicit rise/fall for lake-level change.\u201d It does not change scoring here, but should be removed for clarity and to avoid confusing graders.",
+     "No student-visible choices, figures, or scenario data are present in this supplied section, so no answer leakage or figure-sufficiency issue is identifiable here."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:19.118017+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/hydrologic_cycle",
+   "input_sha256": "ff363af166dc5290dcccac2bcf1f988f917616829103948ae84ac34bf42faf65",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 1,
+      "issue": "The second rubric criterion contains unrelated template text about a signed value or an explicit rise/fall for lake-level change. This question asks for residence time, not lake-level change, so that clause is scientifically and procedurally irrelevant.",
+      "suggested_fix": "Delete the unrelated clause. The result criterion should require 7.5 years, or an equivalent scientifically appropriate unit, within the stated tolerance."
+     }
+    ],
+    "warnings": [
+     "The stem says \u201cRound the final value to 1 decimal places\u201d; revise to \u201c1 decimal place.\u201d",
+     "The three questions otherwise have correct keys, arithmetic, units, scope alignment, and appropriate scoring. The infiltration result is 60 mm \u2212 (8 mm/h \u00d7 3 h) = 36 mm, and transpiration is correctly keyed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:15.697889+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/floods_hydrographs",
+   "input_sha256": "a941c3c5a14fc603859cc09cb5f7d6532c9ee89cbe40e325dfec4eeb3ff99093",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 20,
+      "issue": "The wording \"peak discharge of the storm hydrograph\" can be read as either total stream discharge or quickflow/stormflow above baseflow. The key expects total discharge (178 m^3/s), while the listed error value identifies 139 m^3/s as peak above baseflow.",
+      "suggested_fix": "Ask for the \"maximum total stream discharge, including baseflow, during the storm\" or explicitly state that peak discharge is not to be baseflow-subtracted."
+     },
+     {
+      "position": 23,
+      "issue": "The third rubric criterion contains unrelated text about \"a signed value or an explicit rise/fall for lake-level change.\" This is a rubric contamination/error for a rational-method runoff calculation and could confuse grading implementation.",
+      "suggested_fix": "Remove the lake-level language. State only that the final result must be 29.2 m^3/s, with equivalent scientifically appropriate units and reasonable extra precision accepted."
+     },
+     {
+      "position": 24,
+      "issue": "The third rubric criterion likewise contains unrelated lake-level-change language, which is inconsistent with the recurrence-probability question and should not be part of its grading rule.",
+      "suggested_fix": "Remove the lake-level language and require only the correctly rounded probability, 34%, with equivalent percentage or decimal notation handled explicitly."
+     }
+    ],
+    "warnings": [
+     "Figure 4 is scientifically usable and sufficiently supported by the accompanying table, but the rainfall bars extend downward from a 0 line and the rainfall axis has sparse labeling. Consider adding a 20 mm/h tick or a note that the bars are plotted downward for visual separation.",
+     "The answer and explanation for the hydrograph-volume item are arithmetically correct: the quickflow sum is 912 m^3/s-hours, which gives 3,283.2 thousand m^3 after multiplying by 3,600 s/hour and converting to thousands of cubic metres.",
+     "The lag-time definition is explicitly supplied, so the hour-4 to hour-8 result is defensible despite alternative hydrologic conventions for defining lag time."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:14.521346+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/lakes",
+   "input_sha256": "6ca05dc8f54db166ec5bdf64f14ee3f9535c6507a429723507fff1569b0e2c70",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The lake-budget answer metadata says \"1325 mm (rose)\" even though the student stem requests only the magnitude without a rise/fall direction. This does not affect scoring because the rubric accepts 1325 mm, but the key text could be normalized to \"1325 mm\" with the rise direction retained only as explanatory metadata.",
+     "The supplied Figure 6 is sufficient and readable: axes, units, depth intervals, plotted profiles, and the complete data table support all four linked questions. Reusing the figure across these subparts does not create literal answer disclosure beyond the intended shared-data design."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:27.507531+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/measurement_maps",
+   "input_sha256": "dee9d9bdea1643b7600e6f922cc476a880335389cb678f6d40d87edfd2a31517",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 56,
+      "issue": "The third rubric criterion contains unrelated text: \u201ceither a signed value or an explicit rise/fall for lake-level change.\u201d This question concerns stream discharge, not lake-level change, and the clause could confuse grading or indicate contamination from another item.",
+      "suggested_fix": "Replace the criterion with: \u201cGive the correct final result with units: 21.9 m^3/s; unrounded value 21.8571428571, tolerance \u00b10.05000001 m^3/s. Accept equivalent units and scientifically appropriate extra precision. This point is independent of method; a bare correct result with units earns this point.\u201d"
+     }
+    ],
+    "warnings": [
+     "All six items are scientifically in scope and the arithmetic and keys check out: strip discharge totals 6.88 m^3/s, area is 12.8 m^2, the W1\u2013W2 gradient is 8.97 m/km (9.0), groundwater flow is southwest, W1 is the more nearly downgradient well, and float-gauging discharge is 21.857... m^3/s (21.9).",
+     "Figures 10 and 11 provide the necessary data and are readable at the supplied dimensions. The repeated scenario and linked groundwater subparts do not create literal answer leakage; related concepts are intentionally shared.",
+     "The wording \u201cRound the final value to 1 decimal places\u201d in position 56 should be edited to \u201cRound the final value to 1 decimal place.\u201d"
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:32.687809+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/water_quality",
+   "input_sha256": "ca8b9e2b448ad3fc7dba89e41ab969aab6b0e38612e8239c9d8b37f13efafc2a",
+   "result": {
+    "passed": true,
+    "errors": [
+     {
+      "position": 50,
+      "issue": "The private key_text says the downstream channel 'erodes its bed and banks' as a definite outcome. The stem supports sediment-starved bed degradation or incision when competent releases entrain bed material, but bank erosion is conditional on channel and bank conditions.",
+      "suggested_fix": "Replace key_text with wording consistent with the rubric, such as: 'Reduced sediment supply combined with competent releases can cause downstream bed degradation or incision; bank erosion may also occur depending on channel and bank conditions.'"
+     }
+    ],
+    "warnings": [
+     "The figure is sufficient and readable: the minimum DO is clearly 3.1 mg/L at S4, 20 km, and S3-S6 are clearly below 5.0 mg/L.",
+     "The 9.4 mg/L DO-saturation datum is not needed for either item. This is not scientifically incorrect, but it is optional clutter and could invite an unnecessary saturation calculation.",
+     "The science_source URL is a groundwater-contamination page and does not directly substantiate the DO-sag or reservoir sediment-budget claims. Use topic-appropriate sources for audit documentation, or treat the scenario data and rubric as the controlling basis.",
+     "The three questions are in scope under human impacts and water quality. Shared use of Figure 9 creates no prohibited answer leakage: the linked subparts intentionally use the same dataset, and the multiple-choice answer appearing among the choices is not itself a leak."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:42.710470+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/measurement_maps",
+   "input_sha256": "459171c16b83ed27c2f81baa7652817386acf0561c6adf100d467bc16fba1bb7",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 56,
+      "issue": "The third rubric criterion contains an unrelated clause: \"and either a signed value or an explicit rise/fall for lake-level change.\" This is a discharge calculation and has no lake-level response, so the criterion is internally contaminated and could confuse grading.",
+      "suggested_fix": "Remove the lake-level clause. Criterion 3 should require the correct final discharge, 14.8 m^3/s, with units; accept equivalent scientifically appropriate units and extra precision."
+     }
+    ],
+    "warnings": [
+     "All keys and arithmetic for positions 51-56 were independently verified: strip discharge totals 9.535 m^3/s, cross-sectional area is 14.5 m^2, W2-W3 gradient is 10.15296 m/km, Darcy flux is 0.30459 m/day, and float-gauging discharge is 14.80645 m^3/s.",
+     "The groundwater-flow direction of northeast is consistent with the supplied well data and contours: head decreases toward the northeast, and flow is perpendicular to contours.",
+     "Figure 10 is sufficient and readable, although its cross-section plots depth as negative values while the table reports positive depth magnitudes. This is scientifically conventional but could be clarified with an axis label such as \"Depth below water surface (m)\".",
+     "Position 56 has a minor editorial grammar issue: \"rounded to 1 decimal places\" should be \"rounded to 1 decimal place.\"",
+     "The Darcy-flux and hydraulic-gradient tasks are within the stated groundwater and measuring/monitoring scope; their quantitative difficulty is not a scope violation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:37.801448+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/drainage_networks",
+   "input_sha256": "7e71ed29baa2ed1a432036b6ba66213cf2f13d055e4feacb384b97c584efaa9c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:42.876740+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/floods_hydrographs",
+   "input_sha256": "f0fea4ddddc7c88a5e2c387f261bbd65f8d495a132ee130fecc3823f0bb940f9",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The rubric for position 24 contains an irrelevant copied phrase about a signed value or explicit rise/fall for lake-level change. Remove that phrase to avoid confusing graders, although it does not affect the stated flood-probability criteria.",
+     "The rainfall bars in Figure 4 extend downward from zero, which is unconventional and could briefly confuse students. The axis labels and table make the values recoverable, so this is a readability improvement rather than a substantive error.",
+     "The explanation for position 22 says impervious surfaces 'prevent infiltration.' 'Reduce infiltration' or 'limit infiltration' would be scientifically more precise, though the existing wording is unlikely to invalidate the intended answer.",
+     "The calculation and keys are correct: 160/91 rounds to 1.8; the rational-method result is 105.0 m^3/s; and 1 - (0.99)^30 is 26.03%, rounding to 26%.",
+     "The figure data support the stated lag times: rainfall peaks at hour 3, Watershed A peaks at hour 4, and Watershed B peaks at hour 7. The peak discharges are 160 and 91 m^3/s.",
+     "All content is within the supplied freshwater scope, and the shared figure between positions 21 and 22 does not create literal answer disclosure."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:49.883246+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/groundwater",
+   "input_sha256": "5d15afeba4d89d3fad2e331ceae4b1bd05cb61f9429338844aa094f1a654d31d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 29,
+      "issue": "The stem asks \u201cWhat is v?\u201d without defining what v represents. The rubric and key assume average linear groundwater (seepage) velocity, although v could reasonably be interpreted as Darcy flux/specific discharge.",
+      "suggested_fix": "Define the variable explicitly: \u201cWhat is the average linear seepage velocity v?\u201d or \u201cCalculate the average linear groundwater velocity, v.\u201d"
+     }
+    ],
+    "warnings": [
+     "Position 28 contains irrelevant boilerplate in its result criterion referring to \u201clake-level change\u201d and signed rise/fall; remove that text to keep the rubric specific to porosity.",
+     "Position 31 has the grammatical wording \u201c1 decimal places\u201d; revise to \u201c1 decimal place.\u201d",
+     "The losing-stream item is scientifically acceptable under the intended idealized hydraulic-connection assumption, but the stem could state that the stream and aquifer are hydraulically connected to avoid edge-case objections involving an intervening aquitard.",
+     "The figure and table are sufficient and readable. All numerical keys and unit conversions check correctly, including the 6.0 drawdown ratio, 28% porosity, 1.33 m/day seepage velocity, 12.0 m/km gradient, and 9.4 m^3/day Darcy discharge."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:53.271110+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/floods_hydrographs",
+   "input_sha256": "4cc3dbfa2bfa56667a825815fa1117348da453d6201c80e46f2827da53e5e1a6",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Figure 4 is scientifically sufficient and readable, but the downward rainfall-bar convention (0 at the top of the rainfall axis) could be made more explicit to reduce visual confusion."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:08.657059+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/drainage_networks",
+   "input_sha256": "e4884efbb4e932e6be55847562eed08723737f4bbdbc85ca0960dc6b065688cd",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six items are in scope, and the Strahler keys, source count, drainage-density calculation, figure-derived order for P, and written rubrics are internally consistent. The supplied figure is readable and sufficiently identifies the outlet, sources, and labels P/Q. No literal answer leakage is present; the shared-figure questions are conceptually related as intended."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:13.603784+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/climatic_controls",
+   "input_sha256": "fcfc0c77f23951c86d0537bae8ce557af4f8da794d73632b6d63197c3a11376b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The same lake-effect-snow webpage is listed as the science source for all four items, but it does not obviously substantiate rain-shadow classification, aridity-index thresholds, or infiltration-excess runoff. Replace or supplement it with topic-appropriate authoritative sources in the private provenance metadata."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:33:59.152190+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/hydrologic_cycle",
+   "input_sha256": "d7a05770ec9b38f676d8a38bf5bc94c5fcaaba03bb875cde9f2568cb2c108e59",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:04.528619+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/karst",
+   "input_sha256": "4d98459d867d2d871d3ab1f0ad5b2671c64ef8969f04c8d4b2c66332ca17ebb6",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:17.818734+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/groundwater",
+   "input_sha256": "bace7355526099e16250fd8db0a4572b4c3b3f27fa0e71bed7e6fc4caa741dc5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All six items are within the 2027 Division B freshwater/groundwater scope, and the arithmetic, units, keys, and independent-point rubrics are correct.",
+     "Optional clarity improvement: state that the Darcy-law cross-sectional area is perpendicular to groundwater flow.",
+     "Optional clarity improvement: state that the depletion calculation assumes the 3.5 m decline is uniform over the stated 220.0 km^2 area and that specific yield is applicable throughout."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:05.060106+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/paleohydrology",
+   "input_sha256": "072255cdda8550faa9ecac42b2c8d85dc394f4a9f8277cda483cd2af47416437",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:25.041944+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/lakes",
+   "input_sha256": "c25d2ff9ed5a02203489738c31262eff74c4a04445bd4545dac12aca1459fa6a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:13.448128+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/measurement_maps",
+   "input_sha256": "ad660a55235961e6dba1d9d9fa0781178ef5dff034bd2f28664219e3b746c2db",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:48.541272+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/water_quality",
+   "input_sha256": "50874da03305e2b182eee0c181ce5dbbb06c83f45fac9b335ed0b37edb93d3e1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is scientifically sufficient and readable. For presentation only, use typographic units such as m\u00b3/s rather than m^3/s and keep unit formatting consistent; this does not affect correctness.",
+     "The load-pair items are appropriately linked: item 48 establishes the required unit while item 49 requires the numerical loads and explanation. No literal answer disclosure is present."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:23.428793+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/rivers_streams",
+   "input_sha256": "257beaf008ed28da389b1fc61a143539d78eb24b0b2dc61964f9259894b89e1a",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 16,
+      "issue": "This linked subpart literally discloses the answer to position 14 by stating that reach D-E drops 116 m over 20 km and has a gradient of 5.8 m/km. It also discloses the identity and numerical gradient of the steepest reach, C-D (113 m over 7 km = 16.1 m/km). Students can use this later item to answer the earlier numeric item without using the figure or performing the calculation.",
+      "suggested_fix": "Avoid requiring exact values that are separately scored in other subparts. Ask for the conceptual comparison only, or make this an independent question with different data. For example: 'Explain why a reach with the greatest elevation drop is not necessarily the steepest, referring to how reach length affects gradient.' Revise the rubric so exact values are optional rather than required."
+     }
+    ],
+    "warnings": [
+     "The scientific keys and arithmetic for positions 14\u201319 are correct: D-E is 116/20 = 5.8 m/km, the overall average is 318/79 = 4.025... = 4.0 m/km, C-D is 113/7 = 16.1 m/km, and the Manning calculation gives approximately 0.90 m/s.",
+     "The figure is readable and includes a data table, so all required measurements are sufficiently available without relying on graph interpolation.",
+     "The anastomosing-versus-braided and dam-induced downstream degradation rubrics are scientifically acceptable and provide independent partial-credit elements.",
+     "The cited USGS sediment page appears broader or less directly matched to the Manning-equation and longitudinal-profile items; this is not a student-facing defect, but a more directly relevant source would improve audit traceability."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:24.261512+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/wetlands",
+   "input_sha256": "d1427af8d7b6fee4ac7fa95e8d1f1a1357d1bf8e08a57575d6ff04451a7a2e3f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:36.979825+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/climatic_controls",
+   "input_sha256": "f36ef73164892c70659200d279943a73a054ff277ee9d1dd141d301322baf1ea",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is readable and contains sufficient station locations, wind direction, elevations, and P/PET data for all three figure-based questions.",
+     "The source URL is about winter lake-effect snow and is not a particularly relevant authority for rain-shadow classification or closed-basin evaporite formation; this does not affect the scientific validity of the items because the scenario data and definitions are self-contained.",
+     "The shared figure intentionally supports linked subparts. No literal answer-key disclosure is present in the student-visible stems or choices."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:34:43.010285+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/drainage_networks",
+   "input_sha256": "446e51e96e7b62da6b6220589c9d9a4366f1ae01a49c4fbfecadf6f0380496ed",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:28.332211+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/hydrologic_cycle",
+   "input_sha256": "380711f80fe922cef174c77b10f70493e935f77367c760e940ce6bb9cb175190",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 6 is scientifically solvable as written because \u201csteady storm\u201d reasonably implies constant rainfall intensity, but explicitly stating \u201crainfall intensity is constant\u201d would eliminate any residual ambiguity.",
+     "Item 5 could use \u201cturnover time\u201d or \u201cbulk residence-time estimate\u201d instead of \u201caverage residence time,\u201d since the subsequent item correctly notes that V/outflow is not the exact age of every molecule and real systems may have an age distribution."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:43.531172+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/floods_hydrographs",
+   "input_sha256": "58f2b06566192d86ed2989f63d4fac4063d209e78659bf55095dcfc18c8a8cd1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:30.121931+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/groundwater",
+   "input_sha256": "7176959bc44837eaf8c82d9ac516e6df417d60451186d1c6e194d5a39004ec8c",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 29,
+      "issue": "The stem asks \u201cWhat is v?\u201d without defining v or explicitly identifying the requested quantity as average linear groundwater/seepage velocity. Although the rubric supplies the intended interpretation, that information is private and students should not need to infer it solely from a symbol.",
+      "suggested_fix": "Rewrite the stem as: \u201cWhat is the average linear seepage velocity, v?\u201d or \u201cWhat is the groundwater seepage velocity v?\u201d"
+     },
+     {
+      "position": 30,
+      "issue": "The distractor annotations are scientifically imprecise: 0.0 m/km is not specifically \u201cm/m, not m/km,\u201d and 166.7 m/km is not simply the inverted gradient with valid m/km dimensions. These labels are private, but they should accurately describe the likely errors.",
+      "suggested_fix": "Use labels such as \u201czero-gradient distractor\u201d for 0.0 m/km and \u201cdistance/head difference inversion; dimensionally invalid as stated\u201d for 166.7 m/km."
+     }
+    ],
+    "warnings": [
+     "The figure and table are readable and provide sufficient data for all three linked questions. The repeated figure data are appropriate scenario support, not answer-key leakage.",
+     "All keys and arithmetic in positions 25\u201332 are correct: drawdown 1.6 m, OW5 outside the zero-drawdown boundary, ratio 6.8, porosity 28%, seepage velocity 0.30 m/day, gradient 6.0 m/km, Darcy discharge 16.2 m^3/day, and the losing-stream choice.",
+     "Position 31 would be slightly clearer if it stated that the cross-sectional area is perpendicular to groundwater flow, as required for the Darcy discharge calculation, but the conventional wording is sufficiently interpretable.",
+     "The groundwater topics, including aquifer properties, hydraulic gradients, seepage, Darcy flow, and saltwater-related groundwater processes generally, are within the supplied 2027 Division B scope."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:40.382910+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/karst",
+   "input_sha256": "362bbc4a025d6054b2b5c14049e5fb794854a802168bc43029183ec493cfd367",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:03.097507+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/lakes",
+   "input_sha256": "38aec7d758c79bc6a5020a835267fcc72d8bced94c4801c48bf8262d63292495",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:52.830749+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/measurement_maps",
+   "input_sha256": "a4d9b11d07b70b0cadc21a0de75ec74911074091f4798baa6574787240a13a98",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 53 asks students to find the elevations and distance but then requests only a single numeric answer. This is understandable as an instruction to use those values in the calculation, but it could be clearer as: \u201cUsing the elevations and coordinates in the figure, calculate the average stream gradient. Give the number only, in m/km, rounded to 1 decimal place.\u201d",
+     "The supplied figure is readable and sufficient for all three map questions. The shared-figure linkage does not create a substantive answer leak because the figure itself appropriately provides the contour and coordinate data needed for the linked calculations.",
+     "The numerical keys are correct: the map distance is approximately 3.5662 km, the gradient is 100/3.5662 = 28.041... m/km, the relief difference is 100 m, and the float-gauging discharge is 0.85 \u00d7 (25/31) \u00d7 (12 \u00d7 0.8) = 6.58... m\u00b3/s, or 6.6 m\u00b3/s.",
+     "All items are within the supplied 2027 Division B freshwater scope, and the calculator/binder assumptions are consistent with the rules and instructions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:12.011259+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/rivers_streams",
+   "input_sha256": "f8d7763041c7b7e43ae6dea6b76d814378236e930b615b480dd6c9304d004bff",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All keys, arithmetic, units, classifications, scope alignment, rubrics, and figure readability checked for positions 15\u201320. The shared Figure 3 intentionally supports linked subparts and does not create literal answer disclosure. The listed science-source URL is not an obvious direct source for every claim (especially Manning\u2019s equation and base-level response), so citations should be verified or replaced with more directly relevant references if source documentation is required."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:37:53.009207+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/water_quality",
+   "input_sha256": "6eccc07f8292b4bf8be3579a2dcb354998e66014e4f7d849b6ba27521a61684c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Item 50's science_source URL concerns groundwater contamination and is not well matched to the lake eutrophication/dissolved-oxygen claim. Replace it with an authoritative source on eutrophication, lake stratification, or dissolved-oxygen dynamics; the item\u2019s scientific content and rubric are otherwise sound.",
+     "For technical precision, item 49 could say electrical conductivity or specific conductance and note temperature control/correction, since raw conductance can depend on measurement conditions. This is an optional improvement, not a scoring defect."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:20.920977+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/paleohydrology",
+   "input_sha256": "1126bf9f6ce2fd5a57e8aabdc5434d291d97472ccdc637deee693f5873eed9be",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:15.973590+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/wetlands",
+   "input_sha256": "1560a94f7ba2434aac677834405c4685fa6520a0ec937ea1fd0d95d2421bfca7",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:22.275336+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/floods_hydrographs",
+   "input_sha256": "0207936b115f9d926fbc3e01027e2e601377a2b425d6c5dea15cd45da09db3b5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:05.667692+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/climatic_controls",
+   "input_sha256": "caf05b3d9b86c33959efbc646aec64642072672783bc979994b2575875fc2977",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:26.184825+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/drainage_networks",
+   "input_sha256": "cf13da59d646c38a1acacefccbac04907102a164f2cc76dfaf712129a920cf77",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 9,
+      "issue": "The Strahler key is incorrect for the supplied figure. Counting sources gives 12 first-order streams, and the network hierarchy yields order 2 at nodes 3, 7, 6, 2, 13, 12, and 17; order 3 at nodes 11 and 1; and order 3 at the outlet node because an order-3 stream joins an order-1 stream. The main stream therefore leaves the map at order 3, not 4. The explanation claiming orders {1: 12, 2: 7, 3: 2, 4: 2} is also inconsistent with the topology; the correct distribution is {1: 12, 2: 7, 3: 4} if the outlet/root segment is counted, or {1: 12, 2: 7, 3: 3} if the root node is excluded from segment counts. In either convention, no order-4 stream exists.",
+      "suggested_fix": "Change answer, accepted response, key_value, key_text, and rubric reference from 4 to 3. Replace the explanation with a node-by-node hierarchy showing that the outlet remains order 3 when the order-3 branch joins the order-1 terminal branch. Update error_values so 4 is not treated as correct."
+     }
+    ],
+    "warnings": [
+     "Positions 10 and 11 are keyed correctly: the figure has 12 first-order source streams, and 126.0 km / 140.0 km^2 = 0.90 km/km^2. The shared figure is sufficiently readable and does not itself disclose the corrected answer."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:11.560715+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/hydrologic_cycle",
+   "input_sha256": "b94e10957ecb7f578622405c48a49682ec29225d174486b6cb68732eac016e67",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:15.212229+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/groundwater",
+   "input_sha256": "e4904d81dd1799565bc25d848bc058842aa6143ecd6327eb7dd137ef9a64e078",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 23,
+      "issue": "The partial-credit rubric is underspecified for a 3-point response. It groups \u201cnames the well with pressure but no numbers\u201d and \u201cnumbers without naming the well\u201d under a 1\u20132 point range without defining which evidence earns 1 versus 2 points, making scoring inconsistent.",
+      "suggested_fix": "State an explicit allocation, such as: 1 point for naming W2; 1 point for identifying that its water-level elevation exceeds ground elevation; 1 point for giving the correct comparison (112.0 m > 108.0 m) and linking it to confined-aquifer pressure/potentiometric head."
+     }
+    ],
+    "warnings": [
+     "The figure is readable and provides sufficient data for positions 23\u201325. The numerical keys for positions 24 and 26\u201330 check out, and the groundwater content is within the supplied 2027 Division B scope.",
+     "The position-23 wording and answer are scientifically sound; the issue is rubric precision rather than the key."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:19.704614+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/lakes",
+   "input_sha256": "e02e484f40034518ccd9b347f381d681ae197f27b0dfeb82ccfef68cb0e17478",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:20.441028+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/karst",
+   "input_sha256": "7f11a2fb171a509446cf5dd8077ff0742e8aed9be3e02466c3979601bcaec2e5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are in scope under the 2027 Division B karst requirements. The keyed identifications match the supplied figure: C is the sinking stream, B is the sinkhole, and F is the karst spring. The explanation rubric appropriately awards independent credit for past higher groundwater/base levels and subsequent drainage. No concrete scientific, arithmetic, unit, scope, or answer-leakage errors were found."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:42.942145+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/rivers_streams",
+   "input_sha256": "d4f7c65df9665d51bf12f6a7ba86df53d40fe8803bbb137c540dafc9e81532f9",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The cited USGS sediment page may not directly support all three items, especially the Manning-equation calculation, longitudinal-profile gradients, and levee effects; consider using topic-specific authoritative references for internal documentation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:25.814932+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/measurement_maps",
+   "input_sha256": "c56fcbc2e5d93f96490a76040149db8c2f503bfcf228b5a2e630d99ba7ea3cd0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The answer keys, arithmetic, unit conversions, scope alignment, and rubric logic for positions 53\u201357 check out. The potentiometric map is sufficient to support northward flow, the W2\u2013W3 distance is approximately 1.414 km, and the resulting gradient and Darcy-flux values are correct.",
+     "Figure 11\u2019s upper-left contour label appears slightly close to or clipped by the plot boundary, but that label is not needed for any keyed answer. Consider adding a small margin or repositioning it for readability.",
+     "The three potentiometric items intentionally share a figure and progressively use related information; no literal answer disclosure or problematic leakage was identified."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:48.513729+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/paleohydrology",
+   "input_sha256": "882bfa8305dde8010825539dee24d7add7f5d2195e65b5f37337bf09bad052fd",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are scientifically keyed correctly and are within the 2027 Division B freshwater/paleohydrology scope. The figure is readable, sufficiently labeled, and its stated bed thicknesses are consistent with the drawing. Item 46 is a relatively low-discrimination count because the six bed labels visibly reveal the answer, but this is an editorial assessment concern rather than a correctness error.",
+     "The recurrence calculation in item 47 is valid because the stem explicitly defines the requested calculation as (1800 \u2212 450)/(6 \u2212 1) = 270 years. In a natural paleoflood interpretation, dated charcoal horizons would not necessarily coincide exactly with flood-event times, but the supplied operational definition removes that ambiguity.",
+     "The cross-bed response and rubric in item 49 correctly treat eastward foreset dip as evidence for generally eastward paleoflow while requiring appropriate depositional context and consideration of postdepositional deformation or orientation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:35:53.149184+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/water_quality",
+   "input_sha256": "88db06f7c96fd002387d7d47ec51533bf6f4896d2f651474fc47a2cad0b9f570",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:25.517261+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/climatic_controls",
+   "input_sha256": "10c0f62f1223adeafbd5704f3d4ca8923ce5271f34d1a962feedddec39ad986f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The listed science source concerns lake-effect snow and is not directly relevant to the rain-shadow questions; replace it with a source specifically addressing orographic precipitation/rain shadows if citations are intended for auditing."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:08.111786+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/wetlands",
+   "input_sha256": "16f03d2457da26112077e342d28c357bdce5fe9fa721d9959a8a34adacfca36d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:02.486695+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/drainage_networks",
+   "input_sha256": "bfd5b9e6dcbdb3476b9c84cc55814b4f5f0b30bc6e7ed773e886865952b887b3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The three Strahler questions intentionally reuse Figure 2 and related network information; this is acceptable under the stated shared-figure policy and does not constitute literal answer disclosure.",
+     "The drainage-density unit km/km^2 is dimensionally equivalent to km^-1; retaining the displayed form is appropriate because it matches the requested ratio.",
+     "Figure 2 is sufficient and readable at the supplied resolution: flow direction, terminal sources, outlet, and labels P/Q are identifiable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:08.382692+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/floods_hydrographs",
+   "input_sha256": "4f46b035e06e22809a71756faf6f7617b05dcb28abb4d5642e7c5e97b14382cf",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 20 is scientifically understandable as the total observed stream discharge, but \u201cpeak discharge of the storm hydrograph\u201d could be misread as peak quickflow/direct runoff (139 m\u00b3/s). Consider revising to \u201cWhat is the peak total stream discharge, including baseflow?\u201d or explicitly state that the peak includes baseflow.",
+     "The rainfall-panel vertical axis has only limited tick labeling (0 and 10 mm/h), with the 18 mm/h bar extending beyond the highest labeled tick. This does not prevent identifying the greatest-rainfall hour, but adding a 20 mm/h tick would improve figure readability."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:39.627930+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/groundwater",
+   "input_sha256": "cebc60620f976e9ea454e42e448ab43d55aed7de0cde5471053b2d30e43429a4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is scientifically and arithmetically consistent, within the 2027 Division B Fresh Waters scope, and its rubrics appropriately award independent method and result credit. The answer/explanation metadata for the water-table item is somewhat redundant/incomplete (the explanation only states that pores below the table are water-filled), but it does not affect the provided rubric or key."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:31.340134+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/hydrologic_cycle",
+   "input_sha256": "b40896607c87814afcd72dd383e287adb6368b659ce4ecb20d4a86170af8c395",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The three supplied items are scientifically correct, in scope, and have internally consistent keys, arithmetic, units, and rubrics. The whole-paper profile cannot be independently validated from this three-item excerpt."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:36.776434+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/karst",
+   "input_sha256": "e5e28fc8cc664ccad2796cae312c44ef4fb77109d3373dfb5e45c4875e8dc9ce",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:20.223670+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/lakes",
+   "input_sha256": "3a660b43fb9cfb4248683daaaf309be4a5936cf69df483540fb91c03befb7b01",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All five items are within the 2027 Division B fresh-waters scope, including glacial lake formation and lake processes.",
+     "The figure is readable and sufficiently labeled; the tabulated values make the thermocline and temperature calculations independently verifiable.",
+     "The numerical keys are correct: 7.2 \u00b0C over 2 m gives 3.6 \u00b0C/m; the epilimnion is 6 m thick; and the lake budget gives a +1325 mm change (rise).",
+     "The January inverse-stratification explanation and the kettle-lake formation rubric are scientifically sound and allow appropriate independent partial credit.",
+     "The shared Figure 6 cluster does not create literal answer disclosure: the related subparts require distinct readings, calculations, and explanation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:43.013239+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/rivers_streams",
+   "input_sha256": "de23526f1b6ef00a86f80d46a15f24f3ba98065fbadc34946be476ed73e6f840",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:32.307904+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/measurement_maps",
+   "input_sha256": "53bc66c86bcb08dc3104cb5ed64363dab20d30733bc56d83cded25a789a76a93",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:53.070002+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/wetlands",
+   "input_sha256": "5607fbd70578eaeb1ed5f688255fcfe8e0da8ed1f13ee854df9e799852e12c38",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:37.468349+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/climatic_controls",
+   "input_sha256": "3a94bb2405aacd7d877caee8062a87221a5e1973c516fb36652f12be66d08c3c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Question 9's stated requirement to round to 1 decimal place is slightly stricter than the \u00b10.05 numeric tolerance: for example, 11.25 would be accepted by tolerance but ordinarily rounds to 11.3. Consider either removing the tolerance or explicitly allowing answers within tolerance.",
+     "The figure and table are sufficient and readable. The linked climate questions intentionally reuse the same dataset without literally disclosing one another's answers.",
+     "All four items are within the supplied 2027 Division B scope. Keys, arithmetic, units, classifications, and lake-effect explanation are scientifically correct."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:44.012273+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/drainage_networks",
+   "input_sha256": "055a2de06490786379b3d244bf359f7c3eff219883fe2462f44c21eb08052c98",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied excerpt contains only positions 12\u201314, so whole-paper profile totals, topic balance, figure statistics, and timing estimates cannot be independently audited here."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:53.603212+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/floods_hydrographs",
+   "input_sha256": "b99704b1fefe6155eb345af5b76fc9a48ef50408514ec9705e65a3b3063157c1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:55.239717+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/groundwater",
+   "input_sha256": "de3e497b4c3dd18ba056fcab2fc56b2d21e6c17a81c7dcf3b70d84ab37bd1b2e",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 29,
+      "issue": "The stem asks for \u201cv\u201d without defining what v represents. With K, hydraulic gradient, and effective porosity supplied, the intended quantity is average linear groundwater velocity, v = Ki/n, but v could reasonably be interpreted as Darcy flux or another velocity.",
+      "suggested_fix": "Replace \u201cWhat is v?\u201d with \u201cWhat is the average linear seepage velocity of groundwater, v?\u201d or define v explicitly before the calculation."
+     }
+    ],
+    "warnings": [
+     "Position 26 uses \u201coutside the cone of depression\u201d while defining the criterion as \u201cno drawdown.\u201d OW5 has exactly the pre-pumping head, so it is operationally the intended answer, but zero drawdown is more precisely the cone boundary or beyond it rather than unambiguously outside. Consider asking which wells show no measurable drawdown, or state that zero drawdown is classified as outside for this question.",
+     "The shared Figure 5/table directly supplies all values needed for positions 25\u201327, including the answer to the OW5 identification item. This is acceptable as a data-based cluster and is not an answer-key leak, but the figure should remain exactly as shown and readable at the student delivery size.",
+     "The Figure 5 plot labels are somewhat crowded near OW1\u2013OW3, although the accompanying table makes the data and well identities sufficiently clear."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:31.874482+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/hydrologic_cycle",
+   "input_sha256": "4144476e86389db45723240cfe79e756e1cabae275a1b09825e7918d37e69dc7",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 7,
+      "issue": "The question centers on water stored in an ice sheet, which is a glacier/cryosphere topic from a prior rotation and is not part of the controlling 2027 Division B Fresh Waters scope. The hydrologic-cycle storage concept is in scope, but this specific glacial application is not appropriate for this section.",
+      "suggested_fix": "Replace the ice-sheet comparison with an in-scope reservoir, such as groundwater or a lake: \u201cExplain why water stored in a groundwater aquifer can have a longer residence time than water in a river.\u201d Revise the key and rubric accordingly."
+     }
+    ],
+    "warnings": [
+     "All visible figures, data, calculations, units, keys, and rubrics for positions 1\u20136 were independently checked and are correct. Figure 1 is readable and sufficient for its linked subparts.",
+     "Position 7's rubric contains a useful caveat that residence time is a storage-throughput timescale rather than the literal age of every molecule; retain that clarification if the item is rewritten with an in-scope reservoir."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:30.961717+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/karst",
+   "input_sha256": "2b7fc64d8802cc0ec91bfd1e5743bf5211388e05c9f73ddcfbcc15c161bb96b2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:27.963396+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/groundwater",
+   "input_sha256": "70802a918ca935ede09ba3c71a10a5c9d020a724f445f4cdae7e505886c8ccf2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:10.515581+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/floods_hydrographs",
+   "input_sha256": "39c0ff6606532a9420670f031ad69a666625be6a430d9d44ab797fb1b0edf345",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is scientifically sufficient and readable, but the inverted rainfall axis (0 at the top, increasing downward) may be mildly less intuitive for some students; this is an optional presentation improvement, not a correctness issue."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:03.216647+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/hydrologic_cycle",
+   "input_sha256": "bc37b9d20000f9fddd01f966f0e62b9f5da620cf244efc79f928454773c8185f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All three visible items, answer choices, calculations, units, scope alignment, and rubrics are scientifically and editorially consistent. The supplied excerpt contains only three items, so the whole-paper profile and aggregate ratios cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:08.573853+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/lakes",
+   "input_sha256": "d08d9a9292057a35af076c552540706fd929f4752f2798a29813d4a6aeefad32",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "No substantive scientific, arithmetic, scope, rubric, visibility, or figure-readability errors were found in positions 35\u201340. The thermocline, gradient, epilimnion thickness, inverse-stratification interpretation, lake-budget calculation, and turnover explanation are keyed consistently with the supplied figure and data."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:17.389322+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/measurement_maps",
+   "input_sha256": "b4d665bc97d89dc7f515be43e52a997cff91819257867d8409cef0f09d2ebb2e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:22.979270+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/drainage_networks",
+   "input_sha256": "907084c7eddbcef77ddc5ed38fba5027068aa53e2b4ec6b46761659347971a07",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 12,
+      "issue": "The numeric tolerance is inconsistent across private metadata: `tolerance` is \u00b10.004999999, while the rubric states \u00b10.00500001. The difference is negligible in practice but makes the grading specification internally inconsistent.",
+      "suggested_fix": "Use one identical tolerance value in both fields, preferably \u00b10.00500001 or a clearly stated rounded-value policy."
+     }
+    ],
+    "warnings": [
+     "All three questions are within the 2027 Division B Fresh Waters scope. The arithmetic, units, conceptual keys, rubrics, and absence of figures are otherwise appropriate."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:30.326119+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/floods_hydrographs",
+   "input_sha256": "4482c268bf68f281f779a769f006297e955c63937bddc198e57f9ec6804a9eaf",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 22 is scientifically reasonable as an inference, but the prompt does not state that the neighboring basins have comparable drainage area, shape, soils, antecedent moisture, or storage. Peak discharge and lag time can also differ for those reasons. Optional clarification: state that the watersheds are otherwise comparable, or ask which hydrograph is more consistent with paved land cover.",
+     "The position 22 rubric could specify point allocation more explicitly for responses that identify A and report both measures but omit the causal explanation; the current partial-credit wording is understandable but slightly underspecified."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:42.579708+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/groundwater",
+   "input_sha256": "67ff49125ede60a85e213c767de5987bd232707a851da0e5c9a745e218c2b4ec",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 30 is scientifically correct, but hydraulic gradient is conventionally dimensionless (0.006); state explicitly that the requested equivalent reporting unit is m/km to avoid unit ambiguity.",
+     "Position 32 relies on the usual assumption that the stream is hydraulically connected to the aquifer. Adding that assumption, or wording Statement II as 'a connected stream generally loses water when the water table lies below the streambed,' would improve precision."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:42.778789+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/hydrologic_cycle",
+   "input_sha256": "194fb3f4d19ba65fb0abdfca85b5ed2238b99c77be07b4a4839859b0f79dd6ca",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:38.016128+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/rivers_streams",
+   "input_sha256": "de9b6074cd11f034bb48a98141d861332d53798898b844c9c76c474d8cfd3862",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:57.134981+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/drainage_networks",
+   "input_sha256": "df443349ef48e02dc299c2bedb9f77183a789a6b2336a0ec777cebdff14e7cf6",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:10.566333+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/floods_hydrographs",
+   "input_sha256": "77cd46ba872875f5e3d69ed24f0c4da36fa500f485533571377428d2601f020a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:08.315516+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/hydrologic_cycle",
+   "input_sha256": "1d0009c4a2c8f98be8ce6bbf12f894935f69858a756458b296273f0babaa7563",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:12.008561+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/groundwater",
+   "input_sha256": "173a645971719cd606fe70b6cbae02d42ceac0387eb6dfb3cc3a27564ce38eef",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:20.289613+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/karst",
+   "input_sha256": "9ed7940ac0f4cdac27ab9e118f1ec01bfa974a6a26b6a8b472df1977dd7bd07c",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 33,
+      "issue": "The three visible multiple-choice items at positions 33\u201335 all have the keyed answer in the third choice. This creates a detectable answer-position pattern and allows students to answer the cluster without interpreting the figure.",
+      "suggested_fix": "Randomize the choice order independently across the three items and update correct_index, answer, and error_values accordingly; avoid placing every key at the same option position within a shared-figure cluster."
+     },
+     {
+      "position": 34,
+      "issue": "The same answer-position leakage applies to this item: its correct choice is also the third option, matching positions 33 and 35.",
+      "suggested_fix": "Reorder the choices so the keyed option is not systematically in the third position, while preserving the scientifically equivalent distractors."
+     },
+     {
+      "position": 35,
+      "issue": "The same answer-position leakage applies to this item: its correct choice is also the third option, matching positions 33 and 34.",
+      "suggested_fix": "Reorder the choices so the keyed option is not systematically in the third position, while preserving the scientifically equivalent distractors."
+     }
+    ],
+    "warnings": [
+     "The figure is generally readable and sufficiently identifies C as the sinking stream, B as the sinkhole, and F as the spring. The F label points near the emergence point and should remain visually clear at the actual student display size.",
+     "The phrase \"supplied observations\" in the rubrics for positions 33\u201335 is slightly inaccurate because the student-visible material supplies primarily the figure rather than separate observations; revise to \"supplied figure\" or \"figure and prompt\" for precision.",
+     "Position 36 is scientifically sound and appropriately awards independent credit for higher past groundwater/base levels and subsequent drainage caused by water-table or base-level lowering."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:22.103879+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/rivers_streams",
+   "input_sha256": "e5e5eb80f8bf9ef65cf810361f2ea5d59bc5c5027a19f5063fdb34cbe3618201",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Figure 3 is sufficient and readable: station labels, distances, elevations, and axes are visible. The shared-figure items do not disclose one another\u2019s answers.",
+     "The listed science source concerns sediment and suspended sediment and does not directly support the longitudinal-profile or Manning-equation items; this is a documentation issue only, not a scientific or scoring defect."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:28.079909+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/lakes",
+   "input_sha256": "cb63c2ecd9ac531e8feabf2cea1812688cc08ccae6f2f067e929bd841dd7b4f7",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 41 is highly cued: \u201ccrescent-shaped\u201d and \u201cabandoned river bend\u201d nearly define an oxbow lake, so the item may have limited discrimination. This is an editorial concern, not a scientific, scope, scoring, or keying error."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:21.275734+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/floods_hydrographs",
+   "input_sha256": "cb2db9aad5dab2533d03e687693806dfc6f15cd08cad9cdbb3ef4864c6db890f",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:46.336988+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/groundwater",
+   "input_sha256": "bca6886ecc75f852fee41e352888cd68f97e9b809fa5fb280b35227319e77114",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 31 could be phrased more precisely as the zone above the water table in which capillary forces raise water into pores; its thickness and degree of saturation vary with sediment properties. The current wording is scientifically acceptable, but \u201cjust above\u201d may sound overly restrictive.",
+     "Position 30\u2019s wording about distinguishing the water table from the \u201ctop of the capillary fringe\u201d is potentially confusing because the capillary fringe extends upward from the water table and its upper boundary is not sharply defined. The rubric and expected response correctly resolve the distinction."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:48.042104+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/hydrologic_cycle",
+   "input_sha256": "c77f01a70e3c350fbaadcbab89adf3533538d18b2aef1aa8d17fc28408084f18",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:50.069828+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/lakes",
+   "input_sha256": "852609139ec8e86584d9c10f28d19647cb9a43f42a60860a10873af5bcba8e47",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is scientifically correct, in scope, and internally consistent. Figure 6 is readable and sufficient for all four figure-based items. The linked thermocline subparts permit cross-checking but do not literally disclose any answer. The lake-budget arithmetic and unit conversion are correct: (18\u22125)/8 \u00d7 1000 + 700 \u2212 1000 = 1325 mm rise."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:57.454856+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/measurement_maps",
+   "input_sha256": "e9df9daa9b7147c611132a74ba86bf29ec65796591357ab151b1e5aca94c9017",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 55 is scientifically and arithmetically valid, but an optional clarity improvement would be to state explicitly that the gradient in m/km must be converted to m/m before multiplying by K in m/day. The existing instruction to retain unrounded intermediate measurements and the requested final units provide sufficient guidance."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:06.343127+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/rivers_streams",
+   "input_sha256": "79fc994e3d04df1cd547d18706ad19df54ec7c3884b8a37dcf1140135c006143",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:24.660115+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/paleohydrology",
+   "input_sha256": "378f9f8ee68569a8894d6acf0ea109b6c3985495b5c1a2b7d61f9e74f3b19d04",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is sufficient and readable for all three items: Panel A depicts upward-fining/graded bedding, Panel B polygonal mudcracks, and Panel C ripples. The linked items reuse the same figure without literally disclosing another item\u2019s answer.",
+     "The answer and rubrics are scientifically appropriate and within the 2027 Division B freshwater paleohydrology scope. The raindrop-imprint rubric appropriately awards the two independent elements of subaerial rainfall exposure and subsequent preservation/burial.",
+     "The first two items label the rubric as \u201cComputed from the scenario data,\u201d which is inaccurate editorial metadata for figure-based identification questions, but it does not affect student scoring."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:36:26.795887+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/drainage_networks",
+   "input_sha256": "3ba93bb525e8b0f0628e8d720e75a8fe16e7a0517d2332d686fe13f6282a9fca",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:21.620931+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/rivers_streams",
+   "input_sha256": "1a686a2a3ef489429074d0f4c4367c79922a9726f8cf3e16876889b4f135b700",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:02.919685+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/floods_hydrographs",
+   "input_sha256": "4e7be9dbc7ec12d1f1ec7980471cd209417c9c46511071abe1721e31cb156294",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:27.071874+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/water_quality",
+   "input_sha256": "ca8b9e2b448ad3fc7dba89e41ab969aab6b0e38612e8239c9d8b37f13efafc2a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The cited USGS source appears poorly matched to both items: the linked groundwater-contamination page is not an evident source for dissolved-oxygen sag data or reservoir sediment-starvation/incision. Replace with topic-appropriate sources or omit the citation from internal metadata.",
+     "The DO figure is sufficient and readable, and the keyed answers are correct: the minimum is S4 at 20 km, and stations S3\u2013S6 are below 5.0 mg/L. The saturation value is not needed for either question but does not create an ambiguity.",
+     "The dam-response rubric is scientifically appropriate: reduced sediment supply plus competent releases supports bed degradation/incision; bank erosion is correctly treated as conditional rather than required."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:38:49.637906+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/lakes",
+   "input_sha256": "d28f0481a94e47c5f555dbd4be96e4c0012035d85da94e6eb2d220805c757c39",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:33.524732+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/groundwater",
+   "input_sha256": "46414c6c441413800340235775066fa6f0f2b7d23b4a62a158849f983f1e04b4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 26: OW5 is exactly at the pre-pumping level, so it is clearly unaffected, but calling it strictly \u201coutside\u201d the cone could be interpreted as placing it on the cone boundary. Consider wording \u201cWhich observation wells show no drawdown?\u201d while retaining the parenthetical clarification."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:36.668715+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/hydrologic_cycle",
+   "input_sha256": "00735e56cfeeb63e87bda8c3665baa85fdf69d661f21eb94b7af1cdb17f36779",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 7,
+      "issue": "The private answer metadata is internally inconsistent with the question and rubric. The key_value is \"Large ice sheets,\" key_text/error_values refer to an ice-residence question, and the template is \"ice_residence,\" but the actual question asks about aquifer residence time. The written answer and rubric correctly address aquifers.",
+      "suggested_fix": "Replace key_value and key_text with the aquifer-residence answer or a structured representation of its two rubric criteria; remove the ice-sheet distractors, and change spec.template to an aquifer-residence identifier such as \"aquifer_residence.\""
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:44:47.980636+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/measurement_maps",
+   "input_sha256": "c750e6da1f0ad46ac83c797dae95212e0eb0184a7e9ca86fcfa7a23a7b5cb179",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure is sufficient for all three topographic-map items, and the contour labels and point coordinates support the keyed elevations of A = 300 m and B = 240 m.",
+     "The gradient calculation is correct: distance = sqrt(1.8^2 + 2.4^2) = 3.0 km and gradient = 60/3.0 = 20.0 m/km.",
+     "The float-gauging key is correct: (30/14) \u00d7 0.85 \u00d7 (9 \u00d7 1.5) = 24.589... m^3/s, which rounds to 24.6 m^3/s.",
+     "The shared-figure items expose related measurements but do not literally disclose another item\u2019s answer; this is consistent with the stated linked-subpart policy.",
+     "The streamflow citation supports velocity\u2013area discharge calculations, although the specific synthetic float-velocity correction factor is supplied by the item rather than established by the citation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:38.116762+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/paleohydrology",
+   "input_sha256": "70a89110cf18d847098ccc2aea7d767881dc3a36757c0d32e937fad174bc7746",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 46,
+      "issue": "The stem explicitly states, \u201cForesets dip in the direction the current flowed,\u201d which directly supplies one of the two rubric elements requested in position 48 (foreset orientation indicates downstream paleoflow). This is literal answer leakage across the shared-figure cluster, not merely related context.",
+      "suggested_fix": "Remove the explanatory sentence from position 46 and ask only for the circular mean direction of the measured dip directions, or revise position 48 so it tests only the process that produces cross-bedding. For example: \u201cCalculate the circular mean dip direction represented by the readings and select the corresponding compass direction.\u201d"
+     }
+    ],
+    "warnings": [
+     "The numerical keys are correct: the circular unit-vector mean is approximately 30\u00b0 (northeast), and exactly 10 readings are in the 0\u00b0 to less-than-90\u00b0 quadrant; the two 359\u00b0 readings are outside that quadrant.",
+     "The figure is readable and sufficient because it includes both the rose diagram and the complete data table. The table makes the requested calculations independently verifiable."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:45.487468+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/rivers_streams",
+   "input_sha256": "ad126bfaf90bb44fc2c3942de2cfdb749067bf442179567fa365f801a927ee8c",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 18,
+      "issue": "The item is labeled as section 3.d/3.e (fluvial processes, channels and landforms), but Manning\u2019s equation for open-channel flow is specifically within 3.f.iii, \u201cMathematical relationships describing open-channel flow.\u201d The question is in scope, but its section metadata is inaccurate.",
+      "suggested_fix": "Change the section label to something such as \u201cStreamflow and floods (3.f),\u201d or \u201cFluvial processes and streamflow (3.d\u20133.f)\u201d if broader grouping is intended."
+     }
+    ],
+    "warnings": [
+     "The figure is sufficient and readable: the table provides all lengths needed, and the sketches are explicitly marked not to scale.",
+     "All three sinuosity keys and the classification are arithmetically correct: A \u2248 2.14, B \u2248 2.06, C \u2248 1.46, D \u2248 1.01, and E \u2248 1.94.",
+     "The Manning calculation is correct: hydraulic radius = 20/14 = 1.4286 m and velocity \u2248 1.025 m/s, which rounds to 1.03 m/s. The independent setup, substitution, and result rubric is appropriate.",
+     "The point-bar and braided-channel answers and partial-credit rubrics are scientifically appropriate and accept equivalent wording.",
+     "The shared figure creates related subparts but does not literally disclose an answer beyond information intentionally supplied in the figure and stems."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:40.739946+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/water_quality",
+   "input_sha256": "cb8d4f80fd708f30a2768af2ed77ef893823e062beeb51b302bad45dd6da4536",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All three questions are within the 2027 Division B freshwater scope and have scientifically sound keys and rubrics. The listed accepted responses are narrow examples, but the rubrics appropriately require semantic grading and award independent partial credit."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:42.985164+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/wetlands",
+   "input_sha256": "0374525a29f8ac9450876b7ac53ef03db673c8bd0ed3a4f23b8463e297767cd7",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items are in scope and keyed correctly. The shared Figure 8 is readable and sufficient: Site X has 5 positive months (Apr\u2013Aug), peaks in Jun at 44 cm, and Site Y has no positive months, correctly matching the rare/brief class.",
+     "The fen rubric appropriately awards independent partial credit and avoids treating pH as fixed. The explanation metadata for the fen item is less direct than the prompt\u2014\u201cMineral-bearing inflow supports a more diverse community\u201d does not explicitly state the fen-versus-bog water/mineral-supply comparison\u2014but this does not create a scoring error because the rubric is explicit and complete."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:47.324952+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/climatic_controls",
+   "input_sha256": "9575a458c179eacb8f2846f01d296e8058a1b339cfe931b2f905e8017f68b7a8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Figure 1 is sufficient and readable for all three shared-figure items; the keys and arithmetic are correct, and the scenario data are consistent with the displayed table.",
+     "The cited weather.gov lake-effect-snow source does not obviously support all claims in these items, especially continentality, aridity-index classification, and playa definition. Consider using more directly relevant references or omitting the source field if it is only internal metadata.",
+     "The rain-shadow item is scientifically defensible because its stem explicitly defines the target as the driest downwind station; using P/PET as an additional check would also identify S6."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:52.917580+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/drainage_networks",
+   "input_sha256": "3af3f5ef97ffe076bca5edeef5fd927556e93aab829f9d1d5b902d2b27233e7a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:40:53.362297+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/groundwater",
+   "input_sha256": "2f8f1bfb68c8509aefdbc6fe85ca1932e2135507d0f07f1d04de522ffac61d14",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 23,
+      "issue": "The partial-credit rubric is underspecified for a 3-point causal explanation. It does not assign independent credit for identifying W2, comparing the two correct elevations, and explaining the confined-aquifer pressure/head mechanism; the phrase \u201cpartial (1-2)\u201d leaves scoring inconsistent.",
+      "suggested_fix": "Define three independent criteria: 1 point for naming W2, 1 point for stating/comparing 112.0 m water level and 108.0 m ground elevation, and 1 point for explaining that confined-aquifer hydraulic head/pressure is above the land surface and causes flow without pumping."
+     },
+     {
+      "position": 25,
+      "issue": "The rubric says \u201cComputed from the scenario data,\u201d although this is a conceptual classification question. That rubric does not state the actual grading criterion and could cause inconsistent scoring of equivalent explanations.",
+      "suggested_fix": "Replace the rubric with a conceptual criterion: award credit for identifying W1 as tapping the lower confined aquifer and recognizing that its potentiometric head (132 m) rises above the aquifer top/confining layer; do not require the exact wording."
+     }
+    ],
+    "warnings": [
+     "The figure is scientifically sufficient and readable: W1 and W2 screens are in the lower sand/gravel aquifer, W3 is in the upper unconfined aquifer, and the table supports all requested calculations. The numerical keys and units were independently checked and are correct.",
+     "No literal answer-key leakage was found among the visible stems or choices. Related shared-figure information is intentional linkage rather than disclosure.",
+     "The exact accepted-answer strings are not a defect here because the accompanying rubrics permit semantically equivalent responses; ensure the implementation actually uses the rubrics rather than exact-string matching."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:11.427317+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/hydrologic_cycle",
+   "input_sha256": "eaa3e71fd6b92e9163d98b307d80f54315e2e8d2eb16d73012bfeda6be3134c1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:02.008192+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/karst",
+   "input_sha256": "34bc96ff2225a9b4a0717c9badbce2a03d84fba32e05ac9a52c7df81856dcef1",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is scientifically and editorially sound. Figure 6 is sufficiently legible at the supplied resolution, and the labels support the keyed identifications for D and E.",
+     "Question 34 appropriately avoids requiring a lithologic name for F; its stated permeability contrast supports the keyed low-permeability flow-barrier interpretation.",
+     "Question 36 uses qualitative wording ('often' and 'large dissolved load'), but the claim is scientifically defensible for limestone drainage and the explanation is correctly keyed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:08.807763+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/lakes",
+   "input_sha256": "f4968d7bd8eeffcc3e53590365439acfce08c2d029fac1a13773acc026d9de0b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:18.087400+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/measurement_maps",
+   "input_sha256": "a931ed31fe5ab26759eb254fb4236ad92f22eba05ec780be05b751832207204a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:24.265345+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/paleohydrology",
+   "input_sha256": "95996723a9953c9a00461e7746c9a3e33e73ebc0e2b5a545a77d8e7c07b7dcb4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The figure and scenario data are internally consistent and sufficiently readable. The listed USGS source appears to be a general sediment/bedform resource rather than a direct source for the paleoflood scenario, so its provenance should be verified or replaced if a citation is intended; this does not affect the answer keys."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:24.951880+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/rivers_streams",
+   "input_sha256": "9247ea83908a77047516353b9ae6e2c21147b43a806e79b71f3bda06843bd0e5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied excerpt contains only five of the 57 stated items, so whole-paper profile totals, timing, topic balance, and cross-section leakage outside these items cannot be independently verified here.",
+     "The cited USGS sediment source is not directly relevant to every item in this excerpt, especially Manning\u2019s equation and knickpoints; this is not a scientific-key error, but item-specific authoritative references would improve documentation."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:30.043940+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/water_quality",
+   "input_sha256": "9b020dcf6055afb5c8b5f5fa1e1540022e5caf3cac56de4a08deb3093f3f9e26",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All three items are scientifically correct, in scope, and supported by the supplied Figure 10. The figure is readable and contains sufficient station labels and data. Whole-paper profile totals and ratios cannot be independently audited from this three-item excerpt alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:31.072867+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-3-working-v1/wetlands",
+   "input_sha256": "cb6240c0de0cc6fbf4364aafccdb589c60ffb59754cdda626e83650c27556130",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:41:35.631967+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/hydrologic_cycle",
+   "input_sha256": "3b750f8f45392697c1d737caf6bc603a8eb8beb08d2425eb931236f39f323501",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 3,
+      "issue": "The accepted explanation \u201can unmeasured flux\u201d is too nonspecific for a positive residual. An unmeasured output could explain inputs exceeding measured outputs, whereas an unmeasured input would generally increase the residual rather than explain it. The rubric also combines unmeasured flux and measurement error as one element without specifying the required direction or type.",
+      "suggested_fix": "Revise the key and rubric to accept, for example, \u201cstorage increased,\u201d \u201can output was not measured or was underestimated,\u201d or \u201can input was overestimated/output underestimated because of measurement error.\u201d If retaining the broader alternative, state that the unmeasured flux must be one that would reduce the apparent positive residual."
+     }
+    ],
+    "warnings": [
+     "Positions 1 and 2 are scientifically correct, in scope, and have correct arithmetic and units. Position 1 correctly uses residence time = storage volume \u00f7 steady outflow; position 2 correctly gives 100 \u2212 (10 \u00d7 4) = 60 mm.",
+     "No figure, scope, answer-leakage, or unit-conversion problems were found in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:12.215285+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-4-working-v1/paleohydrology",
+   "input_sha256": "27481af7c2e3bca73727b4bb162f3af252f734c2d281fb1c21fdb2665d61b53c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:42:16.158615+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/groundwater",
+   "input_sha256": "a8c3decc5111e59c76179f7e434a326fd1c0264210038a0697bcdc8a25d79ea3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 32 uses absolute wording: a losing stream generally has seepage away from the channel, but the water must be hydraulically connected to the aquifer for the statement to be strictly true; a disconnected losing stream may transmit water through the unsaturated zone first. Consider wording the statement as \u201cwater moves from the stream toward the aquifer/groundwater system\u201d or explicitly stating hydraulic connection."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:45:36.453164+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-6-working-v1/lakes",
+   "input_sha256": "bad401599a24aca153770677956a00e0c732e840002e5e5a139b8925cc418af7",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 41,
+      "issue": "The stem effectively discloses the requested identification: an 'abandoned river bend' is essentially the defining origin of an oxbow lake. It also supplies much of the requested supporting evidence, reducing the item to recognition of terminology rather than interpretation.",
+      "suggested_fix": "Replace the literal clue with less answer-revealing observations, such as: 'A crescent-shaped lake lies on a floodplain near a meandering river but is no longer connected to the active channel. Identify its likely origin and cite the observations supporting your interpretation.' Alternatively, ask students to explain the meander-cutoff process instead of identifying the feature from its definition."
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:12.999465+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-mock-5-working-v1/paleohydrology",
+   "input_sha256": "ce2b4a068a8b6c3bd0189c5574b2951eacdbb54a0f938748d4173787d8910b9d",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 46 relies on the standard assumption that cross-bed foreset dip direction represents downstream bedform migration and therefore paleoflow. Consider wording the stem as asking for the inferred paleocurrent direction, or state that assumption, because cross-bed orientation alone is not universally a unique river-flow indicator.",
+     "Position 48's limitation rubric is scientifically sound but somewhat example-specific. Ensure semantic grading also credits other valid limitations, such as inability to determine the exact discharge, sediment source, depositional setting, or paleoflow direction from upward fining alone.",
+     "The visible figure is sufficient and readable: the table exposes all twelve azimuths, the rose diagram is consistent with the data, the circular mean is approximately 32\u00b0, and 10 readings lie in the stated [0\u00b0, 90\u00b0) quadrant. The shared-figure linkage does not disclose a literal answer."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:43:01.246607+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-1-working-v1/paleohydrology",
+   "input_sha256": "9435205e9d4a472a5dda2be34f50ab07e630d20e45d81c142669f61af8967e74",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 45,
+      "issue": "The rubric field \"Computed from the scenario data.\" is not a usable scoring rubric for this single-choice item and does not state how the keyed choice earns credit.",
+      "suggested_fix": "Replace it with a direct key such as: \"Award 2 points only for Panel B; award 0 points for all other choices.\""
+     },
+     {
+      "position": 46,
+      "issue": "The rubric field \"Computed from the scenario data.\" is not a usable scoring rubric for this single-choice item and does not state how the keyed choice earns credit.",
+      "suggested_fix": "Replace it with a direct key such as: \"Award 2 points only for Panel A; award 0 points for all other choices.\""
+     }
+    ],
+    "warnings": [
+     "The scientific keys are correct: Panel B shows mudcracks, Panel A shows coarse-to-fine graded bedding, and the raindrop-imprint response and independent two-part rubric are appropriate.",
+     "Figure 8 is sufficiently readable for the intended identifications. Panel A would be slightly clearer with an explicit top/bottom or young/old orientation marker, although the depicted coarse-at-bottom/fine-at-top pattern is presently interpretable.",
+     "The three items intentionally share a figure and do not literally disclose one another's answers; the related concepts are not an answer-key leak.",
+     "All three items are within the 2027 Division B paleohydrology scope, and the visible stems and choices contain no direct answer text."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:46:45.644447+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/groundwater",
+   "input_sha256": "4eedec26198b097eaf9a1e2bd8323d6f2dac3bfa49ed3cdfc7f3c10a7aaf2822",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 26,
+      "issue": "The phrase \"outside the cone of depression\" is technically ambiguous because OW5 is plotted at the pre-pumping level and could be interpreted as lying on the cone boundary rather than outside it. The parenthetical \"no drawdown\" clarifies the intended criterion, but the wording should directly ask which wells show no drawdown.",
+      "suggested_fix": "Replace the stem with: \"Which observation wells show no drawdown during pumping? List their names.\""
+     }
+    ],
+    "warnings": [
+     "The shared Figure 5 and its table are sufficient and readable, and the linked subparts intentionally expose the data needed for one another; no literal answer-key disclosure was found.",
+     "All keys and calculations checked correctly: drawdown 3.6 m, OW5 as the no-drawdown well, ratio 6.0, porosity 28%, seepage velocity 1.33 m/day, hydraulic gradient 12.0 m/km, Darcy discharge 9.4 m^3/day, and the losing-stream choice.",
+     "The groundwater content is within the supplied 2027 Division B scope."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:00.850266+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/hydrologic_cycle",
+   "input_sha256": "ca2b4cb65fe6a59395e0eaf8cad5275279a7513cf79995911f2862fd34c20ed5",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 7,
+      "issue": "The private answer metadata is internally inconsistent: key_value is \"Large ice sheets,\" key_text is \"Large ice sheets,\" and concept_id is \"ice_residence,\" none of which answers the groundwater-residence question. The rubric and worked explanation correctly identify storage relative to outflow and slow groundwater movement, but automated key validation could award or report the wrong answer.",
+      "suggested_fix": "Replace key_value and key_text with the intended explanatory answer or a neutral rubric-aligned representation, such as: \"Large storage relative to outflow, plus slow movement through low-permeability or poorly connected pores and/or long flow paths.\" Change concept_id to a groundwater residence-time concept (for example, groundwater_residence_time)."
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:01.477118+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/rivers_streams",
+   "input_sha256": "aeaa39a699b51a779397f58e5260f9aba21006801ba7f52e7bd684fb45f3fd21",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 15,
+      "issue": "The question states that five reaches were measured, but the answer choices omit Reach D. Although D cannot be the most sinuous from the supplied data, omitting one of the five candidates makes the choice set technically incomplete and may create ambiguity about whether all reaches should be considered.",
+      "suggested_fix": "Include \"Reach D\" as a fifth choice, or revise the stem to ask which of reaches A, B, C, and E is most sinuous. The key remains Reach A."
+     }
+    ],
+    "warnings": [
+     "The answer, arithmetic, units, thresholds, and classifications for positions 15\u201318 are correct: A is 2.14, B is 2.06, C is 1.46, D is 1.01, and E is 1.94; the Manning velocity is approximately 1.03 m/s.",
+     "The figure is readable and contains the needed table; the note that sketches are not to scale appropriately directs students to the numerical data.",
+     "The omission of Reach D at position 15 does not change the keyed answer because D is clearly not competitive, but it is still an editorial completeness issue.",
+     "Positions 19\u201320 are scientifically accurate and their rubrics appropriately award independent partial credit for the requested components. The topic coverage is within the supplied 2027 Division B scope."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:08.094936+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/paleohydrology",
+   "input_sha256": "26550686d65c3a3bea4638852290ffe6be52f8f40443df8b7fdd697ab0392c1d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 47,
+      "issue": "The keyed answer is incorrect. The displayed table lists 6, 11, 18, 23, 27, 43, 50, 53, 63, 72, 359, and 359 degrees. Every reading is in the northeast quadrant defined as 0 to less than 90 degrees, so the correct count is 12, not 10. The associated error value [2, \"outside the quadrant\"] is also inconsistent with the data.",
+      "suggested_fix": "Change answer, key_value, key_text, and explanation to 12. Revise any distractor/error mapping accordingly; for example, 10 could represent an arithmetic or bin-counting error, but it is not the correct result."
+     }
+    ],
+    "warnings": [
+     "The figure is readable and sufficiently provides the data through both the rose diagram and the adjacent table.",
+     "Position 46's circular mean direction of approximately 30 degrees, corresponding to northeast, is correct.",
+     "Position 48's rubric appropriately awards independent credit for bedform migration/inclined foresets and for using foreset dip to infer downstream paleoflow, with the stated fluvial-context qualification.",
+     "The related crossrose questions do not literally disclose one another's answers; the shared figure is an intentional linked cluster."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:47:07.461274+00:00"
+  },
+  {
+   "key": "dp-2027-freshwater-revised-2-working-v1/hydrologic_cycle",
+   "input_sha256": "db711118d649465a8230b348471596314f9d7113a37feb1f9567455ad2099779",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 7,
+      "issue": "The private metadata is internally inconsistent: spec.concept_id is \"ice_residence,\" while the item is about groundwater residence time and the separate concept_id is \"groundwater_residence_time.\"",
+      "suggested_fix": "Replace \"ice_residence\" with \"groundwater_residence_time\" or remove the incorrect template identifier."
+     }
+    ],
+    "warnings": [
+     "Position 6 is scientifically solvable as written if \"steady storm\" is intended to mean constant rainfall intensity: 120 mm/5 h = 24 mm/h, exceeding the 10 mm/h infiltration capacity. For maximum clarity, state explicitly that rainfall intensity is uniform at 24 mm/h or that the storm has constant intensity.",
+     "The shared figure and linked budget questions are sufficient and readable. Their related answers do not create literal answer disclosure, although students can reuse calculated values across the intentionally linked subparts.",
+     "All visible items are within the supplied 2027 Division B freshwater scope, and the figure values, arithmetic, units, keys, and stated partial-credit logic otherwise check out."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T03:48:50.101449+00:00"
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+  "lessons": [
+    {
+      "slug": "photo-lab-foliated-metamorphic",
+      "expected_version": 2,
+      "title": "Specimen practice: Foliated metamorphic rocks and their evidence",
+      "summary": "Compare the listed specimens using fabric, sheen and mineral content; interpret metamorphic grade with composition and context.",
+      "blocks": [
+        {
+          "type": "opening",
+          "kicker": "Photo lab",
+          "heading": "Foliated metamorphic rocks: compare fabric and composition",
+          "body": "Compare the seven pictured specimens and their diagnostic properties. In suitable shale-derived regional sequences, slate, phyllite, schist and gneiss commonly reflect increasing metamorphic grade. This is not a universal progression for every protolith. Mineral assemblage, bulk composition and field context are needed for a grade interpretation; grain coarseness alone is insufficient."
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-gallery-1",
+          "type": "image_gallery",
+          "kicker": "Observe before you infer",
+          "heading": "Meet the specimens (1 of 2)",
+          "body": "These are labeled teaching photographs. Compare the visible fabrics with the descriptions. For an unlabeled identification challenge, use the related Topic Drill or a mock exam.",
+          "images": [
+            {
+              "url": "/static/media/rocks-and-minerals/slate-metamorphic.jpg",
+              "label": "Slate",
+              "alt": "Slate, photographed specimen",
+              "note": "A field or building photo, not a hand sample: stations show a palm-sized piece, so learn the hand-sample tells below.",
+              "attribution": "Photo: James St. John",
+              "license": "CC BY 2.0",
+              "license_url": "",
+              "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Slate_%28Knife_Lake_Formation%2C_metamorphism_at_2.7_Ga%2C_Neoarchean%3B_Rt._135_roadcut%2C_Gilbert%2C_Minnesota%2C_USA%29_3_%2823140002749%29.jpg/3840px-Slate_%28Knife_Lake_Formation%2C_metamorphism_at_2.7_Ga%2C_Neoarchean%3B_Rt._135_roadcut%2C_Gilbert%2C_Minnesota%2C_USA%29_3_%2823140002749%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "slug": "slate-metamorphic"
+            },
+            {
+              "url": "/static/media/rocks-and-minerals/phyllite-metamorphic.jpg",
+              "label": "Phyllite",
+              "alt": "Phyllite, photographed specimen",
+              "note": "silky sheen, wavy surface",
+              "attribution": "Photo: EdwardEMeyer",
+              "license": "CC BY-SA 4.0",
+              "license_url": "",
+              "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Phyllite_Cenulation.jpg/3840px-Phyllite_Cenulation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "slug": "phyllite-metamorphic"
+            },
+            {
+              "url": "/static/media/rocks-and-minerals/mica-schist.jpg",
+              "label": "Mica Schist",
+              "alt": "Mica Schist, photographed specimen",
+              "note": "sparkly, flaky, platy minerals aligned",
+              "attribution": "Photo: James St. John",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Mica_schist_(Manhattan_Schist,_late_Neoproterozoic;_Manhattan_Island,_New_York_City,_New_York_State,_USA)_(14882194417).jpg",
+              "slug": "mica-schist"
+            },
+            {
+              "url": "/static/media/rocks-and-minerals/garnet-schist.jpg",
+              "label": "Garnet Schist",
+              "alt": "Garnet Schist, photographed specimen",
+              "note": "red garnets in a flaky mica matrix",
+              "attribution": "Photo: James St. John",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Garnet_schist_1_(16735443408).jpg",
+              "slug": "garnet-schist"
+            }
+          ]
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-gallery-2",
+          "type": "image_gallery",
+          "kicker": "Observe before you infer",
+          "heading": "Meet the specimens (2 of 2)",
+          "body": "These are labeled teaching photographs. Compare the visible fabrics with the descriptions. For an unlabeled identification challenge, use the related Topic Drill or a mock exam.",
+          "images": [
+            {
+              "url": "/static/media/rocks-and-minerals/gneiss-metamorphic.jpg",
+              "label": "Gneiss",
+              "alt": "Gneiss, photographed specimen",
+              "note": "coarse light and dark bands",
+              "attribution": "Photo: Siim",
+              "license": "CC BY-SA 3.0",
+              "license_url": "",
+              "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gneiss.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "slug": "gneiss-metamorphic"
+            },
+            {
+              "url": "/static/media/rocks-and-minerals/amphibolite.jpg",
+              "label": "Amphibolite",
+              "alt": "Amphibolite, photographed specimen",
+              "note": "A field or building photo, not a hand sample: stations show a palm-sized piece, so learn the hand-sample tells below.",
+              "attribution": "Photo: Karelj",
+              "license": "CC BY-SA 3.0",
+              "license_url": "",
+              "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Amphibolite_Geopark_Prague_2014_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "slug": "amphibolite"
+            },
+            {
+              "url": "/static/media/rocks-and-minerals/talc-schist-soapstone.jpg",
+              "label": "Talc Schist (Soapstone)",
+              "alt": "Talc Schist (Soapstone), photographed specimen",
+              "note": "soapy feel, scratched by a fingernail",
+              "attribution": "Photo: Ra'ike (see also: de:Benutzer:Ra'ike)",
+              "license": "CC BY-SA 3.0",
+              "license_url": "",
+              "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Soapstone_%28Speckstein%29_-_several_colored_samples.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "slug": "talc-schist-soapstone"
+            }
+          ]
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-compare-1",
+          "type": "property_cards",
+          "heading": "Diagnostic properties side by side (1 of 2)",
+          "body": "Compare observed fabric and mineral content. These are typical descriptions, not universal grade assignments. Use any supplied acid observation as written evidence; do not perform an acid test.",
+          "cards": [
+            {
+              "name": "Slate",
+              "cue": "foliated; very fine recrystallized fabric",
+              "detail": "Typically dull and planar, with slaty cleavage. Commonly a low-grade product of suitable shale-derived rocks. Grade still needs assemblage and context."
+            },
+            {
+              "name": "Phyllite",
+              "cue": "foliated; fine mica sheen",
+              "detail": "Fine recrystallized mica commonly gives a silky sheen and wavy foliation. It commonly follows slate in suitable shale-derived regional sequences; it is not a universal numbered grade."
+            },
+            {
+              "name": "Mica Schist",
+              "cue": "foliated; visible aligned mica",
+              "detail": "Schistosity is formed by conspicuous aligned mica. Muscovite and/or biotite may be present with other minerals. Mineral assemblage and bulk composition are needed to interpret grade; not every schist is lower grade than every gneiss."
+            },
+            {
+              "name": "Garnet Schist",
+              "cue": "foliated; garnet-bearing schist",
+              "detail": "Garnet porphyroblasts occur in a schistose matrix. Garnet can aid an assemblage-based grade interpretation for suitable composition; its presence alone does not establish a fixed grade."
+            }
+          ]
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-compare-2",
+          "type": "property_cards",
+          "heading": "Diagnostic properties side by side (2 of 2)",
+          "body": "Compare observed fabric and mineral content. These are typical descriptions, not universal grade assignments. Use any supplied acid observation as written evidence; do not perform an acid test.",
+          "cards": [
+            {
+              "name": "Gneiss",
+              "cue": "foliated; compositional banding",
+              "detail": "Distinct light and dark compositional bands are characteristic. Many gneisses are high-grade, but protolith, mineral assemblage and history matter. Banding alone does not fix temperature or a universal grade number."
+            },
+            {
+              "name": "Amphibolite",
+              "cue": "metamorphic; amphibole and plagioclase",
+              "detail": "Commonly dark and composed mainly of amphibole and plagioclase, with variable fabric. Read mineral and context clues rather than identifying only from dark color."
+            },
+            {
+              "name": "Talc Schist (Soapstone)",
+              "cue": "metamorphic; talc-rich",
+              "detail": "Commonly soft with a soapy feel because of abundant talc; fabric may be schistose or massive. Associated minerals vary. Use supplied properties and avoid unnecessary specimen handling."
+            }
+          ]
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-neighbours-1",
+          "type": "property_cards",
+          "heading": "Neighbours you will compare against",
+          "body": "The checks in this lesson also set your specimens against these others from the List. Their photos are in their own lessons; these cards give the facts the checks use.",
+          "cards": [
+            {
+              "name": "Bauxite",
+              "cue": "sedimentary rock",
+              "detail": "Texture: residual deposit of aluminum hydroxides. Made of gibbsite, boehmite, diaspore. Acid: no visible fizzing in cold dilute HCl. Mined as an ore of aluminum. Reddish earthy pisolitic rock. Forms by intense tropical weathering."
+            },
+            {
+              "name": "Bituminous coal",
+              "cue": "sedimentary rock \u00b7 coal rank 2 of 3",
+              "detail": "Texture: organic; banded black coal. Acid: no visible fizzing in cold dilute HCl. Used for: fuel for power generation. Dull and bright bands. Most common coal."
+            },
+            {
+              "name": "Lignite",
+              "cue": "sedimentary rock \u00b7 coal rank 1 of 3",
+              "detail": "Texture: organic; low-rank coal. Acid: no visible fizzing in cold dilute HCl. Used for: fuel for power generation. Brown, crumbly, lowest rank of the coals on the list."
+            },
+            {
+              "name": "Shale",
+              "cue": "sedimentary rock \u00b7 grain: mud",
+              "detail": "A fine-grained clastic sedimentary rock with bedding/fissility and clay- or silt-sized detrital grains. Shale is a common protolith of slate under suitable low-grade metamorphism."
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "foliated-metamorphic-photo-lab-check-1",
+          "heading": "Rank them",
+          "question": "In the commonly taught shale-derived regional metamorphic sequence, which order runs from lower to higher grade? This is a typical sequence, not a universal path for every rock.",
+          "choices": [
+            "Gneiss < Phyllite < Slate < Mica Schist",
+            "Phyllite < Gneiss < Mica Schist < Slate",
+            "Mica Schist < Gneiss < Slate < Phyllite",
+            "Slate < Phyllite < Mica Schist < Gneiss"
+          ],
+          "correct_index": 3,
+          "explanation": "For suitable shale-derived rocks, the common regional sequence is slate \u2192 phyllite \u2192 mica schist \u2192 gneiss. Bulk composition and pressure-temperature history still control the actual assemblages and fabrics.",
+          "misconception_by_choice": {
+            "0": "That order puts at least one pair the wrong way round.",
+            "1": "That order puts at least one pair the wrong way round.",
+            "2": "That order puts at least one pair the wrong way round."
+          },
+          "cognitive_level": "application"
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-lookalikes-1",
+          "type": "property_cards",
+          "heading": "Look-alike pairs and the test that separates them",
+          "body": "These pairs are the ones that cost points. Where the table has a measured test that splits a pair, it is named; otherwise the two tells are set side by side.",
+          "cards": [
+            {
+              "name": "Slate vs Shale",
+              "cue": "Compare fabric, minerals and context",
+              "detail": "Slate has slaty cleavage and a fine recrystallized fabric; shale has sedimentary bedding/fissility and clay- or silt-sized detrital grains. Both may split into planar pieces. Use a supplied texture or field-context clue when surface appearance is insufficient."
+            },
+            {
+              "name": "Slate vs Phyllite",
+              "cue": "Compare fabric, minerals and context",
+              "detail": "Typical slate is dull with planar slaty cleavage; typical phyllite has a silky mica sheen and wavier foliation. Describe these observations rather than assigning a numbered grade."
+            },
+            {
+              "name": "Phyllite vs Mica Schist",
+              "cue": "Compare fabric, minerals and context",
+              "detail": "Phyllite commonly has a sheen from very fine mica; mica schist commonly shows individual mica flakes and stronger schistosity. Grade requires assemblage and context as well as texture."
+            },
+            {
+              "name": "Mica Schist vs Gneiss",
+              "cue": "Compare fabric, minerals and context",
+              "detail": "Schist emphasizes aligned, commonly visible mica; gneiss emphasizes compositional light-dark banding. The names alone do not prove a universal grade order."
+            },
+            {
+              "name": "Garnet-bearing schist vs mica schist without conspicuous garnet",
+              "cue": "Overlapping categories",
+              "detail": "Garnet schist is commonly a garnet-bearing mica schist, so these names are not mutually exclusive rock types. Visible garnet porphyroblasts in a schistose matrix support the garnet-bearing variety; use the List or task wording for the required identification."
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "foliated-metamorphic-photo-lab-check-2",
+          "heading": "Which one fits the test?",
+          "question": "Which specimen is a metamorphic rock?",
+          "choices": [
+            "Slate",
+            "Lignite",
+            "Bauxite",
+            "Bituminous coal"
+          ],
+          "correct_index": 0,
+          "explanation": "Slate is metamorphic.",
+          "misconception_by_choice": {
+            "1": "Lignite is sedimentary.",
+            "2": "Bauxite is sedimentary.",
+            "3": "Bituminous coal is sedimentary."
+          },
+          "cognitive_level": "recall"
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-lookalikes-2",
+          "type": "property_cards",
+          "heading": "Look-alike pairs and the test that separates them",
+          "body": "These pairs are the ones that cost points. Where the table has a measured test that splits a pair, it is named; otherwise the two tells are set side by side.",
+          "cards": [
+            {
+              "name": "Gneiss vs Granite",
+              "cue": "Compare the tells",
+              "detail": "Gneiss: coarse light and dark bands. Granite: visible interlocking quartz, pink or white feldspar and dark specks."
+            },
+            {
+              "name": "Amphibolite vs Gabbro",
+              "cue": "Compare fabric, minerals and context",
+              "detail": "Amphibolite commonly contains amphibole and plagioclase and may have a metamorphic fabric; typical gabbro contains pyroxene and plagioclase in an igneous interlocking texture. Dark color alone cannot distinguish them; use supplied mineral and field-context evidence."
+            },
+            {
+              "name": "Amphibolite vs Gneiss",
+              "cue": "Compare the tells",
+              "detail": "Amphibolite: dark green-black, often weakly foliated. Gneiss: coarse light and dark bands."
+            },
+            {
+              "name": "Talc Schist (Soapstone) vs Serpentinite",
+              "cue": "Compare the tells",
+              "detail": "Talc Schist (Soapstone): soapy feel, scratched by a fingernail. Serpentinite: waxy green with slickensides."
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "foliated-metamorphic-photo-lab-check-3",
+          "heading": "Follow the rock into metamorphism",
+          "question": "In a common shale-derived regional metamorphic sequence, which rock typically follows slate as grade increases?",
+          "choices": [
+            "Garnet Schist",
+            "Mica Schist",
+            "Phyllite",
+            "Gneiss"
+          ],
+          "correct_index": 2,
+          "explanation": "Phyllite commonly follows slate in that sequence; fine mica produces its characteristic silky sheen. Other protoliths need not follow this sequence.",
+          "misconception_by_choice": {
+            "0": "That is not the rock this one becomes first.",
+            "1": "That is not the rock this one becomes first.",
+            "3": "That is not the rock this one becomes first."
+          },
+          "cognitive_level": "application"
+        },
+        {
+          "type": "steps",
+          "heading": "How to identify these at a station",
+          "steps": [
+            {
+              "label": "Identify the fabric, not just layers",
+              "detail": "Look for metamorphic slaty cleavage, aligned recrystallized mica, schistosity or gneissic compositional banding. Sedimentary bedding is a different structure. Interlocking grains may occur in foliated and non-foliated rocks; they do not separate those categories by themselves."
+            },
+            {
+              "label": "Use the sequence conditionally",
+              "detail": "Slate \u2192 phyllite \u2192 schist \u2192 gneiss is a common shale-derived regional sequence, not a compulsory path for all compositions. Describe the observed fabric before inferring grade."
+            },
+            {
+              "label": "Name the visible minerals",
+              "detail": "Identify mica, garnet or talc from suitable evidence. These narrow the mineral content; the protolith and metamorphic conditions need composition, texture and field context."
+            },
+            {
+              "label": "Use the paper clues",
+              "detail": "A printed parent rock, acid result or texture is a clue meant to settle look-alikes. Use it."
+            },
+            {
+              "label": "Check it against the List",
+              "detail": "Check the exact 2027 National List entry. Use a specified variety only when the List or task explicitly requires it; not every identification requires a variety name. A single property does not uniquely identify every specimen."
+            },
+            {
+              "label": "Write the reason",
+              "detail": "Describe foliation, sheen, grain relationships or banding. Support a grade interpretation with composition-appropriate assemblage and context; do not infer exact grade from coarseness alone."
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "foliated-metamorphic-photo-lab-check-4",
+          "heading": "Work backwards to the parent rock",
+          "question": "Which listed sedimentary rock is a common protolith of slate?",
+          "choices": [
+            "Phyllite",
+            "Shale",
+            "Mica Schist",
+            "Garnet Schist"
+          ],
+          "correct_index": 1,
+          "explanation": "Shale commonly develops slaty cleavage during low-grade metamorphism. The other choices are already metamorphic rocks.",
+          "misconception_by_choice": {
+            "0": "Phyllite is already a metamorphic rock, not the sedimentary protolith asked for.",
+            "2": "Mica Schist is already a metamorphic rock, not the sedimentary protolith asked for.",
+            "3": "Garnet Schist is already a metamorphic rock, not the sedimentary protolith asked for."
+          },
+          "cognitive_level": "application"
+        },
+        {
+          "id": "foliated-metamorphic-photo-lab-worked",
+          "type": "worked_example",
+          "heading": "Worked comparison: Slate or Phyllite?",
+          "prompt": "A photograph could fit either slate or phyllite. The supplied observation says fine recrystallized mica gives a silky sheen and wavy foliation. Which identification is better supported, and what remains uncertain?",
+          "steps": [
+            "Both candidates are foliated metamorphic rocks, so that classification alone does not separate them.",
+            "The supplied mica sheen and wavy foliation support typical phyllite over typical dull, planar slate.",
+            "Name phyllite and cite that observation. Do not infer an exact metamorphic temperature or grade number from sheen or grain size alone."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "foliated-metamorphic-photo-lab-check-5",
+          "heading": "Split the look-alikes",
+          "question": "Among the supplied choices, which visible comparison best helps distinguish typical slate from typical phyllite?",
+          "choices": [
+            "Slate\u2019s dull planar slaty surfaces versus phyllite\u2019s silky sheen and wavier foliation",
+            "Reaction to dilute HCl",
+            "Foliation (aligned minerals or layers)",
+            "Rock family (igneous, sedimentary or metamorphic)"
+          ],
+          "correct_index": 0,
+          "explanation": "Fine recrystallized mica commonly gives phyllite a silky sheen and wavier surface, compared with typical dull, planar slate. Neither a universal grade ladder nor an acid test is needed for this comparison.",
+          "cognitive_level": "application"
+        },
+        {
+          "type": "summary",
+          "heading": "What to carry to the station",
+          "points": [
+            "Slate: splits into flat dull sheets.",
+            "Phyllite: silky sheen, wavy surface.",
+            "Mica Schist: sparkly, flaky, platy minerals aligned.",
+            "Garnet Schist: red garnets in a flaky mica matrix.",
+            "Gneiss: coarse light and dark bands.",
+            "Amphibolite: dark green-black, often weakly foliated.",
+            "Talc Schist (Soapstone): soapy feel, scratched by a fingernail.",
+            "Identification at a station is limited to the 2027 National List, and a printed test result is a clue meant to settle a look-alike pair.",
+            "Use the shale-derived sequence conditionally. Rock name, grain size or fabric alone does not determine a universal grade; mineral assemblage, composition and context matter."
+          ],
+          "next_step": "Drill these in the Speed-ID lab, where the photos carry no labels."
+        }
+      ],
+      "citations": [
+        {
+          "title": "2027 Rocks and Minerals property table (machine-authored from standard references and cross-checked; not yet read by a geologist)",
+          "publisher": "Science Olympiad platform",
+          "url": "",
+          "kind": "reviewed_property_table",
+          "path": "data/rocks_minerals/specimen_properties_2027.json",
+          "sha256": "836dcb0bee9995115735e24dc11503c34b603d76c117dd2ff92516bb93d829e1",
+          "source_passage_id": null
+        },
+        {
+          "title": "NPS: Metamorphic Rocks",
+          "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+          "locator": "Foliated and non-foliated rocks"
+        }
+      ]
+    }
+  ]
+}

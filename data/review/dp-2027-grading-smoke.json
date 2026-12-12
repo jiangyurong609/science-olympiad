@@ -1,0 +1,72 @@
+{
+ "item": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+ "checks": [
+  {
+   "id": 0,
+   "question": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+   "reference_answer": "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
+   "accepted": [
+    "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates"
+   ],
+   "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates. Award 1 point for predominantly precipitation-fed; award 1 point for typically acidic and nutrient-poor conditions. Score each element independently; zero if neither is correct.",
+   "student_answer": "A rain-fed peatland, usually acidic and low in nutrients."
+  },
+  {
+   "id": 1,
+   "question": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+   "reference_answer": "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
+   "accepted": [
+    "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates"
+   ],
+   "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates. Award 1 point for predominantly precipitation-fed; award 1 point for typically acidic and nutrient-poor conditions. Score each element independently; zero if neither is correct.",
+   "student_answer": "It receives most of its water from rain."
+  },
+  {
+   "id": 2,
+   "question": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+   "reference_answer": "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
+   "accepted": [
+    "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates"
+   ],
+   "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates. Award 1 point for predominantly precipitation-fed; award 1 point for typically acidic and nutrient-poor conditions. Score each element independently; zero if neither is correct.",
+   "student_answer": "It is fed only by salty ocean tides."
+  },
+  {
+   "id": 3,
+   "question": "Describe a bog's principal water source and typical nutrient and acidity conditions.",
+   "reference_answer": "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates",
+   "accepted": [
+    "an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates"
+   ],
+   "rubric": "Maximum 2 points. Accept scientifically equivalent wording. Reference: an acidic, nutrient-poor wetland fed mainly by precipitation, where peat accumulates. Award 1 point for predominantly precipitation-fed; award 1 point for typically acidic and nutrient-poor conditions. Score each element independently; zero if neither is correct.",
+   "student_answer": ""
+  }
+ ],
+ "grades": {
+  "0": {
+   "id": 0,
+   "verdict": "correct",
+   "credit": 1.0,
+   "rationale": "Correctly identifies precipitation-fed water and acidic, nutrient-poor conditions."
+  },
+  "1": {
+   "id": 1,
+   "verdict": "partial",
+   "credit": 0.5,
+   "rationale": "Correctly identifies precipitation as the principal water source but omits acidity and nutrient conditions."
+  },
+  "2": {
+   "id": 2,
+   "verdict": "incorrect",
+   "credit": 0.0,
+   "rationale": "Ocean tides are not the principal water source for a bog."
+  },
+  "3": {
+   "id": 3,
+   "verdict": "incorrect",
+   "credit": 0.0,
+   "rationale": "The answer is blank."
+  }
+ },
+ "passed": true
+}

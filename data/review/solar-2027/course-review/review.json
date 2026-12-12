@@ -1,0 +1,474 @@
+{
+  "checks": {
+    "solar-core-2027-radiation": {
+      "input_sha256": "81d1f5631a2b2248475be20d1bedee4b4e9fae1eec6ab11306bed72ef31a65ad",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-radiation-check-1",
+            "index": 2,
+            "reason": "Incident stellar flux follows the inverse-square law, F \u221d 1/d\u00b2. Increasing distance from d to 3d makes the flux 1/(3\u00b2) = 1/9 as large."
+          },
+          {
+            "id": "solar-core-2027-radiation-check-2",
+            "index": 1,
+            "reason": "With T\u2074 proportional to absorbed flux, the temperature factor is the fourth root of 256: 256^(1/4) = 4. Thus the new world has an absolute temperature 4 times the reference."
+          },
+          {
+            "id": "solar-core-2027-radiation-check-3",
+            "index": 3,
+            "reason": "By Wien\u2019s law, peak wavelength is inversely proportional to absolute temperature. The 300 nm peak is half the 600 nm peak, so that object has about twice the temperature."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson intentionally covers only radiation, albedo, Wien\u2019s law, and equilibrium-temperature reasoning; it does not assess the broader 2027 event topics, as explicitly disclosed in author limitations.",
+          "The supplied evidence figure is a synthetic normalized table rather than an observational chart or spectrum; its title, caption context, attribution, and readable labels appropriately identify it as synthetic."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-orbits-tides": {
+      "input_sha256": "fcb2545f3e15b03b7c7172e011902ff0ee19c08e31e95465475c5ffdaa1004fa",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-orbits-tides-check-1",
+            "index": 3,
+            "reason": "Using F \u221d M/r\u00b2: A = 1/1\u00b2 = 1, B = 8/2\u00b2 = 2, and C = 27/3\u00b2 = 3. Configuration C has the largest gravitational force."
+          },
+          {
+            "id": "solar-core-2027-orbits-tides-check-2",
+            "index": 2,
+            "reason": "For objects orbiting the same primary, Kepler\u2019s third law gives T \u221d a^(3/2). Thus T_Y/T_X = (4a/a)^(3/2) = 8."
+          },
+          {
+            "id": "solar-core-2027-orbits-tides-check-3",
+            "index": 0,
+            "reason": "Gravitational force scales as 1/r\u00b2, so reducing the distance from 6R to 3R makes gravity four times stronger. Gravitational potential energy U = -GMm/r becomes more negative at the smaller radius."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically sound and within the 2027 Division B habitability scope. The tidal-gradient scaling is appropriately labeled approximate, and the heating discussion correctly distinguishes tidal forcing from model-dependent heat production.",
+          "The synthetic figure is clearly labeled, sufficiently readable, and credited; it does not represent real observations.",
+          "The three MC checkpoints have unambiguous choices and correct answer indices. Written self-checks are correctly identified as unscored and unsaved.",
+          "The stated 25-minute duration is an editorial estimate rather than an empirically calibrated student timing, as disclosed."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-chemistry-life": {
+      "input_sha256": "a65d170e5d13931ceba94a312c32666ab0f4e356030bb27416f51faf2afda1ff",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-chemistry-life-check-1",
+            "index": 0,
+            "reason": "At the same temperature and pre-exponential factor A, the reaction with lower activation energy has the larger rate constant by the Arrhenius relationship; more collisions can overcome the smaller energy barrier."
+          },
+          {
+            "id": "solar-core-2027-chemistry-life-check-2",
+            "index": 1,
+            "reason": "Equal, nonzero forward and reverse rates in a sealed reversible system indicate dynamic equilibrium, where concentrations remain constant."
+          },
+          {
+            "id": "solar-core-2027-chemistry-life-check-3",
+            "index": 2,
+            "reason": "Oxidizing hydrogen for energy while using an electron transport chain and fixing carbon dioxide directly demonstrates chemolithoautotrophic metabolism, supporting an ecosystem independent of sunlight."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 3\u2019s wording refers to a possible \u201cecosystem,\u201d but the listed observation most directly demonstrates chemolithoautotrophic metabolism; consider changing the question to \u201cpossible chemolithoautotrophic life or metabolism\u201d unless evidence of an interacting community is intended.",
+          "The clathrate statement could distinguish formation conditions from stability conditions: gas supply and available water are required for formation, while stability primarily depends on pressure, temperature, composition, and phase equilibrium.",
+          "The hypothetical hydrogen example is appropriately cautious, but hydrogen oxidation requires a suitable electron acceptor and accessible energy yield; retaining the lesson\u2019s explicit reminder to check donor, acceptor, carbon source, and liquid environment would prevent oversimplification."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-exoplanets": {
+      "input_sha256": "bf71f822429ba9d662dfc41ed9420e1bc6fba2e6511ffa786cf114d3c950d79b",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-exoplanets-check-1",
+            "index": 1,
+            "reason": "For a full, non-grazing transit without limb darkening, depth = (planet-to-star radius ratio)^2. Thus sqrt(0.04/0.01) = 2, so the 4%-depth transit has twice the radius ratio."
+          },
+          {
+            "id": "solar-core-2027-exoplanets-check-2",
+            "index": 1,
+            "reason": "The repeating shift from 600 nm to 599 nm and then 601 nm indicates the star alternately moves toward and away from Earth, consistent with reflex motion caused by an orbiting companion."
+          },
+          {
+            "id": "solar-core-2027-exoplanets-check-3",
+            "index": 0,
+            "reason": "The main brightening is consistent with gravitational microlensing by a foreground lens, while the short departure from the single-lens model is a plausible planetary anomaly. The figure does not support direct spatial resolution, transits, or conclusions about surface composition."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is appropriately limited to listed exoplanet systems and missions, but the retained NASA source text contains dated Roman mission-status language. Keep any displayed source excerpts clearly dated and do not present that status as a current instructional claim.",
+          "The gallery provides descriptive alt text and attribution metadata, but visible per-figure captions could be made more explicit by labeling each chart as synthetic and showing its source credit directly beneath the image.",
+          "The radial-velocity explanation is correct in context, but a repeating stellar signal is not uniquely diagnostic of a planet; stellar activity and multiple companions can also contribute. Consider adding that qualification for maximum precision.",
+          "The lesson\u2019s study-time estimate is an editorial design estimate, not empirical calibration, and is correctly labeled as such. Only the three MC checkpoints are scored; the written self-checks are correctly marked unsaved and unscored."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-samples-telescopes": {
+      "input_sha256": "a631555932052656d15eef0d4bf8f8fab360a9a8b7fa26a617c72b1e89c0c014",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-samples-telescopes-check-1",
+            "index": 1,
+            "reason": "A returned sample can be repeatedly analyzed in the laboratory, whereas a remote reflectance spectrum infers composition by interpreting wavelength-dependent features."
+          },
+          {
+            "id": "solar-core-2027-samples-telescopes-check-2",
+            "index": 3,
+            "reason": "The survey can determine transit-related properties such as orbital periods and planet sizes for systems with favorable alignments, while JWST wavelength-dependent spectra provide information about atmospheric composition. Spectral interpretations remain subject to degeneracies and stellar contamination."
+          },
+          {
+            "id": "solar-core-2027-samples-telescopes-check-3",
+            "index": 1,
+            "reason": "A coronagraph directly suppresses host-star light, while wavefront control reduces residual optical errors that can obscure the faint planet signal."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The heading \u201cEvidence hierarchy: sample, in situ, remote\u201d may imply a universal ranking. Add that evidence strength depends on the question: returned samples provide especially strong laboratory evidence for collected material, whereas remote or in-situ measurements may provide better global or contextual coverage.",
+          "Clarify that Kepler\u2019s long cadence was a sampling tradeoff rather than an inherent requirement: repeated, stable photometry was essential, while long cadence reduced temporal resolution but enabled broad monitoring.",
+          "The statement that a larger aperture improves angular resolution is accurate in the diffraction-limited case. Qualify it as diffraction-limited angular resolution to avoid implying that aperture alone always determines resolution.",
+          "The synthetic spectrum labels W and M and their reference wavelengths are readable, but the lesson does not provide a direct learner task using the figure. Consider adding an unscored prompt or checkpoint asking which template matches the observed bands and emphasizing that the chart is synthetic rather than an actual material identification.",
+          "The Roman citation set includes dated launch-status text. The lesson itself avoids an unqualified launch claim, but future revisions should preserve that qualification and not present the cited status as timeless."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-habitability": {
+      "input_sha256": "9a89ece18a8397470f62510820ef7c0c1590885d77ff67b0a5e0f2eb31af5200",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-habitability-check-1",
+            "index": 1,
+            "reason": "A subsurface ocean, tidal heating, and organic molecules indicate potential habitability, but none of these observations alone proves that life exists."
+          },
+          {
+            "id": "solar-core-2027-habitability-check-2",
+            "index": 1,
+            "reason": "A maintained chemical gradient connecting an electron donor and acceptor through an energetically favorable reaction directly indicates an available energy source for an ecosystem."
+          },
+          {
+            "id": "solar-core-2027-habitability-check-3",
+            "index": 0,
+            "reason": "A plume can carry subsurface material into space, allowing its chemistry to be measured directly without drilling through the ice shell."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The explanation of chemical disequilibrium is pedagogically sound but could be more precise: coexisting substances provide usable energy only if a feasible reaction pathway exists and the donor/acceptor are accessible. Consider adding that qualification wherever disequilibrium is defined.",
+          "The Enceladus discussion appropriately uses qualified language, but \u201cwater\u2013rock chemistry may supply usable chemical energy\u201d should remain explicitly conditional because water\u2013rock interaction alone does not demonstrate a usable metabolic energy gradient.",
+          "The optional reading mentions Europa, Mars, and Bennu without tying each example to the listed mission-object pairs or specifying evidence types; this is acceptable as optional enrichment, but clearer prompts would improve practical student use."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-atmospheres": {
+      "input_sha256": "836fec7b2ff49fc2d4c52fd213b1d672284f62c379ec47d8343b6393511e7c99",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-atmospheres-check-1",
+            "index": 2,
+            "reason": "Surface gravity scales as mass divided by radius squared: (3M)/(3R)^2 = 1/3 of World Y's gravity."
+          },
+          {
+            "id": "solar-core-2027-atmospheres-check-2",
+            "index": 0,
+            "reason": "For a fixed amount of gas in a rigid container, volume is constant, so the ideal gas law gives pressure proportional to absolute temperature. Increasing temperature from 300 K to 600 K doubles the pressure."
+          },
+          {
+            "id": "solar-core-2027-atmospheres-check-3",
+            "index": 1,
+            "reason": "A thick infrared-absorbing atmosphere can raise Planet A\u2019s surface temperature through the greenhouse effect, while the planet as a whole can still maintain energy balance by emitting the absorbed energy to space."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-venus": {
+      "input_sha256": "53ce39bedd91c44dd476e3bb8c4e10b7d75efd5cb5b87173cd0c1bda323ad5e5",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-venus-check-1",
+            "index": 3,
+            "reason": "With identical albedo, emissivity, heat redistribution, and no greenhouse or internal heating, equilibrium temperature scales as the fourth root of stellar flux. Thus T_half-flux/T_full-flux = (1/2)^(1/4)."
+          },
+          {
+            "id": "solar-core-2027-venus-check-2",
+            "index": 3,
+            "reason": "Radar channels may indicate past flowing material, but they do not by themselves establish present-day water, life, or an Earth-like atmosphere; alternative explanations and timing require testing."
+          },
+          {
+            "id": "solar-core-2027-venus-check-3",
+            "index": 3,
+            "reason": "DAVINCI is designed for a brief in situ atmospheric descent, while VERITAS uses orbital remote sensing to map Venus broadly."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The Venus radar reconstruction contains a conspicuous solid-colored central data gap or processing artifact. Clarify this in the caption so students do not interpret it as a real surface feature.",
+          "The statement that VERITAS maps Venus 'globally and repeatedly' could be softened to 'supports broad or near-global mapping, with repeat coverage dependent on mission operations and orbital geometry.'",
+          "The conclusion that surface liquid water is 'severely limited' is scientifically cautious but could be more precise: present-day stable surface liquid water is not plausible under Venus's known surface conditions."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-jovian-oceans": {
+      "input_sha256": "4d032083ebf3a42e2a9961f99d0d4bf8aa0d6411e34ade96e1dc9bf3d0425838",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-jovian-oceans-check-1",
+            "index": 2,
+            "reason": "A magnetic signal that varies with the planet\u2019s field is best explained by electromagnetic induction in a conductive internal layer, such as a salty subsurface ocean."
+          },
+          {
+            "id": "solar-core-2027-jovian-oceans-check-2",
+            "index": 3,
+            "reason": "A deeper absorption feature may indicate more absorber, but feature depth can also be affected by grain size, mixing, temperature, and viewing geometry."
+          },
+          {
+            "id": "solar-core-2027-jovian-oceans-check-3",
+            "index": 2,
+            "reason": "An intrinsic field is generated and sustained internally, so it remains tied to an internal rotating or convecting source; an ocean-induced field instead tracks changes in the external magnetic field."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is appropriately limited in scope and does not assess the full 2027 event content; its study-time estimate is editorial rather than empirically calibrated, as stated.",
+          "Ensure the live NASA mission citation is not rendered as an unqualified current-status claim beyond the mission facts explicitly taught in the lesson."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-mars": {
+      "input_sha256": "deabcb854c03738bb8dae9819f4981bd17d62aff64fffc28313b7aace56eb926",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-mars-check-1",
+            "index": 0,
+            "reason": "A delta where a channel enters a basin is evidence of sustained water flow and sediment deposition, supporting a relatively stable ancient lake more strongly than the other observations."
+          },
+          {
+            "id": "solar-core-2027-mars-check-2",
+            "index": 2,
+            "reason": "With radius unchanged and mass reduced to half, escape speed scales as sqrt(M), so it becomes lower by a factor of sqrt(2)."
+          },
+          {
+            "id": "solar-core-2027-mars-check-3",
+            "index": 1,
+            "reason": "Perseverance is correctly matched with rover-based geology and sample caching at Jezero; this provides detailed access to a local site but limited geographic coverage. The other pairings incorrectly assign surface drilling, direct atmospheric escape measurements, or global orbital monitoring."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoint 2 is mathematically correct, but \u201clower by a factor of \u221a2\u201d can be interpreted inconsistently by students. For maximum unambiguity, state that the new escape speed is 1/\u221a2 of the original, equivalently \u221a2/2 as large.",
+          "The written unfamiliar-evidence activity has useful expected reasoning, but it is explicitly an unsaved, unscored self-check and therefore does not assess written mastery. This is consistent with the lesson\u2019s scoring disclosure.",
+          "The image captioning, attribution, and readable labels appear adequate from the supplied metadata and image; verify legibility at the app\u2019s rendered size rather than relying only on the source dimensions."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-saturn-habitats": {
+      "input_sha256": "d6fcb3f7adc8352141b204852ac1ecc039215ec803a9d33a68ccc1c0aab583ce",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-saturn-habitats-check-1",
+            "index": 1,
+            "reason": "Silica nanograins with chemistry consistent with hydrothermal water\u2013rock models most directly indicate warm water interacting with rock beneath Enceladus's ice."
+          },
+          {
+            "id": "solar-core-2027-saturn-habitats-check-2",
+            "index": 0,
+            "reason": "If sunlight continually destroys atmospheric methane but its abundance stays roughly steady, methane must be replenished by some process. The observations do not establish that the process is biological or directly sampled."
+          },
+          {
+            "id": "solar-core-2027-saturn-habitats-check-3",
+            "index": 3,
+            "reason": "The Enceladus plume provides indirect access to a water-based environment, while Titan\u2019s surface lakes are methane/ethane hydrocarbons and do not alone demonstrate a liquid-water habitat."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The conversion \u201c\u2212179 \u00b0C = 94 K\u201d is appropriately rounded but should use \u201c\u224894 K\u201d rather than an exact equals sign.",
+          "This is a focused Enceladus\u2013Titan lesson and does not provide broad coverage of the complete 2027 Solar System B object, exoplanet, and mission lists; the stated author limitation makes that scope clear.",
+          "The synthetic grain-count example appropriately distinguishes consistency from representativeness and does not claim empirical measurement or life detection."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-small-bodies": {
+      "input_sha256": "502ca9e30eee6a9469026b83a2e3e020e0f02829d705a96d05c28aa08f034c9c",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-small-bodies-check-1",
+            "index": 0,
+            "reason": "At about 35 K, methane would be solid, and strong methane absorption plus high reflectivity supports abundant bright methane ice. The observations do not establish a warm global atmosphere, subsurface liquid water, or biological activity."
+          },
+          {
+            "id": "solar-core-2027-small-bodies-check-2",
+            "index": 2,
+            "reason": "Evaporite minerals indicate past salty water, while amino acids are prebiotic ingredients; these findings do not establish a current ecosystem or the stronger claims in the other choices."
+          },
+          {
+            "id": "solar-core-2027-small-bodies-check-3",
+            "index": 0,
+            "reason": "A D/H ratio matching Earth's ocean-water value makes the second body a closer isotopic match, but isotopic similarity alone does not prove that it delivered Earth's water."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The claims about Philae's COSAC detection during descent and the later reanalysis of 67P's D/H ratio are not directly supported by the listed citations; add targeted primary-source citations or identify the supplied source material explicitly.",
+          "The Bennu image caption is adequate, but verify that the credited source page specifically identifies the displayed file as a mosaic rather than a single processed spacecraft image."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-ocean-missions": {
+      "input_sha256": "3227e04247e20516eb3442825eca7cabce45e205074540060c891df009b12829",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-ocean-missions-check-1",
+            "index": 2,
+            "reason": "A repeated orbiter tour allows plume measurements across different times and viewing geometries, which is best for testing variation with location; it also appropriately acknowledges higher propellant and exposure-time costs."
+          },
+          {
+            "id": "solar-core-2027-ocean-missions-check-2",
+            "index": 2,
+            "reason": "The differing magnetic signals, after accounting for the modeled background, could indicate an induced conducting layer such as a subsurface ocean, but geometry and uncertainty must still be evaluated; it is not proof."
+          },
+          {
+            "id": "solar-core-2027-ocean-missions-check-3",
+            "index": 1,
+            "reason": "Titan\u2019s dense atmosphere enables aerodynamic lift from rotors, and its low surface gravity reduces the craft\u2019s weight, making sustained flight between sampling sites feasible."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "solar-core-2027-inner-missions": {
+      "input_sha256": "fd4a40e2ce72f991acc8f0acf19ac3f6ecd1c7a4eb1e9a1f1776f56f75ec31bf",
+      "blind": {
+        "answers": [
+          {
+            "id": "solar-core-2027-inner-missions-check-1",
+            "index": 1,
+            "reason": "VERITAS is designed to map Venus's surface topography from orbit, directly measuring regional differences in surface elevation beneath the clouds."
+          },
+          {
+            "id": "solar-core-2027-inner-missions-check-2",
+            "index": 2,
+            "reason": "A matching spectral feature supports the mineral interpretation, but overlapping dust and calibration or mixture effects prevent certainty."
+          },
+          {
+            "id": "solar-core-2027-inner-missions-check-3",
+            "index": 3,
+            "reason": "MAVEN directly measures Mars\u2019s upper atmosphere and surrounding space environment, making its records most relevant to constraining atmospheric escape processes."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically well qualified, but \u201cspectroscopy supports composition\u201d should continue to be read as model-dependent remote inference, especially for Venus; the worked example appropriately adds atmospheric-window and retrieval limitations.",
+          "MAVEN is described in past tense in the explanatory card, which is appropriate given the supplied source stating that the mission ended. The checkpoint correctly tests use of archived MAVEN records rather than implying current operations.",
+          "The Mars transfer self-check is unsaved and unscored as labeled. Only the three multiple-choice checkpoints should contribute app scores; no written mastery or empirical difficulty calibration is established.",
+          "The cited source pages contain dated mission-status and future-mission language, but the lesson generally avoids making unqualified current-operation or launch-status claims."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

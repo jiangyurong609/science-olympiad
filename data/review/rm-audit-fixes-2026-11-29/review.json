@@ -1,0 +1,438 @@
+{
+  "checks": {
+    "457": {
+      "input_sha256": "88cf7cf2729a9207aba81b75b97b4c99036c78a1df2d4ce8c5ba88bcddb88667",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Position 7: The composition contrast is acceptable for the pictured specimens, but 'arkose is made of feldspar and quartz' and 'quartz sandstone is made of quartz' are simplified descriptions rather than universal compositions; grading should require the labeled contrast or dominant/essential composition, not treat either phrase as an unrestricted definition.",
+          "Position 42: 'Quartzite is not foliated' is appropriate for the pictured specimen, but quartzite is not inherently always non-foliated. Credit should be tied to the specimen's observed lack of foliation rather than a universal claim about all quartzite.",
+          "The supplied arithmetic and whole-paper identification share are consistent: 40/133 = 0.3007518797, within the required 30\u201350% range. Difficulty is correctly identified as uncalibrated."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:38:12.399668+00:00"
+    },
+    "460": {
+      "input_sha256": "d8a8fc4d6b800baf31d345d1917dcc1f36f84904adb9faed5da9a8973edab161",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied record explicitly states that difficulty is not yet student-calibrated; no empirical difficulty claim was approved."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:38:06.618110+00:00"
+    },
+    "461": {
+      "input_sha256": "c381aa39934756416b459a57c9e42b0a6f12c3d4831c5c32b269a31b914ef95e",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:38:20.691707+00:00"
+    },
+    "463": {
+      "input_sha256": "730b964bc12193577c3bd9f3b73e8d25a41dca586bcd9955d023498d6e7a22f0",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied figures pair correctly with their changed items by matching SHA-256 values and figure order.",
+          "The changed subset does not permit independent verification of the whole-paper question count, point total, identification share, or balance; these supplied whole-paper claims were not treated as audited here.",
+          "Difficulty remains explicitly uncalibrated; no empirical difficulty claim was approved."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:33:41.991215+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "292ceb249b863213b63ae32a4738153da763c7b1f2d5f3a54555e9afa3becde3",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "462": {
+      "input_sha256": "c31483c6f1cd819b43a23aa71a04ed0dcfd0c780cb145916a24aeb23704cbd59",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:38:18.286527+00:00"
+    },
+    "466": {
+      "input_sha256": "0256bf947b4249ba26acf2e60ad5754dec9d3d10cf8d2da43e6b12aa9768ee59",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:33:55.262062+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "e530604eff61aeb8399f710b5664b7762873633a606521511fbc2fbbf4f1aac3",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "465": {
+      "input_sha256": "131207216b311e5f2b92eecc191581c5cf6990fd5c39e6fd3edd74d5e6d2f736",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:10.530504+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "25199aca729f5d3bc200577ea62fc44567dd93472aa10b1a141afa996d927dc1",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "464": {
+      "input_sha256": "9046bf349d05e7f82cc2d6277111fb7ba61278c55bca1b416f5753c8d5e3b727",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "No concrete scientific, arithmetic, stimulus-sufficiency, figure-pairing, scope, or partial-credit defects were found in the supplied changed items. The exact accepted-answer strings are not problematic because the accompanying rubrics award independent criterion-level partial credit rather than requiring the full string."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:33:53.774020+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "cabe4126405c1218bea3e5dfc9885a980763fb8765d99090431fa2b94f1d2b01",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482": {
+      "input_sha256": "c720be6a8a7cd73272cc6e60c4da7ad8a81b652ae1cbdcc5de66204a6059c301",
+      "error": "Vision model request failed: Server error '500 Internal Server Error' for url 'https://soplat-llm.openai.azure.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500 body={ \"statusCode"
+    },
+    "new-13": {
+      "input_sha256": "62218599c9fd170d6cc4619ca78a3c33c30198a8347e94b691305f0597392ac0",
+      "error": "Vision model request failed: Client error '400 Bad Request' for url 'https://soplat-llm.openai.azure.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400 body={\n  \"error\": {\n    \"mes"
+    },
+    "481": {
+      "input_sha256": "70bcf1fb22d5b96941a7d362b123c9d427f2d6ee1bbecdbbe40b087382561154",
+      "result": {
+        "passed": false,
+        "errors": [
+          {
+            "position": 1,
+            "issue": "The identification explanations for positions 1-5, 18-22, 35-39, 52-56, and 69-73 state that the correct identity earns 3 points, while each answer_spec assigns 4 points. This creates a direct scoring conflict across 25 identification items.",
+            "fix": "Change each affected explanation/rubric statement from 3 points to 4 points, or change answer_spec.points to 3 and revise the whole-paper point totals. The stated 40% identification share supports retaining 4 points per item."
+          },
+          {
+            "position": 6,
+            "issue": "The third rubric criterion, 'Later interval is faster because 40>30,' does not fully answer the request for the record feature supporting the comparison. It gives the numerical comparison but does not identify the observed feature (the greater temperature drop per unit time or steeper negative slope).",
+            "fix": "Require wording such as 'the later interval has the larger magnitude cooling slope: 240 C in 6 min = 40 C/min versus 90 C in 3 min = 30 C/min.' Award the comparison/evidence criterion for explicitly connecting the result to the record."
+          },
+          {
+            "position": 34,
+            "issue": "The acid criterion states absolutely that diatomite does not show carbonate effervescence. Diatomite is dominantly siliceous but can contain carbonate impurities, so the observation is not universally guaranteed.",
+            "fix": "Use 'chalk typically effervesces strongly in cold dilute HCl, whereas relatively pure diatomite normally shows no substantial carbonate effervescence.' Grade the expected contrast while allowing qualified scientifically correct answers."
+          },
+          {
+            "position": 57,
+            "issue": "The stem asks to 'calculate this density' immediately after referring to a second mineral with greater mass, but it does not clearly identify whether 'this density' means the recorded specimen's density or the second mineral's density. The answer assumes the former.",
+            "fix": "Rewrite the stem as: 'Using the measurement record, calculate the density of the recorded specimen. A second mineral has equal volume but greater mass; compare their hefts and explain why greater density does not prove greater Mohs hardness.'"
+          },
+          {
+            "position": 86,
+            "issue": "The item assigns 50 points and its rubric says 2 points per correctly labeled identity, but the explanation says 'Award exactly 3 points per correct labeled identity.' The latter would produce 75 points for 25 labels and conflicts with both the item total and whole-paper profile.",
+            "fix": "Change every explanation reference to 3 points to 2 points, and retain 50 total points with independent scoring for all 25 labels."
+          },
+          {
+            "position": 86,
+            "issue": "The position-86 explanation says to accept Rock Salt/Halite and Rock Gypsum/Gypsum, but those aliases are absent from the specimen_grid.aliases and identity_aliases structures. Depending on which grading field is used, scientifically valid answers could be inconsistently rejected.",
+            "fix": "Add 'rock salt' to I's aliases and 'rock gypsum' to H's aliases, or remove those claims from the explanation. Keep aliases restricted to answers equivalent to the requested listed identity."
+          }
+        ],
+        "warnings": [
+          "The difficulty profile is explicitly uncalibrated; no empirical difficulty or timing claim should be approved from this record.",
+          "The supplied photographs are not required to carry the identifications alone because the relevant diagnostic observations are supplied; this is appropriate for the stated rules."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:22:58.200066+00:00"
+    },
+    "467": {
+      "input_sha256": "775a646bd38aef9f07f669b59af3c3bc08a497cb460b9dea77b897f4348750ea",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:34:13.295049+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "68f6d7fb619951ed4c4cd729776df44fcfd1ef047f97b395825b633988731fb6",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/2": {
+      "input_sha256": "7a8ac93960a1e04b28aa7b26b0dd912640084b8a1feafc325e5a88af51d95558",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:09.337116+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/1": {
+      "input_sha256": "ce8cb90916d8451c026baefb0da03d34d01dcca39049b0464338b338d4ca8601",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:00.241780+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/3": {
+      "input_sha256": "e4a8ac6adbd04d795a4b16e6271659c4b004c8a53f00995ecc8fd3990838a691",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied rules excerpt does not enumerate the 2027 National Rocks and Minerals List, so membership of the specialized entries \u201cMica Schist\u201d and \u201cGarnet Schist\u201d cannot be independently verified from the excerpt alone; the supplied provenance asserts that they are official-list entries.",
+          "The four criteria in item 34 divide 3 points into 0.75-point shares. This is mathematically consistent and supports partial credit, but the scoring system should preserve the stated fractional values."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:25.192733+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/5": {
+      "input_sha256": "c9ab9d0a8be3489cec33f0c479cca070b6e5ce3aabb2330b38219deeb0cbdcaa",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:30.345555+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/4": {
+      "input_sha256": "14446905eccb833e545d1ef363c50058c3011c6136cce0bde1e0d2f39826fa44",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:18.589605+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "481/6": {
+      "input_sha256": "509f6f0c5768fcfd27b189b1f4b68252e7025f5da7c406f2c9068b806f2ee28b",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:39.899332+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "faab06f8fd02ad954ed3dde255c0dcabe41a92d942531c84f337535ca16d809c",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482/1": {
+      "input_sha256": "2837679846e57ee6601f8aeef08989469da58aeffce6e846412ff406ad64343b",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:53.321929+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482/2": {
+      "input_sha256": "a3e32dceae251d0131fe19817a1e2c7ced7598e5307b523489277aeacd103005",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:48.770023+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482/3": {
+      "input_sha256": "b39b97b0fe31ce8a5b6bdd49ee723e6269a700f4df5e7d39be77a58ccd678275",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:53.321929+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482/4": {
+      "input_sha256": "b6545aee01e5399d5da03e1d366c8e367b2ad396dd534e2625e7724df59986e2",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied subset does not permit independent verification of the whole-paper question/point profile or total identification share; no defect is inferred from that missing material.",
+          "Official-list membership is assumed from the supplied 2027 answer key for the common entries used here and was not independently verifiable from the excerpt alone."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:57.820037+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "482/5": {
+      "input_sha256": "2801379484c99eea1dbdcb17710cd694f6c3e1160eee54ef86f4396e2d83ad15",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:36:02.670312+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/1": {
+      "input_sha256": "7f138002b2f17d6145c97b89364d7fdfc8943d3d0ce0ab71fe7cffba682d9a69",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied subset is internally consistent: figure hashes and ordering pair correctly with the referenced specimens and data tables, and the numerical results for positions 6 and 16 are correct.",
+          "The identification items provide diagnostic observations in addition to photographs, so they do not improperly require identification from photographs alone.",
+          "The accepted-answer fields contain only complete answers; no incomplete alias appears to grant full credit."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:32:23.479104+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "a50f81c77bb29017bf9575bbbfbb4af3d33a219815fa2c85916fbf5cdc341a89",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/2": {
+      "input_sha256": "49954f3d6b4e00f518abe4d2641a114471cdd0a3e9107c6a520104741e6ea9f7",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The changed items are scientifically consistent, the arithmetic in position 26 is correct (1.7/0.1 = 17), and all supplied figure hashes pair correctly with the requested identities. The record does not establish empirical difficulty, so no difficulty claim was approved."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:36:15.887722+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "a50f81c77bb29017bf9575bbbfbb4af3d33a219815fa2c85916fbf5cdc341a89",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/3": {
+      "input_sha256": "8da328bb889d375a40947eed388abacba2f82876d2b4b762623a86890efca1d3",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:32:43.754429+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "a50f81c77bb29017bf9575bbbfbb4af3d33a219815fa2c85916fbf5cdc341a89",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/4": {
+      "input_sha256": "b0c995e9d4240bbfbfa5da1975398e1386250a963eef5062cb6ef24fb63ac9f3",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:32:48.952604+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "a50f81c77bb29017bf9575bbbfbb4af3d33a219815fa2c85916fbf5cdc341a89",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/5": {
+      "input_sha256": "0bb14c73d26c82e0ab2cd9334ba44f0dc59574c918d8184c0fd829d6e4996812",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:36:26.424711+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "a50f81c77bb29017bf9575bbbfbb4af3d33a219815fa2c85916fbf5cdc341a89",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    },
+    "new-13/6": {
+      "input_sha256": "9b924e08d211fc972fa1a1bcb8dba66d2251a563acb76fe253d5aea4b10bae43",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:50:09.916033+00:00"
+    },
+    "482/6": {
+      "input_sha256": "f3afc7371c5b5caf1a673e4fd0a9bcc4f7a949618cf430f9fe13409d7123878a",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-30T00:35:53.321929+00:00",
+      "prior_hash_schema": {
+        "plan_sha256": "ea94ac224b7772b5f1ecf7deabdda0bb351fc45d89392bbcf0927611454878f7",
+        "proof": "Exact saved reviewer payload equals current partition; current rules text unchanged."
+      }
+    }
+  }
+}

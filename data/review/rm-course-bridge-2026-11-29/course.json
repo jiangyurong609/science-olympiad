@@ -1,0 +1,1698 @@
+{
+  "revision": "rm-course-bridge-20261129",
+  "units": [
+    {
+      "slug": "evidence",
+      "title": "Observe, measure and identify",
+      "summary": "Start here. Learn the tests, compare evidence, then finish the two application lessons.",
+      "lessons": [
+        "rocks-minerals-and-evidence",
+        "observation-before-identification",
+        "color-streak-and-luster",
+        "hardness-and-mohs-scale",
+        "the-mohs-scale-in-order",
+        "field-hardness-tools",
+        "breakage-density-and-special-properties",
+        "diaphaneity-and-tenacity",
+        "other-diagnostic-properties",
+        "mineral-habits",
+        "bridge-evidence",
+        "bridge-habits"
+      ]
+    },
+    {
+      "slug": "nonsilicates",
+      "title": "Non-silicate minerals: compare the families",
+      "summary": "Learn each family, then identify its specimens using the photo lessons.",
+      "lessons": [
+        "native-elements-and-oxides",
+        "photo-lab-native-elements",
+        "photo-lab-oxides",
+        "sulfides-sulfates-and-phosphates",
+        "photo-lab-sulfides",
+        "photo-lab-halides-sulfates",
+        "carbonates-and-borates",
+        "photo-lab-carbonates",
+        "photo-lab-phosphates-borates"
+      ]
+    },
+    {
+      "slug": "silicates",
+      "title": "Silicates, quartz and gem materials",
+      "summary": "Pair structure and chemistry with look-alike comparisons. Use the official list to track names and varieties.",
+      "lessons": [
+        "framework-and-chain-silicates",
+        "photo-lab-feldspars",
+        "photo-lab-pyroxene-amphibole",
+        "sheet-and-ring-silicates",
+        "photo-lab-micas-clays",
+        "isolated-silicates-and-garnets",
+        "photo-lab-garnets-index-silicates",
+        "quartz-varieties",
+        "photo-lab-quartz-crystals",
+        "photo-lab-quartz-microcrystalline",
+        "gem-varieties",
+        "photo-lab-gems-beryl-spodumene",
+        "organic-gems-and-mineraloids",
+        "photo-lab-gems-corundum-olivine-organic",
+        "photo-lab-other-silicates"
+      ]
+    },
+    {
+      "slug": "chemistry",
+      "title": "Explain mineral chemistry and formation",
+      "summary": "Move from naming a mineral to explaining its structure, origin and properties.",
+      "lessons": [
+        "chemistry-color-and-polymorphs",
+        "how-minerals-form",
+        "bridge-chemistry"
+      ]
+    },
+    {
+      "slug": "igneous",
+      "title": "Igneous rocks: texture, composition and history",
+      "summary": "Study the process, compare intrusive and extrusive specimens, then interpret a new cooling history.",
+      "lessons": [
+        "cooling-history-and-texture",
+        "composition-and-bowen-series",
+        "igneous-settings-and-plate-boundaries",
+        "igneous-rocks-by-name",
+        "photo-lab-intrusive-igneous",
+        "photo-lab-extrusive-igneous",
+        "bridge-igneous"
+      ]
+    },
+    {
+      "slug": "sedimentary",
+      "title": "Sedimentary rocks: grains, structures and setting",
+      "summary": "Separate observations from environmental interpretations; use more than one clue.",
+      "lessons": [
+        "sedimentary-evidence",
+        "clastic-rocks-by-grain-size",
+        "photo-lab-clastic-sedimentary",
+        "depositional-environments-and-energy",
+        "primary-sedimentary-structures",
+        "chemical-and-biochemical-rocks",
+        "photo-lab-carbonate-rocks",
+        "photo-lab-evaporite-silica-iron",
+        "coal-ranks",
+        "photo-lab-coal-bauxite",
+        "bridge-sedimentary"
+      ]
+    },
+    {
+      "slug": "metamorphic",
+      "title": "Metamorphic rocks: protolith, fabric and setting",
+      "summary": "Connect the specimens to processes. Treat grade interpretations as conditional on composition.",
+      "lessons": [
+        "metamorphic-evidence",
+        "metamorphic-rocks-by-name",
+        "metamorphic-grade-and-index-minerals",
+        "photo-lab-foliated-metamorphic",
+        "photo-lab-non-foliated-metamorphic",
+        "bridge-metamorphic"
+      ]
+    },
+    {
+      "slug": "cycle",
+      "title": "Connect the rock cycle to useful materials",
+      "summary": "Explain the process at every arrow and connect useful properties to applications.",
+      "lessons": [
+        "processes-that-change-rock",
+        "reason-through-rock-cycle-paths",
+        "uses-of-minerals-and-rocks",
+        "bridge-cycle"
+      ]
+    },
+    {
+      "slug": "competition",
+      "title": "Put it together under time",
+      "summary": "Use this after the science units. Complete a full mock, review missed evidence, then choose the relevant Topic Drill.",
+      "lessons": [
+        "video-818-rocks-and-minerals-event-readiness-rules-test-formats-and-competition-strategy",
+        "use-an-identification-flowchart",
+        "identify-an-unknown-specimen",
+        "station-strategy-and-documentation",
+        "bridge-timed"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "bridge-evidence",
+      "title": "Identify an unknown and defend the tests",
+      "summary": "Combine hardness, breakage and a density calculation; state what the measurements do and do not establish.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Identify an unknown and defend the tests",
+          "kicker": "Application lesson",
+          "body": "Combine hardness, breakage and a density calculation; state what the measurements do and do not establish. Before starting: Finish the properties lessons in this unit. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Make each test earn its place",
+          "cards": [
+            {
+              "name": "Observation before name",
+              "cue": "Keep the specimen letter",
+              "detail": "Record the supplied measurement or visible feature first. A rounded crystal face is not automatically a cleavage surface."
+            },
+            {
+              "name": "Hardness is a bracket",
+              "cue": "A scratch must be a groove",
+              "detail": "Remove loose powder before deciding. Mohs numbers are ordered reference points, not equal intervals or hardness multipliers."
+            },
+            {
+              "name": "Density and specific gravity",
+              "cue": "Keep units separate",
+              "detail": "Density = mass / displaced volume. Specific gravity divides density by water density and has no units. Porous or mixed samples and trapped bubbles can distort the estimate."
+            },
+            {
+              "name": "Safe evidence",
+              "cue": "Use supplied observations",
+              "detail": "The 2027 event does not permit student taste or HCl tests. A provided acid result can still be interpreted. Do not treat a historical paper as permission to test."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "Candidate P has mass 68.0 g and displaces 25.0 mL of water. It scratches a reference of hardness 2 but is scratched by one of hardness 4. Supplied observations: three cleavage directions, not at right angles; vigorous acid reaction. Compare calcite, halite and quartz.",
+          "steps": [
+            "68.0 / 25.0 = 2.72 g/cm³; using water density 1.00 g/cm³ gives SG 2.72.",
+            "The scratch bracket is approximately 2–4, allowing tool and specimen variability. It is not a claim of an exactly measured hardness.",
+            "The non-right-angle cleavage and supplied acid reaction support calcite; halite has cubic cleavage and quartz lacks cleavage and is harder.",
+            "Name calcite, then cite the discriminating evidence. Density supports the conclusion but does not identify it by itself."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "Unknown R has mass 93.6 g and displaces 36.0 mL. It scratches a hardness-6 reference, is scratched by hardness-8, and has conchoidal fracture with no cleavage. Candidates: quartz (H 7), orthoclase (H 6, two cleavage directions), calcite (H 3). Calculate density and SG using water density 1.00 g/cm³. Identify R, reject one alternative using a supplied feature, and explain why density alone would be insufficient. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Calculation: 93.6/36.0 = 2.60 g/cm³; SG = 2.60, dimensionless.",
+            "Conclusion: quartz is best supported by the hardness bracket and conchoidal fracture with no cleavage.",
+            "Elimination: calcite is too soft; or orthoclase should show cleavage and does not fit a genuine scratch of the hardness-6 reference as well.",
+            "Limit: multiple minerals have overlapping densities, and measurement error, pores or mixtures can shift a result."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-evidence-transfer-1",
+          "heading": "New evidence 1",
+          "question": "Sample T weighs 54.0 g and displaces 20.0 mL. Which report distinguishes density from specific gravity (water = 1.00 g/cm³)?",
+          "choices": [
+            "Density 34.0 g/cm³; SG 34.0",
+            "Density 2.70 g/cm³; SG 2.70",
+            "Density 2.70; SG 2.70 g/cm³",
+            "Density 0.370 g/cm³; SG 0.370"
+          ],
+          "correct_index": 1,
+          "explanation": "Divide mass by volume: 54.0/20.0 = 2.70 g/cm³. Divide by water density for unitless SG.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-evidence-transfer-2",
+          "heading": "New evidence 2",
+          "question": "Two white minerals have nearly equal density. One has three cleavage directions at 90°; the other has three directions not at 90°. Which conclusion is justified?",
+          "choices": [
+            "Color identifies both as calcite.",
+            "They may be different minerals; compare cleavage geometry and another diagnostic observation.",
+            "They must be the same mineral because density matches.",
+            "The one with 90° cleavage must have hardness 9."
+          ],
+          "correct_index": 1,
+          "explanation": "Cleavage geometry discriminates where color and density overlap. A further supplied diagnostic observation can support an identification.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "NPS: Minerals",
+              "url": "https://www.nps.gov/subjects/geology/minerals.htm",
+              "note": "Physical Properties: distinguish hardness, cleavage, streak and specific gravity."
+            },
+            {
+              "title": "Science Olympiad: Rocks and Minerals",
+              "url": "https://www.soinc.org/rocks-and-minerals-b",
+              "note": "Consult the current Division B manual for permitted equipment and tests; event resources do not extend the rules."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "NPS: Minerals",
+          "url": "https://www.nps.gov/subjects/geology/minerals.htm",
+          "locator": "Physical Properties: distinguish hardness, cleavage, streak and specific gravity."
+        },
+        {
+          "title": "Science Olympiad: Rocks and Minerals",
+          "url": "https://www.soinc.org/rocks-and-minerals-b",
+          "locator": "Consult the current Division B manual for permitted equipment and tests; event resources do not extend the rules."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-habits",
+      "title": "Read crystal habit without guessing the mineral",
+      "summary": "Describe shape precisely, separate habit from cleavage, and choose evidence that distinguishes look-alikes.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Read crystal habit without guessing the mineral",
+          "kicker": "Application lesson",
+          "body": "Describe shape precisely, separate habit from cleavage, and choose evidence that distinguishes look-alikes. Before starting: Study the 21 listed forms in Mineral Habits and review diaphaneity and tenacity. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Shape is useful evidence, not a unique name",
+          "cards": [
+            {
+              "name": "Single-crystal form",
+              "cue": "Shape of an individual crystal",
+              "detail": "Cubic, octahedral and dodecahedral describe external forms. Cleavage describes repeated breakage along internal weak directions; a cube-shaped pyrite crystal does not imply cubic cleavage."
+            },
+            {
+              "name": "Aggregate habit",
+              "cue": "How crystals grow together",
+              "detail": "Acicular = needle-like; radiating = crystals diverging from centers; botryoidal = grape-like rounded surfaces. Several descriptions can apply at different scales."
+            },
+            {
+              "name": "Surface and growth history",
+              "cue": "Look closely",
+              "detail": "Striations are parallel grooves; twinning is an oriented intergrowth of crystals. Massive means no distinct crystal outline is visible, not that the material lacks crystalline atomic structure."
+            },
+            {
+              "name": "Use the whole list",
+              "cue": "All 21 specified forms",
+              "detail": "Acicular, bladed, botryoidal, cubic, dendritic, dodecahedral, doubly terminated, druzy, geodic, hexagonal, hopper, massive, micaceous, octahedral, pisolitic, prismatic, radiating, rosette, stalactitic, twinning and tabular. For each, draw or find an example and distinguish a competing description."
+            }
+          ]
+        },
+        {
+          "type": "image_gallery",
+          "heading": "Describe the forms before naming a mineral",
+          "body": "A–D are growth-form schematics. Try describing each before the next section. They do not show cleavage tests.",
+          "images": [
+            {
+              "url": "/static/media/rocks-and-minerals-course-2027/growth-forms.png",
+              "alt": "Four schematic forms labeled A–D. Describe the visible arrangement and shape; these are not mineral identifications.",
+              "label": "Original course exercise",
+              "attribution": "Fieldstone; original schematic",
+              "license": "Project-owned",
+              "sha256": "4a3de60c122e2b87f75c60708f6f6591572feefde2a274481915566aa3054391"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "A specimen has many slender needles pointing away from two separate centers. Another has rounded grape-like bumps. Neither has diagnostic tests supplied. What can you name?",
+          "steps": [
+            "Describe the first as radiating aggregates of acicular crystals: one term describes arrangement, the other describes individual needles.",
+            "Describe the second surface as botryoidal. Do not substitute oolitic, which describes small rounded grains rather than a continuous grape-like growth surface.",
+            "These shapes narrow descriptions, but do not uniquely establish mineral identity. Request or use hardness, streak, chemistry or other supplied evidence.",
+            "In the course figure: A is a radiating arrangement of acicular crystals; B is botryoidal; C shows thin plates, consistent with a micaceous aggregate or tabular individual crystals; D shows cubic external form with striations. Striations are a surface observation, not a separate entry in the 21-form habit list."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "A metallic yellow specimen forms cubes bearing parallel grooves on some faces. It leaves a dark greenish-black streak and has supplied hardness 6–6.5. Candidates: pyrite, galena and gold. Describe two shape/surface features, identify the specimen using two diagnostic observations, contrast it with at least one other candidate, and explain why its cube shape does not prove cubic cleavage. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Form/surface: cubic crystals with striations (parallel grooves).",
+            "Identification: pyrite, supported by supplied hardness 6–6.5 and dark greenish-black streak; yellow color alone is weaker evidence.",
+            "Contrast, at least one: galena is much softer with gray streak; or gold is softer and has yellow streak.",
+            "Distinction: an external growth face is not evidence of repeated internal breakage. Pyrite has poor/indistinct cleavage, despite commonly cubic crystals."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-habits-transfer-1",
+          "heading": "New evidence 1",
+          "question": "A record says “tiny needle-shaped crystals fan outward from a common point.” Which description preserves both observations?",
+          "choices": [
+            "Massive material with no crystalline structure",
+            "Dodecahedral crystals with oolitic grains",
+            "Radiating aggregate of acicular crystals",
+            "Botryoidal surface with cubic cleavage"
+          ],
+          "correct_index": 2,
+          "explanation": "Acicular describes needle shape; radiating describes outward arrangement. The two terms can coexist.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-habits-transfer-2",
+          "heading": "New evidence 2",
+          "question": "An opaque specimen appears massive. Which statement is justified?",
+          "choices": [
+            "Distinct crystal outlines are not visible; ordered internal structure may still exist.",
+            "It cannot be a mineral because crystals are invisible.",
+            "It has no cleavage because its habit is massive.",
+            "It must be coal because it is opaque."
+          ],
+          "correct_index": 0,
+          "explanation": "Macroscopic habit and atomic structure are different scales. Massive does not mean amorphous, and opacity does not identify composition.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-habits-transfer-3",
+          "heading": "New evidence 3",
+          "question": "In the course figure A–D, which description best fits B?",
+          "choices": [
+            "Acicular: isolated long needles",
+            "Striated: parallel grooves on a flat crystal face",
+            "Botryoidal: a rounded grape-like aggregate surface",
+            "Cubic: a single cube-shaped crystal"
+          ],
+          "correct_index": 2,
+          "explanation": "B shows rounded overlapping lobes, a botryoidal surface. The schematic establishes a habit description, not a unique mineral.",
+          "cognitive_level": "transfer",
+          "images": [
+            {
+              "url": "/static/media/rocks-and-minerals-course-2027/growth-forms.png",
+              "alt": "Four schematic forms labeled A–D. Describe the visible arrangement and shape; these are not mineral identifications.",
+              "label": "Original course exercise",
+              "attribution": "Fieldstone; original schematic",
+              "license": "Project-owned",
+              "sha256": "4a3de60c122e2b87f75c60708f6f6591572feefde2a274481915566aa3054391"
+            }
+          ]
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "Utah Geological Survey: How do geologists identify minerals?",
+              "url": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/how-do-geologists-identify-minerals/",
+              "note": "Read Crystal Form & Mineral Habit and Cleavage. Use the current event rules for safety. The page’s old sulfur-odor example is unreliable: pure sulfur is odorless; hydrogen sulfide has the rotten-egg odor."
+            },
+            {
+              "title": "NPS: Minerals",
+              "url": "https://www.nps.gov/subjects/geology/minerals.htm",
+              "note": "Physical Properties: distinguish cleavage from other observations."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "Utah Geological Survey: How do geologists identify minerals?",
+          "url": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/how-do-geologists-identify-minerals/",
+          "locator": "Read Crystal Form & Mineral Habit and Cleavage. Use the current event rules for safety. The page’s old sulfur-odor example is unreliable: pure sulfur is odorless; hydrogen sulfide has the rotten-egg odor."
+        },
+        {
+          "title": "NPS: Minerals",
+          "url": "https://www.nps.gov/subjects/geology/minerals.htm",
+          "locator": "Physical Properties: distinguish cleavage from other observations."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-chemistry",
+      "title": "Explain structure, formation and useful properties",
+      "summary": "Distinguish polymorphs from varieties and connect a useful property to its mechanism and setting.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Explain structure, formation and useful properties",
+          "kicker": "Application lesson",
+          "body": "Distinguish polymorphs from varieties and connect a useful property to its mechanism and setting. Before starting: Finish the family, gem, chemistry and mineral-formation lessons. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Build a causal explanation",
+          "cards": [
+            {
+              "name": "Composition is not the whole identity",
+              "cue": "Polymorphs",
+              "detail": "Diamond and graphite contain carbon but have different structures. Calcite and aragonite both have formula CaCO3 but different crystal structures. A shared formula does not force shared physical properties."
+            },
+            {
+              "name": "Varieties are a different distinction",
+              "cue": "Essential chemistry can stay the same",
+              "detail": "Ruby and sapphire are corundum varieties. Color can reflect trace elements or defects; matching color does not establish a mineral, and different colors do not necessarily establish different species."
+            },
+            {
+              "name": "Formation is conditional",
+              "cue": "Describe a possible environment",
+              "detail": "Minerals may crystallize from melt, precipitate from solution or grow during metamorphism. A hydrothermal vein, an evaporating basin and a weathering zone have different mechanisms. Avoid claiming one origin for every occurrence."
+            },
+            {
+              "name": "Useful property → application",
+              "cue": "Explain the link",
+              "detail": "An abrasive needs suitable hardness and durability; a lubricant needs easy sliding/shearing. “It is used in industry” earns no mechanism credit. Pearl is a biogenic gem material containing mineral matter; amber is fossil resin, not a mineral species."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "Why can graphite be used as a solid lubricant while diamond is an abrasive, despite both containing carbon?",
+          "steps": [
+            "Identify the pair as polymorphs: same elemental composition, different atomic structures.",
+            "Graphite has strongly bonded sheets separated by much weaker interlayer interactions, allowing shear between layers.",
+            "Diamond’s strong three-dimensional bonding gives very high scratch hardness, useful for abrasion. Hardness is not the same as resistance to breaking."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "A student writes: “Calcite and aragonite are differently colored versions of one mineral because both are CaCO3. Any calcite must have formed in a cave.” Correct both claims. Give one possible calcite-formation process, and explain why a formula alone does not select that environment. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Classification: calcite and aragonite are polymorphs with different crystal structures, not merely color varieties.",
+            "Mechanism: one possible example is precipitation of calcite from water as chemical conditions change; cave deposition is one setting.",
+            "Non-uniqueness: calcite can also occur in other sedimentary, hydrothermal or metamorphic settings, so not every calcite specimen formed in a cave.",
+            "Evidence needed: texture, associated minerals, host rock and geologic context are needed to support an environment; formula identifies composition, not that history."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-chemistry-transfer-1",
+          "heading": "New evidence 1",
+          "question": "An unknown yellow mineral is proposed to be sulfur because “sulfur smells of rotten eggs.” Which response is scientifically sound?",
+          "choices": [
+            "The smell proves native sulfur regardless of other evidence.",
+            "Any yellow mineral has formula S.",
+            "Hydrogen sulfide and native sulfur have the same formula.",
+            "Pure sulfur is odorless; use supplied diagnostic properties, and do not perform an improvised smell test."
+          ],
+          "correct_index": 3,
+          "explanation": "The rotten-egg odor belongs to hydrogen sulfide, not pure native sulfur. Color alone is insufficient and unsafe testing is unnecessary.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-chemistry-transfer-2",
+          "heading": "New evidence 2",
+          "question": "A lab reports specimen U = CaCO3 and specimen V = CaCO3, with different colors. What additional finding would establish polymorphism rather than two colors of one species?",
+          "choices": [
+            "One was collected in a cave and one in a vein.",
+            "Trace impurities explain the colors, but their crystal structures are identical.",
+            "The same composition occurs in two distinct crystal structures.",
+            "The two specimens have the same measured density."
+          ],
+          "correct_index": 2,
+          "explanation": "Different structures at the same composition establish polymorphism. Color, density or location alone does not; identical structures with trace-color differences instead fit varieties.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "GIA: Diamond Description",
+              "url": "https://www.gia.edu/diamond-description",
+              "note": "Read the comparison of diamond and graphite: composition, structure and resulting properties."
+            },
+            {
+              "title": "NPS: Sedimentary Rocks",
+              "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+              "note": "Chemical rocks: distinguish precipitation from accumulation of clastic grains."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "GIA: Diamond Description",
+          "url": "https://www.gia.edu/diamond-description",
+          "locator": "Read the comparison of diamond and graphite: composition, structure and resulting properties."
+        },
+        {
+          "title": "NPS: Sedimentary Rocks",
+          "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+          "locator": "Chemical rocks: distinguish precipitation from accumulation of clastic grains."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-igneous",
+      "title": "Reconstruct an igneous history from evidence",
+      "summary": "Use texture and composition separately, explain fractional crystallization, and calculate a simple mass balance.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Reconstruct an igneous history from evidence",
+          "kicker": "Application lesson",
+          "body": "Use texture and composition separately, explain fractional crystallization, and calculate a simple mass balance. Before starting: Finish the igneous science and photo lessons. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Separate the questions",
+          "cards": [
+            {
+              "name": "Texture asks about growth history",
+              "cue": "Read crystal sizes and groundmass",
+              "detail": "Coarse interlocking crystals commonly support slower cooling and longer crystallization time; fine or glassy groundmass supports rapid final cooling. Large crystals within a fine groundmass support an earlier growth stage followed by faster cooling, not two different compositions by definition."
+            },
+            {
+              "name": "Composition asks what is present",
+              "cue": "Use mineral or chemical data",
+              "detail": "Granite and rhyolite are compositionally similar felsic intrusive–extrusive equivalents; gabbro and basalt are mafic equivalents. Intrusive members typically have coarser textures. Color, vesicles or grain size alone cannot establish silica class."
+            },
+            {
+              "name": "Fractionation requires separation",
+              "cue": "Crystallization alone is insufficient",
+              "detail": "If early crystals remain able to react with melt, the history differs from removing them. Fractional crystallization separates early solids from liquid and changes residual liquid composition."
+            },
+            {
+              "name": "Scope and context",
+              "cue": "Tie setting to a mechanism",
+              "detail": "For the specified formations, distinguish a batholith, a lava flow and a pyroclastic deposit. A tectonic setting is supported by regional context, not uniquely proved by a hand specimen."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "A simplified 120 kg magma contains 60 kg SiO2. Remove 30 kg crystals containing 12 kg SiO2; nothing else enters or leaves. What is the residual silica mass fraction?",
+          "steps": [
+            "Initial silica fraction = 60/120 = 50%.",
+            "Residual total mass = 120−30 = 90 kg. Residual silica mass = 60−12 = 48 kg.",
+            "Residual fraction = 48/90 ×100 = 53.3% (rounded to one decimal). Removing a silica-poorer solid enriched the remaining liquid in silica.",
+            "This is an explicitly simplified mass-balance model. It does not by itself name a natural rock or establish a tectonic setting."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "A synthetic sample is known from field context to be volcanic. It has large plagioclase crystals in a fine crystalline groundmass; independent analysis classifies it as intermediate. Explain a likely two-stage growth/cooling history and name the appropriate porphyritic volcanic rock. In a separate simplified chamber, 160 kg melt contains 80 kg SiO2; 40 kg crystals containing 16 kg SiO2 are removed. Calculate the remaining SiO2 percentage and explain the direction of change. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Texture/history: earlier crystals grew during a slower stage; finer groundmass formed during faster final cooling. The textural name is porphyritic.",
+            "Rock: porphyritic andesite, using the supplied intermediate composition and volcanic groundmass; grain size alone did not establish composition.",
+            "Mass balance: (80−16)/(160−40) ×100 = 53.3% SiO2 in the remaining melt.",
+            "Mechanism: the separated solids contained 40% SiO2, below the initial 50%, so their removal enriched residual melt in silica."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-igneous-transfer-1",
+          "heading": "New evidence 1",
+          "question": "A 200 kg melt contains 110 kg SiO2. Removing 50 kg crystals removes 20 kg SiO2. What is the remaining silica mass percentage?",
+          "choices": [
+            "60%",
+            "45%",
+            "55%",
+            "73.3%"
+          ],
+          "correct_index": 0,
+          "explanation": "Remaining silica 90 kg / remaining melt 150 kg = 0.60 = 60%.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-igneous-transfer-2",
+          "heading": "New evidence 2",
+          "question": "A dark fine-grained rock has no chemical or mineral analysis. Which conclusion avoids going beyond the evidence?",
+          "choices": [
+            "It must be ultramafic because it is dark.",
+            "It must have crystallized inside a batholith because crystals are small.",
+            "Its grain size fixes its exact silica percentage.",
+            "Rapid final cooling is supported; composition still needs mineral or chemical evidence."
+          ],
+          "correct_index": 3,
+          "explanation": "Texture supports a growth/cooling interpretation. Color and fine grain size do not uniquely determine composition or location.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "NPS: Igneous Rocks",
+              "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+              "note": "Classification and textures: compare composition with crystal size."
+            },
+            {
+              "title": "Steven Earle: Crystallization of Magma (BCcampus)",
+              "url": "https://opentextbc.ca/geology/chapter/3-3-crystallization-of-magma/",
+              "note": "Read Bowen’s series and Figure 3.14 with its fractional-crystallization explanation: what changes when early crystals separate?"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "NPS: Igneous Rocks",
+          "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+          "locator": "Classification and textures: compare composition with crystal size."
+        },
+        {
+          "title": "Steven Earle: Crystallization of Magma (BCcampus)",
+          "url": "https://opentextbc.ca/geology/chapter/3-3-crystallization-of-magma/",
+          "locator": "Read Bowen’s series and Figure 3.14 with its fractional-crystallization explanation: what changes when early crystals separate?"
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-sedimentary",
+      "title": "Interpret a deposit without overclaiming",
+      "summary": "Combine grain size, sorting, structures and fossils; distinguish a supported setting from an attractive guess.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Interpret a deposit without overclaiming",
+          "kicker": "Application lesson",
+          "body": "Combine grain size, sorting, structures and fossils; distinguish a supported setting from an attractive guess. Before starting: Finish the sedimentary science and photo lessons. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Observation → process → possible setting",
+          "cards": [
+            {
+              "name": "Grain size and sorting",
+              "cue": "Keep the observations separate",
+              "detail": "Size describes individual particles; sorting describes their spread in size. Roundness describes edge shape. None is a unique distance meter or a complete environment label."
+            },
+            {
+              "name": "Structures",
+              "cue": "Read the process",
+              "detail": "Cross-bedding records migrating ripples or dunes. Graded bedding records systematic grain-size change within a bed; normal grading commonly fits a waning transport event. Mudcracks support exposure and drying."
+            },
+            {
+              "name": "Several environments share clues",
+              "cue": "Ask what would distinguish them",
+              "detail": "Well-sorted sand can occur in a beach or dune. Freshwater fossils, marine fossils, root traces, basin position and associated beds can help discriminate. One clue rarely fixes a unique location."
+            },
+            {
+              "name": "Classify the material separately",
+              "cue": "Origin and name need evidence",
+              "detail": "Clastic fragments, chemical precipitates and accumulated biological material imply different formation processes. Calcite-rich material can have several textures and origins; acid reaction alone does not name its limestone variety."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "A sandstone has well-sorted rounded sand and cross-bedding. A student claims it proves a desert and exactly 100 km of transport. Evaluate.",
+          "steps": [
+            "The sand was sorted and reworked; migrating bedforms can generate cross-bedding.",
+            "Wind and water can both make cross-bedded sand. A beach, river bar or dune interpretation needs context and further structures.",
+            "Neither sorting nor roundness fixes an exact transport distance. Initial grain shape, composition, recycling and transport conditions also matter.",
+            "A useful next observation might be associated marine fossils, ripple geometry or a larger stratigraphic setting."
+          ]
+        },
+        {
+          "type": "image_gallery",
+          "heading": "Read the upright section",
+          "body": "Use this original record for the written exercise that follows. Read from the base upward; the bed durations are not given.",
+          "images": [
+            {
+              "url": "/static/media/rocks-and-minerals-course-2027/depositional-record.png",
+              "alt": "Upright synthetic section: erosional base and rounded gravel, cross-bedded sand, then mud with roots and mudcracks. Not to scale.",
+              "label": "Original course exercise",
+              "attribution": "Fieldstone; original schematic",
+              "license": "Project-owned",
+              "sha256": "c26b3c48c88d5937417fc6c80aa0446aa15be523c3cabcc3f412806286ee4dc5"
+            }
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "An upright synthetic section has a basal erosional surface, rounded gravel, cross-bedded sand, then mud with root traces and mudcracks. Propose a river-channel-to-floodplain history, link three observations to processes, and state one limitation. Do not assume all beds formed in one flood. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Gravel above erosion: the erosional base and rounded gravel are consistent with scour and deposition by relatively energetic flow; a river channel is plausible with the overlying evidence.",
+            "Cross-bedded sand: migrating bedforms deposited inclined layers during transport. The overall gravel-to-sand-to-mud succession becomes finer upward, not necessarily within each bed.",
+            "Rooted, cracked mud: fine sediment accumulated, supported vegetation and was exposed/dried; a floodplain is a plausible setting.",
+            "Limit: this history is compatible with the combined observations, not uniquely proved. Bed boundaries may represent separate events or channel migration; elapsed time is not given."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-sedimentary-transfer-1",
+          "heading": "New evidence 1",
+          "question": "A sample has grains of nearly uniform size but angular edges. Which description is consistent?",
+          "choices": [
+            "Well sorted, therefore deposited exactly 80 km from source",
+            "Poorly sorted, because angular grains cannot be sorted",
+            "Well sorted and poorly rounded",
+            "Poorly sorted and well rounded"
+          ],
+          "correct_index": 2,
+          "explanation": "Sorting is the range of sizes; roundness is grain-edge shape. They are independent descriptive properties.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-sedimentary-transfer-2",
+          "heading": "New evidence 2",
+          "question": "A student identifies a beach solely from well-sorted sand. Which addition most directly helps distinguish a marine setting from a desert dune?",
+          "choices": [
+            "A second measurement showing the same sorting",
+            "The statement that all rounded grains form on beaches",
+            "In-place marine fossils and associated marine beds",
+            "An unlabeled photograph of another sorted sand"
+          ],
+          "correct_index": 2,
+          "explanation": "Contextual biological and stratigraphic evidence helps distinguish environments that share similar grain sorting.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "NPS: Sedimentary Rocks",
+              "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+              "note": "Clastic, biologic and chemical sections: tie classification to formation."
+            },
+            {
+              "title": "NPS: Cross-stratified Sand",
+              "url": "https://www.nps.gov/places/cross-stratified-sand.htm",
+              "note": "Compare water and wind as possible agents that generate cross-bedding; use additional context to distinguish them."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "NPS: Sedimentary Rocks",
+          "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+          "locator": "Clastic, biologic and chemical sections: tie classification to formation."
+        },
+        {
+          "title": "NPS: Cross-stratified Sand",
+          "url": "https://www.nps.gov/places/cross-stratified-sand.htm",
+          "locator": "Compare water and wind as possible agents that generate cross-bedding; use additional context to distinguish them."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-metamorphic",
+      "title": "Infer metamorphic setting and respect its limits",
+      "summary": "Use protolith, fabric, assemblage and map context together; avoid a universal index-mineral ladder.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Infer metamorphic setting and respect its limits",
+          "kicker": "Application lesson",
+          "body": "Use protolith, fabric, assemblage and map context together; avoid a universal index-mineral ladder. Before starting: Finish the metamorphic science and photo lessons. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "Four pieces of the interpretation",
+          "cards": [
+            {
+              "name": "Protolith",
+              "cue": "Composition constrains the products",
+              "detail": "Quartz-rich sandstone commonly becomes quartzite; limestone commonly becomes marble. The same conditions do not produce the same minerals from every starting composition."
+            },
+            {
+              "name": "Fabric",
+              "cue": "A record of growth and deformation",
+              "detail": "Aligned platy minerals can form foliation under directed stress. Lack of foliation does not automatically prove contact metamorphism; mineral shape and composition also matter."
+            },
+            {
+              "name": "Index minerals",
+              "cue": "Evidence with conditions",
+              "detail": "The listed minerals are chlorite, muscovite, biotite, garnet, staurolite, kyanite and sillimanite. Their occurrence depends on bulk composition and pressure-temperature history. Not every specimen passes through all seven."
+            },
+            {
+              "name": "Setting",
+              "cue": "Use field relationships",
+              "detail": "An aureole around an intrusion supports contact heating. Extensive regional fabrics and assemblage patterns support regional metamorphism. One mineral alone does not give an exact temperature or uniquely identify the setting."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "Limestone lies beside a mapped intrusion. Toward the contact its calcite crystals grow coarser and the rock becomes interlocking marble, without strong foliation. Explain the inference.",
+          "steps": [
+            "The mapped intrusion provides a plausible local heat source; position relative to that body supports contact metamorphism.",
+            "Recrystallization of carbonate produces the interlocking texture; melting is not required for metamorphism.",
+            "Calcite-rich composition helps explain the lack of aligned platy minerals. Non-foliation alone would not prove this setting.",
+            "Call the protolith limestone and product marble; do not claim an exact temperature from these observations."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "Two rocks experienced the same broadly described regional pressure-temperature conditions. Rock A began as shale and now contains aligned mica and garnet; Rock B began as quartz-rich sandstone and is now quartzite without obvious garnet. Explain why B does not prove a lower grade, identify both protoliths, and name additional evidence needed for a grade comparison. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Protoliths: A = shale; B = quartz-rich sandstone.",
+            "Mechanism: different bulk compositions allow different minerals to form under similar pressure-temperature conditions.",
+            "Limit: absence of garnet in quartz-rich B does not alone imply a lower metamorphic grade or failure to metamorphose.",
+            "Comparison: use composition-appropriate assemblages, textures and mapped regional relationships; a single missing index mineral does not fix a temperature."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-metamorphic-transfer-1",
+          "heading": "New evidence 1",
+          "question": "A non-foliated quartzite is found far from a mapped intrusion. Which conclusion is justified?",
+          "choices": [
+            "It was never metamorphosed because it contains quartz.",
+            "It must be lower grade than every garnet schist.",
+            "Non-foliation alone cannot distinguish contact from regional metamorphism.",
+            "It must be contact metamorphic because foliation is absent."
+          ],
+          "correct_index": 2,
+          "explanation": "Quartz-rich composition can yield non-foliated rock in different settings. Field and assemblage evidence are needed.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-metamorphic-transfer-2",
+          "heading": "New evidence 2",
+          "question": "Sillimanite is identified in an appropriate aluminous assemblage. Which response avoids overprecision?",
+          "choices": [
+            "Its absence proves the rock remained at surface temperature.",
+            "Use it with assemblage, composition and setting to constrain conditions; it does not alone give one exact temperature.",
+            "Every rock must have contained all six other listed index minerals first.",
+            "Its presence proves contact metamorphism in all rocks."
+          ],
+          "correct_index": 1,
+          "explanation": "Index minerals are conditional evidence of metamorphic conditions, not a universal seven-step sequence or exact thermometer.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "NPS: Metamorphic Rocks",
+              "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+              "note": "Contact, regional, foliated and non-foliated sections: identify the additional context each interpretation needs."
+            },
+            {
+              "title": "Science Olympiad: Rocks and Minerals",
+              "url": "https://www.soinc.org/rocks-and-minerals-b",
+              "note": "Current Division B manual: use only the specified index-mineral list and assess the required metamorphic features."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "NPS: Metamorphic Rocks",
+          "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+          "locator": "Contact, regional, foliated and non-foliated sections: identify the additional context each interpretation needs."
+        },
+        {
+          "title": "Science Olympiad: Rocks and Minerals",
+          "url": "https://www.soinc.org/rocks-and-minerals-b",
+          "locator": "Current Division B manual: use only the specified index-mineral list and assess the required metamorphic features."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-cycle",
+      "title": "Explain each rock-cycle arrow and each useful property",
+      "summary": "Write a complete process chain and choose a useful material for a stated physical reason.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Explain each rock-cycle arrow and each useful property",
+          "kicker": "Application lesson",
+          "body": "Write a complete process chain and choose a useful material for a stated physical reason. Before starting: Finish rock-cycle and uses lessons; review igneous, sedimentary and metamorphic processes. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "A name is not a process",
+          "cards": [
+            {
+              "name": "Weathering and erosion",
+              "cue": "Change versus movement",
+              "detail": "Weathering breaks down or alters material; erosion removes and transports loosened material. Deposition places transported material, and lithification converts sediment to rock."
+            },
+            {
+              "name": "Metamorphism",
+              "cue": "Solid-state change",
+              "detail": "Heat, pressure, fluids and deformation can recrystallize a rock without wholesale melting. Melting produces magma; subsequent cooling/crystallization is a different pathway."
+            },
+            {
+              "name": "No compulsory loop",
+              "cue": "Several possible paths",
+              "detail": "Uplift/exposure → weathering → erosion/transport → deposition → lithification is one surface route. Any suitable rock can metamorphose in the solid state, or melt → magma → cool/crystallize → igneous rock. No rock must follow every arrow in one compulsory loop."
+            },
+            {
+              "name": "Material selection",
+              "cue": "Use evidence and constraints",
+              "detail": "Link hardness to abrasion, cleavage to ease of splitting, or chemical reactivity to a stated application. A valuable use does not mean every specimen is an economically extractable ore."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "Construct one route from granite to sandstone to quartzite. Explain why “granite melts into sandstone” is wrong.",
+          "steps": [
+            "Exposure → weathering of granite → erosion and transport of grains → deposition of sand.",
+            "Compaction and cementation lithify the sand into sandstone; melting is unnecessary.",
+            "Metamorphism recrystallizes suitable quartz-rich sandstone into quartzite in the solid state.",
+            "Melting granite would create magma, which must cool/crystallize to form an igneous rock; that is not direct sandstone formation."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "Trace one plausible route from limestone to marble and then to sediment that can form another sedimentary rock. Identify the process and physical state at each step. Separately, a workshop needs an abrasive harder than quartz (H 7): choose calcite (H 3), corundum (H 9), or talc (H 1), and justify using the supplied constraint. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Limestone (solid) → marble (solid): solid-state metamorphic recrystallization of carbonate; no melting is required.",
+            "Marble (solid) → particulate carbonate sediment (solid grains): exposure and mechanical weathering, followed by erosion/transport. Dissolved ions would require a different precipitation pathway.",
+            "Solid sediment grains → deposited carbonate sediment → solid limestone: deposition and lithification, including compaction and/or cementation as appropriate. Include the solid states and all process links in this self-check.",
+            "Abrasive: corundum; its supplied hardness exceeds quartz. This satisfies the stated hardness constraint, not every possible engineering requirement."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-cycle-transfer-1",
+          "heading": "New evidence 1",
+          "question": "Which sequence can turn a basalt into a clastic sedimentary rock without melting?",
+          "choices": [
+            "Weathering → erosion/transport → deposition → lithification",
+            "Crystallization → compaction → cementation, without producing sediment",
+            "Metamorphism → recrystallization → cooling, without sediment production",
+            "Weathering → transport → metamorphism → deposition, without lithification"
+          ],
+          "correct_index": 0,
+          "explanation": "Clastic rock forms from fragments produced and transported from an older rock, then deposited and lithified.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-cycle-transfer-2",
+          "heading": "New evidence 2",
+          "question": "A material has hardness 9, but fractures under impact. Which statement correctly distinguishes properties?",
+          "choices": [
+            "Fracture proves hardness must be below 2.",
+            "Mohs 9 means exactly nine times harder than Mohs 1.",
+            "High scratch hardness does not guarantee high resistance to breaking.",
+            "Hardness 9 guarantees it cannot break."
+          ],
+          "correct_index": 2,
+          "explanation": "Hardness measures scratching resistance; tenacity and fracture describe different mechanical behavior. The Mohs scale is not linear.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "NPS: Sedimentary Rocks",
+              "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+              "note": "Key Terms: distinguish compaction, cementation and lithification."
+            },
+            {
+              "title": "NPS: Metamorphic Rocks",
+              "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+              "note": "Introduction: contrast metamorphism with the igneous pathway."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "NPS: Sedimentary Rocks",
+          "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+          "locator": "Key Terms: distinguish compaction, cementation and lithification."
+        },
+        {
+          "title": "NPS: Metamorphic Rocks",
+          "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+          "locator": "Introduction: contrast metamorphism with the igneous pathway."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    },
+    {
+      "slug": "bridge-timed",
+      "title": "Plan a timed paper and diagnose your result",
+      "summary": "Budget time by marks and task type, write evidence-based answers, and distinguish knowledge gaps from unfinished work.",
+      "estimated_minutes": 20,
+      "blocks": [
+        {
+          "type": "opening",
+          "heading": "Plan a timed paper and diagnose your result",
+          "kicker": "Application lesson",
+          "body": "Budget time by marks and task type, write evidence-based answers, and distinguish knowledge gaps from unfinished work. Before starting: Complete the science units or use a recent exam to choose the unit you need first. Work the written exercise on paper before opening the model answer. Written work is a self-check; only the multiple-choice checks are scored. Completion is not a tournament-readiness certificate."
+        },
+        {
+          "type": "property_cards",
+          "heading": "A useful exam routine",
+          "cards": [
+            {
+              "name": "Check the actual instructions",
+              "cue": "Format varies within the rules",
+              "detail": "The 2027 event has an approximate time of 50 minutes. Rotation is used where possible, with announced station times. When rotating, the rules prohibit returning to stations but allow changing earlier responses while at other stations. The web app uses a strict 50-minute whole-paper timer; that is not a promised tournament rotation schedule."
+            },
+            {
+              "name": "Read verbs and marks",
+              "cue": "Answer the asked task",
+              "detail": "Identify needs a name; describe needs observations; explain needs a causal link; compare needs both sides. Marks and compound prompts help you check whether your answer is complete."
+            },
+            {
+              "name": "Plan checkpoints",
+              "cue": "Avoid equal time for unequal tasks",
+              "detail": "For a 50-minute written paper, one possible plan is 35 minutes on the first pass, 10 on skipped or incomplete work, and 5 to check labels, units and unanswered items. Adapt when rotation rules remove the option to return."
+            },
+            {
+              "name": "Diagnose the result",
+              "cue": "Attempted quality and completion differ",
+              "detail": "Score all items and also inspect answered-item accuracy, blanks, lost marks and time. A low overall score can combine unfinished work with conceptual errors; a high familiar-drill score is not evidence of unfamiliar transfer."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "heading": "Follow the reasoning",
+          "prompt": "A 100-point practice paper yields 42 points. The student left 30 points blank. What does the result say?",
+          "steps": [
+            "Overall points = 42/100 = 42%. Attempted available points = 100−30 = 70.",
+            "Earned/attempted available points = 42/70 = 60%. Label this point-based measure; it is not necessarily the fraction of questions correct.",
+            "The 30 blank points indicate unfinished or intentionally skipped work, but do not prove pacing was the only cause.",
+            "Review both the blanks and the 28 attempted points lost. Relearn a missed mechanism, then use an unfamiliar timed set to check transfer."
+          ]
+        },
+        {
+          "type": "opening",
+          "heading": "Write first — 4 minutes",
+          "kicker": "Paper-and-pencil self-check",
+          "body": "An 86-question paper allows 50 minutes, but question point values differ. A student earns 78/150 points and leaves questions totaling 45 points blank. Calculate overall and attempted-point percentages, explain why “34.9 seconds for every question” is a poor fixed rule, and give two specific next actions. Set a four-minute timer. Write your answer before selecting Next. The next section contains the model and rubric."
+        },
+        {
+          "type": "worked_example",
+          "heading": "Compare your answer with the rubric",
+          "prompt": "Award yourself one point for each criterion below. Equivalent scientific wording counts. Missing evidence or a missing causal link does not. This self-score is not saved as an exam grade.",
+          "steps": [
+            "Criterion 1: overall = 78/150 = 52%; attempted-point performance = 78/(150−45) = 74.3%, rounded to one decimal. Include both calculations for this point.",
+            "Criterion 2: 3000 seconds/86 ≈ 34.9 seconds is only a crude average: an identification blank and a multi-part explanation require different effort and may carry different marks.",
+            "Criterion 3, action for completion: rehearse a timed first pass with explicit checkpoints or follow the given station rotation; track blank marks.",
+            "Criterion 4, action for understanding: choose a missed topic, explain one corrected mechanism, then solve unfamiliar evidence without the answer model. Do not call 74.3% tournament readiness."
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-timed-transfer-1",
+          "heading": "New evidence 1",
+          "question": "A 120-point test gives 66 earned points, with 30 available points left blank. What is the attempted-point performance?",
+          "choices": [
+            "73.3%",
+            "55%",
+            "80%",
+            "45%"
+          ],
+          "correct_index": 0,
+          "explanation": "66/(120−30) ×100 = 73.3%. Overall performance is separately 66/120 = 55%.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "checkpoint",
+          "id": "bridge-timed-transfer-2",
+          "heading": "New evidence 2",
+          "question": "At an invitational, directions say rotate every three minutes with no return. Which plan fits those directions?",
+          "choices": [
+            "Assume the older test’s directions override this invitational.",
+            "Budget within each station, record the required observations and answers, and move when called.",
+            "Use the web app’s 35-minute first pass before rotating.",
+            "Return to earlier specimens whenever a question is difficult."
+          ],
+          "correct_index": 1,
+          "explanation": "Follow the current test’s directions within the event rules. A whole-paper practice strategy cannot override an explicit station rotation.",
+          "cognitive_level": "transfer"
+        },
+        {
+          "type": "reading",
+          "heading": "Read with a purpose",
+          "body": "Use these sections to check the mechanism, not just the vocabulary.",
+          "resources": [
+            {
+              "title": "Science Olympiad: Rocks and Minerals",
+              "url": "https://www.soinc.org/rocks-and-minerals-b",
+              "note": "Read the current Division B rules first. Historical practice resources illustrate formats, not additional current rules."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "heading": "Before your next mock",
+          "points": [
+            "Explain your conclusion using a specific observation and the scientific reason it matters.",
+            "If you missed a criterion, rewrite that sentence without looking at the model. Then use a different specimen or numerical record.",
+            "Complete the related Topic Drill after this unit. A full mock tests transfer and pacing; a lesson self-check does not establish either."
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "Science Olympiad: Rocks and Minerals",
+          "url": "https://www.soinc.org/rocks-and-minerals-b",
+          "locator": "Read the current Division B rules first. Historical practice resources illustrate formats, not additional current rules."
+        }
+      ],
+      "review_status": "machine_review_required",
+      "revision": "rm-course-bridge-20261129"
+    }
+  ],
+  "assurance": "AI-authored application lessons; no human SME approval or empirical difficulty calibration asserted.",
+  "preservation": "Existing lesson IDs, immutable versions and progress remain intact. New application lessons have new IDs.",
+  "historical_revision": {
+    "slug": "station-strategy-and-documentation",
+    "expected_version": 1,
+    "title": "Historical station strategy: follow your current test directions",
+    "summary": "A historical example with its own station count and times. Under 2027 rotation rules, do not return to stations; earlier responses may be edited at other stations.",
+    "blocks": [
+      {
+        "type": "opening",
+        "kicker": "Competition stations reward fast, evidence-based decisions.",
+        "heading": "A historical station format — not universal rules",
+        "body": "This lesson analyzes the cited historical station papers. The example’s station count and timing are not universal. The 2027 Division B rules use rotation where possible, with announced station times. During rotation participants may not return to stations, but may change earlier responses while at other stations. Follow those rules and your test’s directions. The web app uses a whole-paper timer; it does not establish a tournament rotation schedule."
+      },
+      {
+        "type": "video",
+        "video_id": "i22uB-vXXS8",
+        "title": "RocksMinerals27",
+        "channel": "Science Olympiad TV",
+        "duration": 617,
+        "transcript_source": 850,
+        "transcript_excerpt": "Focus on Video 02:20–03:04; the notes and checks that follow use the retained transcript.",
+        "passage_ids": [
+          70
+        ]
+      },
+      {
+        "type": "property_cards",
+        "heading": "What the historical rotation required",
+        "body": "This cited paper used rotating stations. The 2027 rules use rotation where possible; the supervisor announces station lengths. A whole-paper test need not reproduce this historical schedule.",
+        "cards": [
+          {
+            "name": "Example: station timing",
+            "cue": "An announced schedule",
+            "detail": "The cited national example used 3 minutes at each of 16 stations. Those numbers describe that paper, not a universal 2027 format."
+          },
+          {
+            "name": "During a rotation",
+            "cue": "Move when called",
+            "detail": "In a rotating test, follow the announced movement schedule. Do not linger at a physical station after time is called."
+          },
+          {
+            "name": "During a rotation: no return",
+            "cue": "Keep usable evidence notes",
+            "detail": "The 2027 rules prohibit returning to stations during rotation, but allow editing earlier responses while at other stations."
+          },
+          {
+            "name": "Follow assigned point values",
+            "cue": "Accuracy and completeness",
+            "detail": "Current scoring can assign points by question or section. Supported answers and complete responses earn those points; the number of questions alone does not measure available marks."
+          }
+        ],
+        "passage_ids": [
+          5,
+          70,
+          86
+        ],
+        "claim_ids": [
+          227,
+          2937
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "id": "station-strategy-and-documentation-check-1",
+        "heading": "Checkpoint 1: Time Called",
+        "question": "In the historical station format described in this lesson: When time is called at a station, what should your team do?",
+        "choices": [
+          "Stay until every blank at that station is complete.",
+          "Take the station directions with you so you can finish later.",
+          "Immediately and quietly move to the next station and do not return.",
+          "Skip the next station so you can go back and recheck the previous specimen."
+        ],
+        "correct_index": 2,
+        "explanation": "Timed station tests require teams to move on when time is called. Teams are not allowed to return to a station, and lingering can make them miss time at the next station.",
+        "misconception_by_choice": {
+          "0": "This assumes completion matters more than the timed rotation, but teams may have to leave some questions unanswered.",
+          "1": "This ignores the rule that station directions and specimens should not be taken to the next station.",
+          "3": "This assumes returning is allowed, but teams are not allowed to return to any station."
+        },
+        "cognitive_level": "recall",
+        "passage_ids": [
+          70,
+          86
+        ]
+      },
+      {
+        "type": "steps",
+        "heading": "Historical rotation: A Practical Station Workflow",
+        "steps": [
+          {
+            "label": "1. Locate the station and item numbers",
+            "detail": "Use the station number and answer-sheet layout to match your responses to the correct blanks."
+          },
+          {
+            "label": "2. Read directions before testing",
+            "detail": "Some stations give clues about which mineral properties should be used. Directions may also say whether answers should use specimen letters or specimen names."
+          },
+          {
+            "label": "3. Record specimen-letter evidence",
+            "detail": "Specimens are labeled with letters. Tie each observation, test result, or clue to the letter so you can answer letter-based questions efficiently."
+          },
+          {
+            "label": "4. Use complete names for identifications",
+            "detail": "When identifying a specimen, use the complete name. If a mineral variety is needed, include the variety."
+          },
+          {
+            "label": "5. Move on when time is called",
+            "detail": "If time runs out, leave uncertain blanks rather than lingering. Move immediately and quietly to the next station."
+          }
+        ],
+        "passage_ids": [
+          86,
+          9,
+          70
+        ],
+        "claim_ids": [
+          335,
+          3921
+        ]
+      },
+      {
+        "type": "property_cards",
+        "heading": "What Counts as Compact Evidence?",
+        "body": "Compact documentation is not a paragraph. It is a short record that preserves the specimen letter, the station clue, and the property being tested or observed.",
+        "cards": [
+          {
+            "name": "Specimen letter",
+            "cue": "A, B, C, D, E, and so on",
+            "detail": "Stations often ask for the letter of each specimen. Your notes should keep each property linked to its specimen letter."
+          },
+          {
+            "name": "Testing evidence",
+            "cue": "Hardness tools and limits",
+            "detail": "The historical station supplied copper and glass scratch references, plus a streak plate. A streak plate primarily tests powder color; use its hardness only when the station directs a suitable scratch comparison. That station forbade scratching specimens against each other."
+          },
+          {
+            "name": "Observation evidence",
+            "cue": "Fracture, luster, habit, crystal system",
+            "detail": "The historical paper asked about fracture, luster and growth forms, and also included some extra topics. Use the 2027 scope for what to study; an old Division C paper does not extend Division B requirements."
+          },
+          {
+            "name": "Table evidence",
+            "cue": "Particle size, composition, physical properties",
+            "detail": "A sedimentary rock table may require matching rock letters to descriptions using particle size, composition, and physical properties, with some spaces left empty."
+          },
+          {
+            "name": "Reaction clue",
+            "cue": "Fizz strength",
+            "detail": "Use written or supplied descriptions of acid reactions, such as strong reaction or a weak reaction enhanced by powdering. Under the 2027 rules HCl is not used or provided; do not bring or perform an acid test."
+          }
+        ],
+        "passage_ids": [
+          50,
+          19,
+          13,
+          37,
+          86
+        ],
+        "claim_ids": [
+          378,
+          4964
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "id": "station-strategy-and-documentation-check-2",
+        "heading": "Checkpoint 2: Best Evidence Record",
+        "question": "In the historical station format described in this lesson: At a station with colorless minerals, the directions provide hardness-testing materials, ask for cleavage pattern letters, and ask for increasing hardness order. Which compact note best fits the station tasks?",
+        "choices": [
+          "A: clear; B: clear; C: clear; D: clear; E: clear",
+          "For each specimen letter: record hardness evidence or order and the cleavage-pattern choice",
+          "Scratch each mineral against the other minerals to rank them quickly",
+          "Take the specimens to the next station so you can finish the hardness order later"
+        ],
+        "correct_index": 1,
+        "explanation": "The station focuses on hardness and cleavage: it provides hardness-testing materials, asks for the cleavage pattern of each specimen, and asks for the order of increasing hardness. A color-only note does not capture the evidence needed for those answers.",
+        "misconception_by_choice": {
+          "0": "This overvalues color even though the station tasks emphasize hardness and cleavage for the specimens.",
+          "2": "This ignores the instruction not to scratch minerals against each other.",
+          "3": "This ignores the instruction not to take specimens or station directions to the next station."
+        },
+        "cognitive_level": "application",
+        "passage_ids": [
+          50,
+          86
+        ],
+        "claim_ids": [
+          3405,
+          224
+        ]
+      },
+      {
+        "type": "worked_example",
+        "heading": "Recovery When the First Hypothesis Fails",
+        "prompt": "You start Station 6 by writing only color notes for Specimens A through E. Then you notice the station supplies hardness materials, asks for cleavage pattern letters, and asks for the specimens in increasing hardness. How should you recover before time is called?",
+        "steps": [
+          "Keep the specimen letters visible in your notes so every correction stays tied to A, B, C, D, or E.",
+          "Shift from color-only notes to the evidence the station requests: hardness evidence or order and cleavage-pattern choices.",
+          "Use the supplied copper/glass scratch references and the streak plate for its stated purpose, exactly as directed. In this historical example, do not scratch minerals against each other or test the point of specimen D.",
+          "Answer the items best supported by your evidence. If time runs out, move when called rather than lingering.",
+          "If later thinking helps you improve an original response, you may change or add information to your original responses while at another station, but you may not return to the station."
+        ],
+        "passage_ids": [
+          50,
+          70,
+          86
+        ],
+        "claim_ids": [
+          3405
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "id": "station-strategy-and-documentation-check-3",
+        "heading": "Checkpoint 3: Identification Blank",
+        "question": "In the historical station format described in this lesson: A station asks you to identify Specimen A, and the event reminders say to use the complete name of each specimen. Which response practice is best?",
+        "choices": [
+          "Write only the letter A because the specimen is already labeled.",
+          "Write a complete specimen name in the answer blank and keep the letter A connected to your evidence notes.",
+          "Write only one observed property, such as a luster or hardness clue, instead of the specimen name.",
+          "Leave the identification blank empty if you are not completely sure, even if evidence supports a likely answer."
+        ],
+        "correct_index": 1,
+        "explanation": "Identification items require the specimen name, and the reminders say to use the complete name. Keeping the specimen letter linked to notes also helps with stations that ask for letter-based responses.",
+        "misconception_by_choice": {
+          "0": "This confuses the specimen label with the required identification response.",
+          "2": "This records evidence but does not answer an identification blank that asks for the specimen name.",
+          "3": "This treats uncertainty as a reason to ignore evidence; scoring is based on correct answers, so supported responses matter."
+        },
+        "cognitive_level": "application",
+        "passage_ids": [
+          86,
+          26,
+          9
+        ],
+        "claim_ids": [
+          13232
+        ]
+      },
+      {
+        "type": "steps",
+        "heading": "Historical rotation: Documentation Rules for Multi-Question Stations",
+        "steps": [
+          {
+            "label": "Match answer style to the prompt",
+            "detail": "Some questions ask for a specimen name, some ask for a specimen letter, and some use choices. Follow the exact form requested."
+          },
+          {
+            "label": "Use station clues",
+            "detail": "A station may give a clue such as a specimen containing sodium, being a variety of plagioclase feldspar, or fizzing with acid. Record the clue next to the specimen letter."
+          },
+          {
+            "label": "Expect more than identification",
+            "detail": "Stations may ask about mineral groups, industrial uses, element composition, crystal structures, rock tables, or formation statements, not only names."
+          },
+          {
+            "label": "Keep original responses editable",
+            "detail": "Although you cannot return to a station, one set of reminders allows teams to change or add information to original responses while at other stations."
+          }
+        ],
+        "passage_ids": [
+          26,
+          17,
+          13,
+          86
+        ],
+        "claim_ids": [
+          4919,
+          318
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "id": "station-strategy-and-documentation-check-4",
+        "heading": "Checkpoint 4: Legal Recovery Move",
+        "question": "In the historical station format described in this lesson: After moving to a later station, you realize your notes support a better answer for an earlier station. What is the legal recovery move?",
+        "choices": [
+          "Return to the earlier station and recheck the specimen.",
+          "Add or change information on your original response while staying at the current station.",
+          "Take the current station directions with you so you can compare both stations later.",
+          "Wait at the current station after time is called so you can repair all earlier answers."
+        ],
+        "correct_index": 1,
+        "explanation": "Teams are not allowed to return to a station, but the reminders allow teams to change or add information to original responses while at other stations. Recovery must happen without going back, lingering, or carrying station materials away.",
+        "misconception_by_choice": {
+          "0": "This ignores the no-return rule for stations.",
+          "2": "This ignores the instruction not to take station directions or specimens to the next station.",
+          "3": "This ignores the instruction to move immediately and quietly when time is called."
+        },
+        "cognitive_level": "transfer",
+        "passage_ids": [
+          86,
+          70
+        ]
+      },
+      {
+        "type": "summary",
+        "heading": "Key Takeaways",
+        "points": [
+          "When the test uses a physical rotation, move at the announced time. The historical example’s station count and duration are not universal.",
+          "A compact evidence record should connect specimen letters to the specific properties, clues, tests, or table descriptions the station asks about.",
+          "Identification answers should use complete specimen names when names are requested.",
+          "When an early hypothesis fails, switch to the evidence requested by the station instead of clinging to the first idea.",
+          "Under 2027 rotation rules, do not return to stations; you may edit earlier responses while at other stations."
+        ],
+        "next_step": "Practice with a mock 3-minute station: record specimen-letter evidence first, then answer the station questions from that record."
+      }
+    ],
+    "citations": [
+      {
+        "title": "Rocks & Minerals Introductory Video",
+        "publisher": "Science Olympiad TV",
+        "url": "https://youtu.be/i22uB-vXXS8",
+        "locator": "Video 02:20–03:04",
+        "source_id": 818,
+        "source_snapshot_id": 778,
+        "source_passage_id": 70
+      },
+      {
+        "title": "Answer Sheet / Key",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20%26%20Minerals%20C-Nationals-%20KEY.pdf",
+        "locator": "Page 1",
+        "source_id": 831,
+        "source_snapshot_id": 793,
+        "source_passage_id": 86
+      },
+      {
+        "title": "Invitational Answer Sheet",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2014%20R%26M%20Rustin%20Answer%20Sheet.pdf",
+        "locator": "Page 1",
+        "source_id": 834,
+        "source_snapshot_id": 796,
+        "source_passage_id": 9
+      },
+      {
+        "title": "Stations",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20and%20Minerals%20-%20C%20Nationals%20-%20Stations%20final.pdf",
+        "locator": "Page 8",
+        "source_id": 830,
+        "source_snapshot_id": 792,
+        "source_passage_id": 50
+      },
+      {
+        "title": "Answer Sheet / Key",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20%26%20Minerals%20C-Nationals-%20KEY.pdf",
+        "locator": "Page 8",
+        "source_id": 831,
+        "source_snapshot_id": 793,
+        "source_passage_id": 37
+      },
+      {
+        "title": "Stations",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20and%20Minerals%20-%20C%20Nationals%20-%20Stations%20final.pdf",
+        "locator": "Page 21",
+        "source_id": 830,
+        "source_snapshot_id": 792,
+        "source_passage_id": 13
+      },
+      {
+        "title": "Rocks & Minerals Introductory Video",
+        "publisher": "Science Olympiad TV",
+        "url": "https://youtu.be/i22uB-vXXS8",
+        "locator": "Video 01:34–02:20",
+        "source_id": 818,
+        "source_snapshot_id": 778,
+        "source_passage_id": 5
+      },
+      {
+        "title": "Stations",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20and%20Minerals%20-%20C%20Nationals%20-%20Stations%20final.pdf",
+        "locator": "Page 9",
+        "source_id": 830,
+        "source_snapshot_id": 792,
+        "source_passage_id": 19
+      },
+      {
+        "title": "Stations",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20and%20Minerals%20-%20C%20Nationals%20-%20Stations%20final.pdf",
+        "locator": "Page 11",
+        "source_id": 830,
+        "source_snapshot_id": 792,
+        "source_passage_id": 26
+      },
+      {
+        "title": "Stations",
+        "publisher": "Science Olympiad, Inc.",
+        "url": "https://www.soinc.org/sites/default/files/uploaded_files/2017%20Rocks%20and%20Minerals%20-%20C%20Nationals%20-%20Stations%20final.pdf",
+        "locator": "Page 13",
+        "source_id": 830,
+        "source_snapshot_id": 792,
+        "source_passage_id": 17
+      },
+      {
+        "title": "Science Olympiad: current Rocks and Minerals rules",
+        "url": "https://www.soinc.org/rocks-and-minerals-b",
+        "locator": "2027 Division B manual, sections 3b and 3g"
+      }
+    ],
+    "estimated_minutes": 12
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "image_sha256": "3b065a7aa70cc7568ae75af902c3700ad4df4547866c5efd3d64f84ce830f1bb",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00252.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "b52a944d41b3122b3cf1d649b7985ad2d894b4a0178a7d309d0d73335ec4736f",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA24923.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "a6a939b9e0bc0472afb5645efaf2ae46fcd6c90113bd79c171b920347080c5c7",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA17737.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "963ac387335f414e277e044063f6bf5118aea94534145abb0a4de8341d4cf4cc",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA00706.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "125a4ecc0b87565d5054ff6572d631dfbae073732ecc9bc24ca318aed5f2e33f",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA17129.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "8a0fbada77a0e62ad6d2a93f6812851f6d1180b61d34762f6e949540f82af63c",
+    "source_record": "data/review/solar-2027/photo-candidates/PIA01943.json",
+    "policy": {
+      "url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "evidence_type": "Agent paraphrase of policy read; not full policy text or image-specific authorization",
+      "note_file": "data/review/solar-2027/license-sources/jpl-reading-note.json",
+      "note_sha256": "d19431a41b38fdbb9c646b7e248e8b3801489551889cdfe9be25286530b1a607"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "439479f643231aa97db262f80578aeb4b82f6abee22e200d2fe22b51e8196147",
+    "source_record": "data/review/solar-2027/photo-candidates/bennu-primary.json",
+    "policy": {
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "4634a749b6da5cb3638881aedc5d7848a60c37422144712e0cd004a9f7f96cce",
+      "text_sha256": "708ebeac844b23df16be3088deaf56d784da214ddc56f0e5057216e038e6fd33",
+      "text_file": "data/review/solar-2027/license-sources/nasa.txt"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  },
+  {
+    "image_sha256": "631b5c57d80045cd2fb577f9ecab94d7900c041e5f573c73aa85285883bff5cc",
+    "source_record": "data/review/solar-2027/photo-candidates/comet67p-primary.json",
+    "policy": {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "evidence_type": "Explicit licence notice on retained original ESA image page",
+      "text_file": "data/review/solar-2027/photo-candidates/comet67p-primary-source.txt",
+      "text_sha256": "efb15ca8a4a01f8f0f32dcdb578ae353003b19822bca13300ce4705fa135d028"
+    },
+    "decision": "Agent inspected source metadata, credit and policy; no subject-expert or exclusive NASA ownership claim. NASA/JPL material used under the cited public-use policy, not labeled CC0. ESA licence notice retained with direct link and original bytes.",
+    "visual_review": "Inspected original image or retained contact sheet; preserve natural proportions and distinguish reconstructions/radar from optical photography."
+  }
+]

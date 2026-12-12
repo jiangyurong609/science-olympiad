@@ -1,0 +1,87 @@
+{
+  "lesson_slug": "metamorphic-grade-and-index-minerals",
+  "expected_version": 3,
+  "new_summary": "Know the seven index minerals named in the 2027 rules, use assemblages to discuss metamorphic grade, and distinguish contact from regional metamorphism without treating one mineral as an exact pressure-temperature gauge.",
+  "opening": {
+    "heading": "Read index minerals in context",
+    "body": "By the end of this lesson, you will name the seven index minerals listed in the 2027 rules, describe how index minerals and assemblages help indicate metamorphic grade, and explain why the original rock composition and pressure-temperature path matter."
+  },
+  "index_cards": {
+    "heading": "Seven index minerals named in the 2027 rules",
+    "body": "The event manual lists these minerals in this order: chlorite, muscovite, biotite, garnet, staurolite, kyanite, sillimanite. Learn the names for the event. The printed order is not a promise that every rock passes through every mineral or that each mineral marks one universal pressure-temperature step.",
+    "cards": [
+      {
+        "name": "Official list",
+        "cue": "Know all seven",
+        "detail": "chlorite → muscovite → biotite → garnet → staurolite → kyanite → sillimanite"
+      },
+      {
+        "name": "Typical grade trend",
+        "cue": "Assemblages, not a thermometer",
+        "detail": "In many aluminous regional metamorphic rocks, chlorite is associated with lower grade and sillimanite with higher temperature. Biotite, garnet, staurolite and kyanite occur in common higher-grade patterns. Muscovite can remain stable across a broad range, so it is not a single-grade marker."
+      },
+      {
+        "name": "Interpret with context",
+        "cue": "Composition + P–T path",
+        "detail": "Which minerals form depends on the protolith's bulk chemistry and the pressure-temperature path. Use the mineral assemblage to support a likely grade interpretation; one mineral alone does not give a unique pressure or temperature."
+      }
+    ]
+  },
+  "checkpoint_list": {
+    "heading": "Use the rules list correctly",
+    "question": "Which statement best describes what the 2027 index-mineral list supports?",
+    "choices": [
+      "The listed order is a universal reaction sequence, and every metamorphosed rock contains all seven minerals.",
+      "The listed minerals indicate degree of metamorphism; interpret their occurrence with the rock composition and pressure-temperature path.",
+      "Each listed mineral fixes one exact pressure and temperature, regardless of the original rock.",
+      "An index mineral by itself identifies whether metamorphism was contact or regional."
+    ],
+    "correct_index": 1,
+    "explanation": "The manual identifies the seven minerals as indicators of metamorphic degree. Their occurrence depends on composition and pressure-temperature conditions, so the list is not a universal sequence that every rock follows."
+  },
+  "grade_steps": {
+    "heading": "What an index mineral can tell you",
+    "steps": [
+      {"label": "1. Identify the mineral", "detail": "Name the mineral or minerals present in the metamorphic rock."},
+      {"label": "2. Read the assemblage", "detail": "Compare the combination with a typical grade trend, rather than assigning grade from one name alone."},
+      {"label": "3. Check the rock context", "detail": "Consider the protolith composition and the pressure-temperature path; either can change which minerals are stable."},
+      {"label": "4. State a bounded conclusion", "detail": "Use the assemblage to support a likely low-, medium-, or high-grade interpretation. Do not claim one mineral proves an exact minimum pressure and temperature."}
+    ]
+  },
+  "checkpoint_sillimanite": {
+    "heading": "Interpret an index mineral",
+    "question": "A metamorphosed aluminous rock contains sillimanite. Which conclusion is best supported?",
+    "choices": [
+      "Sillimanite is commonly associated with higher-temperature metamorphism, but the exact conditions depend on the assemblage, composition and pressure-temperature path.",
+      "The rock must have formed by contact metamorphism.",
+      "The rock reached one exact minimum pressure and temperature that sillimanite always requires.",
+      "The rock necessarily contains all the other minerals in the official list."
+    ],
+    "correct_index": 0,
+    "explanation": "Sillimanite commonly indicates higher-temperature conditions in suitable compositions. Its presence alone does not determine exact pressure-temperature conditions or distinguish contact from regional metamorphism."
+  },
+  "summary": {
+    "heading": "Remember the list; interpret the rock",
+    "points": [
+      "The 2027 rules list chlorite, muscovite, biotite, garnet, staurolite, kyanite and sillimanite as index minerals.",
+      "Index minerals and assemblages help indicate metamorphic degree; they are not exact pressure-temperature gauges.",
+      "Mineral stability depends on original composition and the pressure-temperature path.",
+      "Contact versus regional metamorphism is inferred from setting, scale and dominant process, not from one index mineral."
+    ],
+    "next_step": "Practise interpreting a mineral assemblage alongside its protolith and metamorphic setting."
+  },
+  "citations": [
+    {
+      "title": "Science Olympiad 2027 Division B Rules — Rocks and Minerals",
+      "publisher": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Rocks and Minerals, index minerals and metamorphic grade"
+    },
+    {
+      "title": "Rocks: A Quick Guide",
+      "publisher": "Utah Geological Survey",
+      "url": "https://ugspub.nr.utah.gov/publications/misc_pubs/MP-95-4.pdf",
+      "locator": "Metamorphic index minerals; variation with original rock chemistry and pressure-temperature path"
+    }
+  ]
+}

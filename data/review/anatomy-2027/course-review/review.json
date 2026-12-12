@@ -1,0 +1,505 @@
+{
+  "checks": {
+    "ap-core-2027-resp-structure": {
+      "input_sha256": "a0b675642cd3dd77e0858b6cba31bc03c68f383aa75faa50246b82de242335f6",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-resp-structure-check-1",
+            "index": 0,
+            "reason": "The respiratory zone begins with the respiratory bronchioles, where gas exchange structures first appear."
+          },
+          {
+            "id": "ap-core-2027-resp-structure-check-2",
+            "index": 1,
+            "reason": "CO2 diffuses down its partial-pressure gradient from incoming blood at 46 mmHg into alveolar air at 40 mmHg."
+          },
+          {
+            "id": "ap-core-2027-resp-structure-check-3",
+            "index": 3,
+            "reason": "Air entering the pleural space disrupts the pressure-based coupling between the lung and chest wall, impairing lung expansion."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The supplied schematic does not depict the nasal cavity, pharynx, larynx, terminal bronchioles, or respiratory bronchioles, so it cannot by itself support the complete airway-route and zone distinctions taught in the cards; consider adding a labeled inset or separate route diagram.",
+          "The written transfer task accepts the broad answer \u201cbronchiole or smaller conducting airway.\u201d If distinguishing terminal from respiratory bronchioles is intended, specify the expected level of precision; the supplied clues could also fit a respiratory bronchiole depending on how \u201cdownstream\u201d is interpreted.",
+          "The lesson samples pleural mechanics and gas-exchange direction but does not assess surfactant, mucociliary clearance, or airflow-resistance reasoning with scored MC items. This is an optional assessment enhancement, not a defect, because the written task is explicitly an unsaved self-check and the lesson does not claim comprehensive mastery."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-resp-transport": {
+      "input_sha256": "30a0b1cc55e3f02aa4c008108926156111fd00771679b83438b0eca7a2892a89",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-resp-transport-check-1",
+            "index": 1,
+            "reason": "Bound-oxygen content = Hb \u00d7 saturation \u00d7 capacity = 10 \u00d7 0.80 \u00d7 1.34 = 10.72 mL/dL."
+          },
+          {
+            "id": "ap-core-2027-resp-transport-check-2",
+            "index": 1,
+            "reason": "The pulmonary artery carries relatively deoxygenated blood away from the heart toward the pulmonary alveolar capillaries."
+          },
+          {
+            "id": "ap-core-2027-resp-transport-check-3",
+            "index": 3,
+            "reason": "Because oxygen remains about 21% of air, lower total atmospheric pressure at altitude lowers oxygen partial pressure."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The same saturation-curve figure is attached to all three checkpoints, although it is directly relevant mainly to oxygen transport and not to the pulmonary-vessel or altitude questions. Consider using question-specific stimuli or omitting the image where it adds no evidence.",
+          "The figure's Hb-content comparison is mentioned visually but is not explicitly interpreted in the lesson narrative or assessed by a checkpoint. This is an optional enhancement, not a coverage defect.",
+          "The lesson appropriately labels the oxygen-content equation, P50 values, curves, and altitude data as synthetic or illustrative. In later reuse, retain those qualifiers to avoid implying clinical reference values."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-resp-measurement": {
+      "input_sha256": "2baa5fcbc4a1cc59f41be63b032c43c17c23ce53078daaa865d57c6cff95c2f6",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-resp-measurement-check-1",
+            "index": 3,
+            "reason": "Quiet inspiration increases thoracic volume, lowering alveolar pressure below atmospheric pressure and drawing air inward."
+          },
+          {
+            "id": "ap-core-2027-resp-measurement-check-2",
+            "index": 3,
+            "reason": "At 2 seconds, Record A shows 3.8 L compared with Record B at 2.7 L, so Record A has expelled more cumulative volume."
+          },
+          {
+            "id": "ap-core-2027-resp-measurement-check-3",
+            "index": 2,
+            "reason": "VE = TV \u00d7 rate = 0.32 \u00d7 16 = 5.12 L/min; VA = (TV \u2212 dead space) \u00d7 rate = (0.32 \u2212 0.14) \u00d7 16 = 2.88 L/min."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The pressure\u2013volume statement could be slightly more precise by specifying a fixed amount of gas as well as approximately constant temperature (Boyle\u2019s law conditions).",
+          "The phrase \u201cFEV1-style\u201d and \u201cFVC-style\u201d is appropriately qualified, but could be reinforced once more as instructional analogues rather than formal clinical spirometry measurements.",
+          "The supplied figure includes tidal volume, breathing rate, dead space, and residual volume values that are not directly used in a checkpoint; an optional interpretation prompt could make fuller use of those annotations."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-digest-structure": {
+      "input_sha256": "2ea843a4237cdfc148f066278972a86cc8db5e0880242b37f23ffb18a5f8d428",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-digest-structure-check-1",
+            "index": 3,
+            "reason": "The digestive-route schematic shows the small intestine immediately following the stomach."
+          },
+          {
+            "id": "ap-core-2027-digest-structure-check-2",
+            "index": 2,
+            "reason": "The schematic identifies the liver as making bile and the gallbladder as storing and releasing bile."
+          },
+          {
+            "id": "ap-core-2027-digest-structure-check-3",
+            "index": 1,
+            "reason": "The linings schematic labels the large intestine as simple columnar epithelium with crypts and no villi."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The three scored checkpoints sample route order, accessory-organ functions, and epithelial linings; they do not directly assess the four wall layers, plexus locations, or mechanical-versus-chemical digestion. This is an optional assessment-balance enhancement, not a defect, because the lesson does not claim comprehensive assessment.",
+          "For maximum precision, revise \u201csegmentation physically break apart or mix food\u201d to \u201csegmentation primarily mixes food and increases contact with digestive secretions\u201d; segmentation is chiefly a mixing motility pattern rather than particle-size reduction.",
+          "The schematic is intentionally not to scale and is sufficiently labeled for the questions. A future enhancement could add a direct wall-layer or mucosa-sublayer checkpoint if those concepts need scored practice."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-resp-disorders": {
+      "input_sha256": "f1f724e7f6b4705be78579cad3b6b93547bb5281590e7615b785f14f8915ed6e",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-resp-disorders-check-1",
+            "index": 0,
+            "reason": "The table shows Record B cumulative expired volume at 4 seconds is 3.8 L."
+          },
+          {
+            "id": "ap-core-2027-resp-disorders-check-2",
+            "index": 0,
+            "reason": "Asthma involves variable airway narrowing, while pneumonia can fill alveoli with inflammatory fluid or pus."
+          },
+          {
+            "id": "ap-core-2027-resp-disorders-check-3",
+            "index": 0,
+            "reason": "Repeated upper-airway collapse during sleep with continued brain breathing commands describes obstructive sleep apnea."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson accurately teaches its stated Regional mechanism slice, but it does not assess every property card with a scored checkpoint; this is acceptable because the lesson explicitly identifies written work as unsaved self-checks and does not claim comprehensive mastery.",
+          "The repeated use of the same spirometry figure on checkpoints 2 and 3 is unnecessary because those questions are answerable from their text and the figure is not relevant to their mechanisms."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-digest-processes": {
+      "input_sha256": "79df14d6198be5ec700a26a5e0a076610062df12a3860635136530bb7a5c8c42",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-digest-processes-check-1",
+            "index": 1,
+            "reason": "Localized contractions that move contents back and forth and mix them with secretions are characteristic of segmentation rather than primarily forward propulsion."
+          },
+          {
+            "id": "ap-core-2027-digest-processes-check-2",
+            "index": 2,
+            "reason": "At pH 8, assay B measures 90 units versus 0 for assay A, while fat activity is higher with bile (80 versus 25); these conclusions apply only under the stated conditions."
+          },
+          {
+            "id": "ap-core-2027-digest-processes-check-3",
+            "index": 2,
+            "reason": "Long-chain fatty acids are reassembled into triglycerides, packaged into chylomicrons, and transported into intestinal lacteals."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The applied-evidence prompt repeats the duodenal-vessel setup and introduces Vessel A/B conditions in two overlapping sentences. Consolidate the setup and explicitly state that both vessels receive the identical pancreatic-enzyme preparation, with only pH, bicarbonate, and bile differing, to improve student usability.",
+          "The written transfer task asks for routes of each product category, while its self-check criteria explicitly route glucose, amino acids, and long-chain lipids but do not separately mention short peptides or the qualification that lipid transport depends on chain length. This is not a scoring defect, but the criteria could be made more complete.",
+          "The figure and checkpoint 2 appropriately limit conclusions to the displayed synthetic assay conditions; retain that qualification wherever the figure is reused, since the plotted values are not universal enzyme optima or clinical measurements."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-immune-organization": {
+      "input_sha256": "0b2ef772c4b5c24b784d930253bae6d038174a51f2835edbde2de3c036aa66af",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-immune-organization-check-1",
+            "index": 1,
+            "reason": "The schematic identifies lymph nodes as sampling tissue-drained lymph."
+          },
+          {
+            "id": "ap-core-2027-immune-organization-check-2",
+            "index": 3,
+            "reason": "TLR recognition of a conserved microbial pattern followed by cytokine and chemokine signaling demonstrates active innate immune recognition and response."
+          },
+          {
+            "id": "ap-core-2027-immune-organization-check-3",
+            "index": 2,
+            "reason": "C3b coating is opsonization, phagocyte attraction is recruitment, and pore formation is membrane attack."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The phrase 'Skin and mucosa ... using physical structure, mucus, acidity...' could be clearer because mucus is primarily a mucosal defense, whereas intact skin provides keratinized physical and chemical barriers.",
+          "The lesson teaches several innate-cell roles (especially monocytes, macrophages, dendritic cells, and natural killer cells) without directly sampling each in a scored checkpoint. This is acceptable because the checkpoints deliberately sample concepts and do not claim comprehensive mastery.",
+          "The phrase 'inflammatory mediators widen nearby vessels' is understandable but imprecise; 'promote arteriolar vasodilation and increase permeability of nearby postcapillary venules' would be more physiologically precise."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-immune-adaptive": {
+      "input_sha256": "84d9d5c9d7cbcfa10ddd472074f0195c2c00714b3fab2e292a3004ae18522d5e",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-immune-adaptive-check-1",
+            "index": 1,
+            "reason": "170 \u00f7 25 = 6.8, so the day-45 value is about 6.8 times the day-28 value."
+          },
+          {
+            "id": "ap-core-2027-immune-adaptive-check-2",
+            "index": 1,
+            "reason": "Proteins made inside infected cells are typically presented on MHC I to CD8+ cytotoxic T cells."
+          },
+          {
+            "id": "ap-core-2027-immune-adaptive-check-3",
+            "index": 2,
+            "reason": "Variable regions determine antigen specificity, while class switching changes the heavy-chain class and retains that specificity."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson appropriately teaches only a regional adaptive-immunity slice; innate immunity, disorders, hypersensitivity subtypes, treatments, transplantation, and cancer immunotherapy are explicitly outside this lesson and require coverage elsewhere.",
+          "The three multiple-choice checkpoints sample the lesson rather than assess every property card; the unsaved written self-checks are correctly labeled as non-scored."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-digest-disorders": {
+      "input_sha256": "af67e5066b491087167a41b51c08993247aa078667d0b514f5001b6c2c8a69b5",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-digest-disorders-check-1",
+            "index": 3,
+            "reason": "The supplied structural schematic identifies the large intestine as having simple columnar epithelium with crypts and no villi."
+          },
+          {
+            "id": "ap-core-2027-digest-disorders-check-2",
+            "index": 3,
+            "reason": "The best-supported conclusion is that hepatitis B may be acute or chronic and can spread through infected blood or certain body fluids."
+          },
+          {
+            "id": "ap-core-2027-digest-disorders-check-3",
+            "index": 2,
+            "reason": "Inflamed appendix supports appendicitis, but without information about the initial blockage, its exact initiating cause remains uncertain."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The same epithelial/wall-layer diagram is attached to the hepatitis and appendicitis checkpoints even though it does not provide evidence for either question. Remove those irrelevant images or replace them with question-specific stimuli to reduce distraction.",
+          "The lesson teaches mechanisms and associations effectively, but it does not assess several individual cards with scored MC items. This is acceptable because the lesson explicitly describes written practice as unsaved self-checking and does not claim that the three checkpoints certify complete topic mastery.",
+          "The phrase \"original structural data\" in checkpoint 1 could be changed to \"supplied structural schematic\" because the figure is an instructional diagram rather than empirical or patient data."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-immune-hypersensitivity": {
+      "input_sha256": "f9e4ab5e88c017580479586cf4df05f727090ab3f89a4b6327a9d3f3d80bc72a",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-immune-hypersensitivity-check-1",
+            "index": 3,
+            "reason": "Case B involves IgG binding a fixed cell receptor and altering its function, which is Type II hypersensitivity."
+          },
+          {
+            "id": "ap-core-2027-immune-hypersensitivity-check-2",
+            "index": 0,
+            "reason": "IgE-mediated anaphylaxis results from systemic mast-cell mediator release after allergen re-exposure."
+          },
+          {
+            "id": "ap-core-2027-immune-hypersensitivity-check-3",
+            "index": 2,
+            "reason": "Antigen-specific T cells causing a delayed tissue inflammatory response characterize contact dermatitis."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The lesson is scientifically accurate and the three scored checkpoints are answerable with unambiguous keys. The figure is legible and sufficient for the referenced Case B and Case D questions.",
+          "The lesson teaches mechanism classification rather than treatments or prevention, which is appropriately disclosed as a separate scope limitation.",
+          "Some individual examples in the teaching cards, such as myasthenia gravis and Graves\u2019 disease, are not directly assessed by the three MC checkpoints; this is acceptable because the lesson does not claim that the checkpoints certify mastery of every card."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-immune-disorders": {
+      "input_sha256": "6c608182ea76cf9c9e3cc22fc24ff227f376870619ea58c4f26688d3b338a6f4",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-immune-disorders-check-1",
+            "index": 1,
+            "reason": "The table shows antibody A at 500 AU on day 49, compared with 85 AU on day 14 after the first exposure."
+          },
+          {
+            "id": "ap-core-2027-immune-disorders-check-2",
+            "index": 0,
+            "reason": "CVID primarily features inadequate antibody-mediated immunity, while SCID causes severe combined dysfunction of adaptive immune responses."
+          },
+          {
+            "id": "ap-core-2027-immune-disorders-check-3",
+            "index": 2,
+            "reason": "Graves disease involves antibodies binding the TSH receptor and mimicking TSH, stimulating thyroid activity."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The HIV description could be slightly more precise by noting that HIV entry involves CD4 plus a chemokine co-receptor, rather than implying CD4 alone is sufficient. This is an optional refinement, not a substantive defect.",
+          "The lesson appropriately limits itself to regional mechanisms and does not claim to cover State and National treatments, hypersensitivities, transplant topics, or cancer immunotherapies."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-integrated-evidence": {
+      "input_sha256": "266b4042335d077552ae37f21d1b8eb3ceb12d563e2fd0b577abf185a68d2d4a",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-integrated-evidence-check-1",
+            "index": 2,
+            "reason": "Interpreting the comparison record as Record B, the table shows a cumulative volume of 3.4 L at 3 seconds. The wording is mildly ambiguous because the figure labels records A and B but does not explicitly name one \u201ccomparison record.\u201d"
+          },
+          {
+            "id": "ap-core-2027-integrated-evidence-check-2",
+            "index": 3,
+            "reason": "At pH 8, Protein assay A has activity 0 while Protein assay B has activity 90, so B has greater activity."
+          },
+          {
+            "id": "ap-core-2027-integrated-evidence-check-3",
+            "index": 3,
+            "reason": "The table shows antibody assay units increasing from 12 on day 42 to 170 on day 45 after the second exposure."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Each checkpoint attaches all three figures, including two irrelevant figures for that question; showing only the relevant stimulus would reduce visual clutter and improve station usability.",
+          "The transfer/team-method card and several respiratory calculations are not directly sampled by the three scored MC items. This is acceptable because the lesson explicitly identifies written work as self-checked and the checkpoints as samples, not comprehensive mastery."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-advanced-respiratory": {
+      "input_sha256": "1e234da4645282f14f03cd890a6e2e210e97788689ed5430d29c72bcd08e76c3",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-advanced-respiratory-check-1",
+            "index": 3,
+            "reason": "Oxygen moves down its partial-pressure gradient from alveolar air at 100 mm Hg to incoming blood at 40 mm Hg, a 60 mm Hg gradient."
+          },
+          {
+            "id": "ap-core-2027-advanced-respiratory-check-2",
+            "index": 3,
+            "reason": "Cystic fibrosis involves thick mucus, for which airway-clearance methods are an appropriate management category."
+          },
+          {
+            "id": "ap-core-2027-advanced-respiratory-check-3",
+            "index": 0,
+            "reason": "Rising blood CO2 and falling pH most directly trigger increased ventilation to remove carbon dioxide."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "The three scored checkpoints sample diffusion, mechanism-to-management matching, and respiratory control; they do not individually assess every disorder or treatment category taught. This is consistent with the lesson's explicit sampling model and separate comprehensive exams.",
+          "The pulmonary-fibrosis treatment wording is appropriately qualified with \u201celigible,\u201d but instructors may optionally clarify that antifibrotic indications depend on the specific fibrosis diagnosis and progression pattern."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-advanced-digestive": {
+      "input_sha256": "0610f84e8f0528d168683a8de47950ab96ea198ab595477b11a5c66c1e3d533c",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-advanced-digestive-check-1",
+            "index": 3,
+            "reason": "The schematic shows the liver contributing bile to the duodenum, but swallowed food travels through the esophagus, stomach, and intestines; therefore the liver is an accessory organ."
+          },
+          {
+            "id": "ap-core-2027-advanced-digestive-check-2",
+            "index": 3,
+            "reason": "The lining schematic lists the large intestine as having simple columnar epithelium with crypts and no villi."
+          },
+          {
+            "id": "ap-core-2027-advanced-digestive-check-3",
+            "index": 1,
+            "reason": "Lactose intolerance results from low lactase activity, whereas celiac disease is an immune response to gluten that damages the small intestine."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    },
+    "ap-core-2027-advanced-immune": {
+      "input_sha256": "56db1d9512f4bd1092c19098c64d9e22ffc0fef6113dbb69b04e520d32be2dbb",
+      "blind": {
+        "answers": [
+          {
+            "id": "ap-core-2027-advanced-immune-check-1",
+            "index": 2,
+            "reason": "The supplied schematic identifies the spleen as sampling blood-borne antigens."
+          },
+          {
+            "id": "ap-core-2027-advanced-immune-check-2",
+            "index": 1,
+            "reason": "The tumor may evade CAR-T recognition by losing Q, while the healthy Q-displaying cell may be attacked on-target but off-tumor."
+          },
+          {
+            "id": "ap-core-2027-advanced-immune-check-3",
+            "index": 2,
+            "reason": "Hashimoto disease involves antibodies damaging thyroid tissue, whereas Graves disease involves antibodies stimulating the TSH receptor."
+          }
+        ]
+      },
+      "mismatches": [],
+      "critique": {
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "Checkpoints 2 and 3 attach both immune-organ and hypersensitivity schematics even though those figures are unrelated to the CAR-T and thyroid questions. This does not make the questions unanswerable, but removing the irrelevant images or attaching only relevant stimuli would improve clarity.",
+          "The Hashimoto wording that \u201cantibodies damage thyroid tissue\u201d is a simplification: Hashimoto disease involves thyroid autoantibodies and predominantly T-cell-mediated lymphocytic destruction. Consider revising it to \u201cautoimmune attack, associated with thyroid autoantibodies, damages thyroid tissue\u201d for greater precision.",
+          "The lesson covers a very broad State/Nationals treatment scope in a short estimated time. The treatment statements are appropriately framed as categories rather than protocols, but learners may benefit from a compact comparison table or explicit prioritization of high-yield distinctions."
+        ]
+      },
+      "model": "gpt-5.6-luna",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,1417 @@
+{
+ "checks": {
+  "met-2027-regional-evidence-1/met_cases": {
+   "input_sha256": "9e625bb8f1b98a8c7e097d3a9e77ee278b41bdac0f73432212831503ff2baa80",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section complies with the data-interpretation requirement: all 4 questions use the displayed case table. Whole-paper compliance with the stated 35/50 data-based questions cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:16:39.514059+00:00"
+  },
+  "met-2027-regional-evidence-1/met_heat_drought": {
+   "input_sha256": "45dd7c7f5440bfa5bd2c84b6928af4c64df4ea7b266fa455fd583c2f7052fb4c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no map, graph, image, chart, or table interpretation, which is acceptable for an individual topic section. The stated 70% whole-paper data-interpretation share cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:38.731059+00:00"
+  },
+  "met-2027-regional-evidence-1/met_environment": {
+   "input_sha256": "3f2c81991d8eba23e51cb3a869f7ab13493cc8b1fa6756affa9257f3f5337ab4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains 0 of 2 data-interpretation questions. This is not a defect by itself because the 50% requirement applies to the full paper, but the claimed whole-paper total cannot be independently verified from this section alone.",
+     "Question 39 is scientifically sound, though sustained heavy precipitation can also depend on additional factors such as precipitation efficiency and atmospheric instability; the keyed pair is still the most direct answer given the choices."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:39.105642+00:00"
+  },
+  "met-2027-regional-evidence-1/met_observations": {
+   "input_sha256": "7d1d3354b82f4f55dd9d6a1bd348045fca8ce73299cda34ed733d543c2763132",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:45.280604+00:00"
+  },
+  "met-2027-regional-evidence-1/met_precipitation": {
+   "input_sha256": "673e8739f3f7d9884f37b0c1b61b27d7a9cd4331286ffaaed74aab45c2328105",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains five questions, all based on the displayed temperature-profile chart or photograph, so it satisfies the data-interpretation emphasis locally. The whole-paper claim of 35/50 data-interpretation questions cannot be independently audited from this section alone.",
+     "The precipitation profiles and keys are scientifically consistent under the explicitly stated idealized assumptions: A produces snow, B sleet, C freezing rain, and D rain. The profile chart has clear axes, units, labels, and values.",
+     "The cloud-photo item appropriately asks only about visible structure; the keyed anvil-spreading cumulonimbus feature is supported by the displayed pixels and does not require inferring unseen motion."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:47.053213+00:00"
+  },
+  "met-2027-regional-evidence-1/met_lightning_safety": {
+   "input_sha256": "ef1f72454b7e9dac15f563d274fb53cfa3e5dd2cb5d3283ab3b3e4d7553465d8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no map, graph, image, chart, or table interpretation; this is acceptable only because the 50-question paper profile states that 35 questions elsewhere are data-interpretation questions. That whole-paper claim cannot be independently verified from the supplied section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:43.512276+00:00"
+  },
+  "met-2027-regional-evidence-1/met_rain_impacts": {
+   "input_sha256": "e7cf89c948b646fe3e95bba6c3828a0a9236e8c69fe4045d3003c22297b44a09",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains 3 of 5 data-interpretation questions (60%) and therefore meets the 50% threshold at section level. The whole-paper 35/50 claim cannot be independently audited from this section alone, although it is stated in the supplied profile."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:15:18.873563+00:00"
+  },
+  "met-2027-regional-evidence-1/met_profiles": {
+   "input_sha256": "ded3c0db3dda06726e55b7f58c417becce9f6a62de5cf6c20dcf9b6903e71323",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four items in the provided met_profiles section genuinely interpret the supplied St\u00fcve profile or hodograph. The provided whole-paper profile reports 35 of 50 questions as data-interpretation questions (70%), satisfying the at-least-50% requirement, though the other sections were not independently reviewed here."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:49.742842+00:00"
+  },
+  "met-2027-regional-evidence-1/met_radar_satellite": {
+   "input_sha256": "786634a185c8ef4cc0bec63aac8488ebb70a386decdd99414c3233c21d5003d3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All seven items are scientifically keyed and internally consistent. Positions 5\u20137 interpret the supplied radar grid, and positions 33\u201335 interpret the supplied satellite panels; position 36 is appropriately conceptual rather than a weather-data interpretation. The supplied whole-paper profile reports 35/50 data-interpretation questions, but that total cannot be independently verified from this section alone.",
+     "No restricted State/Nationals-only topics, coordinate-convention errors, hodograph issues, radial-velocity errors, unsupported tornado inference, unit defects, or arithmetic problems were found."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:55.370602+00:00"
+  },
+  "met-2027-regional-evidence-1/met_thunderstorms": {
+   "input_sha256": "c2ad5c45420c8751a61e53d1cd00fdfec7b62bf0705749de7298e749729d4bfb",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This excerpt contains 1 of 3 data-interpretation questions (33.3%). The whole-paper profile claims 35 of 50 (70%), but compliance with the 50% rule cannot be independently verified from the other sections not shown.",
+     "For item 17, replace \u201cobservation time\u201d with \u201cinterval ending time\u201d to match the table header and preceding-30-minute chart description."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:03.364230+00:00"
+  },
+  "met-2027-regional-evidence-1/met_tropical": {
+   "input_sha256": "6089dbe5fb3e86d9e8d30dd862f7da9e86a1b84e1382c94c38b94908045c5036",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four reviewed questions are supported by the displayed synthetic chart/table and genuinely require weather-data interpretation. The section is scientifically and arithmetically consistent, and no prohibited regional-only topics or student-visible answer leakage were identified. Whole-paper data-interpretation compliance is accepted from the supplied profile but cannot be independently audited from this four-question section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:01.201813+00:00"
+  },
+  "met-2027-regional-evidence-1/met_winds_tornadoes": {
+   "input_sha256": "d0adb25f6d0c19640f23786bd0303ce58290f9deaa94ec1bdc7cdc78c0cdba06",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Question 42 is scientifically acceptable, but \u201ccompact\u201d could suggest the more specific term \u201cmicroburst.\u201d Consider wording such as \u201cA downdraft reaches the ground and spreads out, producing divergent damaging winds\u201d if only \u201cdownburst\u201d is intended.",
+     "The section contains one data-interpretation question and two conceptual questions; this is acceptable because the 50% interpretation requirement applies to the full paper, whose supplied profile reports 35 of 50 questions as data-based."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:05.633584+00:00"
+  },
+  "met-2027-regional-evidence-1/met_winter": {
+   "input_sha256": "d293b164212bb0f593725a5aba994c4fa31d9ca2a3f2955e90bb27aed671e545",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Reviewed positions 25\u201328 only; no defects were found in the supplied winter section. The figure provides sufficient visible axes, units, wind direction, lake dimensions, and tabulated observations. The supplied whole-paper profile reports 35 of 50 questions as data-interpretation questions (70%), satisfying the at-least-50% requirement, but other sections were not independently reviewed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:06.896795+00:00"
+  },
+  "met-2027-regional-evidence-2/met_cases": {
+   "input_sha256": "d75a781bc18093438beef10e8146f5e0cb3a5118be0c3a16a409fdf6d4eb319a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:16:39.029905+00:00"
+  },
+  "met-2027-regional-evidence-2/met_environment": {
+   "input_sha256": "7b9567b81a36f7ac7d3e3c31e7d874e80a164e1c968f050d9b6cf279547ca26b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Positions 38\u201339 are appropriately within the regional scope and contain no restricted State/Nationals-only material. Their cited jet-stream source is broader and not especially well matched to the specific cap/orographic-lifting concepts, so a more directly relevant NOAA source could improve documentation.",
+     "The supplied whole-paper profile reports 35 of 50 questions as data-interpretation questions (70%), satisfying the at-least-half requirement; the provided section itself contains two valid conceptual questions and no figures."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:10.963532+00:00"
+  },
+  "met-2027-regional-evidence-2/met_heat_drought": {
+   "input_sha256": "bdfdd87d8ad9de0dadf3fc95efbad0917bc9fa45a195d8db33b44e60bd955fc6",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no map, graph, image, chart, or table interpretation. That is acceptable for an individual topic section only if the whole paper's stated 35 of 50 data-interpretation questions is accurate; the aggregate requirement cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:11.611544+00:00"
+  },
+  "met-2027-regional-evidence-2/met_lightning_safety": {
+   "input_sha256": "235458212244cba7b3b210ad39aca158369bc80b248448e2f40c2b5e4bffb39b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no weather-data interpretation items, but the supplied whole-paper profile reports 35 of 50 questions (70%) as data-interpretation questions, satisfying the Division B requirement."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:12.827860+00:00"
+  },
+  "met-2027-regional-evidence-2/met_observations": {
+   "input_sha256": "d28d12564f21ffad5072d7ce188bd5e3dd799d34d64b0df0899e783cc8ae9a09",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four questions in this section directly interpret the supplied surface-observation table or METAR, so this section satisfies the data-interpretation emphasis. The SLP decoding convention for code 124 yielding 1012.4 hPa is standard and scientifically consistent.",
+     "Question 4 appropriately treats the temperature/dew-point contrast as evidence for a candidate boundary rather than proof of a cold front; station locations, wind changes, and time evolution are correctly identified as needed additional evidence."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:16.834121+00:00"
+  },
+  "met-2027-regional-evidence-2/met_precipitation": {
+   "input_sha256": "2e348511365b6fb981c02518b0e9d49e53be1ae54db386b8d4b70433589dc153",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All five supplied questions interpret the displayed temperature-profile graph or photograph, so this section satisfies the data-interpretation emphasis independently of the unshown sections.",
+     "The profile-based precipitation keys, layer interpretations, units, scoring criteria, and displayed coordinate conventions are scientifically consistent under the explicitly stated idealized assumptions.",
+     "The photograph question appropriately asks only for a visible structural feature and does not infer motion or guarantee a tornado."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:47.663504+00:00"
+  },
+  "met-2027-regional-evidence-2/met_profiles": {
+   "input_sha256": "520598d83a053c3f2d55ff63fdace726e7cdb02a5e9da0fbd39ff9bc62bbb0ab",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:25.081667+00:00"
+  },
+  "met-2027-regional-evidence-2/met_radar_satellite": {
+   "input_sha256": "d1d6f3ef78ad8977a5b19019fa7990f444f3448485ce8c669d115deac3518b09",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The reviewed section contains 5 of 7 questions that directly interpret the supplied radar or satellite data; the two conceptual satellite questions are not being counted as data-interpretation items, which is appropriate. All reviewed content remains within Division B regional restrictions."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:46.263692+00:00"
+  },
+  "met-2027-regional-evidence-2/met_rain_impacts": {
+   "input_sha256": "f560d8cf97779f08ce015eaaa7920c956c706a1f5254a1087eb40b457461a65a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is compliant with the data-interpretation requirement: Questions 18\u201320 directly use the displayed table/graph, while Questions 44\u201345 are valid conceptual items. For maximum clarity with synthetic data, Question 18 could say \u201clargest listed gust\u201d instead of \u201chighest measured gust,\u201d although the figure and label make the intended interpretation clear.",
+     "All arithmetic, units, visible evidence, level restrictions, and independent two-point rubric criteria are correct."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:15:24.865801+00:00"
+  },
+  "met-2027-regional-evidence-2/met_thunderstorms": {
+   "input_sha256": "f3919a6fddd160a145fe6a66b90645ed3fdab3304f64efc3c0171317d073365e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:30.702534+00:00"
+  },
+  "met-2027-regional-evidence-2/met_tropical": {
+   "input_sha256": "0ebdc5ba8f7e906c8bed68853a460c1ec5df8f3e09c80539ea49514ae43ecc8c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four questions appropriately interpret the displayed synthetic graph/table. Questions 2\u20134 use the same dataset and could be diversified for broader assessment coverage, but this is an optional improvement, not a defect."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:33.421346+00:00"
+  },
+  "met-2027-regional-evidence-2/met_winds_tornadoes": {
+   "input_sha256": "a3af7b658d4c8efd4bf1e2bb2bdd8a0d592024be05a7109ecdaf82861500ad7e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This supplied topic section contains 1 of 4 questions based on displayed weather data (25%). The whole-paper profile reports 35 of 50 data-interpretation questions (70%), so paper-wide compliance cannot be independently verified from this section alone.",
+     "Question 42 could be slightly more precise by distinguishing a downburst from a microburst using a stated spatial scale; the keyed broad term is scientifically acceptable given the available choices.",
+     "For Question 8, the figure and stem provide sufficient coordinate conventions and evidence: row 2, columns 1\u20132 contain the velocity couplet and low correlation coefficient, while the separate low-CC control appropriately prevents low CC alone from proving a tornado."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:55.635951+00:00"
+  },
+  "met-2027-regional-evidence-2/met_winter": {
+   "input_sha256": "ad15128e3990e6ce191297866dc1ca0641f47aeae8b89fb51576b69319f0943e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four questions genuinely interpret the displayed synthetic lake map or observation table, contributing appropriately to the paper\u2019s overall data-interpretation requirement. The fetch, downwind shore, blizzard-threshold assessment, and ice-cover inference are scientifically and arithmetically sound. The figure clearly provides orientation, units, wind direction, and the continuous three-hour evidence needed for item 27."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:52.639308+00:00"
+  }
+ },
+ "history": [
+  {
+   "key": "met-2027-regional-evidence-1/met_heat_drought",
+   "input_sha256": "b4d1a7ba95f110d20a8f3ce1f5759268c3eb0be1a59ed5fe52bffea0324cef9c",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_cases",
+   "input_sha256": "51519591ee4b1f38c12653f77bbb42b3adcae4633e84999b91e5f596b5e3eb72",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_lightning_safety",
+   "input_sha256": "e4f15674eba00c134f717096475c0123ba4465a841b48887dab7ffbcfec73013",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_observations",
+   "input_sha256": "29a9a69da290dceac0eb2c3ecfb9f9c499ceca823813d9255973aecc5271b518",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_profiles",
+   "input_sha256": "b1ac82056633a65e6838f9bba55459336320b51b037d07784e166292b6b00546",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_radar_satellite",
+   "input_sha256": "ebe30fa08ac374b4d7a5561636ff1e10c2c4de410d48de830bde3c2069154582",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_rain_impacts",
+   "input_sha256": "d854a81d29ba1525931acd690aee5eff9fcbda6bfb5b9a087d4ae1651fefd540",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_thunderstorms",
+   "input_sha256": "f74e499cd2151b3593fb8a335f6c88d476cc6938b650b3e2228f674bb23afd16",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_tropical",
+   "input_sha256": "ce9afdd5aad35805dd2d658ada73a9ab0f44c00c2e3b66938c670d39de79ccb4",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winds_tornadoes",
+   "input_sha256": "51b5b3909dbc903036d683211612ea10a6e62c7c91c171ea40c18031c383bcd9",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winter",
+   "input_sha256": "cb40fc74e9182218ae6034cc004878dca9257d68e3746dd2d7075539b91c86e8",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "33dd36d2a389b54f48eedb7b525c7edf4c81152ca6b7ed82481a52c1733e635d",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_environment",
+   "input_sha256": "f247cf32e083bbfd4df7d206e90d074e623066c1779480211c84ca6def003332",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_environment",
+   "input_sha256": "4b4a0bbef99fe49354d6520f8d01b900cf9d8c86dc9cc0d0934a412a2ddbaeee",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_heat_drought",
+   "input_sha256": "90ccf9ef39cbd9f4450dd7462af3aeab5482ae5a18aa230d48fd17c196d9bb1b",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_lightning_safety",
+   "input_sha256": "1385101d48e6aa70973787c0b4d6e34c98a9e7af36fda5bf14cb973e8c2f0331",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_observations",
+   "input_sha256": "f9792c7b1b4d3f18690d9aa0c7dd3268d862009af874b518c353f94c06056562",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_precipitation",
+   "input_sha256": "2bbc0d5fdbdd427920dd8ca6974f669bf56b7752b02bc7e7a71379819e453cf5",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_precipitation",
+   "input_sha256": "3b8aa8eea3026d4650f77eb014d9cbf55c8979c9c67d8d05b11082d9de6477fa",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_rain_impacts",
+   "input_sha256": "3d1477a1b13f25ebefaf1e0d369f453744ba2c180d714d5cc824610e5a89f15e",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_thunderstorms",
+   "input_sha256": "9806da7dbcca2499affdedca4ae272221cd745b5bd2ef116deff93ad3676d4b4",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_radar_satellite",
+   "input_sha256": "c665e427e7d807df3e1aadc79d6e00a824dfb39af1f8c6f0ff017f2121c37e1a",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_rain_impacts",
+   "input_sha256": "d854a81d29ba1525931acd690aee5eff9fcbda6bfb5b9a087d4ae1651fefd540",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 19,
+      "issue": "The rainfall values needed for the exact total are not numerically displayed. The graph has 5-mm tick spacing and no data labels, so values such as 14, 32, and 8 mm must be estimated from bar heights. Exact-answer scoring with a 0.05 tolerance is not adequately supported by the displayed pixels.",
+      "suggested_fix": "Add numerical labels to each rainfall bar or include a rainfall column in the visible table. Alternatively, permit an explicitly stated graph-reading tolerance."
+     },
+     {
+      "position": 20,
+      "issue": "The keyed 32-mm maximum and resulting 64 mm/hour rate require extracting an exact value from an unlabeled bar whose top lies between the y-axis ticks. This creates avoidable ambiguity for both the setup criterion and the final numeric value.",
+      "suggested_fix": "Display the rainfall values directly on the graph or in the table, or define an acceptable graph-reading range and adjust the numeric scoring accordingly."
+     }
+    ],
+    "warnings": [
+     "The section otherwise satisfies the regional restrictions: it does not use Skew-T diagrams, LCL, CAPE, or IDF/return-period analysis; all five questions concern permitted heavy-rain and runoff material; and three of five questions directly interpret the displayed storm data."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:39.477498+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winds_tornadoes",
+   "input_sha256": "51b5b3909dbc903036d683211612ea10a6e62c7c91c171ea40c18031c383bcd9",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 8,
+      "issue": "The item is marked data_interpretation=false even though it requires students to interpret the displayed reflectivity, radial-velocity, and correlation-coefficient products for region R.",
+      "suggested_fix": "Set data_interpretation=true and include this item in the paper's data-interpretation count. The keyed science and rubric are otherwise sound: radar may support a tornado/debris interpretation but cannot establish an EF rating, which requires surveyed damage indicators, degrees of damage, and construction context."
+     },
+     {
+      "position": 8,
+      "issue": "The radar figure's bottom annotations overlap the x-axis labels and each other, reducing readability of the radial-velocity convention and the explanation identifying regions R and S.",
+      "suggested_fix": "Move the explanatory caption below the plots or into a clearly separated legend, and retain the explicit statements that velocity is radial, positive is away from the radar, the radar is south of the grid, and north is up."
+     }
+    ],
+    "warnings": [
+     "The section contains one genuine data-interpretation question out of three, but the supplied whole-paper profile reports 33 of 50 questions (66%), so the full-paper 50% requirement is met if that profile is accurate.",
+     "For position 42, 'downburst' is correct and appropriately keyed. A compact downburst could more specifically be called a microburst; if open-ended credit is ever added, accept microburst as a subtype.",
+     "Positions 8 and 43 correctly avoid inferring an EF rating from radar alone and do not treat low correlation coefficient alone as proof of a tornado. The radial-velocity convention and grid orientation are adequately stated in the displayed figure."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:09.127749+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winter",
+   "input_sha256": "cb40fc74e9182218ae6034cc004878dca9257d68e3746dd2d7075539b91c86e8",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 25,
+      "issue": "The synthetic lake map and observation table are not explicitly labelled as synthetic in the student-visible image. The metadata/alt text says they are synthetic training data, but that is not visible student content under the stated audit standard.",
+      "suggested_fix": "Add a visible label such as \u201cSYNTHETIC TRAINING DATA \u2014 NOT OPERATIONAL OBSERVATIONS\u201d to the figure/table image."
+     }
+    ],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:18.923739+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_thunderstorms",
+   "input_sha256": "f74e499cd2151b3593fb8a335f6c88d476cc6938b650b3e2228f674bb23afd16",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This supplied section contains 1 of 3 data-interpretation questions; the whole-paper requirement cannot be independently verified from this section alone. The provided whole-paper profile reports 33 of 50 (66%), which satisfies the requirement if accurate.",
+     "The rainfall bar chart is not needed to answer Question 1, although the accompanying synthetic table directly supplies the relevant gust and hail evidence."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:48.704638+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_precipitation",
+   "input_sha256": "3b8aa8eea3026d4650f77eb014d9cbf55c8979c9c67d8d05b11082d9de6477fa",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 16,
+      "issue": "The phrase \"surface temperature alone would not distinguish it from the sleet case\" is potentially ambiguous because the plotted surface temperatures are different (-2 \u00b0C for C and -4 \u00b0C for B). The intended scientific point is that merely knowing the surface is subfreezing does not distinguish freezing rain from sleet; the precipitation type depends on the depth and temperature structure of the lower layer.",
+      "suggested_fix": "Replace the phrase with: \"Explain why knowing only that the surface temperature is below 0 \u00b0C would not distinguish it from the sleet case.\""
+     }
+    ],
+    "warnings": [
+     "The four supplied questions are all genuine weather-data interpretation questions and use the displayed synthetic profiles appropriately. Their keys, profile classifications, units, and two-independent-criteria rubrics are otherwise scientifically consistent. The declared whole-paper data-interpretation share is 33/50 (66%), which satisfies the at-least-half requirement, but that declaration cannot independently verify questions not included in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:46.433529+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_profiles",
+   "input_sha256": "8ac5f3a6bde4a306f217eae522318c82e937e48da62d5ff357091bf0de388d11",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_rain_impacts",
+   "input_sha256": "3d1477a1b13f25ebefaf1e0d369f453744ba2c180d714d5cc824610e5a89f15e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section is internally consistent: the visible synthetic figure supports the data questions, and the calculations 35+16+34+8 = 64 mm and 34/0.5 = 68 mm/hour are correct.",
+     "This review directly verifies only the provided met_rain_impacts section; the whole-paper data-interpretation share and other sections were not independently inspected."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:52.143102+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_thunderstorms",
+   "input_sha256": "9806da7dbcca2499affdedca4ae272221cd745b5bd2ef116deff93ad3676d4b4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:57.589821+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_tropical",
+   "input_sha256": "4d2b5319db3d5951900cc7081656daced6b14bf0547e22ca44be3b5bed5b52a9",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_winter",
+   "input_sha256": "72c5d317d69072b911f1ada8e43d634262945c877ab268dc031ffb0e8668c146",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_winds_tornadoes",
+   "input_sha256": "1fd459ec4ec9a5d4fd57823f48e4e594839a5fdbb132c7cae194c0c7e7d19688",
+   "result": {
+    "passed": false,
+    "errors": [
+     "ModelProviderError"
+    ]
+   }
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "33dd36d2a389b54f48eedb7b525c7edf4c81152ca6b7ed82481a52c1733e635d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 29,
+      "issue": "The private source metadata is internally inconsistent: the figure and verified scenario data are for Helene (2024), but spec, science_source, and reference_source point to the Ian (2022) report. The keyed calculation itself is correct for the visible Helene table: 120 \u00d7 1.15078 = 138.1 mph.",
+      "suggested_fix": "Replace the Ian URLs in the item metadata with the Helene post-storm report URL, or revise the figure and supplied data to use Ian consistently."
+     },
+     {
+      "position": 30,
+      "issue": "The same private source-metadata mismatch identifies Ian while the visible figure and key use Helene (120 kt and 60 kt). The calculation and independent two-point rubric are otherwise correct: (120 \u2212 60) / 120 \u00d7 100 = 50.0%.",
+      "suggested_fix": "Use the Helene report consistently in spec, science_source, and reference_source metadata."
+     },
+     {
+      "position": 31,
+      "issue": "The same private source-metadata mismatch identifies Ian while the visible figure, supplied data, and answer use Helene. The stem, answer, and independent rubric criteria are scientifically appropriate.",
+      "suggested_fix": "Use the Helene report consistently in the private source metadata."
+     },
+     {
+      "position": 32,
+      "issue": "The same private source-metadata mismatch identifies Ian while the visible figure and keyed option describe Helene. The keyed statement is otherwise supported by the displayed table and is scientifically correct.",
+      "suggested_fix": "Use the Helene report consistently in the private source metadata."
+     }
+    ],
+    "warnings": [
+     "The visible section contains four relevant weather-data interpretation questions based on the displayed table, and the supplied whole-paper profile reports 33 of 50 data-interpretation questions, satisfying the 50% requirement if that profile is accurate.",
+     "No restricted State/Nationals-only content, diagram-coordinate issue, radar interpretation issue, or unsupported historical-memory demand appears in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:30.187013+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_profiles",
+   "input_sha256": "b1ac82056633a65e6838f9bba55459336320b51b037d07784e166292b6b00546",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains four weather-data interpretation questions, but the whole-paper 50% interpretation requirement cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:15.498302+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_radar_satellite",
+   "input_sha256": "ebe30fa08ac374b4d7a5561636ff1e10c2c4de410d48de830bde3c2069154582",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section is scientifically and arithmetically consistent. Radar coordinates, radial-velocity sign convention, reflectivity/CC interpretation, and satellite brightness-temperature ordering are correctly keyed.",
+     "Position 35 is marked data_interpretation=false even though it uses the supplied visible-channel figure and its local-midnight context; this is a metadata classification issue, not a student-facing defect.",
+     "Position 36 is conceptual rather than an interpretation of displayed water-vapor data; its attached satellite figure is not needed, but the item is correctly marked data_interpretation=false.",
+     "The whole-paper claim of 33/50 data-interpretation questions cannot be independently verified from this topic section alone; no defect is inferred because the supplied profile asserts it."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:28.758340+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "33dd36d2a389b54f48eedb7b525c7edf4c81152ca6b7ed82481a52c1733e635d",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 31,
+      "issue": "The stem refers to a headline but does not state the actual claim being evaluated. Students must infer that the headline applies the 120 kt peak value to the later inland observation, creating avoidable ambiguity.",
+      "suggested_fix": "State the claim explicitly, for example: \"A headline says that Helene had maximum sustained winds of 120 kt at about 0900 UTC while inland. Evaluate this claim using both supplied estimates and their stage/time labels.\""
+     },
+     {
+      "position": 29,
+      "issue": "The private source metadata is internally inconsistent: the visible figure and verified data concern Helene, but spec/science_source/reference_source fields point to the Ian post-storm report. The keyed calculation is correct for the displayed Helene data, but the provenance could cause audit or answer-key errors.",
+      "suggested_fix": "Replace the Ian URLs in spec, science_source, and reference_source with the Helene post-storm-report URL, or clearly identify Ian as an unrelated comparison source if it is intentionally retained."
+     }
+    ],
+    "warnings": [
+     "The displayed table is relevant weather data and all four questions interpret it, so this section supports the whole-paper requirement that at least half of the questions use displayed data.",
+     "Position 29 is arithmetically correct: 120 x 1.15078 = 138.0936 mph, which rounds to 138.1 mph.",
+     "Position 30 is correct: (120 - 60) / 120 x 100 = 50.0%.",
+     "Position 32 is scientifically and pedagogically appropriate for the supplied table; 120 kt is a maximum 1-minute sustained wind estimate at the stated time, not a value guaranteed at every location.",
+     "The questions use a permitted regional topic and do not introduce restricted State/Nationals-only material. The figure is clearly labelled as supplied case data, so no historical memorization is required."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:57.315304+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winds_tornadoes",
+   "input_sha256": "51b5b3909dbc903036d683211612ea10a6e62c7c91c171ea40c18031c383bcd9",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 8 genuinely interprets the displayed radar reflectivity, radial velocity, and correlation-coefficient products, so its metadata field \"data_interpretation\": false is inconsistent and should be corrected to true. The supplied section contains 1 of 3 data-interpretation questions; this does not by itself violate the whole-paper 50% requirement because the whole-paper profile reports 33 of 50."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:01:16.873962+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_winds_tornadoes",
+   "input_sha256": "1fd459ec4ec9a5d4fd57823f48e4e594839a5fdbb132c7cae194c0c7e7d19688",
+   "result": {
+    "passed": true,
+    "errors": [
+     {
+      "position": 8,
+      "issue": "The metadata incorrectly marks this as \"data_interpretation\": false even though the question requires interpretation of the displayed reflectivity, radial-velocity, and correlation-coefficient products.",
+      "suggested_fix": "Set data_interpretation to true. The stem and figure provide sufficient visible evidence for the requested conclusion."
+     }
+    ],
+    "warnings": [
+     "The figure's explanatory text and x-axis labels overlap near the bottom edge, which may slightly reduce readability; improve spacing in a production version.",
+     "For additional precision, position 43 could explicitly refer to radar's radial-velocity component rather than only a motion component sampled aloft.",
+     "The supplied whole-paper profile reports 33 of 50 questions as data-interpretation questions (66%), satisfying the at-least-half requirement; that paper-level claim cannot be independently checked from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:55.772179+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_profiles",
+   "input_sha256": "8ac5f3a6bde4a306f217eae522318c82e937e48da62d5ff357091bf0de388d11",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:40.127228+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_radar_satellite",
+   "input_sha256": "c665e427e7d807df3e1aadc79d6e00a824dfb39af1f8c6f0ff017f2121c37e1a",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The radar figure\u2019s bottom caption and x-axis labeling are somewhat crowded and overlap visually; increase spacing or move the explanatory caption below the plot for improved readability.",
+     "For position 7, wording such as \"strongest evidence consistent with a tornadic debris signature\" would further emphasize that radar evidence alone does not prove a tornado. The current key appropriately avoids claiming certainty.",
+     "The section itself satisfies the data-interpretation emphasis: 5 of 7 listed questions are explicitly marked as data interpretation. The claimed whole-paper total of 33 of 50 cannot be independently re-audited from this section alone, but it is consistent with the supplied whole-paper profile."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:58.276484+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_heat_drought",
+   "input_sha256": "b4d1a7ba95f110d20a8f3ce1f5759268c3eb0be1a59ed5fe52bffea0324cef9c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains 0 of 2 data-interpretation questions and has no displayed maps, graphs, images, charts, or tables. This is acceptable only because the supplied whole-paper profile reports 33 of 50 questions (66%) as data-interpretation questions; that claim cannot be independently verified from this section alone.",
+     "Item 46's energy-partition mechanism is scientifically correct under the stated same-available-energy assumption. Item 47 appropriately awards its two points through independent criteria for humidity's effect on evaporation and consideration of a relevant heat index, condition, or exposure factor."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:03.390838+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_environment",
+   "input_sha256": "f247cf32e083bbfd4df7d206e90d074e623066c1779480211c84ca6def003332",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All three visible questions are conceptual rather than interpretations of maps, graphs, images, charts, or tables. This is acceptable only if the full 50-question paper actually contains at least 25 qualifying data-interpretation questions; the supplied whole-paper profile claims 33, but those other questions were not provided for independent verification.",
+     "The cited NOAA Jetstream source is not clearly specific to drylines or terrain-forced precipitation. Consider using sources directly supporting those concepts, although this does not create a scoring defect because the necessary information is contained in the question stems."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:31.045440+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_cases",
+   "input_sha256": "51519591ee4b1f38c12653f77bbb42b3adcae4633e84999b91e5f596b5e3eb72",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Positions 29\u201332 are scientifically and arithmetically correct, and the supplied table provides the data needed for each question. The four questions are somewhat repetitive because they reuse the same two observations, but this is an optional editorial improvement rather than a defect.",
+     "The whole-paper requirement that at least 50% of questions interpret displayed weather data cannot be independently re-audited from this topic section alone; the supplied whole-paper profile reports 33 of 50 (66%), which satisfies the requirement if accurate."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:03.983649+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_lightning_safety",
+   "input_sha256": "e4f15674eba00c134f717096475c0123ba4465a841b48887dab7ffbcfec73013",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The three items in this provided topic section do not interpret displayed weather data, but the supplied whole-paper profile reports 33 of 50 questions as data-interpretation questions (66%). Compliance with the 50% whole-paper requirement cannot be independently verified from this section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:08.468770+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_observations",
+   "input_sha256": "29a9a69da290dceac0eb2c3ecfb9f9c499ceca823813d9255973aecc5271b518",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "Position 4 is scientifically acceptable, but the table provides no station locations, so \u201cpropose a boundary\u201d can only mean a conceptual boundary between contrasting observation groups rather than a geographic front location. Consider revising the stem to make that limitation explicit.",
+     "The supplied section contains four data-interpretation questions, but the required 50% threshold applies to the complete paper. The provided whole-paper profile reports 33/50 data-interpretation questions (66%), which satisfies the requirement; the other sections were not independently reviewed here."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:09.954899+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_profiles",
+   "input_sha256": "5c66d4424f65d5eb93d9536ed66c5249692170f917581e02b819e62f2ecc3c22",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:13.605515+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_precipitation",
+   "input_sha256": "3b8aa8eea3026d4650f77eb014d9cbf55c8979c9c67d8d05b11082d9de6477fa",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains four questions, all genuinely based on interpreting the displayed synthetic temperature\u2013height profiles; whole-paper compliance with the 50% data-interpretation requirement cannot be independently rechecked from this section alone, although the provided whole-paper profile reports 33/50.",
+     "The precipitation classifications and rubrics are scientifically consistent with the explicitly stated idealized assumptions. Profile B has melting aloft followed by refreezing in a deep subfreezing lower layer; Profile C has a warm layer followed by only a shallow subfreezing surface layer; Profile D remains above freezing at the surface; and Profile A remains below freezing throughout.",
+     "Axes, units, profile labels, temperatures, heights, and the 0 \u00b0C reference line are visibly displayed. No prohibited State/Nationals-only topic appears."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:35.556319+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_radar_satellite",
+   "input_sha256": "217e0d325572f5e3cd501f8fd1db14ae27e3e3a27f7a336f7ac16d146167e1c8",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains seven questions, six of which directly interpret displayed radar or satellite data; the whole-paper 66% data-interpretation claim cannot be independently verified from this section alone, but no contradiction is evident in the provided whole-paper profile.",
+     "Question 3 appropriately treats the radar evidence as supportive rather than conclusive: low correlation coefficient alone does not establish a tornado."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:17.638967+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_rain_impacts",
+   "input_sha256": "fc816e6fb777b291d497a60ff8788dd85b50f3af4f3544ea14b768eb930d819c",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:01:06.920363+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_tropical",
+   "input_sha256": "ce9afdd5aad35805dd2d658ada73a9ab0f44c00c2e3b66938c670d39de79ccb4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T04:59:53.961618+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_thunderstorms",
+   "input_sha256": "fbfb1de3fe223fa0343024d904327acc38d64da68f28ef9f2d11f27d27854ec2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The supplied section contains 1 of 3 questions based on displayed weather data; this is acceptable only if the whole paper's stated 33/50 data-interpretation count is accurate. The other sections were not provided for independent verification.",
+     "Question 17 uses \u201cobservation time\u201d while the table labels the values as interval endings and the figure describes preceding 30-minute intervals. The intended answer remains unambiguous, but \u201cinterval ending at\u201d would be slightly clearer."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:34.879791+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winds_tornadoes",
+   "input_sha256": "d5469a626d7e720bb7b458fae4b4e59fed11bb545f4c38527000f7eeadf72279",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 8,
+      "issue": "The stem refers to \u201cregion R,\u201d but the displayed radar figure does not label a region R or otherwise explicitly identify which cells constitute that region. The figure contains multiple notable features, including a central velocity couplet/low-correlation area and a separate low-correlation control cell, creating avoidable ambiguity about the evidence being evaluated.",
+      "suggested_fix": "Label the intended central feature as region R directly on all relevant radar panels, or define it in the stem using displayed coordinates, such as rows 2, columns 1\u20132. Retain the separate low-correlation control cell only if its purpose is made explicit."
+     },
+     {
+      "position": 8,
+      "issue": "The item is marked data_interpretation=false even though it requires interpretation of a displayed synthetic radar image and its reflectivity, radial velocity, and correlation-coefficient fields. This conflicts with the event requirement and the paper profile's data-interpretation accounting.",
+      "suggested_fix": "Mark the item as data_interpretation=true and count it among the weather-data interpretation questions."
+     }
+    ],
+    "warnings": [
+     "The supplied section contains one genuine weather-data interpretation question out of three; the whole-paper profile claims 33 of 50 questions meet the 50% requirement, but the unseen sections cannot be independently audited from this excerpt.",
+     "Question 8 is scientifically keyed appropriately: radar can support a tornado/debris interpretation but cannot establish an EF4 rating, and EF ratings require surveyed damage indicators, degrees of damage, and construction/context. The low correlation coefficient alone is not sufficient.",
+     "Question 42 is acceptable as keyed. A downburst is the supported mechanism; \u201ccompact\u201d could suggest a microburst, but no size threshold is supplied, so requiring the narrower subtype would be unjustified.",
+     "Question 43 has appropriate independent criteria and correctly distinguishes radar-observed motion from damage-based EF classification."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:19.904721+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_winter",
+   "input_sha256": "bf4d0a7edf9c597917a2e60b6798c834001c013a1673017e6fb30d0414d82cc0",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:01:22.228992+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "b978a68ac3ab06019e9992a04d0d7486c34b4d53d63c32a4ab383c229f296f58",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The four questions in this section all genuinely interpret the displayed supplied-data table, satisfying the data-interpretation requirement for this section. Arithmetic, units, historical case values, answer keys, and independent partial-credit criteria are correct."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:19.272020+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_environment",
+   "input_sha256": "4b4a0bbef99fe49354d6520f8d01b900cf9d8c86dc9cc0d0934a412a2ddbaeee",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:34.627567+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_heat_drought",
+   "input_sha256": "90ccf9ef39cbd9f4450dd7462af3aeab5482ae5a18aa230d48fd17c196d9bb1b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no weather-data interpretation, which is acceptable for an individual topic section because the 50% requirement applies to the complete paper. The claimed whole-paper count of 33/50 cannot be independently verified from this excerpt alone.",
+     "Question 47's wording is scientifically sound, though 'baseline and timescale' could be clarified as an appropriate climatological comparison and a relevant period of moisture deficit."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:36.736144+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_lightning_safety",
+   "input_sha256": "1385101d48e6aa70973787c0b4d6e34c98a9e7af36fda5bf14cb973e8c2f0331",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains no map, graph, image, chart, or table interpretation items; this is acceptable for a topic section, but the whole-paper 50% data-interpretation requirement cannot be independently verified from the supplied section alone."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:39.335745+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_observations",
+   "input_sha256": "f9792c7b1b4d3f18690d9aa0c7dd3268d862009af874b518c353f94c06056562",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is fully supported by the supplied synthetic table/figure: all four questions require interpretation of displayed weather data, and the full-paper profile reports 33 of 50 questions (66%) as data interpretation, exceeding the 50% requirement.",
+     "The station-pressure key is correct: code 124 decodes to 1012.4 hPa under standard sea-level-pressure coding.",
+     "The METAR key is correct: 22025G35KT indicates a sustained wind of 25 kt with a 35 kt gust; the question appropriately asks only for sustained speed.",
+     "Question 3 is scientifically acceptable because stations A and B are both warmer and have substantially higher dew points than C and D. \u201cMoister\u201d is interpreted through dew point, not relative humidity.",
+     "Question 4 appropriately limits the conclusion to a candidate boundary. Without station locations or temporal observations, the table cannot uniquely establish a cold front; the two independent rubric criteria are suitable for partial credit.",
+     "The figure clearly labels the observations as synthetic, distinguishes Fahrenheit surface-table temperatures from Celsius METAR temperatures, and states that wind direction is from the named compass point. No prohibited State/Nationals-only material appears."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:43.701556+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_precipitation",
+   "input_sha256": "2bbc0d5fdbdd427920dd8ca6974f669bf56b7752b02bc7e7a71379819e453cf5",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:00:44.871289+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_profiles",
+   "input_sha256": "eb4d0b2b50ab87f85c3975186cdde8089ddd2ab41abc01caba85740e28f3bc89",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four visible questions are scientifically keyed and appropriately use the supplied St\u00fcve profile/hodograph data. The source metadata links to a page titled for Skew-T plots, but the student-visible figure is explicitly a synthetic St\u00fcve-coordinate profile with omitted reference adiabats, so this is not a substantive regional-level defect.",
+     "The whole-paper 50% data-interpretation requirement is reported as satisfied in whole_paper_profile, but only this section was independently reviewable here."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:27.585121+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_rain_impacts",
+   "input_sha256": "e778ecbf9f297baed47fb67be533450ec22e8c7ddfbabb3dc2285938cf19065e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The provided section contains 3 of 5 data-interpretation questions, satisfying the half-question threshold for this section. The whole-paper 33/50 claim cannot be independently verified from this excerpt alone, although it is consistent with the supplied whole-paper profile."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:41.640531+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_thunderstorms",
+   "input_sha256": "9494c1970e730a65207e2adb88b567253e6adc8494559e349368942a45447e61",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section contains 1 of 3 data-interpretation questions; the supplied whole-paper profile indicates the complete paper meets the required 50% minimum, so no section-level defect is assigned. In Item 17, \u201cobservation time\u201d could be made more precise as \u201cinterval end time,\u201d matching the figure and table labels."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:45.690928+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_radar_satellite",
+   "input_sha256": "33d8fd861cdac82496e54c979c96f7782d64cfb509b7ced814bb0b1b5b32dff2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All seven items in the supplied section are scientifically correct, use the displayed radar or satellite data appropriately, and have unambiguous keys and units. The section alone cannot independently verify the whole-paper 33/50 data-interpretation count, but its items are consistent with the stated requirement."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:28.457208+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_tropical",
+   "input_sha256": "4d2b5319db3d5951900cc7081656daced6b14bf0547e22ca44be3b5bed5b52a9",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All four questions in this section genuinely require interpreting the supplied graph and/or table. The whole-paper 50% data-interpretation requirement cannot be independently rechecked from this section alone, although the supplied profile reports 33 of 50 questions.",
+     "The figure is clearly labelled synthetic and provides the needed units, values, and common-datum context. No St\u00197eve/Skew-T, LCL, CAPE, or IDF content appears."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:47.843196+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_radar_satellite",
+   "input_sha256": "d1d6f3ef78ad8977a5b19019fa7990f444f3448485ce8c669d115deac3518b09",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 5,
+      "issue": "The student-visible radar figure caption explicitly states \u201cR: row 2, columns 1\u20132,\u201d which directly gives the keyed answer to the strongest-couplet question. This is an answer-revealing annotation rather than merely necessary data context.",
+      "suggested_fix": "Retain the R/S labels if needed for later questions, but remove their coordinate definitions from the caption. Label the regions graphically without stating their row and column locations."
+     },
+     {
+      "position": 35,
+      "issue": "The student-visible satellite figure directly states \u201cVisible solar-reflection channel / Local midnight: no sunlight,\u201d which essentially supplies the rationale for the keyed choice about why the visible panel cannot demonstrate cloud-free conditions.",
+      "suggested_fix": "Remove the explanatory \u201cno sunlight\u201d text. Identify only the product as a visible solar-reflection channel and, if necessary, provide local midnight as neutral context; require students to infer the lack of reflected sunlight."
+     }
+    ],
+    "warnings": [
+     "The radar science, radial-velocity sign convention, coordinate orientation, reflectivity/velocity/CC interpretation, and caution that low CC alone does not establish a tornado are correct.",
+     "The satellite brightness-temperature ordering and conditional cloud-top inference are scientifically appropriate under the supplied optically thick-cloud and shared temperature-height assumptions.",
+     "All seven questions use supplied weather imagery or its displayed values; the section therefore satisfies the data-interpretation emphasis. The whole-paper 70% claim cannot be independently verified from this section alone, but nothing here contradicts it.",
+     "No Skew-T, LCL, CAPE, IDF, or return-period material appears in this Regional section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:31.514844+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_precipitation",
+   "input_sha256": "5b7725e9d6b94486678c6484a380cca6e7ca4cedb07d3b33766d2f22ecc6cb1c",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 16,
+      "issue": "The question states that surface temperature alone would not distinguish profile C from the sleet case, but the displayed profiles have different surface temperatures: C is about -2\u000b0C and B is about -4\u000b0C. Thus, for these specific profiles, exact surface temperature does distinguish them, even though knowing only that the surface is below 0\u000b0C would not.",
+      "suggested_fix": "Replace the wording with: \"Explain why knowing only that the surface temperature is below 0\u000b0C would not distinguish freezing rain from sleet; the depth and temperature of the lower layers are also needed.\" Alternatively, set profiles B and C to the same surface temperature."
+     }
+    ],
+    "warnings": [
+     "All five supplied items are genuine interpretations of the displayed temperature profiles or photograph, so this section independently satisfies the 50% data-interpretation requirement. The whole-paper 70% claim cannot be independently verified from this section alone.",
+     "The precipitation classifications and keys are scientifically consistent with the explicitly printed idealized assumptions: A is snow, B is sleet, C is freezing rain, and D is rain.",
+     "No State/Nationals-only topics such as Skew-T diagrams, LCL, CAPE, or IDF/return periods appear in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:51.476028+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_precipitation",
+   "input_sha256": "614bbfe0d34bf4216a79f5232c17b353b043fd7a5fcb6cde683049fb0a60c286",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The freezing-rain and sleet keys are scientifically consistent with the displayed temperature profiles and stated idealized assumptions. Profile A has a shallow subfreezing surface layer beneath a warm melting layer; Profile D has a deeper subfreezing layer that permits refreezing.",
+     "The wall-cloud question is defensible, but a localized lowering alone is not uniquely diagnostic of a wall cloud; an optional improvement would be to state that the choice identifies the feature most consistent with, rather than proves, a wall cloud.",
+     "The cited NSSL hail page is not an especially direct source for the displayed precipitation-type profiles or the wall-cloud photograph. This is a source-quality improvement only and does not affect the student-visible validity of the questions.",
+     "The supplied whole-paper profile reports 35 of 50 questions as data-interpretation questions (70%); the displayed section itself consists entirely of weather-data/image interpretation. Other sections were not independently reviewed."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:22.625319+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_winter",
+   "input_sha256": "d293b68ae3bdd59740e8f60a44c37ee7d0d35541023a0f37bf20883b4f815e9b",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:02:53.132719+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_winds_tornadoes",
+   "input_sha256": "afdafaa81104104dc265698a5122fe973993aa024c6cc6c7cccb3e0f1c2e790c",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 8,
+      "issue": "The stem refers to 'region R,' but the displayed radar figure does not label any region R or otherwise define which cells constitute that region. Students can infer that the central velocity couplet and adjacent low-correlation cells are intended, but that inference is not guaranteed from the visible content.",
+      "suggested_fix": "Label the intended cells or feature as region R in the figure, or revise the stem to specify the central velocity couplet/low-CC area (for example, rows 2, columns 1\u20132)."
+     }
+    ],
+    "warnings": [
+     "The first item is correctly keyed: a velocity couplet plus reduced correlation coefficient can support a tornado/debris interpretation, but cannot establish an EF4 rating. Low correlation coefficient alone would not prove a tornado; the current answer appropriately avoids that claim.",
+     "The first item's metadata marks data_interpretation as false even though the visible question explicitly depends on the displayed synthetic radar products. This is a classification/metadata inconsistency, not a science-key error.",
+     "The downburst item is scientifically acceptable, although 'small' could also suggest the more specific term microburst. The keyed broader term downburst remains valid because the stem does not provide a size threshold.",
+     "The EF-rating item appropriately distinguishes radar radial-velocity evidence from the damage-based, surveyed EF classification. No arithmetic, unit, prohibited-topic, or diagram-coordinate defect was found in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:07:27.296730+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_rain_impacts",
+   "input_sha256": "3e63fd34ba073fc0e1808d811be008886facb4f46b2fbb6deb24bc7bcd0078f4",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "All five items are scientifically and arithmetically correct, with appropriate units and unambiguous displayed evidence. Three of five items (60%) directly interpret the supplied chart/table, satisfying the 50% requirement for this section. The synthetic figure is clearly labelled, and no restricted State/Nationals-only topics appear. Q20 appropriately awards its two criteria independently, allowing setup credit despite an arithmetic error."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:55.688938+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "3f911576442423c2c7b8d85bbfa82a5de538d36591a454cca4c3f272bafb71c2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The four questions in this section appropriately interpret the supplied table, so this section satisfies the data-interpretation requirement. The stated whole-paper 35/50 figure cannot be independently verified from this section alone.",
+     "Question 31 could quote the purported headline or explicitly state that it claims the inland observation itself was 120 kt; otherwise, a headline referring to Helene's earlier peak could be interpreted differently. The keyed interpretation is scientifically sound under the intended reading."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:09.673120+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_cases",
+   "input_sha256": "585a04c7226f17bea372c32544c94a44020db9f7ae6fa6c546cad1949fa79ea3",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The four visible questions are all valid interpretations of the supplied Ian data table, and the arithmetic, units, labels, and independent two-point criteria are correct.",
+     "Whole-paper compliance with the 50% weather-data interpretation requirement is supported by the supplied profile (35 of 50 items, or 70%), but the other topic sections and their figures were not available for independent item-level review."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:11:39.943061+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_rain_impacts",
+   "input_sha256": "0b55c753defa6d8f2923f078d13f7164f15bb870a6a0da333a2e3026abd0924e",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The section is internally sound: the displayed table and bar chart support positions 18\u201320, and the values, sum, rate conversion, units, and keys are correct.",
+     "Positions 44\u201345 are reasoning items rather than data-interpretation questions, but this does not violate the whole-paper requirement because the supplied profile reports 35 of 50 questions (70%) as data interpretation.",
+     "The cited NSSL webpage is a general science reference rather than the source of the synthetic table values; this is acceptable because the figure is explicitly labelled as synthetic, but the metadata could identify it as background guidance only."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:12:28.701873+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "6cb6c0593a999d068c6bb3d0a4ca07e46185b5485e04a4deb10208b9d905f849",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "The reviewed section contains four questions, all based on the visible supplied table, so it satisfies the data-interpretation emphasis for this section. Whole-paper compliance with the 50% requirement is accepted from the supplied profile but cannot be independently verified from this section alone.",
+     "Arithmetic and units are correct: 120 kt \u00d7 1.15078 = 138.0936 mph, which rounds to 138.1 mph; the 60 kt reduction from a 120 kt baseline is 50.0%.",
+     "The table clearly labels the synthetic/supplied case data, stages, UTC times, units, and maximum 1-minute sustained wind measure. No restricted States/Nationals-only topic appears."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:15:19.619814+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_cases",
+   "input_sha256": "6f8bdff52fd73c0e4891d9026fa3da2ca6504fbc67163ab346684a35e60b2c86",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 31,
+      "issue": "The stem refers to \u201ca headline\u201d and \u201cthe claim\u201d but does not display or quote the claim being evaluated. Students cannot know exactly what assertion they must assess; the answer appears to assume the unstated claim is that the 140 kt peak value describes the 130 kt landfall observation.",
+      "suggested_fix": "State the claim explicitly, for example: \u201cA headline says, \u2018Hurricane Ian had 140 kt winds at Cayo Costa landfall.\u2019 Evaluate this claim using both supplied estimates and their stage/time labels.\u201d"
+     }
+    ],
+    "warnings": [
+     "The section otherwise uses a relevant, student-visible data table for all four questions, and the calculations are correct: 140 \u00d7 1.15078 = 161.1 mph and (140 \u2212 130) / 140 \u00d7 100 = 7.1%.",
+     "Question 30 should be interpreted as a numerical reduction between two differently labelled observations, not proof of continuous physical weakening; this is acceptable because the labels are supplied and Question 31 addresses the distinction.",
+     "No prohibited State/Nationals-only material, coordinate-convention issue, radar/hodograph misconception, or answer leakage defect is present in this section."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:15:19.814711+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-2/met_cases",
+   "input_sha256": "3a665ee039e03a9a5b6301ca626ff0348210ccc357500503a5a4acaeec5d07a2",
+   "result": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+     "This section independently satisfies the data-interpretation emphasis: all four questions use the visible supplied table. The stated 70% whole-paper interpretation share is accepted as profile metadata and cannot be independently verified from this section alone.",
+     "The conversion is correct: 120 kt \u00d7 1.15078 = 138.0936 mph, which rounds to 138.1 mph.",
+     "The percentage calculation is correct: (120 \u2212 60) / 120 \u00d7 100 = 50.0%.",
+     "The visible figure supplies the values and their peak/inland time-stage labels, so the questions do not depend on undisclosed scenario data or memorized historical facts."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:16:02.789721+00:00"
+  },
+  {
+   "key": "met-2027-regional-evidence-1/met_cases",
+   "input_sha256": "5940f7f6a5f87ee54668c60935f8ac5c9f2318045ed3bfe1e829288cbdf6fec2",
+   "result": {
+    "passed": false,
+    "errors": [
+     {
+      "position": 30,
+      "issue": "The numeric rubric says to accept an \u201cequivalent probability,\u201d but this question asks for a percentage reduction, not a probability. That wording is scientifically inappropriate and could create ambiguity in grading.",
+      "suggested_fix": "Replace it with: \u201cGive 7.1% (accept equivalent percentage notation and rounding within 0.05 percentage point).\u201d"
+     }
+    ],
+    "warnings": [
+     "The four visible questions all genuinely interpret the supplied table, so this section satisfies the at-least-half data-interpretation requirement on its own.",
+     "The conversion is correct: 140 kt \u00d7 1.15078 = 161.1092 mph, which rounds to 161.1 mph. The reduction is also correct: (140 \u2212 130) / 140 \u00d7 100 = 7.142857%, or 7.1%.",
+     "The supplied Ian values, labels, units, and distinction between peak intensity and landfall intensity are scientifically consistent.",
+     "The excerpt cannot independently verify the whole-paper 50% data-interpretation share, total timing, or topic distribution; those claims depend on sections not provided."
+    ]
+   },
+   "model": "gpt-5.6-luna",
+   "checked_at": "2026-11-30T05:16:04.303027+00:00"
+  }
+ ]
+}

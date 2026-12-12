@@ -1,0 +1,93 @@
+{
+  "model": "gpt-5.6-luna",
+  "input_sha256": "580f5aa851d5850bf958d34aeda5fffc31003dbda55ec636ffcfa2970e340fe8",
+  "result": {
+    "reviewed_items": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "findings": [
+      {
+        "item": 56,
+        "severity": "low",
+        "issue": "The answer attributes the mineral diversity mainly to mixing of primary and secondary minerals based on the original sulfide assemblage. This is directionally correct but incomplete: oxidation-zone mineral diversity also depends on changing fluid chemistry, pH, redox conditions, permeability, host-rock composition, and multiple alteration stages.",
+        "recommendation": "Accept the printed answer, but award full credit for scientifically equivalent explanations that mention variable oxidation conditions, fluid pathways, host rocks, or formation of secondary minerals. Do not require the exact primary/secondary wording."
+      },
+      {
+        "item": 57,
+        "severity": "high",
+        "issue": "The question refers to Image 4.1, but the supplied native image is only a surface photograph of the Tsumeb mine and contains no depth scale or dark-dolomite-breccia diagram. The requested depth cannot be determined from the supplied material.",
+        "recommendation": "Restore the intended Image 4.1 or remove/rewrite the question. Until restored, do not grade a numerical depth as a student-identifiable answer; if retained, award credit for the keyed approximate range only when it is provided as external rubric information."
+      },
+      {
+        "item": 58,
+        "severity": "high",
+        "issue": "The question asks students to infer speleogenesis from a missing pipe diagram. The supplied mine photograph does not show the pipe geometry, collapse structure, or fluid history needed to support the requested explanation.",
+        "recommendation": "Restore the pipe diagram and provide enough geological context to distinguish carbonate dissolution, collapse, and subsequent hydrothermal filling. Otherwise, rewrite the stem as a general question and accept a qualified karst-collapse/hydrothermal-overprint explanation."
+      },
+      {
+        "item": 59,
+        "severity": "high",
+        "issue": "The stem presupposes that the bottom of a steep Tsumeb pipe hosts a richer mineral assemblage, but steepness or depth alone does not establish greater mineral diversity. Diversity depends on host lithology, structural permeability, fluid chemistry, redox gradients, and supergene or hydrothermal history. The referenced pipe diagram is also missing.",
+        "recommendation": "Remove the unsupported depth-diversity premise or ask which geological factors could produce greater diversity at depth. Restore the diagram if a location-specific inference is intended, and accept answers that reject depth alone as sufficient."
+      },
+      {
+        "item": 60,
+        "severity": "medium",
+        "issue": "The four-stage presentation implies a simple universal sequence and uses imprecise wording: oxidation is not synonymous with supergene enrichment, and secondary-mineral formation need not be described as occurring only after erosion. The stem also contains visible clipping/typos ('therepresent' and 'variometal').",
+        "recommendation": "Describe the stages as an oversimplified educational model rather than a uniquely ordered process. Distinguish oxidation from downward supergene redistribution and accept overlapping or alternative paragenetic sequences. Repair the clipped wording before use."
+      },
+      {
+        "item": 61,
+        "severity": "medium",
+        "issue": "The photograph provides no scale, locality label, diagnostic close-ups, or nonvisual confirmation. Several assignments, especially D (keyed as sphalerite) and the two iridescent sulfide specimens A and I, are not uniquely established by appearance alone; color and tarnish can be misleading.",
+        "recommendation": "Add diagnostic descriptions, specimen labels, scale, or answer choices with relevant properties. If the photographs are retained, accept defensible alternatives where the image does not uniquely distinguish species and do not use color alone as the determining criterion."
+      },
+      {
+        "item": 62,
+        "severity": "medium",
+        "issue": "Primary and secondary are paragenetic descriptions, not immutable properties of calcite or dolomite. The fixed source classification of G and J as primary can be wrong for specimens formed during later carbonate alteration, and even sulfide species may occur in more than one generation.",
+        "recommendation": "Use the proposed occurrence-based rubric: accept a justified classification of calcite and dolomite as host, primary, or later secondary generations. Require students to classify the pictured occurrence only if the image or context supplies paragenetic evidence."
+      },
+      {
+        "item": 63,
+        "severity": "low",
+        "issue": "The term 'same family' is undefined and could mean mineral class, chemical group, or structural family. The proposed transformations are condition-dependent: azurite-to-malachite alteration and calcite-to-dolomite replacement are possible processes, not inevitable relationships, and neither should be inferred solely from visual similarity.",
+        "recommendation": "Define 'family' as mineral class or chemical group in the stem. Award credit for the carbonate and sulfide groupings and for qualified descriptions of possible alteration/replacement, including appropriate fluid or chemical conditions."
+      },
+      {
+        "item": 64,
+        "severity": "high",
+        "issue": "The keyed explanation treats intense pressure-temperature conditions, greater primary sulfide abundance, and fault interactions as established reasons for greater mineral variety at the bottom. The supplied context and photograph do not establish those conditions, and high pressure-temperature conditions do not automatically generate more mineral species.",
+        "recommendation": "Replace the premise with a question about possible controls on mineral diversity. Accept host-rock variation, multiple hydrothermal and supergene events, changing fluid chemistry, redox gradients, and structural pathways; do not require a claim that the bottom is inherently richer."
+      },
+      {
+        "item": 65,
+        "severity": "medium",
+        "issue": "The answer presents shallow-marine deposition, tectonism, hydrothermal alteration, and oxidation as a complete, strictly ordered four-fold explanation. The broad history is plausible, but the stem and key overstate certainty about timing and sequence, and 'supergene enrichment' is not simply equivalent to oxidation producing all secondary minerals.",
+        "recommendation": "State that these are major components of a simplified geological history and allow overlapping or more nuanced descriptions. Require the mechanism of carbonate deposition, structural fluid access, hydrothermal replacement, and later oxidation/secondary alteration rather than exact chronology. Correct the clipped wording."
+      },
+      {
+        "item": 69,
+        "severity": "medium",
+        "issue": "The source key is incomplete ('while chalcopyrite uses'), leaving part of a four-point response undefined. In addition, iridescent color in bornite and chalcopyrite can result from natural tarnish or artificial treatment, and the image cannot establish the film's composition, formation history, or provenance.",
+        "recommendation": "Complete the private rubric and award credit for thin-film interference with variable film thickness and chemistry. Accept answers that identify natural oxidation/tarnish or possible artificial treatment when appropriately qualified; do not require an unsupported universal thiosulfate-film explanation."
+      },
+      {
+        "item": 70,
+        "severity": "high",
+        "issue": "The keyed explanation is chemically misleading in treating azurite-to-malachite color change as oxidation and as a simple distortion of an octahedron. Both minerals contain Cu2+; their different colors primarily reflect different structures, coordination environments, bonding, and electronic absorption. Their copper coordination is also more nuanced than the key's blanket 'octahedral' description.",
+        "recommendation": "Use the proposed rubric: identify Cu2+ in C, E, and F, distinguish dioptase as a ring silicate from the basic copper carbonates, and credit differences in coordination and electronic environment. Do not require a copper oxidation-state change for azurite and malachite."
+      }
+    ],
+    "summary": "Items 57-59 and 64 are not fairly answerable from the supplied native material because the referenced pipe/depth diagram is absent and some stems assert unsupported geological relationships. Items 61-63 and 69-70 need image-aware, occurrence-aware rubrics because mineral identity, paragenesis, tarnish, and color cannot be established reliably from these photographs alone. Items 60 and 65 contain oversimplified or imprecise geological sequencing and visible clipped wording. The most important corrections are to restore the missing figure, remove unsupported depth-based premises, complete the truncated item 69 key, and use chemically accurate Cu2+/coordination explanations for items 63 and 70."
+  }
+}

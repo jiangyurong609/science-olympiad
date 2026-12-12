@@ -1,0 +1,53 @@
+{
+  "measured_on": "2026-11-29",
+  "official_event_page": "https://www.soinc.org/dynamic-planet-b",
+  "controlling_rules": "docs/season_2027/manual_scope/dynamic-planet.md",
+  "sources": [
+    {
+      "main_questions": 47,
+      "point_bearing_response_units": 61,
+      "printed_points_sum": 90,
+      "use": "Format reference only; scientific claims and scope are independently checked",
+      "cover_division": "B",
+      "cover_date": "2022-10-29",
+      "duration_minutes": 50,
+      "cover_points": 90,
+      "figures": "Seven shared figures A\u2013G on a companion image sheet",
+      "counting": "Q12 a\u2013e, Q18 a\u2013c, Q43 a\u2013d and Q45 a\u2013f are counted separately; a multi-example list with one point allocation counts as one response unit.",
+      "id": "ut-2022-b",
+      "source_path": "docs/science_olympiad_tests/_extracted/public-atx-inv-2022/Division B/Dynamic Planet/DyPlanB_Exam.pdf",
+      "source_sha256": "c9db0e15249cdfb56fa3e727c2a8a66e932bc442d8a978700b1f8e1562cda31e"
+    },
+    {
+      "main_questions": 50,
+      "point_bearing_response_units": 50,
+      "printed_points_sum": 132,
+      "use": "Format reference only; scientific claims and scope are independently checked",
+      "cover_division": "B/C",
+      "restriction": "Only Q1\u201350 counted. Q51 explicitly DIV C ONLY excluded.",
+      "scientific_caution": "Includes imprecise factual wording; not a key authority.",
+      "id": "ut-2023-b-portion",
+      "source_path": "docs/science_olympiad_tests/_extracted/public-atx-f8/Division B/Dynamic Planet/UT DP Exam.pdf",
+      "source_sha256": "c8278eb1dedf480418c2bff1d329790acf5803910fdedb6aab70e8b820e72a44"
+    },
+    {
+      "main_questions": 90,
+      "printed_points_sum": 101.0,
+      "served_import_questions": 89,
+      "served_import_points": 100,
+      "omitted_source_question": 57,
+      "use": "Original format only; live import is an excerpt and historical extras do not set current scope",
+      "id": "rickards-2021-b",
+      "source_path": "docs/science_olympiad_tests/_extracted/public-rsoi-2022-B/Division B/Dynamic Planet/DynamicPlanet_B_test.pdf",
+      "source_sha256": "77a5d28b6ec542a1bd5af46ec30083f0ce2d7852a43b2a8dbbf9c02de10b4fa5"
+    }
+  ],
+  "excluded": [
+    "Served exam 374: 191 of 231 original points, omitted visuals, division not verified from cover.",
+    "Served exam 436: duplicates and Division C material; use original B portion instead.",
+    "Served exam 438: 89/90 questions; do not pool as a complete paper."
+  ],
+  "decision": "Keep 55\u201357 questions and 126\u2013130 points with shared data clusters, varied response types and explicit method credit. These are editorial choices within the observed variation, not an official ratio or a calibrated difficulty score.",
+  "student_calibrated": false,
+  "human_sme_approved": false
+}

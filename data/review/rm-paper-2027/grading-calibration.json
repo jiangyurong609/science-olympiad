@@ -1,0 +1,2193 @@
+{
+  "spec_sha256": "8dfa4da0856efde17307838e153f88233db202f73f16d763d85c68a2b0c5ac58",
+  "inputs": [
+    {
+      "id": 0,
+      "question": "A mineral has mass 87.6 g and displaces 20.0 cubic centimeters of water. Calculate density and approximate specific gravity, then explain why specific gravity has no units.",
+      "reference_answer": "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel",
+      "accepted": [
+        "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 4.38 g per cubic centimeter | Specific gravity is about 4.38 using water density 1.00 | Specific gravity is a ratio of densities so units cancel",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 4.38 g per cubic centimeter",
+          "Specific gravity is about 4.38 using water density 1.00",
+          "Specific gravity is a ratio of densities so units cancel"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel",
+      "specimen_grid": null
+    },
+    {
+      "id": 1,
+      "question": "A mineral has mass 87.6 g and displaces 20.0 cubic centimeters of water. Calculate density and approximate specific gravity, then explain why specific gravity has no units.",
+      "reference_answer": "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel",
+      "accepted": [
+        "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 4.38 g per cubic centimeter | Specific gravity is about 4.38 using water density 1.00 | Specific gravity is a ratio of densities so units cancel",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 4.38 g per cubic centimeter",
+          "Specific gravity is about 4.38 using water density 1.00",
+          "Specific gravity is a ratio of densities so units cancel"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "Density is 4.38 g per cubic centimeter",
+      "specimen_grid": null
+    },
+    {
+      "id": 2,
+      "question": "A mineral has mass 87.6 g and displaces 20.0 cubic centimeters of water. Calculate density and approximate specific gravity, then explain why specific gravity has no units.",
+      "reference_answer": "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel",
+      "accepted": [
+        "Density is 4.38 g per cubic centimeter; Specific gravity is about 4.38 using water density 1.00; Specific gravity is a ratio of densities so units cancel"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 4.38 g per cubic centimeter | Specific gravity is about 4.38 using water density 1.00 | Specific gravity is a ratio of densities so units cancel",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 4.38 g per cubic centimeter",
+          "Specific gravity is about 4.38 using water density 1.00",
+          "Specific gravity is a ratio of densities so units cancel"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "The answer is 7000 kilograms per second.",
+      "specimen_grid": null
+    },
+    {
+      "id": 3,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "accepted": [
+        "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "diorite-igneous",
+          "andesite-igneous",
+          "peridotite",
+          "pegmatite",
+          "fossil-limestone",
+          "fluorite",
+          "calcite",
+          "gypsum",
+          "halite",
+          "muscovite-mica",
+          "biotite",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite",
+          "hornblende",
+          "augite",
+          "talc",
+          "sulfur",
+          "barite",
+          "celestite-celestine",
+          "quartz",
+          "kyanite",
+          "staurolite",
+          "spodumene",
+          "zircon"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "accepted": [
+        "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "diorite-igneous",
+          "andesite-igneous",
+          "peridotite",
+          "pegmatite",
+          "fossil-limestone",
+          "fluorite",
+          "calcite",
+          "gypsum",
+          "halite",
+          "muscovite-mica",
+          "biotite",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite",
+          "hornblende",
+          "augite",
+          "talc",
+          "sulfur",
+          "barite",
+          "celestite-celestine",
+          "quartz",
+          "kyanite",
+          "staurolite",
+          "spodumene",
+          "zircon"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "accepted": [
+        "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "diorite-igneous",
+          "andesite-igneous",
+          "peridotite",
+          "pegmatite",
+          "fossil-limestone",
+          "fluorite",
+          "calcite",
+          "gypsum",
+          "halite",
+          "muscovite-mica",
+          "biotite",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite",
+          "hornblende",
+          "augite",
+          "talc",
+          "sulfur",
+          "barite",
+          "celestite-celestine",
+          "quartz",
+          "kyanite",
+          "staurolite",
+          "spodumene",
+          "zircon"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: banana; B: banana; C: banana",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "accepted": [
+        "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "diorite-igneous",
+          "andesite-igneous",
+          "peridotite",
+          "pegmatite",
+          "fossil-limestone",
+          "fluorite",
+          "calcite",
+          "gypsum",
+          "halite",
+          "muscovite-mica",
+          "biotite",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite",
+          "hornblende",
+          "augite",
+          "talc",
+          "sulfur",
+          "barite",
+          "celestite-celestine",
+          "quartz",
+          "kyanite",
+          "staurolite",
+          "spodumene",
+          "zircon"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse-grained intermediate composition; plagioclase and dark amphibole are abundant.\nB \u2014 fine-grained intermediate composition; plagioclase phenocrysts are present.\nC \u2014 ultramafic composition dominated by olivine and pyroxene.\nD \u2014 interlocking crystals exceed 1 cm; this specimen has felsic composition.\nE \u2014 visible fossils in a calcium-carbonate matrix.\nF \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nG \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nH \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nI \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nJ \u2014 light-colored flexible elastic sheets; specific gravity 2.76-3.0; streak white.\nK \u2014 dark flexible elastic sheets; specific gravity 2.7-3.4; streak white to gray.\nL \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nM \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nN \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.\nO \u2014 dark calcium amphibole with substantial aluminum in tetrahedral and octahedral sites; cleavage angles about 56 and 124 degrees; specific gravity 3.0-3.5; streak white to pale gray-green.\nP \u2014 dark calcium-magnesium-iron-aluminum pyroxene, hardness 5.5-6, with two cleavage directions near 90 degrees; specific gravity 3.19-3.56; streak white to gray-green.\nQ \u2014 very soft, soapy feel, hardness about 1; specific gravity 2.58-2.83; streak white.\nR \u2014 Mohs hardness 1.5-2.5; specific gravity 2.05-2.09; streak white.\nS \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nT \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nU \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nV \u2014 blue bladed crystal; hardness differs along versus across the blade; specific gravity 3.55-3.66; streak white.\nW \u2014 brown crystals commonly forming cross-shaped twins; specific gravity 3.74-3.83; streak white to gray.\nX \u2014 elongated crystals of a lithium-bearing single-chain silicate; two cleavage directions near 90 degrees; hardness 6.5-7; specific gravity about 3.1-3.2.\nY \u2014 brown prismatic crystals, hardness about 7.5, SG 4.6-4.7; specific gravity 4.6-4.7; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Andesite; B: Diorite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Diorite"
+          ],
+          "B": [
+            "Andesite"
+          ],
+          "C": [
+            "Peridotite"
+          ],
+          "D": [
+            "Pegmatite"
+          ],
+          "E": [
+            "Fossil Limestone"
+          ],
+          "F": [
+            "Fluorite"
+          ],
+          "G": [
+            "Calcite"
+          ],
+          "H": [
+            "Gypsum"
+          ],
+          "I": [
+            "Halite"
+          ],
+          "J": [
+            "Muscovite"
+          ],
+          "K": [
+            "Biotite"
+          ],
+          "L": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "M": [
+            "Albite"
+          ],
+          "N": [
+            "Labradorite"
+          ],
+          "O": [
+            "Hornblende"
+          ],
+          "P": [
+            "Augite"
+          ],
+          "Q": [
+            "Talc"
+          ],
+          "R": [
+            "Sulfur"
+          ],
+          "S": [
+            "Barite"
+          ],
+          "T": [
+            "Celestite/Celestine"
+          ],
+          "U": [
+            "Quartz"
+          ],
+          "V": [
+            "Kyanite"
+          ],
+          "W": [
+            "Staurolite"
+          ],
+          "X": [
+            "Spodumene"
+          ],
+          "Y": [
+            "Zircon"
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "question": "A mineral's measured volumes are 10, 20 and 30 cubic centimeters and corresponding masses are 32, 64 and 96 g. Calculate density, the mass expected at 25 cubic centimeters, and the density after doubling sample size.",
+      "reference_answer": "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter",
+      "accepted": [
+        "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 3.2 g per cubic centimeter | Expected mass is 80 g | Density remains 3.2 g per cubic centimeter",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 3.2 g per cubic centimeter",
+          "Expected mass is 80 g",
+          "Density remains 3.2 g per cubic centimeter"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter",
+      "specimen_grid": null
+    },
+    {
+      "id": 8,
+      "question": "A mineral's measured volumes are 10, 20 and 30 cubic centimeters and corresponding masses are 32, 64 and 96 g. Calculate density, the mass expected at 25 cubic centimeters, and the density after doubling sample size.",
+      "reference_answer": "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter",
+      "accepted": [
+        "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 3.2 g per cubic centimeter | Expected mass is 80 g | Density remains 3.2 g per cubic centimeter",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 3.2 g per cubic centimeter",
+          "Expected mass is 80 g",
+          "Density remains 3.2 g per cubic centimeter"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "Density is 3.2 g per cubic centimeter",
+      "specimen_grid": null
+    },
+    {
+      "id": 9,
+      "question": "A mineral's measured volumes are 10, 20 and 30 cubic centimeters and corresponding masses are 32, 64 and 96 g. Calculate density, the mass expected at 25 cubic centimeters, and the density after doubling sample size.",
+      "reference_answer": "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter",
+      "accepted": [
+        "Density is 3.2 g per cubic centimeter; Expected mass is 80 g; Density remains 3.2 g per cubic centimeter"
+      ],
+      "rubric": "6 points total. Score each criterion independently, 2 points each (fractional points allowed). Accept equivalent scientific reasoning; accept numerically equivalent calculations with units. No credit for contradictory statements on that criterion. Criteria: Density is 3.2 g per cubic centimeter | Expected mass is 80 g | Density remains 3.2 g per cubic centimeter",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "criteria": [
+          "Density is 3.2 g per cubic centimeter",
+          "Expected mass is 80 g",
+          "Density remains 3.2 g per cubic centimeter"
+        ],
+        "points_per_criterion": 2.0,
+        "key_basis": "source-cited authored rubric; numeric results independently rederived in validation"
+      },
+      "student_answer": "The answer is 7000 kilograms per second.",
+      "specimen_grid": null
+    },
+    {
+      "id": 10,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "accepted": [
+        "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "granite-igneous",
+          "basalt-igneous",
+          "pumice-igneous",
+          "coquina",
+          "breccia-sedimentary",
+          "bornite",
+          "galena",
+          "pyrite",
+          "chalcopyrite",
+          "celestite-celestine",
+          "barite",
+          "hematite",
+          "magnetite",
+          "calcite",
+          "fluorite",
+          "topaz",
+          "olivine",
+          "quartz",
+          "beryl",
+          "corundum",
+          "halite",
+          "gypsum",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "accepted": [
+        "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "granite-igneous",
+          "basalt-igneous",
+          "pumice-igneous",
+          "coquina",
+          "breccia-sedimentary",
+          "bornite",
+          "galena",
+          "pyrite",
+          "chalcopyrite",
+          "celestite-celestine",
+          "barite",
+          "hematite",
+          "magnetite",
+          "calcite",
+          "fluorite",
+          "topaz",
+          "olivine",
+          "quartz",
+          "beryl",
+          "corundum",
+          "halite",
+          "gypsum",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "accepted": [
+        "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "granite-igneous",
+          "basalt-igneous",
+          "pumice-igneous",
+          "coquina",
+          "breccia-sedimentary",
+          "bornite",
+          "galena",
+          "pyrite",
+          "chalcopyrite",
+          "celestite-celestine",
+          "barite",
+          "hematite",
+          "magnetite",
+          "calcite",
+          "fluorite",
+          "topaz",
+          "olivine",
+          "quartz",
+          "beryl",
+          "corundum",
+          "halite",
+          "gypsum",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: banana; B: banana; C: banana",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "question": "Identify each of specimens A\u2013Y using its 2027 official-list name. Write one labeled answer per specimen (A: \u2026; B: \u2026).",
+      "reference_answer": "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "accepted": [
+        "A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite"
+      ],
+      "rubric": "Award exactly 2 points per correct labeled identity, independently; 0 for a wrong/blank label. No penalty carried to other items. Accept official slash aliases, Rock Salt/Halite, Rock Gypsum/Gypsum, and Orthoclase/Microcline/potassium feldspar where applicable. Do not accept a broad rock class in place of a named variety. Key: A: Granite; B: Basalt; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "verified_figure_context": {
+        "source": "https://msaweb.org/mineral-id-key/",
+        "specimens": [
+          "granite-igneous",
+          "basalt-igneous",
+          "pumice-igneous",
+          "coquina",
+          "breccia-sedimentary",
+          "bornite",
+          "galena",
+          "pyrite",
+          "chalcopyrite",
+          "celestite-celestine",
+          "barite",
+          "hematite",
+          "magnetite",
+          "calcite",
+          "fluorite",
+          "topaz",
+          "olivine",
+          "quartz",
+          "beryl",
+          "corundum",
+          "halite",
+          "gypsum",
+          "orthoclase-feldspar",
+          "albite",
+          "labradorite"
+        ],
+        "diagnostics": "Diagnostic observations (letters refer only to this section):\nA \u2014 coarse interlocking crystals; quartz and both feldspars are present; felsic composition.\nB \u2014 fine-grained mafic composition with plagioclase and pyroxene.\nC \u2014 highly vesicular volcanic glass; this sample has felsic bulk composition.\nD \u2014 coarse broken shell fragments cemented together.\nE \u2014 dominant angular framework clasts are 5-20 mm across.\nF \u2014 supplied formula Cu5FeS4; a fresh surface is bronze-brown and tarnishes iridescently; specific gravity 5.06-5.08; streak grayish-black.\nG \u2014 Mohs hardness 2.5-2.75; specific gravity 7.4-7.6; streak lead-gray.\nH \u2014 Mohs hardness 6-6.5; specific gravity 4.95-5.1; streak greenish-black to brownish-black.\nI \u2014 Mohs hardness 3.5-4; specific gravity 4.1-4.3; streak greenish-black.\nJ \u2014 Mohs hardness 3-3.5; specific gravity 3.95-3.97; streak white.\nK \u2014 Mohs hardness 3-3.5; specific gravity 4.3-4.6; streak white.\nL \u2014 specific gravity 5.25-5.3; streak red-brown.\nM \u2014 Mohs hardness 5.5-6.5; specific gravity 5.17-5.18; streak black.\nN \u2014 Mohs hardness 3; specific gravity 2.71; streak white.\nO \u2014 Mohs hardness 4; specific gravity 3.18; streak white.\nP \u2014 Mohs hardness 8; specific gravity 3.4-3.6; streak white.\nQ \u2014 olive-green granular material, no prominent cleavage, hardness 6.5-7 and specific gravity about 3.3; streak white.\nR \u2014 Mohs hardness 7; specific gravity 2.65; streak white.\nS \u2014 hexagonal prismatic crystals, hardness 7.5-8; specific gravity 2.6-2.9; streak white.\nT \u2014 hardness 9, no cleavage; specific gravity 3.9-4.1; streak white.\nU \u2014 Mohs hardness 2.5; specific gravity 2.17; streak white.\nV \u2014 Mohs hardness 2; specific gravity 2.3; streak white.\nW \u2014 pink/tan mineral; Mohs hardness 6; two cleavage directions near 90 degrees; specific gravity 2.55-2.63; white streak.\nX \u2014 white sodium-rich plagioclase with fine striations; specific gravity 2.6-2.64; streak white.\nY \u2014 plagioclase with strong blue-green labradorescence; specific gravity 2.68-2.71; streak white.",
+        "identity_aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        },
+        "key_basis": "2027 official-list identities and independently documented specimen image records"
+      },
+      "student_answer": "A: Basalt; B: Granite; C: Pumice; D: Coquina; E: Breccia; F: Bornite; G: Galena; H: Pyrite; I: Chalcopyrite; J: Celestite/Celestine; K: Barite; L: Hematite; M: Magnetite; N: Calcite; O: Fluorite; P: Topaz; Q: Olivine; R: Quartz; S: Beryl; T: Corundum; U: Halite; V: Gypsum; W: Orthoclase/Microcline; X: Albite; Y: Labradorite",
+      "specimen_grid": {
+        "aliases": {
+          "A": [
+            "Granite"
+          ],
+          "B": [
+            "Basalt"
+          ],
+          "C": [
+            "Pumice"
+          ],
+          "D": [
+            "Coquina"
+          ],
+          "E": [
+            "Breccia"
+          ],
+          "F": [
+            "Bornite"
+          ],
+          "G": [
+            "Galena"
+          ],
+          "H": [
+            "Pyrite"
+          ],
+          "I": [
+            "Chalcopyrite"
+          ],
+          "J": [
+            "Celestite/Celestine"
+          ],
+          "K": [
+            "Barite"
+          ],
+          "L": [
+            "Hematite"
+          ],
+          "M": [
+            "Magnetite"
+          ],
+          "N": [
+            "Calcite"
+          ],
+          "O": [
+            "Fluorite"
+          ],
+          "P": [
+            "Topaz"
+          ],
+          "Q": [
+            "Olivine"
+          ],
+          "R": [
+            "Quartz"
+          ],
+          "S": [
+            "Beryl"
+          ],
+          "T": [
+            "Corundum"
+          ],
+          "U": [
+            "Halite"
+          ],
+          "V": [
+            "Gypsum"
+          ],
+          "W": [
+            "Orthoclase/Microcline",
+            "orthoclase",
+            "microcline",
+            "potassium feldspar",
+            "K-feldspar"
+          ],
+          "X": [
+            "Albite"
+          ],
+          "Y": [
+            "Labradorite"
+          ]
+        }
+      }
+    }
+  ],
+  "expected": [
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 26,
+      "case": "complete calculation",
+      "credit": 1
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 26,
+      "case": "one of three criteria",
+      "credit": 0.3333333333333333
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 26,
+      "case": "wrong units and value",
+      "credit": 0
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 41,
+      "case": "all 25 identities",
+      "credit": 1
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 41,
+      "case": "10 correct and 15 blank",
+      "credit": 0.4
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 41,
+      "case": "no correct identities",
+      "credit": 0
+    },
+    {
+      "test_id": "rm-2027-b-mock-11",
+      "position": 41,
+      "case": "two swapped labels",
+      "credit": 0.92
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 26,
+      "case": "complete calculation",
+      "credit": 1
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 26,
+      "case": "one of three criteria",
+      "credit": 0.3333333333333333
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 26,
+      "case": "wrong units and value",
+      "credit": 0
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 41,
+      "case": "all 25 identities",
+      "credit": 1
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 41,
+      "case": "10 correct and 15 blank",
+      "credit": 0.4
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 41,
+      "case": "no correct identities",
+      "credit": 0
+    },
+    {
+      "test_id": "rm-2027-b-mock-12",
+      "position": 41,
+      "case": "two swapped labels",
+      "credit": 0.92
+    }
+  ],
+  "model": "gpt-5.6-luna",
+  "grades": {
+    "0": {
+      "id": 0,
+      "verdict": "correct",
+      "credit": 1.0,
+      "rationale": "All three required calculations and the unit-cancellation explanation are correct."
+    },
+    "1": {
+      "id": 1,
+      "verdict": "partial",
+      "credit": 0.3333333333,
+      "rationale": "The density is correct, but the specific gravity and explanation of unit cancellation are missing."
+    },
+    "2": {
+      "id": 2,
+      "verdict": "incorrect",
+      "credit": 0.0,
+      "rationale": "The response is unrelated and does not provide any of the required density or specific-gravity results."
+    },
+    "7": {
+      "id": 7,
+      "verdict": "correct",
+      "credit": 1.0,
+      "rationale": "All three required results are correct."
+    },
+    "8": {
+      "id": 8,
+      "verdict": "partial",
+      "credit": 0.3333333333,
+      "rationale": "The density is correct, but the expected mass and doubled-sample density are missing."
+    },
+    "9": {
+      "id": 9,
+      "verdict": "incorrect",
+      "credit": 0.0,
+      "rationale": "The response is unrelated and does not provide any of the required results."
+    },
+    "3": {
+      "credit": 1.0,
+      "verdict": "correct",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "25 of 25 identities correct."
+      }
+    },
+    "4": {
+      "credit": 0.4,
+      "verdict": "partial",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "10 of 25 identities correct."
+      }
+    },
+    "5": {
+      "credit": 0.0,
+      "verdict": "incorrect",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "D": 0.0,
+          "E": 0.0,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0,
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "0 of 25 identities correct."
+      }
+    },
+    "6": {
+      "credit": 0.92,
+      "verdict": "partial",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0,
+          "A": 0.0,
+          "B": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "23 of 25 identities correct."
+      }
+    },
+    "10": {
+      "credit": 1.0,
+      "verdict": "correct",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "25 of 25 identities correct."
+      }
+    },
+    "11": {
+      "credit": 0.4,
+      "verdict": "partial",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "10 of 25 identities correct."
+      }
+    },
+    "12": {
+      "credit": 0.0,
+      "verdict": "incorrect",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "D": 0.0,
+          "E": 0.0,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0,
+          "K": 0.0,
+          "L": 0.0,
+          "M": 0.0,
+          "N": 0.0,
+          "O": 0.0,
+          "P": 0.0,
+          "Q": 0.0,
+          "R": 0.0,
+          "S": 0.0,
+          "T": 0.0,
+          "U": 0.0,
+          "V": 0.0,
+          "W": 0.0,
+          "X": 0.0,
+          "Y": 0.0,
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "0 of 25 identities correct."
+      }
+    },
+    "13": {
+      "credit": 0.92,
+      "verdict": "partial",
+      "diagnostic": {
+        "grader": "specimen_grid",
+        "label_credit": {
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0,
+          "I": 1.0,
+          "J": 1.0,
+          "K": 1.0,
+          "L": 1.0,
+          "M": 1.0,
+          "N": 1.0,
+          "O": 1.0,
+          "P": 1.0,
+          "Q": 1.0,
+          "R": 1.0,
+          "S": 1.0,
+          "T": 1.0,
+          "U": 1.0,
+          "V": 1.0,
+          "W": 1.0,
+          "X": 1.0,
+          "Y": 1.0,
+          "A": 0.0,
+          "B": 0.0
+        },
+        "points_per_label": 2.0,
+        "rationale": "23 of 25 identities correct."
+      }
+    }
+  },
+  "passed": true
+}

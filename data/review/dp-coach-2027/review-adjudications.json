@@ -1,0 +1,106 @@
+[
+  {
+    "section": "dp-2027-freshwater-mock-4/measurement_maps",
+    "arithmetic": [
+      {
+        "scenario": "dp-2027-freshwater-mock-4-gauging",
+        "strip_discharges_m3_s": [
+          0.27599999999999997,
+          1.1039999999999999,
+          2.0540000000000003,
+          0.48,
+          1.4300000000000002,
+          0.64,
+          0.8960000000000001
+        ],
+        "method": "Q=sum(width_i*depth_i*mean_velocity_i). Recompute the sum; an earlier reviewer incorrectly summed these products."
+      }
+    ],
+    "head_plane": [
+      {
+        "scenario": "dp-2027-freshwater-mock-4-potentio",
+        "head_gradient_east": 0.0069393939393939405,
+        "head_gradient_north": 0.0071666666666666615,
+        "downhill_flow_vector": [
+          -0.0069393939393939405,
+          -0.0071666666666666615
+        ],
+        "bearing_clockwise_from_north_degrees": 224.07694700532537,
+        "nearest_eight_point_direction": "southwest",
+        "method": "Solve head=a+gx*x+gy*y through the three well measurements. Use the negative head gradient for isotropic groundwater flow. Recompute these workings instead of judging compass direction from a visually tilted contour alone."
+      }
+    ],
+    "note": "Earlier model findings were checked against raw data and independent numerical tests; correct keys retained and re-reviewed with explicit workings. Automated critique does not override verified arithmetic."
+  },
+  {
+    "section": "dp-2027-freshwater-mock-6/measurement_maps",
+    "arithmetic": null,
+    "head_plane": [
+      {
+        "scenario": "dp-2027-freshwater-mock-6-potentio",
+        "head_gradient_east": 0.0002500000000000219,
+        "head_gradient_north": -0.006035714285714292,
+        "downhill_flow_vector": [
+          -0.0002500000000000219,
+          0.006035714285714292
+        ],
+        "bearing_clockwise_from_north_degrees": 357.62815781021055,
+        "nearest_eight_point_direction": "north",
+        "method": "Solve head=a+gx*x+gy*y through the three well measurements. Use the negative head gradient for isotropic groundwater flow. Recompute these workings instead of judging compass direction from a visually tilted contour alone."
+      }
+    ],
+    "note": "Earlier model findings were checked against raw data and independent numerical tests; correct keys retained and re-reviewed with explicit workings. Automated critique does not override verified arithmetic."
+  },
+  {
+    "section": "dp-2027-freshwater-revised-1/measurement_maps",
+    "arithmetic": [
+      {
+        "scenario": "dp-orig-hydro-1-gauging",
+        "strip_discharges_m3_s": [
+          0.44,
+          1.4375,
+          1.02,
+          1.28,
+          3.0525,
+          2.0,
+          0.305
+        ],
+        "method": "Q=sum(width_i*depth_i*mean_velocity_i). Recompute the sum; an earlier reviewer incorrectly summed these products."
+      }
+    ],
+    "head_plane": [
+      {
+        "scenario": "dp-orig-hydro-1-potentio",
+        "head_gradient_east": -0.009037037037037026,
+        "head_gradient_north": -0.007888888888888886,
+        "downhill_flow_vector": [
+          0.009037037037037026,
+          0.007888888888888886
+        ],
+        "bearing_clockwise_from_north_degrees": 48.88063975294873,
+        "nearest_eight_point_direction": "northeast",
+        "method": "Solve head=a+gx*x+gy*y through the three well measurements. Use the negative head gradient for isotropic groundwater flow. Recompute these workings instead of judging compass direction from a visually tilted contour alone."
+      }
+    ],
+    "note": "Earlier model findings were checked against raw data and independent numerical tests; correct keys retained and re-reviewed with explicit workings. Automated critique does not override verified arithmetic."
+  },
+  {
+    "section": "dp-2027-freshwater-revised-3/measurement_maps",
+    "arithmetic": null,
+    "head_plane": [
+      {
+        "scenario": "dp-orig-hydro-3-potentio",
+        "head_gradient_east": -0.0006818181818181819,
+        "head_gradient_north": 0.005965909090909091,
+        "downhill_flow_vector": [
+          0.0006818181818181819,
+          -0.005965909090909091
+        ],
+        "bearing_clockwise_from_north_degrees": 173.48019824834302,
+        "nearest_eight_point_direction": "south",
+        "method": "Solve head=a+gx*x+gy*y through the three well measurements. Use the negative head gradient for isotropic groundwater flow. Recompute these workings instead of judging compass direction from a visually tilted contour alone."
+      }
+    ],
+    "note": "Earlier model findings were checked against raw data and independent numerical tests; correct keys retained and re-reviewed with explicit workings. Automated critique does not override verified arithmetic."
+  }
+]

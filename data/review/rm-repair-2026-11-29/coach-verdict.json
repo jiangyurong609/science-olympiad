@@ -1,0 +1,90 @@
+{
+  "reviewed_on": "2026-11-29",
+  "review_kind": "AI coaching-style assessment; not human SME certification",
+  "exam_ids": [
+    479,
+    480
+  ],
+  "spec_file_sha256": "4b54434094c0661ad93c591bc98130c1675350f283e050d6d8e56a810c8dbefb",
+  "items_reviewed": 172,
+  "figures_reviewed": 12,
+  "scope_source": {
+    "local_manual": "/Users/jiangyurong/Downloads/Science_Olympiad_Div_B_Rules_2027_for_Web_Secured.pdf",
+    "pages": "B41-B45",
+    "clarification": "https://www.soinc.org/book/export/html/222",
+    "clarification_checked": "2026-10-13 slash-name interchangeability"
+  },
+  "verdict": "Useful content practice; revise before treating as comprehensive, independent State/National tournament benchmarks. No newly identified critical key error.",
+  "common_metrics": {
+    "numbered_items": 86,
+    "minimum_individual_answer_units": 110,
+    "points": 375,
+    "identification_points": 150,
+    "identification_share": 0.4,
+    "rock_points": 195,
+    "mineral_points": 180,
+    "short_answer_questions": 86,
+    "non_identification_questions": 60,
+    "author_time_estimate_seconds": 2910,
+    "time_limit_seconds": 3000,
+    "student_timing_pilot": false,
+    "reused_specimen_photographs": 36,
+    "specimen_slots_per_paper": 50,
+    "cross_paper_photo_overlap_fraction": 0.72,
+    "non_photo_graphs_charts_or_maps": 0
+  },
+  "findings": [
+    {
+      "priority": "high",
+      "area": "Tournament fidelity",
+      "evidence": "All 12 unique visual stimuli are specimen-photo grids. The few non-ID questions with assets reuse those grids. Cooling, grain-size and density data occur in prose rather than graphs/charts. All 60 non-ID questions are tagged data_interpretation even when they ask a definition or recalled sequence.",
+      "recommendation": "Replace selected recall tasks with unfamiliar within-scope cooling curves, sediment diagrams/grain-size plots, mass-volume graphs and linked evidence clusters."
+    },
+    {
+      "priority": "high",
+      "area": "Pair independence",
+      "evidence": "36 of 50 specimen photo slots overlap across the forms, using the same meta photo_map. E.g. Mock11 Q1 granite reappears as Mock12 Q86A; Mock11 Q86A-D reappear as Mock12 Q1-4.",
+      "recommendation": "Use alternate physical specimens/photos, reshuffle evidence and vary case structure before using the pair to infer progress."
+    },
+    {
+      "priority": "medium",
+      "area": "Redundancy",
+      "evidence": "Mock11 Q77/Q81 both fluorescence; Q78/Q84 overlap scratch hardness versus breakage. Mock12 Q47/Q49 overlap quartz solid-state recrystallization; Q40/Q50 repeat contact-heating distance relationships.",
+      "recommendation": "Replace overlapping tasks with currently underrepresented syllabus areas."
+    },
+    {
+      "priority": "medium",
+      "area": "Coverage",
+      "evidence": "Neither form directly questions radioactivity or geochronology; chemical-formula writing and several habits/mineral families receive little direct assessment. This is a coverage weakness for comprehensive training, not a rule requiring every topic on every paper.",
+      "recommendation": "Build a topic/point matrix across the pair and assign distinct missing-topic clusters."
+    },
+    {
+      "priority": "medium",
+      "area": "Timing",
+      "evidence": "Both forms have identical formulaic estimated time allocations totalling 2910 seconds (48.5 minutes), leaving 90 seconds of a 50-minute limit. The estimate is not based on students.",
+      "recommendation": "Pilot with actual Division B pairs and allowed reference materials; measure completion and discriminating items before claiming timing equivalence."
+    },
+    {
+      "priority": "low",
+      "area": "Wording",
+      "evidence": "Mock12 Q49 asks for a mineralogical change while its intended key is quartz grain recrystallization/interlocking; this is primarily a textural change and quartz can remain quartz.",
+      "recommendation": "Ask separately about textural change and whether mineral identity changes."
+    },
+    {
+      "priority": "low",
+      "area": "Wording",
+      "evidence": "Mock11 Q85 describes an amorphous organic specimen but then accepts pearl as an example of an organic gem. Pearl is a valid organic gem but contains crystalline carbonate; the example should not be read as identifying the described specimen.",
+      "recommendation": "Separate the generic organic-gem example from the properties of the particular described specimen, or use amber for that specimen."
+    }
+  ],
+  "strengths": [
+    "Identification fraction and rock/mineral point balance are appropriate.",
+    "Starred specimens are appropriate for the stated State/National level; written diagnostics are provided.",
+    "All five numerical/data anchor keys per paper were reviewed; arithmetic in actual calculations is consistent.",
+    "Mechanism and uncertainty questions avoid several common misconceptions (color-only IDs, crystal size as unique depth indicator, single index mineral as exact thermometer).",
+    "Preselected tie-breaker flags are present at Q6/Q23/Q40/Q57/Q74.",
+    "Actual-grader equivalence probes: 8/8 passed, covering ordered sequences, calculations, chemical symbols and accepted rock/mineral aliases."
+  ],
+  "grading_limit": "Eight additional probes plus the prior calibration are sampled evidence; broad partial-credit reliability across all 120 non-ID rubrics is not established.",
+  "changes_to_live_exams": "None; review only."
+}

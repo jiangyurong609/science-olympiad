@@ -439,6 +439,8 @@ def create_assignment(
         raise HTTPException(status_code=404, detail="Team not found")
     if not exam or (exam.organization_id not in {None, actor.organization_id}):
         raise HTTPException(status_code=404, detail="Exam not found")
+    if (exam.blueprint or {}).get('target_student_id'):
+        raise HTTPException(status_code=409, detail="Individual review exams cannot be assigned to a team")
     if not exam.published:
         raise HTTPException(status_code=409, detail="Publish the reviewed exam before assigning it to students")
     assignment = Assignment(
@@ -487,7 +489,7 @@ def list_assignments(db: Session = Depends(get_db), user: User = Depends(current
         "id": row.id, "title": row.title, "instructions": row.instructions,
         "team_id": row.team_id, "exam_id": row.exam_id, "due_at": row.due_at,
         "exam_release_class": row.exam.release_class if row.exam else "reviewed_practice",
-    } for row in rows]
+    } for row in rows if not row.exam or (row.exam.blueprint or {}).get('target_student_id') in {None, user.id} or user.role in {'admin', 'editor'}]
 
 
 @router.get("/coach/dashboard")

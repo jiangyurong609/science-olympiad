@@ -1,0 +1,14 @@
+{
+  "key": "fws-aerial",
+  "file": "data/review/remote-sensing-2027/image-candidates/fws-aerial-e648cb35f00c5c43.jpg",
+  "sha256": "e648cb35f00c5c43692cda449315e3c205fe38967c522e479b28390c40bbb470",
+  "width": 1200,
+  "height": 1800,
+  "source_url": "https://www.fws.gov/media/meandering-river-0",
+  "source_html": "data/review/remote-sensing-2027/official/fws-aerial-source.html",
+  "source_sha256": "cfe3a63acfb3d1f742542557d473c87fa1cf0a91ec93656387e927c88f9a0083",
+  "download_url": "https://www.fws.gov/sites/default/files/images/2024-03-2/3581.jpg",
+  "attribution": "U.S. Fish and Wildlife Service (USFWS)",
+  "license": "Public Domain",
+  "verified_source_caption": "Aerial view of river. Kanuti National Wildlife Refuge. Source identifies aerial photography and USFWS credit; no acquisition date, scale or RGB-channel claim is supplied."
+}

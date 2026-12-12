@@ -4767,7 +4767,7 @@
     },
     {
      "id": "station-2-2-4",
-     "prompt": "Specimen 2D: Identify the rock/mineral shown. Choose from the five specimens at this station.",
+     "prompt": "Specimen 2D: Identify the rock/mineral shown. (Test result: it is made of consolidated volcanic ash and other pyroclastic fragments.) Choose from the five specimens at this station.",
      "property_profile": [],
      "figures": [
       {
@@ -5012,7 +5012,7 @@
     "station-2-2-4": {
      "kind": "identify",
      "specimen": "tuff",
-     "hint": false,
+     "hint": true,
      "station": 2
     },
     "station-2-2-5": {
@@ -5204,7 +5204,7 @@
     },
     {
      "id": "station-3-1-5",
-     "prompt": "Specimen 1E: Identify the rock/mineral shown. Choose from the five specimens at this station.",
+     "prompt": "Specimen 1E: Identify the rock/mineral shown. (Test result: it is composed mainly of microscopic silica remains of diatoms.) Choose from the five specimens at this station.",
      "property_profile": [],
      "figures": [
       {
@@ -5447,7 +5447,7 @@
     "station-3-1-5": {
      "kind": "identify",
      "specimen": "diatomite",
-     "hint": false,
+     "hint": true,
      "station": 1
     },
     "station-3-1-6": {
@@ -10589,7 +10589,7 @@
     },
     {
      "id": "station-10-2-1",
-     "prompt": "Specimen 2A: Identify the rock/mineral shown. Choose from the five specimens at this station.",
+     "prompt": "Specimen 2A: Identify the rock/mineral shown. (Test result: it has the zinc-silicate formula Zn2SiO4.) Choose from the five specimens at this station.",
      "property_profile": [],
      "figures": [
       {
@@ -10997,7 +10997,7 @@
     "station-10-2-1": {
      "kind": "identify",
      "specimen": "willemite",
-     "hint": false,
+     "hint": true,
      "station": 2
     },
     "station-10-2-2": {
@@ -12173,7 +12173,7 @@
     },
     {
      "id": "station-12-1-5",
-     "prompt": "Specimen 1E: Identify the rock/mineral shown. Choose from the five specimens at this station.",
+     "prompt": "Specimen 1E: Identify the rock/mineral shown. (Test result: it has the zinc-silicate formula Zn2SiO4.) Choose from the five specimens at this station.",
      "property_profile": [],
      "figures": [
       {
@@ -12764,7 +12764,7 @@
     "station-12-1-5": {
      "kind": "identify",
      "specimen": "willemite",
-     "hint": false,
+     "hint": true,
      "station": 1
     },
     "station-12-1-7": {

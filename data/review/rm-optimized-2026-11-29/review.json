@@ -1,0 +1,124 @@
+{
+  "checks": {
+    "rm-2027-b-mock-11/section-3": {
+      "input_sha256": "04c0cce33bc5a37a9697ae10d0da9d0acabc40310c7ca4bfa40547491b6fbb2f",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:10:11.089860+00:00"
+    },
+    "rm-2027-b-mock-11/section-1": {
+      "input_sha256": "2c185800e9a22e699e53e0715d7be1d6daddb61aa54519011689af0a6b5d02d0",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:11:57.850305+00:00"
+    },
+    "rm-2027-b-mock-11/section-2": {
+      "input_sha256": "466a55582a3e1809601c36349da56410e0582816edb96cc7d20c905c64e3d652",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:10:05.848809+00:00"
+    },
+    "rm-2027-b-mock-11/section-4": {
+      "input_sha256": "45c47bf38a790c01090b914c9a70e585a046eb70b29f58a3018ffd97a33faa5c",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:12:00.387640+00:00"
+    },
+    "rm-2027-b-mock-11/section-5": {
+      "input_sha256": "66ab2c954c5bfd8c43e5d698869d750f0e8c49a3c5fc3683a9eabbd4ee564c35",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:12:00.997666+00:00"
+    },
+    "rm-2027-b-mock-11/section-6": {
+      "input_sha256": "8a227718ec94b70e0ec4d0ac89cfa1e4d913d73b42d0f68de95aca599118c888",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:10:24.309959+00:00"
+    },
+    "rm-2027-b-mock-12/section-1": {
+      "input_sha256": "4238523b479c3d53bef6f59621a0e51baf76dffbdc337c8baa0584dda1d21919",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:12:06.293496+00:00"
+    },
+    "rm-2027-b-mock-12/section-3": {
+      "input_sha256": "8cf14b844525ffb3a246cf30df21e854f27df5e7ac5d97c31738e4ea98127d95",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:12:09.710185+00:00"
+    },
+    "rm-2027-b-mock-12/section-4": {
+      "input_sha256": "3b4d2c7fe69852be2c1f8613eab4b7a2fe2f4e5363f1dec2badcf59da1c05289",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:12:09.762726+00:00"
+    },
+    "rm-2027-b-mock-12/section-2": {
+      "input_sha256": "c81b45e4c82347e761e4d9ab0e7b3f72740397a5fb5300428536db76aac30f6a",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:10:27.728582+00:00"
+    },
+    "rm-2027-b-mock-12/section-6": {
+      "input_sha256": "0046cdd4a81736387c4bab6384964ce371d250c374a911a23b87f106cab2ac7a",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:06:15.534855+00:00"
+    },
+    "rm-2027-b-mock-12/section-5": {
+      "input_sha256": "45a55a799a1c4c9e492d9d36956a966980ba93293a4ab0517fea11b27db67caa",
+      "result": {
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      "model": "gpt-5.6-luna",
+      "checked_at": "2026-11-29T17:10:37.139688+00:00"
+    }
+  }
+}

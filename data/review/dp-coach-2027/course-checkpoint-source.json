@@ -1,0 +1,223 @@
+{
+ "lesson_id": 1544,
+ "version": 2,
+ "original_block": {
+  "choices": [
+   "Open water (lake)",
+   "Seasonally flooded",
+   "Saturated, with little or no standing water",
+   "Permanently flooded"
+  ],
+  "cognitive_level": "transfer",
+  "correct_index": 2,
+  "derivation": {
+   "ask": "class_y",
+   "data": {
+    "months": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "shown": [
+     -59,
+     -64,
+     -59,
+     -42,
+     -14,
+     14,
+     40,
+     43,
+     39,
+     12,
+     -9,
+     -42,
+     -27,
+     -38,
+     -27,
+     -16,
+     -33,
+     -45,
+     -21,
+     -22,
+     -42,
+     -39,
+     -27,
+     -19
+    ],
+    "site_x_cm": [
+     -59,
+     -64,
+     -59,
+     -42,
+     -14,
+     14,
+     40,
+     43,
+     39,
+     12,
+     -9,
+     -42
+    ],
+    "site_y_cm": [
+     -27,
+     -38,
+     -27,
+     -16,
+     -33,
+     -45,
+     -21,
+     -22,
+     -42,
+     -39,
+     -27,
+     -19
+    ]
+   },
+   "key_value": "Saturated, with little or no standing water",
+   "kind": "wetland"
+  },
+  "explanation": "Count the months with a positive level.",
+  "generated_by": "fw_visual_transfer_v1",
+  "heading": "Read unfamiliar evidence",
+  "id": "fw-wetlands-types-hydrology-visual-transfer",
+  "images": [
+   {
+    "alt": "Practice figure with labeled observations; read the labels, axes, units, and legend to answer the question.",
+    "attribution": "Science Olympiad Platform; original figure drawn from this exercise's data",
+    "label": "Independent practice data",
+    "license": "Original work, project-owned",
+    "url": "/static/media/dynamic-planet-2027-training/f3ed5ebc653b34fc8cac.png"
+   }
+  ],
+  "misconception_by_choice": {
+   "0": "That choice does not match the evidence: lake.",
+   "1": "That choice does not match the evidence: class.",
+   "3": "That choice does not match the evidence: class."
+  },
+  "question": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. Hydroperiod classes: permanently flooded = standing water in all 12 months; seasonally flooded = standing water in 3 to 11 months; otherwise saturated, with little or no standing water. How should Site Y be classified?",
+  "revision": "freshwater-2027-2026-10-22",
+  "type": "checkpoint",
+  "gate": {
+   "unanimous": true,
+   "rounds": 3,
+   "digest": "350f37450fb82213",
+   "review_input_sha256": "17c7dd62e93cb6bbb1278b13e00799d015fc0566fc7af9d7526142e02d637fd3",
+   "method": "blind-image-solver-and-keyed-image-verifier"
+  }
+ },
+ "corrected_block": {
+  "choices": [
+   "Open water (lake)",
+   "Seasonally flooded",
+   "Rare or brief standing water (fewer than 3 months)",
+   "Permanently flooded"
+  ],
+  "cognitive_level": "transfer",
+  "correct_index": 2,
+  "derivation": {
+   "ask": "class_y",
+   "data": {
+    "months": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "shown": [
+     -59,
+     -64,
+     -59,
+     -42,
+     -14,
+     14,
+     40,
+     43,
+     39,
+     12,
+     -9,
+     -42,
+     -27,
+     -38,
+     -27,
+     -16,
+     -33,
+     -45,
+     -21,
+     -22,
+     -42,
+     -39,
+     -27,
+     -19
+    ],
+    "site_x_cm": [
+     -59,
+     -64,
+     -59,
+     -42,
+     -14,
+     14,
+     40,
+     43,
+     39,
+     12,
+     -9,
+     -42
+    ],
+    "site_y_cm": [
+     -27,
+     -38,
+     -27,
+     -16,
+     -33,
+     -45,
+     -21,
+     -22,
+     -42,
+     -39,
+     -27,
+     -19
+    ]
+   },
+   "key_value": "Rare or brief standing water (fewer than 3 months)",
+   "kind": "wetland"
+  },
+  "explanation": "Site Y has fewer than three positive-mean months, so it falls in the exercise-specific rare-or-brief-standing-water category. A negative monthly water level does not alone diagnose saturation throughout the soil profile.",
+  "generated_by": "fw_visual_transfer_v1",
+  "heading": "Read unfamiliar evidence",
+  "id": "fw-wetlands-types-hydrology-visual-transfer",
+  "images": [
+   {
+    "alt": "Practice figure with labeled observations; read the labels, axes, units, and legend to answer the question.",
+    "attribution": "Science Olympiad Platform; original figure drawn from this exercise's data",
+    "label": "Independent practice data",
+    "license": "Original work, project-owned",
+    "url": "/static/media/dynamic-planet-2027-training/f3ed5ebc653b34fc8cac.png"
+   }
+  ],
+  "misconception_by_choice": {
+   "0": "That choice does not match the evidence: lake.",
+   "1": "That choice does not match the evidence: class.",
+   "3": "That choice does not match the evidence: class."
+  },
+  "question": "Use the figure below. Monthly mean water level was recorded at two wetland sites, X and Y. Water level is measured from the soil surface: positive values mean standing water above the soil surface, negative values mean the water table is below it. Hydroperiod classes: permanently flooded = standing water in all 12 months; seasonally flooded = standing water in 3 to 11 months; otherwise rare or brief standing water (fewer than 3 months). How should Site Y be classified? For this exercise, count a month as flooded when its monthly mean level is above zero. These thresholds define an operational standing-water classification; they do not diagnose soil saturation.",
+  "revision": "freshwater-coach-2026-11-27",
+  "type": "checkpoint"
+ }
+}

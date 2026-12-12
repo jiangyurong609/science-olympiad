@@ -1,30 +1,17 @@
-"""Target profile for ORIGINAL Dynamic Planet (Earth's Fresh Waters) practice tests.
+"""Editorial freshwater composition checks, not a validated difficulty scale.
 
-Measured on 2026-10-17 from the served items (`exam_items.snapshot`) of the three real 2027-hydrology
-papers in prod, read-only: exam 438 (Rickards Nov 2021 B), exam 436 (UT Regional 2023), exam 374
-(Test Exchange 2022, thenerdicat). The three papers differ a lot, so the bands are on RATIOS and the
-real range is kept in `MEASURED`:
-
-  exam 438  89 items  100 pts  1.12 pts/item  40 percent with a figure  19 percent single choice
-  exam 436  53 items  146 pts  2.75 pts/item   4 percent with a figure  30 percent single choice
-  exam 374  55 items  191 pts  3.47 pts/item   0 percent with a figure   7 percent single choice
-  pooled   197 items  437 pts  2.22 pts/item  19 percent with a figure  19 percent single choice
-
-Deliberate deviations from the pooled numbers (documented, not hidden):
-- figure share is raised from 0.19 to the exam 438 level (0.40) and above, because the audit found
-  hydrology figures to be the thinnest part of the real corpus (hydrographs, potentiometric maps,
-  lake profiles, karst, wetlands, sedimentary structures).
-- single-choice share is raised from 0.19 to about 0.5: a State-level paper is mostly multiple
-  choice at 2 points, and multiple choice is the only format that is graded with no exact-match risk.
-- the rest are numeric (graded with a tolerance; every numeric key is positive, because an iPhone
-  decimal keypad has no minus sign) and short answers: one 'select all' item and two data-quoting
-  explanations per test. Short answers are graded by the LLM against the item's reference answer and
-  rubric (`answer_grading`), with an EXACT-MATCH fallback when no model is configured: with the
-  fallback a prose explanation scores zero, as every short answer in the imported real papers does.
+LEGACY served-import measurements are retained below for audit reproducibility only.
+The UT Regional import duplicated tasks and included a Division C question; SSSS
+omitted visual tasks. Neither is a valid complete-paper difficulty benchmark.
+Clean original-paper measurements and exclusions live in
+`data/review/dp-method-2027/benchmark.json`. Ratios below are authoring choices,
+not official requirements or evidence of student-calibrated tournament difficulty.
 """
 from __future__ import annotations
 
 MEASURED = {
+    "valid_for_difficulty_benchmark": False,
+    "superseded_by": "data/review/dp-method-2027/benchmark.json",
     "classifier": "type / points / assets read directly from served snapshots (no regex)",
     "exam-438-rickards-2021-b": {"items": 89, "points": 100.0, "avg_points": 1.124, "figure_share": 0.404,
                                  "single_choice": 17, "short_answer": 71, "numeric": 1, "single_choice_share": 0.191},
@@ -42,12 +29,12 @@ MEASURED = {
 TARGET = {
     "items": (46, 60),
     "total_points": (100.0, 140.0),
-    "duration_minutes": 55,
-    "avg_points_per_item": (1.9, 2.9),            # real 1.12 / 2.75 / 3.47, pooled 2.22
-    "figure_share": (0.36, 0.60),                 # real 0.40 / 0.04 / 0.0, pooled 0.19 (raised on purpose)
-    "single_choice_share": (0.30, 0.58),          # real pooled 0.19 (raised on purpose)
+    "duration_minutes": 50,
+    "avg_points_per_item": (1.9, 2.9),            # editorial composition band
+    "figure_share": (0.36, 0.60),                 # editorial visual-task coverage
+    "single_choice_share": (0.18, 0.31),
     "numeric_share": (0.20, 0.55),
-    "short_answer_items": (3, 6),                 # one select-all + two rubric explanations per test
+    "short_answer_items": (18, 24),
     "figures": (10, 14),
     "topic_items": {                              # items per test, weighted to the 2027 manual sections 3.a-3.k
         "hydrologic_cycle": (3, 8), "climatic_controls": (3, 7), "drainage_networks": (3, 8),
@@ -83,7 +70,11 @@ def summarize(items: list[dict]) -> dict:
         topics[i["topic"]] = topics.get(i["topic"], 0) + 1
     figs = {i["scenario"] for i in items if i.get("scenario")}
     fig_items = sum(1 for i in items if i["needs_figure"])
+    method = sum(bool(i.get("method_credit")) for i in items)
     return {
+        **({"method_credit_items": method,
+            "calculation_response_share": round((types.get("numeric", 0) + method) / n, 3),
+            "explanation_items": types.get("short_answer", 0) - method} if method else {}),
         "items": n, "total_points": round(pts, 2), "avg_points_per_item": round(pts / n, 3),
         "figure_items": fig_items, "figure_share": round(fig_items / n, 3), "figures": len(figs),
         "single_choice_share": round(types.get("single_choice", 0) / n, 3),
@@ -105,7 +96,12 @@ def check_profile(s: dict) -> list[str]:
 
     for key in ("items", "total_points", "avg_points_per_item", "figure_share", "single_choice_share", "numeric_share",
                 "short_answer_items", "figures"):
-        band(key, s[key], TARGET[key])
+        value = s[key]
+        if s.get("method_credit_items") and key == "numeric_share":
+            value = s["calculation_response_share"]
+        elif s.get("method_credit_items") and key == "short_answer_items":
+            value = s["explanation_items"]
+        band(key, value, TARGET[key])
     for topic, lo_hi in TARGET["topic_items"].items():
         band(f"topic[{topic}]", s["topic_count"].get(topic, 0), lo_hi)
     return bad
