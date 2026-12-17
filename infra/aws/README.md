@@ -56,8 +56,8 @@ submissions and cannot blindly return to an obsolete database.
 
 ## Foundation rollback
 
-Stop deployment activity and leave the retained image/buckets untouched.
-Deleting the stack removes only the empty cluster, bucket policies and log
-resource association; the buckets, images and logs are retained. Prefer leaving
+Stop builds and deployment activity and leave the retained image/buckets untouched.
+Deleting the stack removes the empty cluster, build project and role, bucket
+policies and log resource association; the buckets, images and logs are retained. Prefer leaving
 the stack in place during recovery so its HTTPS-only bucket policies remain
 managed. Do not delete stored recovery data as a rollback step.
