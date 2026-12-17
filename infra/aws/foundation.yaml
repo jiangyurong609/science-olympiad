@@ -93,6 +93,96 @@ Resources:
     Properties:
       LogGroupName: /soplat/recovery
       RetentionInDays: 30
+  BuildRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: codebuild.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnEquals:
+                aws:SourceArn: !Sub 'arn:${AWS::Partition}:codebuild:${AWS::Region}:${AWS::AccountId}:project/soplat-recovery-build'
+      Policies:
+        - PolicyName: RecoveryBuildOnly
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                Resource: '*'
+              - Effect: Allow
+                Action:
+                  - ecr:BatchCheckLayerAvailability
+                  - ecr:InitiateLayerUpload
+                  - ecr:UploadLayerPart
+                  - ecr:CompleteLayerUpload
+                  - ecr:PutImage
+                Resource: !GetAtt Images.Arn
+              - Effect: Allow
+                Action:
+                  - s3:PutObject
+                  - s3:AbortMultipartUpload
+                  - s3:ListMultipartUploadParts
+                Resource: !Sub '${Backups.Arn}/source/*'
+              - Effect: Allow
+                Action: s3:GetBucketLocation
+                Resource: !GetAtt Backups.Arn
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !Sub '${Logs.Arn}:*'
+  Build:
+    Type: AWS::CodeBuild::Project
+    Properties:
+      Name: soplat-recovery-build
+      ServiceRole: !GetAtt BuildRole.Arn
+      TimeoutInMinutes: 30
+      Artifacts:
+        Type: NO_ARTIFACTS
+      Environment:
+        ComputeType: BUILD_GENERAL1_SMALL
+        Image: aws/codebuild/standard:7.0
+        Type: LINUX_CONTAINER
+        PrivilegedMode: true
+        EnvironmentVariables:
+          - Name: RECOVERY_IMAGE_REPOSITORY
+            Value: !GetAtt Images.RepositoryUri
+          - Name: RECOVERY_BACKUP_BUCKET
+            Value: !Ref Backups
+      LogsConfig:
+        CloudWatchLogs:
+          Status: ENABLED
+          GroupName: !Ref Logs
+          StreamName: build
+      Source:
+        Type: GITHUB
+        Location: https://github.com/jiangyurong609/science-olympiad.git
+        GitCloneDepth: 1
+        BuildSpec: |
+          version: 0.2
+          env:
+            shell: bash
+          phases:
+            pre_build:
+              commands:
+                - set -euo pipefail
+                - test "$(git rev-parse HEAD)" = "$CODEBUILD_RESOLVED_SOURCE_VERSION"
+                - aws ecr get-login-password --region "$AWS_DEFAULT_REGION" | docker login --username AWS --password-stdin "${RECOVERY_IMAGE_REPOSITORY%%/*}"
+            build:
+              commands:
+                - set -euo pipefail
+                - docker build --label "org.opencontainers.image.revision=$CODEBUILD_RESOLVED_SOURCE_VERSION" -t "$RECOVERY_IMAGE_REPOSITORY:aws-native-$CODEBUILD_RESOLVED_SOURCE_VERSION" .
+                - docker push "$RECOVERY_IMAGE_REPOSITORY:aws-native-$CODEBUILD_RESOLVED_SOURCE_VERSION"
+                - git archive --format=tar.gz -o /tmp/soplat-source.tar.gz "$CODEBUILD_RESOLVED_SOURCE_VERSION"
+                - RECOVERY_SOURCE_HASH=$(sha256sum /tmp/soplat-source.tar.gz | cut -d ' ' -f 1)
+                - aws s3 cp /tmp/soplat-source.tar.gz "s3://$RECOVERY_BACKUP_BUCKET/source/$CODEBUILD_RESOLVED_SOURCE_VERSION.tar.gz" --sse AES256 --metadata "sha256=$RECOVERY_SOURCE_HASH" --only-show-errors
 Outputs:
   ImageRepository:
     Value: !GetAtt Images.RepositoryUri
@@ -104,3 +194,5 @@ Outputs:
     Value: !GetAtt Cluster.Arn
   LogGroup:
     Value: !Ref Logs
+  BuildProject:
+    Value: !Ref Build

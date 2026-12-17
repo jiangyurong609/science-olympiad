@@ -15,6 +15,7 @@ aws cloudformation validate-template --region us-east-1 \
 aws cloudformation deploy --region us-east-1 \
   --stack-name soplat-recovery \
   --template-file infra/aws/foundation.yaml \
+  --capabilities CAPABILITY_IAM \
   --tags Application=science-olympiad Purpose=recovery
 ```
 
@@ -24,6 +25,14 @@ migrations, so do not start it against the source database merely to test it.
 Upload only to the stack's ECR repository, with a unique candidate tag; obtain
 registry login through `aws ecr get-login-password` piped directly to Docker.
 Never put application secrets in image layers, build arguments or this file.
+
+The optional AWS-side build avoids transferring large layers from a developer
+machine. Its role can push only to this repository, archive source only under
+the backup bucket's `source/` prefix and write build logs. It receives no student
+database or application secrets. Always pin the manually started build to a
+reviewed full Git commit using `--source-version`; automatic source triggers
+are not configured. The build uploads an `aws-native-<commit>` image and the
+matching source archive; it does not start the student service.
 
 ## Full-service release remains gated
 
