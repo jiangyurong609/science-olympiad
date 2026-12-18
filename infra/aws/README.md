@@ -56,6 +56,20 @@ The S3 implementation must be included in a newly verified image before these
 settings are enabled. Copy the original objects with their exact keys and verify
 their hashes before cutover. An empty S3 bucket does not restore existing files.
 
+After renewing operator access, verify storage with disposable diagnostic objects:
+
+```sh
+python -m scripts.verify_s3_recovery --bucket <artifact-bucket> \
+  --expected-account <account-id>
+SOPLAT_PROD_WRITE=1 python -m scripts.verify_s3_recovery \
+  --bucket <artifact-bucket> --expected-account <account-id> \
+  --apply --report output/s3-live-verification.json
+```
+
+The first command is a dry run. The live check verifies account/bucket ownership,
+private GET/PUT links and duplicate protection, then removes its diagnostic object
+versions. It does not read or modify students' objects. Keep reports local.
+
 Run the web container and deadline worker from the same verified image. Avoid
 both clouds finalizing the same attempts during cutover. Verify existing-user
 login, courses and figures, save/resume, exact deadlines, submission, grading

@@ -204,6 +204,7 @@ Resources:
               commands:
                 - set -euo pipefail
                 - docker build --label "org.opencontainers.image.revision=$CODEBUILD_RESOLVED_SOURCE_VERSION" -t "$RECOVERY_IMAGE_REPOSITORY:aws-native-$CODEBUILD_RESOLVED_SOURCE_VERSION" .
+                - docker run --rm --entrypoint python "$RECOVERY_IMAGE_REPOSITORY:aws-native-$CODEBUILD_RESOLVED_SOURCE_VERSION" -c 'import boto3, awscrt; from pathlib import Path; print("AWS_SDK_version", boto3.__version__); print("Module_Load_files", list(Path("/usr").rglob("Module/Load.pm")))'
                 - docker push "$RECOVERY_IMAGE_REPOSITORY:aws-native-$CODEBUILD_RESOLVED_SOURCE_VERSION"
                 - git archive --format=tar.gz -o /tmp/soplat-source.tar.gz "$CODEBUILD_RESOLVED_SOURCE_VERSION"
                 - RECOVERY_SOURCE_HASH=$(sha256sum /tmp/soplat-source.tar.gz | cut -d ' ' -f 1)
