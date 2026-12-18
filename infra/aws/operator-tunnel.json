@@ -1,0 +1,104 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "Temporary SSH database tunnel; one operator IPv4 only; no AWS instance role",
+  "Parameters": {
+    "OperatorCidr": {
+      "Type": "String"
+    },
+    "PublicKey": {
+      "Type": "String"
+    },
+    "ImageId": {
+      "Type": "AWS::EC2::Image::Id"
+    }
+  },
+  "Resources": {
+    "Key": {
+      "Type": "AWS::EC2::KeyPair",
+      "Properties": {
+        "KeyName": "soplat-recovery-operator-20261217",
+        "PublicKeyMaterial": {
+          "Ref": "PublicKey"
+        },
+        "KeyType": "ed25519"
+      }
+    },
+    "SSH": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "VpcId": "vpc-03298f9425ebda202",
+        "GroupDescription": "Temporary SSH from one operator only",
+        "SecurityGroupIngress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 22,
+            "ToPort": 22,
+            "CidrIp": {
+              "Ref": "OperatorCidr"
+            }
+          }
+        ]
+      }
+    },
+    "Tunnel": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "ImageId"
+        },
+        "InstanceType": "t3.nano",
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "NetworkInterfaces": [
+          {
+            "DeviceIndex": "0",
+            "AssociatePublicIpAddress": true,
+            "SubnetId": "subnet-0957dc2a7862a2ea3",
+            "GroupSet": [
+              {
+                "Ref": "SSH"
+              },
+              "sg-005104fe6774bb0f3"
+            ]
+          }
+        ],
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "Encrypted": true,
+              "DeleteOnTermination": true,
+              "VolumeSize": 8,
+              "VolumeType": "gp3"
+            }
+          }
+        ],
+        "UserData": {
+          "Fn::Base64": "#!/bin/bash\ncat /etc/ssh/ssh_host_ed25519_key.pub > /dev/console\n"
+        },
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": "soplat-temporary-db-tunnel"
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "InstanceId": {
+      "Value": {
+        "Ref": "Tunnel"
+      }
+    },
+    "PublicIp": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Tunnel",
+          "PublicIp"
+        ]
+      }
+    }
+  }
+}

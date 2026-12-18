@@ -17,9 +17,6 @@
     'remote-sensing-b-2027': {name:'Remote Sensing',topics:['Understand remotely sensed observations','Read images, scales, and data','Support conclusions with evidence']},
     'botany-b-2027': {name:'Botany',topics:['Connect plant structure and function','Interpret biological observations','Apply concepts to unfamiliar problems']},
     'circuit-lab-b-2027': {name:'Circuit Lab',topics:['Understand electrical quantities and circuits','Read circuit diagrams and calculate results','Prepare for practical work with real equipment']},
-    'crime-busters-b-2027': {name:'Crime Busters',topics:['Learn identification methods and their limits','Interpret evidence in context','Prepare for supervised laboratory practice']},
-    'food-science-b-2027': {name:'Food Science',topics:['Connect food properties to scientific processes','Interpret measurements and experimental evidence','Prepare for written and practical work']},
-    'codebusters-b-2027': {name:'Codebusters',topics:['Learn cipher-solving methods','Practice accurate decoding','Build speed through timed problem solving']},
   };
   const featured = new Set(['rocks-and-minerals-b-2027','dynamic-planet-b-2027','meteorology-b-2027']);
   const list = document.getElementById('public-other-events');

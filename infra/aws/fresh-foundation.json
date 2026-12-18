@@ -97,7 +97,12 @@
             }
           ]
         },
-        "UserPoolTier": "ESSENTIALS"
+        "UserPoolTier": "ESSENTIALS",
+        "EmailConfiguration": {
+          "EmailSendingAccount": "DEVELOPER",
+          "SourceArn": "arn:aws:ses:us-east-1:968053968165:identity/science-olympiad.com",
+          "From": "Fieldstone <notifications@science-olympiad.com>"
+        }
       }
     },
     "UserPoolDomain": {
