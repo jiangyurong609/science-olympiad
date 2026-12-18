@@ -1,0 +1,6 @@
+# Use only with an exact previously verified image digest and unchanged backend.
+ARG VERIFIED_RUNTIME_IMAGE
+FROM ${VERIFIED_RUNTIME_IMAGE}
+WORKDIR /app
+COPY app/static/app.js app/static/app.js
+COPY app/static/index.html app/static/index.html

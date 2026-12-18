@@ -7,10 +7,10 @@ function setup(){
  const storage=new Map(),calls=[];const source=readFileSync('app/static/app.js','utf8');
  const state={authConfig:{provider:'cognito',cognito_domain:'https://login.example.com',cognito_client_id:'client'}};
  const context={state,crypto:webcrypto,TextEncoder,URLSearchParams,Uint8Array,Date,JSON,Math,Error,Promise,btoa:value=>Buffer.from(value,'binary').toString('base64'),
- sessionStorage:{setItem:(k,v)=>storage.set(k,v),getItem:k=>storage.get(k),removeItem:k=>storage.delete(k)},localStorage:{setItem:(k,v)=>storage.set(k,v)},
+ sessionStorage:{setItem:(k,v)=>storage.set(k,v),getItem:k=>storage.get(k),removeItem:k=>storage.delete(k)},localStorage:{setItem:(k,v)=>storage.set(k,v),getItem:k=>storage.get(k),removeItem:k=>storage.delete(k)},
  location:{origin:'https://study.example.com',pathname:'/',search:'',hash:'',assign:url=>calls.push(url)},history:{replaceState:()=>calls.push('clean-url')},
  $:()=>({addEventListener:()=>{}}),fetch:async()=>{calls.push('token-request');return{ok:true,json:async()=>({access_token:'fresh',expires_in:900})};}};
- vm.createContext(context);vm.runInContext(source.slice(source.indexOf('function cognitoBase64'),source.indexOf('let guardianApprovalToken')),context);
+ vm.createContext(context);vm.runInContext(source.slice(source.indexOf('function offlineStoragePrefix'),source.indexOf('function readOfflineQueue')),context);vm.runInContext(source.slice(source.indexOf('function resetIncompatibleAuthSession'),source.indexOf('let guardianApprovalToken')),context);
  return{context,storage,calls};
 }
 test('hosted login uses unique state and S256 PKCE without sending a password',async()=>{
@@ -40,4 +40,18 @@ test('logout clears local credentials, revokes tokens and ends the hosted login 
  assert.equal(c.state.token,null);assert.equal(storage.has('token'),false);assert.equal(storage.has('user'),false);
  assert.equal(revoke.options.keepalive,true);assert.equal(revoke.options.body.get('token'),'refresh');
  const logout=new URL(calls.at(-1));assert.equal(logout.pathname,'/logout');assert.equal(logout.searchParams.get('logout_uri'),'https://study.example.com/');assert.equal(logout.searchParams.get('client_id'),'client');
+});
+test('returning visitors are signed out of an incompatible dataset without deleting saved answers',()=>{
+ const{context:c,storage}=setup();Object.assign(c.state,{token:'old-google-token',user:{id:16},refreshToken:'old-refresh'});
+ storage.set('token','old-google-token');storage.set('user','old-user');storage.set('firebaseRefreshToken','old-refresh');storage.set('fieldstone:offline-exam:16:94','saved answer');
+ c.resetIncompatibleAuthSession();assert.equal(c.state.token,null);assert.equal(c.state.user,null);assert.equal(storage.has('token'),false);
+ assert.equal(storage.get('fieldstone:offline-exam:16:94'),'saved answer');
+});
+test('a current Cognito session remains signed in',()=>{
+ const{context:c,storage}=setup();storage.set('authSessionClient','client');Object.assign(c.state,{token:'current',user:{id:1}});
+ c.resetIncompatibleAuthSession();assert.equal(c.state.token,'current');assert.equal(c.state.user.id,1);
+});
+test('fresh exam cache keys cannot collide with previous student or attempt IDs',()=>{
+ const{context:c}=setup();Object.assign(c.state,{user:{id:16},attempt:94});assert.equal(c.offlineStorageKey(),'fieldstone:client:offline-exam:16:94');
+ c.state.authConfig={provider:'firebase'};assert.equal(c.offlineStorageKey(),'fieldstone:offline-exam:16:94');
 });

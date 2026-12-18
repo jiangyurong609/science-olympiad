@@ -35,6 +35,23 @@ Resources:
         - |
           import cf from 'cloudfront';
           function handler(event) {
+            if (event.request.headers.host.value === 'www.science-olympiad.com') {
+              var query = [];
+              function escaped(value) {
+                try { return encodeURIComponent(decodeURIComponent(value)); }
+                catch (error) { return encodeURIComponent(value); }
+              }
+              Object.keys(event.request.querystring).forEach(function(key) {
+                var field = event.request.querystring[key];
+                (field.multiValue || [field]).forEach(function(part) {
+                  query.push(escaped(key) + '=' + escaped(part.value));
+                });
+              });
+              return {statusCode: 308, statusDescription: 'Permanent Redirect', headers: {
+                location: {value: 'https://science-olympiad.com' + event.request.uri + (query.length ? '?' + query.join('&') : '')},
+                'cache-control': {value: 'no-store'}
+              }};
+            }
             cf.updateRequestOrigin({hostHeader: 'science-olympiad.com', sni: 'science-olympiad.com', allowedCertificateNames: ['science-olympiad.com']});
             return event.request;
           }

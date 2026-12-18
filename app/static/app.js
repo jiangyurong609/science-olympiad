@@ -377,6 +377,7 @@ function persistAuth(data, firebaseSession = null) {
   state.user = data.user;
   localStorage.setItem('token', state.token);
   localStorage.setItem('user', JSON.stringify(state.user));
+  if (state.authConfig?.provider === 'cognito') localStorage.setItem('authSessionClient',state.authConfig.cognito_client_id);
   if (firebaseSession) {
     state.refreshToken = firebaseSession.refreshToken;
     state.tokenExpiresAt = Date.now() + (Number(firebaseSession.expiresIn || 3600) * 1000);
@@ -400,12 +401,13 @@ function clearAuth() {
   }
   const priorUserId = state.user?.id;
   if (priorUserId) Object.keys(localStorage)
-    .filter(key => key.startsWith(`fieldstone:offline-exam:${priorUserId}:`))
+    .filter(key => key.startsWith(offlineStoragePrefix(priorUserId)))
     .forEach(key => localStorage.removeItem(key));
   localStorage.removeItem('token');
   localStorage.removeItem('user');
   localStorage.removeItem('firebaseRefreshToken');
   localStorage.removeItem('firebaseTokenExpiresAt');
+  localStorage.removeItem('authSessionClient');
   state.token = null;
   state.user = null;
   state.refreshToken = null;
@@ -5128,8 +5130,12 @@ function queueSave(questionId) {
   state.saveQueue.set(questionId, timeout);
 }
 
+function offlineStoragePrefix(userId) {
+  const dataset=state.authConfig?.provider==='cognito' ? `${state.authConfig.cognito_client_id}:` : '';
+  return `fieldstone:${dataset}offline-exam:${userId}:`;
+}
 function offlineStorageKey() {
-  return state.user && state.attempt ? `fieldstone:offline-exam:${state.user.id}:${state.attempt}` : '';
+  return state.user && state.attempt ? offlineStoragePrefix(state.user.id)+state.attempt : '';
 }
 
 function readOfflineQueue() {
@@ -5934,6 +5940,12 @@ $('content-tabs')?.addEventListener('keydown',event=>{
 window.addEventListener('hashchange',scheduleAppRoute);
 window.addEventListener('popstate',scheduleAppRoute);
 
+function resetIncompatibleAuthSession() {
+  if(state.authConfig?.provider!=='cognito' || localStorage.getItem('authSessionClient')===state.authConfig.cognito_client_id) return;
+  for(const key of ['token','user','firebaseRefreshToken','firebaseTokenExpiresAt','authSessionClient']) localStorage.removeItem(key);
+  state.token=null;state.user=null;state.refreshToken=null;state.tokenExpiresAt=0;
+  sessionStorage.removeItem('studentView');
+}
 function cognitoBase64(bytes) {
   return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 }
@@ -5949,7 +5961,11 @@ async function startCognitoSignIn() {
 async function cognitoTokenRequest(params) {
   const response=await fetch(`${state.authConfig.cognito_domain}/oauth2/token`,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({...params,client_id:state.authConfig.cognito_client_id})});
   const data=await response.json();
-  if(!response.ok) throw new Error('Your sign-in session expired. Please sign in again.');
+  if(!response.ok) {
+    const error=new Error('Your sign-in session expired. Please sign in again.');
+    error.status=response.status===400 ? 401 : response.status;
+    throw error;
+  }
   return data;
 }
 let cognitoRefreshPromise=null;
@@ -5959,7 +5975,7 @@ async function refreshCognitoTokenIfNeeded() {
     const data=await cognitoTokenRequest({grant_type:'refresh_token',refresh_token:state.refreshToken});
     state.token=data.access_token;state.tokenExpiresAt=Date.now()+data.expires_in*1000;
     localStorage.setItem('token',state.token);localStorage.setItem('firebaseTokenExpiresAt',String(state.tokenExpiresAt));
-  })().finally(()=>{cognitoRefreshPromise=null;});
+  })().catch(error=>{if(error.status===401 && state.user) clearAuth();throw error;}).finally(()=>{cognitoRefreshPromise=null;});
   return cognitoRefreshPromise;
 }
 async function resumeCognitoSignIn() {
@@ -6000,6 +6016,7 @@ async function initialize() {
   if (googleAuth) googleAuth.hidden = remembered === 'local';
   try {
     state.authConfig = await api('/auth/config');
+    resetIncompatibleAuthSession();
     localStorage.setItem('authProvider', state.authConfig.provider);
     const guardianToken=new URLSearchParams(location.search).get('guardian_consent');
     if(guardianToken) {
