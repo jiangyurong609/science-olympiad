@@ -14,6 +14,11 @@ class Settings(BaseSettings):
     firebase_project_id: str | None = None
     firebase_web_api_key: str | None = None
     firebase_check_revoked: bool = True
+    cognito_region: str = "us-east-1"
+    cognito_user_pool_id: str | None = None
+    cognito_client_id: str | None = None
+    cognito_domain: str | None = None
+    recovery_notice: str | None = None
     allowed_crawl_domains: str = "nasa.gov,noaa.gov,usgs.gov,nih.gov,cdc.gov,epa.gov,nist.gov"
     crawl_max_bytes: int = 5_000_000
     artifact_store_path: str = "./data/artifacts"
@@ -47,6 +52,7 @@ class Settings(BaseSettings):
     smtp_username: str | None = None
     smtp_password: str | None = None
     smtp_from_email: str | None = None
+    ses_from_email: str | None = None
     public_app_url: str = "http://localhost:8000"
     tutor_daily_messages: int = 50
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
@@ -57,10 +63,14 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def validate_production_secrets(self):
-        if self.auth_provider not in {"local", "firebase"}:
-            raise ValueError("AUTH_PROVIDER must be either local or firebase")
-        if self.environment.lower() == "production" and self.auth_provider != "firebase":
-            raise ValueError("AUTH_PROVIDER=firebase is required in production")
+        if self.auth_provider not in {"local", "firebase", "cognito"}:
+            raise ValueError("AUTH_PROVIDER must be local, firebase or cognito")
+        if self.environment.lower() == "production" and self.auth_provider not in {"firebase", "cognito"}:
+            raise ValueError("Managed Firebase or Cognito authentication is required in production")
+        if self.auth_provider == "cognito" and not all((self.cognito_user_pool_id, self.cognito_client_id, self.cognito_domain)):
+            raise ValueError("Cognito pool, client and domain are required")
+        if self.auth_provider == "cognito" and not self.cognito_domain.startswith("https://"):
+            raise ValueError("Cognito domain must use HTTPS")
         if self.environment.lower() == "production" and not self.artifact_store_path:
             raise ValueError("ARTIFACT_STORE_PATH is required in production")
         if self.artifact_store_backend not in {"local", "gcs", "s3"}:
@@ -75,10 +85,12 @@ class Settings(BaseSettings):
             raise ValueError("JWT_SECRET must be explicitly configured in production")
         if self.environment.lower() == "production" and self.auth_provider == "local" and len(self.jwt_secret) < 32:
             raise ValueError("JWT_SECRET must contain at least 32 characters in production")
-        if self.email_delivery_provider not in {"disabled", "smtp"}:
-            raise ValueError("EMAIL_DELIVERY_PROVIDER must be disabled or smtp")
-        if self.environment.lower() == "production" and self.email_delivery_provider != "smtp":
-            raise ValueError("EMAIL_DELIVERY_PROVIDER=smtp is required in production")
+        if self.email_delivery_provider not in {"disabled", "smtp", "ses"}:
+            raise ValueError("EMAIL_DELIVERY_PROVIDER must be disabled, smtp or ses")
+        if self.environment.lower() == "production" and self.email_delivery_provider not in {"smtp", "ses"}:
+            raise ValueError("SMTP or SES email delivery is required in production")
+        if self.email_delivery_provider == "ses" and not self.ses_from_email:
+            raise ValueError("SES_FROM_EMAIL is required for SES delivery")
         if self.email_delivery_provider == "smtp" and not all((self.smtp_host, self.smtp_from_email)):
             raise ValueError("SMTP_HOST and SMTP_FROM_EMAIL are required for SMTP delivery")
         if self.smtp_username and not self.smtp_password:

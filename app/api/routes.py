@@ -52,6 +52,7 @@ from app.services.mock_exam import assemble_mock_exam, event_question_pool
 from app.services.blueprint import blueprint_for
 from app.services.remediation import build_delayed_review, build_transfer_question, grade_delayed_review, grade_transfer
 from app.services.firebase_identity import FirebaseIdentityError, verify_firebase_id_token
+from app.services.cognito_identity import CognitoIdentityError, verify_cognito_access_token
 from app.services.validation import build_similarity_report
 from app.services.source_coverage import event_source_coverage
 from app.services.lesson_media import compose_multimedia_blocks
@@ -161,7 +162,13 @@ def _bearer_token(authorization: str | None) -> str:
 
 def current_user(authorization: str | None = Header(default=None), db: Session = Depends(get_db)) -> User:
     token = _bearer_token(authorization)
-    if get_settings().auth_provider == "firebase":
+    if get_settings().auth_provider == "cognito":
+        try:
+            claims = verify_cognito_access_token(token)
+        except CognitoIdentityError as exc:
+            raise HTTPException(status_code=401, detail=str(exc)) from exc
+        user = db.scalar(select(User).where(User.cognito_uid == claims['uid']))
+    elif get_settings().auth_provider == "firebase":
         try:
             claims = verify_firebase_id_token(token)
         except FirebaseIdentityError as exc:
@@ -297,6 +304,9 @@ def auth_config():
         if settings.auth_provider == "firebase" else None,
         "firebase_web_api_key": settings.firebase_web_api_key
         if settings.auth_provider == "firebase" else None,
+        **({'cognito_domain': settings.cognito_domain, 'cognito_client_id': settings.cognito_client_id}
+           if settings.auth_provider == 'cognito' else {}),
+        **({'recovery_notice': settings.recovery_notice} if settings.recovery_notice else {}),
     }
 
 
@@ -421,6 +431,10 @@ def guardian_consent(payload: GuardianConsentRequest, db: Session = Depends(get_
     consent = db.scalar(select(GuardianConsent).where(GuardianConsent.consent_token_hash == token_hash))
     if not consent or consent.status != "pending":
         raise HTTPException(status_code=404, detail="Consent request not found or already used")
+    if get_settings().auth_provider == 'cognito':
+        created = consent.created_at.replace(tzinfo=timezone.utc) if consent.created_at.tzinfo is None else consent.created_at
+        if (datetime.now(timezone.utc) - created).days >= 7:
+            raise HTTPException(status_code=410, detail='This guardian approval link has expired. Contact Fieldstone support.')
     user = db.get(User, consent.student_user_id)
     if not user:
         raise HTTPException(status_code=404, detail="Student account not found")
@@ -430,6 +444,20 @@ def guardian_consent(payload: GuardianConsentRequest, db: Session = Depends(get_
     _audit(db, user, "guardian.consent", "guardian_consent", consent.id)
     db.commit()
     return {"status": "granted", "student_user_id": user.id}
+
+
+@router.post('/auth/guardian-consent/details')
+def guardian_consent_details(payload: GuardianConsentRequest, db: Session = Depends(get_db)):
+    consent = db.scalar(select(GuardianConsent).where(
+        GuardianConsent.consent_token_hash == hashlib.sha256(payload.token.encode()).hexdigest(),
+        GuardianConsent.status == 'pending'))
+    if not consent:
+        raise HTTPException(status_code=404, detail='Approval link not found or already used')
+    created = consent.created_at.replace(tzinfo=timezone.utc) if consent.created_at.tzinfo is None else consent.created_at
+    if (datetime.now(timezone.utc) - created).days >= 7:
+        raise HTTPException(status_code=410, detail='This approval link has expired')
+    user = db.get(User, consent.student_user_id)
+    return {'student_name': user.full_name}
 
 
 @router.post("/auth/login")
@@ -448,21 +476,24 @@ def login(payload: LoginRequest, db: Session = Depends(get_db)):
 
 
 @router.post("/auth/firebase/bootstrap")
+@router.post("/auth/cognito/bootstrap")
 def bootstrap_firebase_profile(
     payload: FirebaseBootstrapRequest,
     authorization: str | None = Header(default=None),
     db: Session = Depends(get_db),
 ):
-    if get_settings().auth_provider != "firebase":
-        raise HTTPException(status_code=404, detail="Firebase Authentication is not enabled")
+    provider = get_settings().auth_provider
+    if provider not in {"firebase", "cognito"}:
+        raise HTTPException(status_code=404, detail="Managed authentication is not enabled")
     try:
-        claims = verify_firebase_id_token(_bearer_token(authorization))
-    except FirebaseIdentityError as exc:
+        claims = (verify_cognito_access_token if provider == 'cognito' else verify_firebase_id_token)(_bearer_token(authorization))
+    except (FirebaseIdentityError, CognitoIdentityError) as exc:
         raise HTTPException(status_code=401, detail=str(exc)) from exc
     email = str(claims.get("email") or "").strip().lower()
     if not email or not claims.get("email_verified"):
-        raise HTTPException(status_code=403, detail="Verify your email with Firebase before creating a profile")
-    existing = db.scalar(select(User).where(User.firebase_uid == claims["uid"]))
+        raise HTTPException(status_code=403, detail="Verify your email before creating a profile")
+    identity_column = User.cognito_uid if provider == 'cognito' else User.firebase_uid
+    existing = db.scalar(select(User).where(identity_column == claims["uid"]))
     if existing:
         return {
             "pending_guardian_consent": not existing.is_active,
@@ -483,7 +514,7 @@ def bootstrap_firebase_profile(
         email=email,
         full_name=payload.full_name,
         password_hash=None,
-        firebase_uid=claims["uid"],
+        **{('cognito_uid' if provider == 'cognito' else 'firebase_uid'): claims['uid']},
         role="student",
         division=payload.division,
         is_active=not requires_consent,
@@ -498,7 +529,19 @@ def bootstrap_firebase_profile(
             guardian_email=str(payload.guardian_email).lower(),
             consent_token_hash=hashlib.sha256(consent_token.encode()).hexdigest(),
         ))
-    _audit(db, user, "auth.firebase_bootstrap", "user", user.id, pending_guardian_consent=requires_consent)
+    if consent_token and provider == 'cognito':
+        from app.services.notifications import create_notification
+        from app.models.entities import NotificationOutbox
+        notice = create_notification(db, user_id=user.id, notification_type='guardian_consent',
+            title='Guardian approval needed', body='Your account is waiting for guardian approval.',
+            action_url='', dedupe_key=f'guardian-consent:{user.id}')
+        db.flush()
+        row = db.scalar(select(NotificationOutbox).where(NotificationOutbox.notification_id == notice.id))
+        row.recipient = str(payload.guardian_email).lower()
+        row.payload = {'subject': f'Approve {user.full_name}’s Fieldstone account',
+            'body': 'A student requested your approval to use Fieldstone for Science Olympiad study. Review the request and approve only if you are their parent or guardian. The account remains inactive until you approve. This link expires in seven days.',
+            'action_url': f'/?guardian_consent={consent_token}'}
+    _audit(db, user, f"auth.{provider}_bootstrap", "user", user.id, pending_guardian_consent=requires_consent)
     db.commit()
     result = {
         "pending_guardian_consent": requires_consent,

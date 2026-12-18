@@ -254,6 +254,7 @@ window.addEventListener('unhandledrejection', event => clientLog('js_rejection',
 window.addEventListener('pagehide', () => clientLog('page_hide'));
 
 async function api(path, options = {}) {
+  if (state.authConfig?.provider === 'cognito' && path !== '/auth/config') await refreshCognitoTokenIfNeeded();
   if (state.authConfig?.provider === 'firebase' && path !== '/auth/config') await refreshFirebaseTokenIfNeeded();
   const headers = { 'Content-Type': 'application/json', ...(options.headers || {}) };
   if (state.token) headers.Authorization = `Bearer ${state.token}`;
@@ -387,6 +388,13 @@ function persistAuth(data, firebaseSession = null) {
 }
 
 function clearAuth() {
+  if (state.authConfig?.provider === 'cognito') {
+    $('google-profile-form').hidden = true;
+    $('cognito-auth').hidden = false;
+  }
+  if (state.authConfig?.provider === 'cognito' && state.refreshToken) {
+    fetch(`${state.authConfig.cognito_domain}/oauth2/revoke`, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({token:state.refreshToken, client_id:state.authConfig.cognito_client_id})}).catch(()=>{});
+  }
   const priorUserId = state.user?.id;
   if (priorUserId) Object.keys(localStorage)
     .filter(key => key.startsWith(`fieldstone:offline-exam:${priorUserId}:`))
@@ -490,6 +498,7 @@ function googleAuthErrorMessage(error) {
 }
 
 function showGoogleProfileForm(firebaseUser) {
+  if ($('cognito-auth')) $('cognito-auth').hidden = true;
   ['login-form', 'register-form'].forEach(id => { $(id).hidden = true; });
   document.querySelector('.tabs').hidden = true;
   $('google-auth').hidden = true;
@@ -579,13 +588,13 @@ $('google-profile-form').addEventListener('submit', async event => {
   $('auth-error').textContent = '';
   setBusy(button, true, 'Creating Profile…');
   try {
-    const bootstrapped = await api('/auth/firebase/bootstrap', { method: 'POST', body: JSON.stringify(payload) });
+    const bootstrapped = await api(`/auth/${state.authConfig.provider === 'cognito' ? 'cognito' : 'firebase'}/bootstrap`, { method: 'POST', body: JSON.stringify(payload) });
     if (bootstrapped.pending_guardian_consent) {
       $('auth-error').classList.remove('error');
       $('auth-error').textContent = 'Profile created. Ask your guardian to approve the consent email before logging in.';
       return;
     }
-    persistAuth({ access_token: state.token, user: bootstrapped.user }, { refreshToken: state.refreshToken, expiresIn: 3300 });
+    persistAuth({ access_token: state.token, user: bootstrapped.user }, { refreshToken: state.refreshToken, expiresIn: Math.max(1,(state.tokenExpiresAt-Date.now())/1000) });
   } catch (error) {
     $('auth-error').classList.add('error');
     $('auth-error').textContent = error.message;
@@ -635,6 +644,10 @@ async function refreshFirebaseTokenIfNeeded() {
 
 document.querySelectorAll('[data-tab]').forEach(tab => {
   tab.addEventListener('click', () => {
+    if (state.authConfig?.provider === 'cognito') {
+      $('cognito-signin').focus();
+      return;
+    }
     const selected = tab.dataset.tab;
     document.querySelectorAll('[data-tab]').forEach(item => item.setAttribute('aria-selected', String(item === tab)));
     $('login-form').hidden = selected !== 'login';
@@ -5917,6 +5930,61 @@ $('content-tabs')?.addEventListener('keydown',event=>{
 window.addEventListener('hashchange',scheduleAppRoute);
 window.addEventListener('popstate',scheduleAppRoute);
 
+function cognitoBase64(bytes) {
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+async function startCognitoSignIn() {
+  const verifier=cognitoBase64(crypto.getRandomValues(new Uint8Array(32)));
+  const nonce=cognitoBase64(crypto.getRandomValues(new Uint8Array(32)));
+  const challenge=cognitoBase64(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));
+  const redirect=location.origin+'/';
+  sessionStorage.setItem('cognitoPending',JSON.stringify({verifier,nonce,redirect,created:Date.now()}));
+  const params=new URLSearchParams({client_id:state.authConfig.cognito_client_id,response_type:'code',scope:'openid email profile aws.cognito.signin.user.admin',redirect_uri:redirect,state:nonce,code_challenge:challenge,code_challenge_method:'S256'});
+  location.assign(`${state.authConfig.cognito_domain}/oauth2/authorize?${params}`);
+}
+async function cognitoTokenRequest(params) {
+  const response=await fetch(`${state.authConfig.cognito_domain}/oauth2/token`,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({...params,client_id:state.authConfig.cognito_client_id})});
+  const data=await response.json();
+  if(!response.ok) throw new Error('Your sign-in session expired. Please sign in again.');
+  return data;
+}
+let cognitoRefreshPromise=null;
+async function refreshCognitoTokenIfNeeded() {
+  if(!state.token || !state.refreshToken || Date.now()<state.tokenExpiresAt-60000) return;
+  if(!cognitoRefreshPromise) cognitoRefreshPromise=(async()=>{
+    const data=await cognitoTokenRequest({grant_type:'refresh_token',refresh_token:state.refreshToken});
+    state.token=data.access_token;state.tokenExpiresAt=Date.now()+data.expires_in*1000;
+    localStorage.setItem('token',state.token);localStorage.setItem('firebaseTokenExpiresAt',String(state.tokenExpiresAt));
+  })().finally(()=>{cognitoRefreshPromise=null;});
+  return cognitoRefreshPromise;
+}
+async function resumeCognitoSignIn() {
+  const params=new URLSearchParams(location.search);
+  if(!params.has('code')&&!params.has('error')) return false;
+  const pending=JSON.parse(sessionStorage.getItem('cognitoPending')||'null');
+  sessionStorage.removeItem('cognitoPending');
+  history.replaceState(null,'',location.pathname+location.hash);
+  if(!pending || params.get('state')!==pending.nonce || Date.now()-pending.created>15*60*1000) throw new Error('Sign-in could not be verified. Please try again.');
+  if(params.has('error')) throw new Error('Sign-in was cancelled. You can try again.');
+  const data=await cognitoTokenRequest({grant_type:'authorization_code',code:params.get('code'),redirect_uri:pending.redirect,code_verifier:pending.verifier});
+  state.token=data.access_token;state.refreshToken=data.refresh_token;state.tokenExpiresAt=Date.now()+data.expires_in*1000;
+  let user;
+  try {user=await api('/auth/me');}
+  catch(error) {if(error.status!==401)throw error;showSection('auth');showGoogleProfileForm({email:'your verified email',displayName:''});return true;}
+  persistAuth({access_token:data.access_token,user},{refreshToken:data.refresh_token,expiresIn:data.expires_in});
+  return true;
+}
+$('cognito-signin')?.addEventListener('click',()=>startCognitoSignIn().catch(error=>{$('auth-error').textContent=error.message;}));
+
+let guardianApprovalToken=null;
+$('guardian-approve')?.addEventListener('click',async event=>{
+  const button=event.currentTarget;setBusy(button,true,'Approving…');
+  try {await api('/auth/guardian-consent',{method:'POST',body:JSON.stringify({token:guardianApprovalToken})});
+    guardianApprovalToken=null;button.hidden=true;$('guardian-approval-details').textContent='Account approved. The student can now sign in.';
+  } catch(error) {$('auth-error').textContent=error.message;}
+  finally {setBusy(button,false);}
+});
+
 async function initialize() {
   // Google sign-in fails *open*. It used to be hidden by default and revealed only after
   // /auth/config succeeded, so any hiccup on that one request — a cold start, a dropped
@@ -5929,7 +5997,27 @@ async function initialize() {
   try {
     state.authConfig = await api('/auth/config');
     localStorage.setItem('authProvider', state.authConfig.provider);
+    const guardianToken=new URLSearchParams(location.search).get('guardian_consent');
+    if(guardianToken) {
+      history.replaceState(null,'',location.pathname);
+      const request=await api('/auth/guardian-consent/details',{method:'POST',body:JSON.stringify({token:guardianToken})});
+      guardianApprovalToken=guardianToken;
+      ['login-form','register-form','google-auth','cognito-auth'].forEach(id=>{$(id).hidden=true;});
+      document.querySelector('.tabs').hidden=true;$('guardian-approval').hidden=false;
+      $('guardian-approval-details').textContent=`${request.student_name} requested your approval to use Fieldstone.`;
+      showSection('auth');return;
+    }
     if (googleAuth) googleAuth.hidden = state.authConfig.provider !== 'firebase';
+    if(state.authConfig.recovery_notice) {
+      $('recovery-notice').textContent=state.authConfig.recovery_notice;$('recovery-notice').hidden=false;
+      $('recovery-global-notice').textContent='Previous student history is unavailable on this fresh AWS instance.';
+      $('recovery-global-notice').hidden=false;
+    }
+    if(state.authConfig.provider==='cognito') {
+      ['login-form','register-form'].forEach(id=>{$(id).hidden=true;});
+      document.querySelector('.tabs').hidden=true;$('cognito-auth').hidden=false;
+      if(await resumeCognitoSignIn()) return;
+    }
   } catch (error) {
     $('auth-error').textContent = 'The sign-in service is unavailable. Refresh the page or try again later.';
   }

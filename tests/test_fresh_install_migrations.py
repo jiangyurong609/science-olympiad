@@ -39,7 +39,8 @@ def test_empty_database_upgrades_to_head_and_repeated_start_preserves_data(tmp_p
         revision = conn.execute(text("SELECT version_num FROM alembic_version")).scalar_one()
         conn.execute(text("CREATE TABLE recovery_sentinel (value TEXT NOT NULL)"))
         conn.execute(text("INSERT INTO recovery_sentinel VALUES ('preserve')"))
-    assert revision == "0042_student_assignments"
+    assert revision == "0043_cognito_identity"
+    assert 'cognito_uid' in {c['name'] for c in schema.get_columns('users')}
     upgrade()
     with engine.connect() as conn:
         assert conn.execute(text("SELECT value FROM recovery_sentinel")).scalar_one() == "preserve"

@@ -29,4 +29,8 @@ lesson.mp4
 tests/
 docs/
 science_olympiad_platform.egg-info/
-data/
+data/*
+!data/blueprints/
+!data/blueprints/**
+!data/rocks_minerals/
+!data/rocks_minerals/**

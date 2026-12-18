@@ -67,6 +67,21 @@ def _send_smtp(row: NotificationOutbox) -> None:
         client.send_message(message)
 
 
+def _send_ses(row: NotificationOutbox) -> None:
+    import boto3
+    from botocore.config import Config
+    settings = get_settings()
+    action = row.payload.get('action_url', '')
+    url = f"{settings.public_app_url.rstrip('/')}{action}" if action.startswith('/') else action
+    body = row.payload['body'] + (f'\n\nOpen Fieldstone: {url}' if url else '')
+    boto3.client('sesv2', region_name=settings.cognito_region,
+                 config=Config(connect_timeout=3, read_timeout=10, retries={'max_attempts': 1})).send_email(
+        FromEmailAddress=settings.ses_from_email,
+        Destination={'ToAddresses': [row.recipient]},
+        Content={'Simple': {'Subject': {'Data': row.payload['subject'], 'Charset': 'UTF-8'},
+                            'Body': {'Text': {'Data': body, 'Charset': 'UTF-8'}}}})
+
+
 def deliver_notification_outbox(db: Session, limit: int = 50) -> dict:
     settings = get_settings()
     now = datetime.now(timezone.utc)
@@ -83,7 +98,7 @@ def deliver_notification_outbox(db: Session, limit: int = 50) -> dict:
             result["suppressed"] += 1
             continue
         try:
-            _send_smtp(row)
+            (_send_ses if settings.email_delivery_provider == 'ses' else _send_smtp)(row)
             row.status = "sent"
             row.sent_at = now
             row.last_error = ""

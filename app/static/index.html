@@ -35,6 +35,7 @@
       <div id="notification-empty" class="notification-empty" hidden><span aria-hidden="true">◇</span><p>You’re all caught up.</p></div>
     </aside>
   </header>
+  <p id="recovery-global-notice" class="surface" role="status" hidden></p>
 
   <main id="main-content">
     <section id="auth" class="auth-shell" aria-labelledby="auth-heading">
@@ -69,6 +70,18 @@
       <section class="public-teachers public-section" id="public-teachers" aria-labelledby="public-teachers-heading"><div><p class="kicker">For teachers &amp; coaches</p><h2 id="public-teachers-heading">Give feedback<br>they can act on.</h2><p>See which questions a student missed, inspect their answers, and build a focused assignment from those questions.</p><ul><li>Student, course, and exam progress in one place</li><li>Question-level scores and explanations</li><li>Private assignments for the right student</li></ul><a href="#account" class="public-text-link" data-public-login>Log in to teaching tools <span aria-hidden="true">→</span></a><p class="public-access-note">Staff access is enabled by your administrator.</p></div><aside class="public-feedback-example" aria-label="Example of question-level grading"><p class="kicker">Useful feedback, not just a score</p><h3>Right method.<br>One arithmetic slip.</h3><p class="public-working">34 mm ÷ 0.5 h = <s>64</s> <strong>68 mm/h</strong></p><dl><div><dt>Set up the calculation</dt><dd>1 / 1</dd></div><div><dt>Give the correct result</dt><dd>0 / 1</dd></div></dl><p>Keep the method credit. Practice the calculation.</p><span class="public-example-caption">Illustrative practice feedback</span></aside></section>
       <section class="public-account public-section" id="account" aria-labelledby="public-account-heading"><div class="public-account-intro"><p class="kicker">Your next study session</p><h2 id="public-account-heading">Save your progress.<br>Build on what you learn.</h2><p>Create a student account to save your course progress, exam submissions, and review work. Already studying here? Log in.</p><p id="public-selected-event" hidden></p></div>
       <div class="auth-panel surface">
+        <p id="recovery-notice" role="status" hidden></p>
+        <div id="guardian-approval" hidden>
+          <h2>Guardian approval</h2>
+          <p id="guardian-approval-details"></p>
+          <p>Approve only if you are this student’s parent or guardian and allow them to use Fieldstone to study and save learning progress.</p>
+          <button id="guardian-approve" class="button button-primary" type="button">Approve account</button>
+        </div>
+        <div id="cognito-auth" hidden>
+          <h2>Sign in to Fieldstone</h2>
+          <p>Continue with your email to sign in or create an account.</p>
+          <button id="cognito-signin" class="button button-primary button-full" type="button">Continue with email</button>
+        </div>
         <div class="tabs" role="tablist" aria-label="Account access">
           <button id="login-tab" role="tab" aria-selected="true" aria-controls="login-form" data-tab="login" type="button">Log In</button>
           <button id="register-tab" role="tab" aria-selected="false" aria-controls="register-form" data-tab="register" type="button">Create Account</button>
@@ -711,7 +724,7 @@
       </div>
     </div>
   </div>
-  <script src="/static/app.js?v=101"></script>
+  <script src="/static/app.js?v=102"></script>
   <script src="/static/landing.js?v=1"></script>
 </body>
 </html>

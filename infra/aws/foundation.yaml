@@ -111,6 +111,13 @@ Resources:
                   - s3:GetObject
                   - s3:PutObject
                 Resource: !Sub '${Artifacts.Arn}/*'
+        - PolicyName: TransactionalEmailOnly
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ses:SendEmail
+                Resource: !Sub 'arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/science-olympiad.com'
   Logs:
     Type: AWS::Logs::LogGroup
     DeletionPolicy: Retain

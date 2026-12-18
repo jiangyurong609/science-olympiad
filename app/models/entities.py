@@ -64,6 +64,7 @@ class User(Base):
     full_name: Mapped[str] = mapped_column(String(120))
     password_hash: Mapped[str | None] = mapped_column(String(255), nullable=True)
     firebase_uid: Mapped[str | None] = mapped_column(String(128), nullable=True, unique=True, index=True)
+    cognito_uid: Mapped[str | None] = mapped_column(String(128), nullable=True, unique=True, index=True)
     role: Mapped[str] = mapped_column(String(32), default=Role.STUDENT.value)
     division: Mapped[str | None] = mapped_column(String(8), nullable=True)
     organization_id: Mapped[int | None] = mapped_column(ForeignKey("organizations.id"), nullable=True)

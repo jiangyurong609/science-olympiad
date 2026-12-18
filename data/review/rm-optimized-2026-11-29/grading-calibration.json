@@ -1,6 +1,6 @@
 {
   "spec_sha256": "a67662db585814aef323a56a1f50c32e38260a2a9dc14e90e477822e29d5d3d6",
-  "grader_sha256": "aac4b66d68a852a43a2035d5aadae3898b0826b5975ab05040c445b521d76874",
+  "grader_sha256": "cdd9d096f5408251f25bc2d3d7462ef83009a823bfb2a2c6ab872094dba6efd4",
   "cases": [
     {
       "name": "rm-2027-b-mock-11/Q6/equivalent full",
@@ -4705,31 +4705,10 @@
         "points_per_criterion": 2.0,
         "criterion_rationales": [
           "The student identifies the 4\u201310 minute interval as providing more time per degree of cooling.",
-          "The student correctly cites nucleation and composition as influences on final crystal size."
+          "The student correctly states that nucleation and composition can influence final crystal size."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "The 4-10 min interval cools more slowly and gives more time per degree; Any one valid additional influence earns full credit: nucleation, composition or another justified feature of crystallization history can affect final grain size"
-      }
-    },
-    "0": {
-      "points": 6.0,
-      "expected_points": 6,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 2.0,
-        "criterion_rationales": [
-          "The student explicitly gives the correct 0\u20134 minute cooling rate of 40 degrees C/min.",
-          "The student explicitly gives the correct 4\u201310 minute cooling rate of 10 degrees C/min.",
-          "The student correctly explains that one average conceals the change from faster early cooling to slower later cooling."
-        ],
-        "rationale": "3 of 3 independent criteria credited.",
-        "expected": "40 degrees C/min over 0-4 min; 10 degrees C/min over 4-10 min; The interval cooling rates differ; one mean hides faster early cooling and slower later cooling"
       }
     },
     "1": {
@@ -4745,12 +4724,54 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states the positive mean cooling rate of 40 degrees C/min over 0\u20134 min.",
-          "The student gives 40 degrees C/min over 0\u20134 min instead of the required 10 degrees C/min over 4\u201310 min.",
+          "The student correctly states 40 degrees C/min over 0\u20134 min.",
+          "The required rate is 10 degrees C/min over 4\u201310 min, but the student gives 40 degrees C/min over 0\u20134 min.",
           "The student does not explain that differing interval rates conceal faster early and slower later cooling."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "40 degrees C/min over 0-4 min; 10 degrees C/min over 4-10 min; The interval cooling rates differ; one mean hides faster early cooling and slower later cooling"
+      }
+    },
+    "0": {
+      "points": 6.0,
+      "expected_points": 6,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The student explicitly states the correct initial rate of 40 degrees C/min.",
+          "The student explicitly states the correct later rate of 10 degrees C/min.",
+          "The student correctly explains that one average conceals the change from faster to slower cooling."
+        ],
+        "rationale": "3 of 3 independent criteria credited.",
+        "expected": "40 degrees C/min over 0-4 min; 10 degrees C/min over 4-10 min; The interval cooling rates differ; one mean hides faster early cooling and slower later cooling"
+      }
+    },
+    "4": {
+      "points": 6.0,
+      "expected_points": 6,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The student explicitly states that A is 60% sand.",
+          "The student explicitly states that B is 80% mud.",
+          "The student correctly identifies B as more compatible with quiet-water, low-energy settling of fine sediment."
+        ],
+        "rationale": "3 of 3 independent criteria credited.",
+        "expected": "A is 60% sand; B is 80% mud; B has much more fine sediment and is more compatible with quiet-water settling"
       }
     },
     "3": {
@@ -4772,27 +4793,6 @@
         "expected": "The 4-10 min interval cools more slowly and gives more time per degree; Any one valid additional influence earns full credit: nucleation, composition or another justified feature of crystallization history can affect final grain size"
       }
     },
-    "4": {
-      "points": 6.0,
-      "expected_points": 6,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 2.0,
-        "criterion_rationales": [
-          "The student explicitly states that A is 60% sand.",
-          "The student explicitly states that B is 80% mud.",
-          "The student correctly identifies B as more compatible with quiet-water settling due to its fine sediment."
-        ],
-        "rationale": "3 of 3 independent criteria credited.",
-        "expected": "A is 60% sand; B is 80% mud; B has much more fine sediment and is more compatible with quiet-water settling"
-      }
-    },
     "5": {
       "points": 2.0,
       "expected_points": 2.0,
@@ -4806,9 +4806,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states that A is 60% sand.",
-          "The response does not state that B is 80% mud.",
-          "The response does not identify B as more compatible with quiet-water settling."
+          "The student explicitly states that A is 60% sand.",
+          "The student does not state that B is 80% mud.",
+          "The student does not identify B as the sample more compatible with quiet-water settling."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "A is 60% sand; B is 80% mud; B has much more fine sediment and is more compatible with quiet-water settling"
@@ -4826,8 +4826,8 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student identifies normal grading with particles becoming finer upward.",
-          "The student correctly states that the current wanes during deposition."
+          "The student correctly identifies normal grading with grains becoming finer upward.",
+          "The student correctly states that the current waned during deposition."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "Normal graded bedding; particles fine upward; A waning or decelerating flow deposited successively finer sediment"
@@ -4867,7 +4867,7 @@
         "criterion_rationales": [
           "The student explicitly identifies eastward bedform migration.",
           "The student correctly states that the foresets dip east.",
-          "The student correctly states that this alone does not determine transport distance."
+          "The student explicitly states that this alone does not determine transport distance."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "Eastward migration or eastward paleoflow; The foresets dip toward the east; This feature alone does not determine transport distance"
@@ -4886,33 +4886,12 @@
         ],
         "points_per_criterion": 1.0,
         "criterion_rationales": [
-          "The student explicitly states eastward migration or eastward paleoflow.",
-          "The student does not identify that the foresets dip toward the east.",
-          "The student does not state that this feature alone cannot determine transport distance."
+          "The student correctly identifies eastward migration or eastward paleoflow.",
+          "The response does not state that the foresets dip toward the east.",
+          "The response does not state that the feature alone fails to determine transport distance."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "Eastward migration or eastward paleoflow; The foresets dip toward the east; This feature alone does not determine transport distance"
-      }
-    },
-    "11": {
-      "points": 2.0,
-      "expected_points": 2.0,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          0.0,
-          0.0
-        ],
-        "points_per_criterion": 2.0,
-        "criterion_rationales": [
-          "The student correctly states that increasing grade is toward the east.",
-          "The response does not identify staurolite as the highest-grade index mineral shown.",
-          "The response does not explain the relationship between bulk composition and mineral assemblages."
-        ],
-        "rationale": "1 of 3 independent criteria credited.",
-        "expected": "Increasing grade is toward the east; Staurolite is the highest-grade index mineral shown; Different bulk compositions can form different assemblages at the same conditions"
       }
     },
     "10": {
@@ -4930,9 +4909,30 @@
         "criterion_rationales": [
           "The student explicitly states that grade increases east.",
           "The student identifies staurolite as marking the highest grade shown.",
-          "The student correctly explains that different bulk compositions can produce different assemblages at the same pressure-temperature conditions."
+          "The student explains that different bulk compositions can produce different mineral assemblages at the same pressure-temperature conditions."
         ],
         "rationale": "3 of 3 independent criteria credited.",
+        "expected": "Increasing grade is toward the east; Staurolite is the highest-grade index mineral shown; Different bulk compositions can form different assemblages at the same conditions"
+      }
+    },
+    "11": {
+      "points": 2.0,
+      "expected_points": 2.0,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The student correctly states that increasing grade is toward the east.",
+          "The response does not identify staurolite as the highest-grade index mineral shown.",
+          "The response does not explain the comparable bulk-composition criterion."
+        ],
+        "rationale": "1 of 3 independent criteria credited.",
         "expected": "Increasing grade is toward the east; Staurolite is the highest-grade index mineral shown; Different bulk compositions can form different assemblages at the same conditions"
       }
     },
@@ -4948,32 +4948,11 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student correctly identifies C as having the lowest loss at 0.2%.",
+          "The student identifies C as having the lowest loss at 0.2%.",
           "The student correctly states that calcite dissolves in acid while quartz is relatively resistant."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "C has the lowest loss, 0.2%; Calcite reacts with or dissolves in acid; quartz is more resistant in this comparison"
-      }
-    },
-    "14": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 1.0,
-        "criterion_rationales": [
-          "The student correctly identifies A as solidification, a scientifically equivalent term to cooling and crystallization.",
-          "The student explicitly identifies B as weathering and erosion.",
-          "The student correctly names C's two lithification processes as compaction and cementation."
-        ],
-        "rationale": "3 of 3 independent criteria credited.",
-        "expected": "A: cooling and crystallization or solidification; B: weathering and erosion; C: compaction and cementation"
       }
     },
     "13": {
@@ -4993,6 +4972,27 @@
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "C has the lowest loss, 0.2%; Calcite reacts with or dissolves in acid; quartz is more resistant in this comparison"
+      }
+    },
+    "14": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 1.0,
+        "criterion_rationales": [
+          "The student correctly identifies A as solidification, a valid equivalent to cooling and crystallization.",
+          "The student explicitly identifies B as weathering and erosion.",
+          "The student correctly identifies C as compaction and cementation."
+        ],
+        "rationale": "3 of 3 independent criteria credited.",
+        "expected": "A: cooling and crystallization or solidification; B: weathering and erosion; C: compaction and cementation"
       }
     },
     "15": {
@@ -5030,8 +5030,8 @@
         "points_per_criterion": 2.0,
         "criterion_rationales": [
           "The student explicitly gives density X as 4.2 g/cm\u00b3.",
-          "The student explicitly gives specific gravity X as 4.2 and identifies it as unitless.",
-          "The student explicitly gives the mass at 15 cm\u00b3 as 63 g."
+          "The student explicitly gives specific gravity as 4.2 and identifies it as unitless.",
+          "The student explicitly states that 15 cm\u00b3 has a mass of 63 g."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "Density X is 4.2 g/cubic cm; Specific gravity X is 4.2, dimensionless; Mass at 15 cubic cm is 63 g"
@@ -5050,9 +5050,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student explicitly gives the correct density of 4.2 g/cubic cm.",
+          "The student explicitly states the correct density for line X, 4.2 g/cubic cm.",
           "The student does not state the specific gravity.",
-          "The student does not state the expected mass at 15 cubic cm."
+          "The student does not state the expected mass at 15 cubic cm, 63 g."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "Density X is 4.2 g/cubic cm; Specific gravity X is 4.2, dimensionless; Mass at 15 cubic cm is 63 g"
@@ -5070,8 +5070,8 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student identifies A as needlelike/acicular.",
-          "The student identifies D as dendritic."
+          "The student explicitly identifies A as needlelike/acicular.",
+          "The student explicitly identifies D as dendritic."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "A: acicular or needlelike; D: dendritic"
@@ -5090,7 +5090,7 @@
         "points_per_criterion": 1.5,
         "criterion_rationales": [
           "The student correctly identifies A as acicular or needlelike.",
-          "The student does not provide the required identification for D, which is dendritic."
+          "The student omits the requested identification of D as dendritic."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "A: acicular or needlelike; D: dendritic"
@@ -5109,7 +5109,7 @@
         "points_per_criterion": 1.5,
         "criterion_rationales": [
           "The student correctly identifies X as heavier and cites 84 g versus 54 g at 20 cm\u00b3.",
-          "The student correctly states that heft does not determine which material scratches the other."
+          "The student correctly states that greater heft does not determine which material has greater scratch hardness."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "X has greater heft: for example 84 g versus 54 g at 20 cubic cm; Density or heft does not establish scratch hardness"
@@ -5127,7 +5127,7 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student correctly identifies X as heavier and cites the valid measured masses of 84 g versus 54 g at 20 cm\u00b3.",
+          "The student correctly identifies X as having greater heft and cites the valid measured pair of 84 g versus 54 g at 20 cm\u00b3.",
           "The student does not state whether greater heft proves greater scratch hardness."
         ],
         "rationale": "1 of 2 independent criteria credited.",
@@ -5146,8 +5146,8 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly identifies fluorescence and states that emission occurs under UV and returns to baseline when UV is switched off.",
-          "The student explicitly states the required timing relationship: emission appears while UV is on and returns to baseline at switch-off."
+          "The student correctly identifies fluorescence and states that emission occurs under UV and returns to baseline when the lamp is switched off.",
+          "The student correctly states the required timing relationship: emission appears while UV is on and returns to baseline at switch-off."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "Fluorescence; Emission rises while UV is on and falls to baseline when UV is switched off"
@@ -5165,8 +5165,8 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly identifies the mineral property as fluorescence.",
-          "The answer does not state that emission rises while UV is on and returns to baseline when UV is switched off."
+          "The student correctly identifies fluorescence.",
+          "The response omits the required timing relationship between UV illumination and emission."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "Fluorescence; Emission rises while UV is on and falls to baseline when UV is switched off"
@@ -5186,7 +5186,7 @@
         "points_per_criterion": 1.0,
         "criterion_rationales": [
           "The student explicitly identifies X as showing the clearest excess.",
-          "The student correctly calculates the excess as 120 minus 20, or 100 counts per minute.",
+          "The student correctly calculates the X excess as 120 \u2212 20 = 100 counts per minute.",
           "The student correctly explains that Y's small difference may be fluctuation and requires repeats or uncertainty."
         ],
         "rationale": "3 of 3 independent criteria credited.",
@@ -5207,8 +5207,8 @@
         "points_per_criterion": 1.0,
         "criterion_rationales": [
           "The student correctly identifies X as showing the clearest radioactive excess.",
-          "The response does not state that X has an excess of 100 counts per minute.",
-          "The response does not explain that Y's small difference could be counting fluctuation or requires uncertainty/repeated measurements."
+          "The response does not state that X exceeds background by 100 counts per minute.",
+          "The response does not explain that the small Y difference could be counting fluctuation or requires repeats or uncertainty."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "X shows the clearest excess; X excess is 100 counts per minute; Small differences may be counting fluctuations; repeats or uncertainty are needed for Y"
@@ -5219,90 +5219,9 @@
       "expected_points": 75,
       "passed": true,
       "diagnostic": {
-        "grader": "specimen_grid",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 1.0,
-          "G": 1.0,
-          "H": 1.0,
-          "I": 1.0,
-          "J": 1.0,
-          "K": 1.0,
-          "L": 1.0,
-          "M": 1.0,
-          "N": 1.0,
-          "O": 1.0,
-          "P": 1.0,
-          "Q": 1.0,
-          "R": 1.0,
-          "S": 1.0,
-          "T": 1.0,
-          "U": 1.0,
-          "V": 1.0,
-          "W": 1.0,
-          "X": 1.0,
-          "Y": 1.0
-        },
-        "points_per_label": 3.0,
-        "label_max_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "label_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "rationale": "25 of 25 labeled units credited."
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
       }
     },
     "29": {
@@ -5337,6 +5256,33 @@
           "W": 0.0,
           "X": 0.0,
           "Y": 0.0
+        },
+        "label_rationales": {
+          "A": "Matches an accepted identity.",
+          "B": "Matches an accepted identity.",
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "No identification recorded for this label.",
+          "L": "No identification recorded for this label.",
+          "M": "No identification recorded for this label.",
+          "N": "No identification recorded for this label.",
+          "O": "No identification recorded for this label.",
+          "P": "No identification recorded for this label.",
+          "Q": "No identification recorded for this label.",
+          "R": "No identification recorded for this label.",
+          "S": "No identification recorded for this label.",
+          "T": "No identification recorded for this label.",
+          "U": "No identification recorded for this label.",
+          "V": "No identification recorded for this label.",
+          "W": "No identification recorded for this label.",
+          "X": "No identification recorded for this label.",
+          "Y": "No identification recorded for this label."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -5396,6 +5342,34 @@
         "rationale": "10 of 25 labeled units credited."
       }
     },
+    "26": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The student correctly identifies B as bladed.",
+          "The student correctly identifies C as botryoidal."
+        ],
+        "rationale": "2 of 2 independent criteria credited.",
+        "expected": "B: bladed; C: botryoidal"
+      }
+    },
+    "31": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "diagnostic": {
+        "error_type": "blank",
+        "expected": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
+      }
+    },
     "27": {
       "points": 1.5,
       "expected_points": 1.5,
@@ -5412,34 +5386,6 @@
           "The student does not provide the required identification of C as botryoidal."
         ],
         "rationale": "1 of 2 independent criteria credited.",
-        "expected": "B: bladed; C: botryoidal"
-      }
-    },
-    "31": {
-      "points": 0.0,
-      "expected_points": 0,
-      "passed": true,
-      "diagnostic": {
-        "error_type": "blank",
-        "expected": "A: Diorite; B: Andesite; C: Peridotite; D: Pegmatite; E: Fossil Limestone; F: Fluorite; G: Calcite; H: Gypsum; I: Halite; J: Muscovite; K: Biotite; L: Orthoclase/Microcline; M: Albite; N: Labradorite; O: Hornblende; P: Augite; Q: Talc; R: Sulfur; S: Barite; T: Celestite/Celestine; U: Quartz; V: Kyanite; W: Staurolite; X: Spodumene; Y: Zircon"
-      }
-    },
-    "26": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 1.5,
-        "criterion_rationales": [
-          "The student explicitly identifies growth habit B as bladed.",
-          "The student explicitly identifies growth habit C as botryoidal."
-        ],
-        "rationale": "2 of 2 independent criteria credited.",
         "expected": "B: bladed; C: botryoidal"
       }
     },
@@ -5475,6 +5421,33 @@
           "Y": 1.0,
           "A": 0.0,
           "B": 0.0
+        },
+        "label_rationales": {
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "Matches an accepted identity.",
+          "L": "Matches an accepted identity.",
+          "M": "Matches an accepted identity.",
+          "N": "Matches an accepted identity.",
+          "O": "Matches an accepted identity.",
+          "P": "Matches an accepted identity.",
+          "Q": "Matches an accepted identity.",
+          "R": "Matches an accepted identity.",
+          "S": "Matches an accepted identity.",
+          "T": "Matches an accepted identity.",
+          "U": "Matches an accepted identity.",
+          "V": "Matches an accepted identity.",
+          "W": "Matches an accepted identity.",
+          "X": "Matches an accepted identity.",
+          "Y": "Matches an accepted identity.",
+          "A": "Specimen A is Diorite, but the student identified it as Andesite.",
+          "B": "Specimen B is Andesite, but the student identified it as Diorite."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -5547,9 +5520,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The answer gives an unrelated quantity and does not state the density as 4.2 g/cm\u00b3.",
-          "The answer does not state the dimensionless specific gravity of 4.2.",
-          "The answer does not give the expected mass of 63 g at 15 cm\u00b3."
+          "The answer gives an unrelated rate and does not state density X as 4.2 g/cubic cm.",
+          "The answer does not state specific gravity X as 4.2 and uses inappropriate units.",
+          "The answer does not state the expected mass at 15 cubic cm as 63 g."
         ],
         "rationale": "0 of 3 independent criteria credited.",
         "expected": "Density X is 4.2 g/cubic cm; Specific gravity X is 4.2, dimensionless; Mass at 15 cubic cm is 63 g"
@@ -5568,9 +5541,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly calculates X's cooling rate as 60 \u00b0C/min.",
-          "The student correctly calculates Y's cooling rate as 15 \u00b0C/min.",
-          "The student correctly states that slower cooling gives crystals more time to grow."
+          "The student correctly states that X cools at 60 degrees C per minute.",
+          "The student correctly states that Y cools at 15 degrees C per minute.",
+          "The student correctly explains that slower cooling gives crystals more time to grow."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "X cools at 60 degrees C/min; Y cools at 15 degrees C/min; Y cools more slowly, giving crystals more time to grow"
@@ -5589,9 +5562,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states that X cools at 60 \u00b0C/min.",
-          "The student gives X's rate instead of the required Y rate of 15 \u00b0C/min.",
-          "The student does not state that Y cools more slowly, allowing more time for crystal growth."
+          "The student correctly states that X cools at 60 degrees C/min.",
+          "The student gives X's rate instead of the required Y rate of 15 degrees C/min.",
+          "The student does not state that Y cools more slowly, allowing more time for crystals to grow."
         ],
         "rationale": "1 of 3 independent criteria credited.",
         "expected": "X cools at 60 degrees C/min; Y cools at 15 degrees C/min; Y cools more slowly, giving crystals more time to grow"
@@ -5610,9 +5583,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student explicitly states that P has 45% sand.",
-          "The student explicitly states that Q has 60% gravel.",
-          "The student correctly identifies Q as supporting higher-energy transport because it has the larger coarse fraction."
+          "The student explicitly states that P contains 45% sand.",
+          "The student explicitly states that Q contains 60% gravel.",
+          "The student identifies Q as supporting higher-energy transport because of its larger coarse fraction."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "P contains 45% sand; Q contains 60% gravel; Q has the larger gravel fraction, compatible with higher-energy transport"
@@ -5631,7 +5604,7 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states that P contains 45% sand.",
+          "The student explicitly states that P contains 45% sand.",
           "The student does not state that Q contains 60% gravel.",
           "The student does not identify Q as having the larger gravel fraction or supporting higher-energy transport."
         ],
@@ -5651,8 +5624,8 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student identifies westward migration, satisfying the required direction criterion.",
-          "The student correctly states that west-dipping foresets support the migration inference."
+          "The student identifies westward migration and supports it with west-dipping foresets.",
+          "The student explicitly states that the foresets dip westward, matching the required evidence."
         ],
         "rationale": "2 of 2 independent criteria credited.",
         "expected": "Westward migration or westward paleoflow; The foresets dip westward; migration is generally down the foreset dip"
@@ -5671,7 +5644,7 @@
         "points_per_criterion": 2.0,
         "criterion_rationales": [
           "The student explicitly identifies westward migration or westward paleoflow.",
-          "The student does not state that westward-dipping foresets support the inference."
+          "The student does not state that the westward-dipping foresets support the inference."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "Westward migration or westward paleoflow; The foresets dip westward; migration is generally down the foreset dip"
@@ -5708,11 +5681,30 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states that R is better sorted and concentrated in sand, whereas S spans all four classes.",
-          "The response does not address why grain-size data cannot determine grain roundness or angularity."
+          "The student correctly states that R is better sorted, with R concentrated in sand and S spanning all four classes.",
+          "The student does not explain that grain-size data do not provide information about grain shape or roundness."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "R is better sorted than S; R is concentrated in the sand class while S spans all four classes; Roundness concerns grain shape, which is not supplied by the grain-size distribution"
+      }
+    },
+    "41": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The student explicitly identifies oscillatory wave motion as compatible with the near-symmetric ripple profile.",
+          "The student states that similar ripples occur in multiple settings, so the profile alone cannot identify a unique environment."
+        ],
+        "rationale": "2 of 2 independent criteria credited.",
+        "expected": "Oscillatory or wave motion is compatible; Similar structures can form in more than one setting; more context is needed"
       }
     },
     "42": {
@@ -5728,28 +5720,9 @@
         "points_per_criterion": 1.5,
         "criterion_rationales": [
           "The student correctly identifies oscillatory or wave motion as compatible with a near-symmetric ripple profile.",
-          "The response does not explain that similar structures can form in multiple settings or that more context is needed."
+          "The response does not state that similar structures can form in multiple settings or that additional context is needed."
         ],
         "rationale": "1 of 2 independent criteria credited.",
-        "expected": "Oscillatory or wave motion is compatible; Similar structures can form in more than one setting; more context is needed"
-      }
-    },
-    "41": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 1.5,
-        "criterion_rationales": [
-          "The student explicitly identifies oscillatory wave motion as compatible with the symmetric ripple profile.",
-          "The student states that similar ripples occur in multiple settings and the profile alone cannot identify a unique environment."
-        ],
-        "rationale": "2 of 2 independent criteria credited.",
         "expected": "Oscillatory or wave motion is compatible; Similar structures can form in more than one setting; more context is needed"
       }
     },
@@ -5766,9 +5739,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly calculates the factor as 4.8/0.4 = 12.",
+          "The student correctly calculates the factor as 12.",
           "The student explicitly identifies contact metamorphism.",
-          "The student correctly identifies heat from the intrusion as the main heat source."
+          "The student identifies heat from the intrusion as the heat source."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "The factor is 12 (4.8/0.4); Contact metamorphism; Heat from the adjacent intrusion"
@@ -5787,7 +5760,7 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states that the factor is 12 (4.8/0.4).",
+          "The student correctly states the factor is 12, matching 4.8/0.4.",
           "The student does not identify contact metamorphism.",
           "The student does not identify heat from the adjacent intrusion."
         ],
@@ -5807,7 +5780,7 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student correctly identifies parallel loading as failing at the smaller load, 12 kN.",
+          "The student correctly identifies parallel loading as failing at the smaller load of 12 kN.",
           "The student correctly attributes the directional weakness to foliation and aligned platy minerals."
         ],
         "rationale": "2 of 2 independent criteria credited.",
@@ -5826,8 +5799,8 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student correctly identifies parallel loading as failing at the smaller load of 12 kN.",
-          "The student does not identify aligned platy minerals or foliation as the source of directional weakness."
+          "The student correctly identifies parallel loading as failing at the smaller load, 12 kN.",
+          "The student does not state the geological texture or directional weakness mechanism."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "Loading parallel to foliation failed at the smaller load (12 kN); Aligned platy minerals or foliation create directional planes of weakness"
@@ -5846,9 +5819,9 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student explicitly states the density is 3.2 g/cm\u00b3.",
+          "The student explicitly calculates the density as 3.2 g/cm\u00b3.",
           "The student explicitly predicts a mass of 112 g at 35 cm\u00b3.",
-          "The student correctly states that density remains unchanged at 3.2 g/cm\u00b3 when the amount doubles."
+          "The student explicitly states that doubling the sample amount leaves density unchanged at 3.2 g/cm\u00b3."
         ],
         "rationale": "3 of 3 independent criteria credited.",
         "expected": "Density is 3.2 g/cubic cm; Mass at 35 cubic cm is 112 g; Density remains 3.2 g/cubic cm when the sample amount doubles"
@@ -5867,8 +5840,8 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly states the density as 3.2 g/cubic cm.",
-          "The student does not state the mass at 35 cubic cm, which is 112 g.",
+          "The student explicitly states the correct density of 3.2 g/cubic cm.",
+          "The student does not state the mass at 35 cubic cm, which should be 112 g.",
           "The student does not state that density remains 3.2 g/cubic cm when the amount doubles."
         ],
         "rationale": "1 of 3 independent criteria credited.",
@@ -5907,7 +5880,7 @@
         "points_per_criterion": 1.5,
         "criterion_rationales": [
           "The student correctly identifies A as radiating.",
-          "The student does not provide the required identification for B as rosette."
+          "The required identification for B is rosette, but the student gives only A: radiating."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "A: radiating; B: rosette"
@@ -5932,25 +5905,6 @@
         "expected": "The emission response depends on the excitation wavelength; a weak response under one lamp does not rule out fluorescence; The changed variable is UV wavelength (short-wave versus long-wave)"
       }
     },
-    "52": {
-      "points": 2.0,
-      "expected_points": 2.0,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          0.0
-        ],
-        "points_per_criterion": 2.0,
-        "criterion_rationales": [
-          "The student explicitly states that fluorescence emission depends on excitation wavelength and that a weak response does not rule it out.",
-          "The student does not identify the changed illumination variable as UV wavelength."
-        ],
-        "rationale": "1 of 2 independent criteria credited.",
-        "expected": "The emission response depends on the excitation wavelength; a weak response under one lamp does not rule out fluorescence; The changed variable is UV wavelength (short-wave versus long-wave)"
-      }
-    },
     "53": {
       "points": 3.0,
       "expected_points": 3,
@@ -5972,25 +5926,42 @@
         "expected": "A: transparent; B: translucent; C: opaque"
       }
     },
-    "54": {
-      "points": 1.0,
-      "expected_points": 1.0,
+    "52": {
+      "points": 2.0,
+      "expected_points": 2.0,
       "passed": true,
       "diagnostic": {
         "grader": "criterion_rubric",
         "criterion_credit": [
           1.0,
-          0.0,
           0.0
         ],
-        "points_per_criterion": 1.0,
+        "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly identifies plate A as transparent.",
-          "The response does not identify plate B as translucent.",
-          "The response does not identify plate C as opaque."
+          "The student correctly explains that fluorescence emission depends on excitation wavelength, so a weak response under one lamp does not rule it out.",
+          "The student does not identify the changed illumination variable as UV wavelength."
         ],
-        "rationale": "1 of 3 independent criteria credited.",
-        "expected": "A: transparent; B: translucent; C: opaque"
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "The emission response depends on the excitation wavelength; a weak response under one lamp does not rule out fluorescence; The changed variable is UV wavelength (short-wave versus long-wave)"
+      }
+    },
+    "55": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The student correctly identifies C as stalactitic.",
+          "The student correctly identifies D as cubic."
+        ],
+        "rationale": "2 of 2 independent criteria credited.",
+        "expected": "C: stalactitic; D: cubic"
       }
     },
     "57": {
@@ -5998,90 +5969,9 @@
       "expected_points": 75,
       "passed": true,
       "diagnostic": {
-        "grader": "specimen_grid",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 1.0,
-          "G": 1.0,
-          "H": 1.0,
-          "I": 1.0,
-          "J": 1.0,
-          "K": 1.0,
-          "L": 1.0,
-          "M": 1.0,
-          "N": 1.0,
-          "O": 1.0,
-          "P": 1.0,
-          "Q": 1.0,
-          "R": 1.0,
-          "S": 1.0,
-          "T": 1.0,
-          "U": 1.0,
-          "V": 1.0,
-          "W": 1.0,
-          "X": 1.0,
-          "Y": 1.0
-        },
-        "points_per_label": 3.0,
-        "label_max_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "label_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "rationale": "25 of 25 labeled units credited."
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
       }
     },
     "58": {
@@ -6116,6 +6006,33 @@
           "W": 0.0,
           "X": 0.0,
           "Y": 0.0
+        },
+        "label_rationales": {
+          "A": "Matches an accepted identity.",
+          "B": "Matches an accepted identity.",
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "No identification recorded for this label.",
+          "L": "No identification recorded for this label.",
+          "M": "No identification recorded for this label.",
+          "N": "No identification recorded for this label.",
+          "O": "No identification recorded for this label.",
+          "P": "No identification recorded for this label.",
+          "Q": "No identification recorded for this label.",
+          "R": "No identification recorded for this label.",
+          "S": "No identification recorded for this label.",
+          "T": "No identification recorded for this label.",
+          "U": "No identification recorded for this label.",
+          "V": "No identification recorded for this label.",
+          "W": "No identification recorded for this label.",
+          "X": "No identification recorded for this label.",
+          "Y": "No identification recorded for this label."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -6175,23 +6092,25 @@
         "rationale": "10 of 25 labeled units credited."
       }
     },
-    "55": {
-      "points": 3.0,
-      "expected_points": 3,
+    "54": {
+      "points": 1.0,
+      "expected_points": 1.0,
       "passed": true,
       "diagnostic": {
         "grader": "criterion_rubric",
         "criterion_credit": [
           1.0,
-          1.0
+          0.0,
+          0.0
         ],
-        "points_per_criterion": 1.5,
+        "points_per_criterion": 1.0,
         "criterion_rationales": [
-          "The student correctly identifies C as stalactitic.",
-          "The student correctly identifies D as cubic."
+          "The student correctly identifies plate A as transparent.",
+          "The response does not identify plate B as translucent.",
+          "The response does not identify plate C as opaque."
         ],
-        "rationale": "2 of 2 independent criteria credited.",
-        "expected": "C: stalactitic; D: cubic"
+        "rationale": "1 of 3 independent criteria credited.",
+        "expected": "A: transparent; B: translucent; C: opaque"
       }
     },
     "60": {
@@ -6215,7 +6134,7 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student correctly identifies C as stalactitic.",
+          "The student correctly identifies growth form C as stalactitic.",
           "The student does not provide the required identification of D as cubic."
         ],
         "rationale": "1 of 2 independent criteria credited.",
@@ -6254,6 +6173,33 @@
           "Y": 1.0,
           "A": 0.0,
           "B": 0.0
+        },
+        "label_rationales": {
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "Matches an accepted identity.",
+          "L": "Matches an accepted identity.",
+          "M": "Matches an accepted identity.",
+          "N": "Matches an accepted identity.",
+          "O": "Matches an accepted identity.",
+          "P": "Matches an accepted identity.",
+          "Q": "Matches an accepted identity.",
+          "R": "Matches an accepted identity.",
+          "S": "Matches an accepted identity.",
+          "T": "Matches an accepted identity.",
+          "U": "Matches an accepted identity.",
+          "V": "Matches an accepted identity.",
+          "W": "Matches an accepted identity.",
+          "X": "Matches an accepted identity.",
+          "Y": "Matches an accepted identity.",
+          "A": "Specimen A is Lignite, not Bituminous coal.",
+          "B": "Specimen B is Bituminous coal, not Lignite."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -6313,6 +6259,25 @@
         "rationale": "23 of 25 labeled units credited."
       }
     },
+    "62": {
+      "points": 4.0,
+      "expected_points": 4,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          1.0
+        ],
+        "points_per_criterion": 2.0,
+        "criterion_rationales": [
+          "The student identifies specimen A's useful metal as Pb, equivalent to lead.",
+          "The student identifies specimen C's useful metal as Cu, equivalent to copper."
+        ],
+        "rationale": "2 of 2 independent criteria credited.",
+        "expected": "A: lead (Pb); C: copper (Cu)"
+      }
+    },
     "61": {
       "points": 0.0,
       "expected_points": 0,
@@ -6326,31 +6291,12 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The answer gives an unrelated rate and does not state the density of 3.2 g/cm\u00b3.",
-          "The answer does not provide the predicted mass of 112 g.",
-          "The answer does not state that density remains constant at 3.2 g/cm\u00b3 when the amount doubles."
+          "The answer gives an unrelated quantity and does not state the density as 3.2 g/cm\u00b3.",
+          "The answer does not provide the predicted mass of 112 g at 35 cm\u00b3.",
+          "The answer does not state that density remains 3.2 g/cm\u00b3 when the amount doubles."
         ],
         "rationale": "0 of 3 independent criteria credited.",
         "expected": "Density is 3.2 g/cubic cm; Mass at 35 cubic cm is 112 g; Density remains 3.2 g/cubic cm when the sample amount doubles"
-      }
-    },
-    "64": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          1.0
-        ],
-        "points_per_criterion": 1.5,
-        "criterion_rationales": [
-          "The student correctly gives the formula CaCO3.",
-          "The student correctly identifies the carbonate ion as CO3^2\u2212."
-        ],
-        "rationale": "2 of 2 independent criteria credited.",
-        "expected": "CaCO3; Carbonate group CO3 (conventionally CO3 with 2- charge)"
       }
     },
     "63": {
@@ -6365,16 +6311,16 @@
         ],
         "points_per_criterion": 2.0,
         "criterion_rationales": [
-          "The student correctly identifies specimen A's principal useful metal as lead.",
-          "The student does not provide the required answer for specimen C, copper."
+          "The student correctly identifies specimen A's useful metal as lead.",
+          "The student does not provide the required useful metal for specimen C, copper."
         ],
         "rationale": "1 of 2 independent criteria credited.",
         "expected": "A: lead (Pb); C: copper (Cu)"
       }
     },
-    "62": {
-      "points": 4.0,
-      "expected_points": 4,
+    "64": {
+      "points": 3.0,
+      "expected_points": 3,
       "passed": true,
       "diagnostic": {
         "grader": "criterion_rubric",
@@ -6382,13 +6328,13 @@
           1.0,
           1.0
         ],
-        "points_per_criterion": 2.0,
+        "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student identifies specimen A's useful metal as Pb (lead).",
-          "The student identifies specimen C's useful metal as Cu (copper)."
+          "The student gives the correct formula, CaCO3.",
+          "The student identifies the carbonate ion as CO3^2\u2212, the correct anion group."
         ],
         "rationale": "2 of 2 independent criteria credited.",
-        "expected": "A: lead (Pb); C: copper (Cu)"
+        "expected": "CaCO3; Carbonate group CO3 (conventionally CO3 with 2- charge)"
       }
     },
     "65": {
@@ -6403,38 +6349,11 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The student incorrectly identifies surface exposure rather than zircon crystallization as the dated event.",
-          "The student contradicts the criterion by claiming lead gain does not matter."
+          "The answer incorrectly assigns the age to mountain exposure rather than zircon crystallization.",
+          "The answer contradicts the criterion by stating that lead gain does not matter."
         ],
         "rationale": "0 of 2 independent criteria credited.",
         "expected": "The age can date zircon crystallization, rather than later surface exposure; Uranium or lead gain/loss disturbs the closed-system isotope record"
-      }
-    },
-    "67": {
-      "points": 1.5,
-      "expected_points": 1.5,
-      "passed": true,
-      "diagnostic": {
-        "grader": "criterion_rubric",
-        "criterion_credit": [
-          1.0,
-          0.0
-        ],
-        "points_per_criterion": 1.5,
-        "criterion_rationales": [
-          "The student gives the correct simplest formula, Al2O3.",
-          "The response does not explain that the compound is aluminum combined directly with oxygen as an oxide."
-        ],
-        "rationale": "1 of 2 independent criteria credited.",
-        "expected": "Al2O3; It consists of aluminum combined with oxygen as oxide, rather than a carbonate or other complex anion group"
-      }
-    },
-    "69": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "diagnostic": {
-        "grader": "accepted_key"
       }
     },
     "66": {
@@ -6454,10 +6373,39 @@
           "The student explicitly identifies NaCl as a halide.",
           "The student explicitly identifies chloride ions as the characteristic anion in NaCl.",
           "The student explicitly classifies fluorapatite as a phosphate.",
-          "The student identifies phosphate anions, scientifically equivalent to the phosphate group PO4^3\u2212."
+          "The phrase phosphate anions is scientifically equivalent to the phosphate group, PO4^3\u2212."
         ],
         "rationale": "4 of 4 independent criteria credited.",
         "expected": "NaCl: halide; NaCl: chloride (Cl-); Ca5(PO4)3F: phosphate; Ca5(PO4)3F: phosphate group (PO4 with 3- charge)"
+      }
+    },
+    "69": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      }
+    },
+    "67": {
+      "points": 1.5,
+      "expected_points": 1.5,
+      "passed": true,
+      "diagnostic": {
+        "grader": "criterion_rubric",
+        "criterion_credit": [
+          1.0,
+          0.0
+        ],
+        "points_per_criterion": 1.5,
+        "criterion_rationales": [
+          "The student gives the correct simplest formula, Al2O3.",
+          "The student does not explain that the compound is an oxide consisting of aluminum and oxygen rather than a complex anion."
+        ],
+        "rationale": "1 of 2 independent criteria credited.",
+        "expected": "Al2O3; It consists of aluminum combined with oxygen as oxide, rather than a carbonate or other complex anion group"
       }
     },
     "68": {
@@ -6472,7 +6420,7 @@
         ],
         "points_per_criterion": 1.5,
         "criterion_rationales": [
-          "The answer identifies crystallization in the older igneous source as the earlier recorded event.",
+          "The answer explicitly identifies crystallization in the older igneous source as the recorded earlier event.",
           "The answer explains that later erosion, transport, and deposition make the sandstone younger than the zircon."
         ],
         "rationale": "2 of 2 independent criteria credited.",

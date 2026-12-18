@@ -1,0 +1,428 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "Fresh AWS student application behind CloudFront; starts with zero web tasks until verified",
+  "Parameters": {
+    "ImageUri": {
+      "Type": "String"
+    },
+    "DesiredCount": {
+      "Type": "Number",
+      "Default": 0,
+      "AllowedValues": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "Resources": {
+    "ALBSecurityGroup": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "VpcId": "vpc-03298f9425ebda202",
+        "GroupDescription": "HTTPS only from CloudFront origin-facing network",
+        "SecurityGroupIngress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 443,
+            "ToPort": 443,
+            "SourcePrefixListId": "pl-3b927c52"
+          }
+        ]
+      }
+    },
+    "TaskIngress": {
+      "Type": "AWS::EC2::SecurityGroupIngress",
+      "Properties": {
+        "GroupId": "sg-005104fe6774bb0f3",
+        "IpProtocol": "tcp",
+        "FromPort": 8000,
+        "ToPort": 8000,
+        "SourceSecurityGroupId": {
+          "Ref": "ALBSecurityGroup"
+        }
+      }
+    },
+    "LoadBalancer": {
+      "Type": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+      "Properties": {
+        "Name": "soplat-fresh",
+        "Scheme": "internet-facing",
+        "Type": "application",
+        "Subnets": [
+          "subnet-0957dc2a7862a2ea3",
+          "subnet-0fc9609f9d38d835b"
+        ],
+        "SecurityGroups": [
+          {
+            "Ref": "ALBSecurityGroup"
+          }
+        ]
+      }
+    },
+    "Targets": {
+      "Type": "AWS::ElasticLoadBalancingV2::TargetGroup",
+      "Properties": {
+        "VpcId": "vpc-03298f9425ebda202",
+        "Port": 8000,
+        "Protocol": "HTTP",
+        "TargetType": "ip",
+        "HealthCheckPath": "/api/health",
+        "Matcher": {
+          "HttpCode": "200"
+        },
+        "TargetGroupAttributes": [
+          {
+            "Key": "deregistration_delay.timeout_seconds",
+            "Value": "30"
+          }
+        ]
+      }
+    },
+    "Listener": {
+      "Type": "AWS::ElasticLoadBalancingV2::Listener",
+      "Properties": {
+        "LoadBalancerArn": {
+          "Ref": "LoadBalancer"
+        },
+        "Port": 443,
+        "Protocol": "HTTPS",
+        "SslPolicy": "ELBSecurityPolicy-TLS13-1-2-2021-06",
+        "Certificates": [
+          {
+            "CertificateArn": "arn:aws:acm:us-east-1:968053968165:certificate/44329361-f396-4a6a-8a14-ac1f810c7bf2"
+          }
+        ],
+        "DefaultActions": [
+          {
+            "Type": "fixed-response",
+            "FixedResponseConfig": {
+              "StatusCode": "403",
+              "ContentType": "text/plain",
+              "MessageBody": "Forbidden"
+            }
+          }
+        ]
+      }
+    },
+    "OriginRule": {
+      "Type": "AWS::ElasticLoadBalancingV2::ListenerRule",
+      "Properties": {
+        "ListenerArn": {
+          "Ref": "Listener"
+        },
+        "Priority": 10,
+        "Conditions": [
+          {
+            "Field": "http-header",
+            "HttpHeaderConfig": {
+              "HttpHeaderName": "x-fieldstone-origin",
+              "Values": [
+                "{{resolve:secretsmanager:arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/origin-6dPKaA:SecretString}}"
+              ]
+            }
+          }
+        ],
+        "Actions": [
+          {
+            "Type": "forward",
+            "TargetGroupArn": {
+              "Ref": "Targets"
+            }
+          }
+        ]
+      }
+    },
+    "ExecutionRole": {
+      "Type": "AWS::IAM::Role",
+      "Properties": {
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "ecs-tasks.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole",
+              "Condition": {
+                "StringEquals": {
+                  "aws:SourceAccount": "968053968165"
+                }
+              }
+            }
+          ]
+        },
+        "ManagedPolicyArns": [
+          "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy"
+        ],
+        "Policies": [
+          {
+            "PolicyName": "RuntimeSecret",
+            "PolicyDocument": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Action": [
+                    "secretsmanager:GetSecretValue"
+                  ],
+                  "Resource": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "BootstrapRole": {
+      "Type": "AWS::IAM::Role",
+      "Properties": {
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "ecs-tasks.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole",
+              "Condition": {
+                "StringEquals": {
+                  "aws:SourceAccount": "968053968165"
+                }
+              }
+            }
+          ]
+        },
+        "Policies": [
+          {
+            "PolicyName": "InitializeEmptyDatabase",
+            "PolicyDocument": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Action": [
+                    "secretsmanager:GetSecretValue"
+                  ],
+                  "Resource": "arn:aws:secretsmanager:us-east-1:968053968165:secret:rds!db-530e1575-6e6d-49f2-a141-91ae46203c27-D5GeJi"
+                },
+                {
+                  "Effect": "Allow",
+                  "Action": [
+                    "s3:GetObject"
+                  ],
+                  "Resource": "arn:aws:s3:::soplat-recovery-artifacts-1nhenmqxrueg/recovery-seed/*"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "Task": {
+      "Type": "AWS::ECS::TaskDefinition",
+      "Properties": {
+        "Family": "soplat-fresh-web",
+        "RequiresCompatibilities": [
+          "FARGATE"
+        ],
+        "NetworkMode": "awsvpc",
+        "Cpu": "1024",
+        "Memory": "2048",
+        "ExecutionRoleArn": {
+          "Fn::GetAtt": [
+            "ExecutionRole",
+            "Arn"
+          ]
+        },
+        "TaskRoleArn": "arn:aws:iam::968053968165:role/soplat-recovery-RuntimeRole-3lHsPeCuRmPy",
+        "ContainerDefinitions": [
+          {
+            "Name": "web",
+            "Image": {
+              "Ref": "ImageUri"
+            },
+            "Essential": true,
+            "PortMappings": [
+              {
+                "ContainerPort": 8000
+              }
+            ],
+            "Environment": [
+              {
+                "Name": "ENVIRONMENT",
+                "Value": "production"
+              },
+              {
+                "Name": "AUTH_PROVIDER",
+                "Value": "cognito"
+              },
+              {
+                "Name": "COGNITO_REGION",
+                "Value": "us-east-1"
+              },
+              {
+                "Name": "COGNITO_USER_POOL_ID",
+                "Value": "us-east-1_97eKawMVN"
+              },
+              {
+                "Name": "COGNITO_CLIENT_ID",
+                "Value": "1kc1liha6jphskn42o6fttr1hl"
+              },
+              {
+                "Name": "COGNITO_DOMAIN",
+                "Value": "https://fieldstone-study-968053968165.auth.us-east-1.amazoncognito.com"
+              },
+              {
+                "Name": "EMAIL_DELIVERY_PROVIDER",
+                "Value": "ses"
+              },
+              {
+                "Name": "SES_FROM_EMAIL",
+                "Value": "Fieldstone <notifications@science-olympiad.com>"
+              },
+              {
+                "Name": "PUBLIC_APP_URL",
+                "Value": "https://science-olympiad.com"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BACKEND",
+                "Value": "s3"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BUCKET",
+                "Value": "soplat-recovery-artifacts-1nhenmqxrueg"
+              },
+              {
+                "Name": "ARTIFACT_STORE_PATH",
+                "Value": "/tmp/artifacts"
+              },
+              {
+                "Name": "RECOVERY_NOTICE",
+                "Value": "Fieldstone has restarted on AWS. Create a new account to continue. Previous student history is unavailable."
+              },
+              {
+                "Name": "ANTIVIRUS_COMMAND",
+                "Value": "clamscan --no-summary"
+              },
+              {
+                "Name": "ANTIVIRUS_REQUIRED",
+                "Value": "true"
+              },
+              {
+                "Name": "SOPLAT_PROD_WRITE",
+                "Value": "1"
+              }
+            ],
+            "Secrets": [
+              {
+                "Name": "DATABASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:DATABASE_URL::"
+              },
+              {
+                "Name": "JWT_SECRET",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:JWT_SECRET::"
+              },
+              {
+                "Name": "OPENAI_API_KEY",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_API_KEY::"
+              },
+              {
+                "Name": "OPENAI_COMPATIBLE_BASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_COMPATIBLE_BASE_URL::"
+              },
+              {
+                "Name": "OPENAI_MODEL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_MODEL::"
+              }
+            ],
+            "Command": [
+              "sh",
+              "-c",
+              "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips=\"*\""
+            ],
+            "LogConfiguration": {
+              "LogDriver": "awslogs",
+              "Options": {
+                "awslogs-group": "/soplat/recovery",
+                "awslogs-region": "us-east-1",
+                "awslogs-stream-prefix": "fresh-web"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Service": {
+      "Type": "AWS::ECS::Service",
+      "DependsOn": [
+        "Listener",
+        "OriginRule"
+      ],
+      "Properties": {
+        "ServiceName": "soplat-fresh-web",
+        "Cluster": "soplat-recovery",
+        "TaskDefinition": {
+          "Ref": "Task"
+        },
+        "DesiredCount": {
+          "Ref": "DesiredCount"
+        },
+        "LaunchType": "FARGATE",
+        "HealthCheckGracePeriodSeconds": 120,
+        "DeploymentConfiguration": {
+          "DeploymentCircuitBreaker": {
+            "Enable": true,
+            "Rollback": true
+          }
+        },
+        "NetworkConfiguration": {
+          "AwsvpcConfiguration": {
+            "AssignPublicIp": "ENABLED",
+            "Subnets": [
+              "subnet-0957dc2a7862a2ea3",
+              "subnet-0fc9609f9d38d835b"
+            ],
+            "SecurityGroups": [
+              "sg-005104fe6774bb0f3"
+            ]
+          }
+        },
+        "LoadBalancers": [
+          {
+            "ContainerName": "web",
+            "ContainerPort": 8000,
+            "TargetGroupArn": {
+              "Ref": "Targets"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "OriginDomain": {
+      "Value": {
+        "Fn::GetAtt": [
+          "LoadBalancer",
+          "DNSName"
+        ]
+      }
+    },
+    "TaskDefinition": {
+      "Value": {
+        "Ref": "Task"
+      }
+    },
+    "BootstrapRoleArn": {
+      "Value": {
+        "Fn::GetAtt": [
+          "BootstrapRole",
+          "Arn"
+        ]
+      }
+    }
+  }
+}
