@@ -305,7 +305,7 @@
               },
               {
                 "Name": "ANTIVIRUS_COMMAND",
-                "Value": "clamscan --no-summary"
+                "Value": "clamscan --no-summary -"
               },
               {
                 "Name": "ANTIVIRUS_REQUIRED",
@@ -336,6 +336,10 @@
               {
                 "Name": "OPENAI_MODEL",
                 "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_MODEL::"
+              },
+              {
+                "Name": "BOOTSTRAP_ADMIN_EMAILS",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:BOOTSTRAP_ADMIN_EMAILS::"
               }
             ],
             "Command": [
@@ -399,6 +403,342 @@
             }
           }
         ]
+      }
+    },
+    "DeadlineTask": {
+      "Type": "AWS::ECS::TaskDefinition",
+      "Properties": {
+        "Family": "soplat-fresh-deadline",
+        "RequiresCompatibilities": [
+          "FARGATE"
+        ],
+        "NetworkMode": "awsvpc",
+        "Cpu": "256",
+        "Memory": "1024",
+        "ExecutionRoleArn": {
+          "Fn::GetAtt": [
+            "ExecutionRole",
+            "Arn"
+          ]
+        },
+        "TaskRoleArn": "arn:aws:iam::968053968165:role/soplat-recovery-RuntimeRole-3lHsPeCuRmPy",
+        "ContainerDefinitions": [
+          {
+            "Name": "deadline",
+            "Image": {
+              "Ref": "ImageUri"
+            },
+            "Essential": true,
+            "Environment": [
+              {
+                "Name": "ENVIRONMENT",
+                "Value": "production"
+              },
+              {
+                "Name": "AUTH_PROVIDER",
+                "Value": "cognito"
+              },
+              {
+                "Name": "COGNITO_REGION",
+                "Value": "us-east-1"
+              },
+              {
+                "Name": "COGNITO_USER_POOL_ID",
+                "Value": "us-east-1_97eKawMVN"
+              },
+              {
+                "Name": "COGNITO_CLIENT_ID",
+                "Value": "1kc1liha6jphskn42o6fttr1hl"
+              },
+              {
+                "Name": "COGNITO_DOMAIN",
+                "Value": "https://fieldstone-study-968053968165.auth.us-east-1.amazoncognito.com"
+              },
+              {
+                "Name": "EMAIL_DELIVERY_PROVIDER",
+                "Value": "ses"
+              },
+              {
+                "Name": "SES_FROM_EMAIL",
+                "Value": "Fieldstone <notifications@science-olympiad.com>"
+              },
+              {
+                "Name": "PUBLIC_APP_URL",
+                "Value": "https://science-olympiad.com"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BACKEND",
+                "Value": "s3"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BUCKET",
+                "Value": "soplat-recovery-artifacts-1nhenmqxrueg"
+              },
+              {
+                "Name": "ARTIFACT_STORE_PATH",
+                "Value": "/tmp/artifacts"
+              },
+              {
+                "Name": "RECOVERY_NOTICE",
+                "Value": "Fieldstone has restarted on AWS. Create a new account to continue. Previous student history is unavailable."
+              },
+              {
+                "Name": "ANTIVIRUS_COMMAND",
+                "Value": "clamscan --no-summary -"
+              },
+              {
+                "Name": "ANTIVIRUS_REQUIRED",
+                "Value": "true"
+              },
+              {
+                "Name": "SOPLAT_PROD_WRITE",
+                "Value": "1"
+              }
+            ],
+            "Secrets": [
+              {
+                "Name": "DATABASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:DATABASE_URL::"
+              },
+              {
+                "Name": "JWT_SECRET",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:JWT_SECRET::"
+              },
+              {
+                "Name": "OPENAI_API_KEY",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_API_KEY::"
+              },
+              {
+                "Name": "OPENAI_COMPATIBLE_BASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_COMPATIBLE_BASE_URL::"
+              },
+              {
+                "Name": "OPENAI_MODEL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_MODEL::"
+              },
+              {
+                "Name": "BOOTSTRAP_ADMIN_EMAILS",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:BOOTSTRAP_ADMIN_EMAILS::"
+              }
+            ],
+            "Command": [
+              "sh",
+              "-c",
+              "while true; do python -m scripts.finalize_expired_attempts --apply; sleep 30; done"
+            ],
+            "LogConfiguration": {
+              "LogDriver": "awslogs",
+              "Options": {
+                "awslogs-group": "/soplat/recovery",
+                "awslogs-region": "us-east-1",
+                "awslogs-stream-prefix": "fresh-deadline"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "DeadlineService": {
+      "Type": "AWS::ECS::Service",
+      "DependsOn": [
+        "Service"
+      ],
+      "Properties": {
+        "ServiceName": "soplat-fresh-deadline",
+        "Cluster": "soplat-recovery",
+        "TaskDefinition": {
+          "Ref": "DeadlineTask"
+        },
+        "DesiredCount": {
+          "Ref": "DesiredCount"
+        },
+        "LaunchType": "FARGATE",
+        "DeploymentConfiguration": {
+          "DeploymentCircuitBreaker": {
+            "Enable": true,
+            "Rollback": true
+          }
+        },
+        "NetworkConfiguration": {
+          "AwsvpcConfiguration": {
+            "AssignPublicIp": "ENABLED",
+            "Subnets": [
+              "subnet-0957dc2a7862a2ea3",
+              "subnet-0fc9609f9d38d835b"
+            ],
+            "SecurityGroups": [
+              "sg-005104fe6774bb0f3"
+            ]
+          }
+        }
+      }
+    },
+    "JobsTask": {
+      "Type": "AWS::ECS::TaskDefinition",
+      "Properties": {
+        "Family": "soplat-fresh-jobs",
+        "RequiresCompatibilities": [
+          "FARGATE"
+        ],
+        "NetworkMode": "awsvpc",
+        "Cpu": "256",
+        "Memory": "1024",
+        "ExecutionRoleArn": {
+          "Fn::GetAtt": [
+            "ExecutionRole",
+            "Arn"
+          ]
+        },
+        "TaskRoleArn": "arn:aws:iam::968053968165:role/soplat-recovery-RuntimeRole-3lHsPeCuRmPy",
+        "ContainerDefinitions": [
+          {
+            "Name": "jobs",
+            "Image": {
+              "Ref": "ImageUri"
+            },
+            "Essential": true,
+            "Environment": [
+              {
+                "Name": "ENVIRONMENT",
+                "Value": "production"
+              },
+              {
+                "Name": "AUTH_PROVIDER",
+                "Value": "cognito"
+              },
+              {
+                "Name": "COGNITO_REGION",
+                "Value": "us-east-1"
+              },
+              {
+                "Name": "COGNITO_USER_POOL_ID",
+                "Value": "us-east-1_97eKawMVN"
+              },
+              {
+                "Name": "COGNITO_CLIENT_ID",
+                "Value": "1kc1liha6jphskn42o6fttr1hl"
+              },
+              {
+                "Name": "COGNITO_DOMAIN",
+                "Value": "https://fieldstone-study-968053968165.auth.us-east-1.amazoncognito.com"
+              },
+              {
+                "Name": "EMAIL_DELIVERY_PROVIDER",
+                "Value": "ses"
+              },
+              {
+                "Name": "SES_FROM_EMAIL",
+                "Value": "Fieldstone <notifications@science-olympiad.com>"
+              },
+              {
+                "Name": "PUBLIC_APP_URL",
+                "Value": "https://science-olympiad.com"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BACKEND",
+                "Value": "s3"
+              },
+              {
+                "Name": "ARTIFACT_STORE_BUCKET",
+                "Value": "soplat-recovery-artifacts-1nhenmqxrueg"
+              },
+              {
+                "Name": "ARTIFACT_STORE_PATH",
+                "Value": "/tmp/artifacts"
+              },
+              {
+                "Name": "RECOVERY_NOTICE",
+                "Value": "Fieldstone has restarted on AWS. Create a new account to continue. Previous student history is unavailable."
+              },
+              {
+                "Name": "ANTIVIRUS_COMMAND",
+                "Value": "clamscan --no-summary -"
+              },
+              {
+                "Name": "ANTIVIRUS_REQUIRED",
+                "Value": "true"
+              },
+              {
+                "Name": "SOPLAT_PROD_WRITE",
+                "Value": "1"
+              }
+            ],
+            "Secrets": [
+              {
+                "Name": "DATABASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:DATABASE_URL::"
+              },
+              {
+                "Name": "JWT_SECRET",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:JWT_SECRET::"
+              },
+              {
+                "Name": "OPENAI_API_KEY",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_API_KEY::"
+              },
+              {
+                "Name": "OPENAI_COMPATIBLE_BASE_URL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_COMPATIBLE_BASE_URL::"
+              },
+              {
+                "Name": "OPENAI_MODEL",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:OPENAI_MODEL::"
+              },
+              {
+                "Name": "BOOTSTRAP_ADMIN_EMAILS",
+                "ValueFrom": "arn:aws:secretsmanager:us-east-1:968053968165:secret:soplat/fresh/runtime-2r82Cb:BOOTSTRAP_ADMIN_EMAILS::"
+              }
+            ],
+            "Command": [
+              "python",
+              "-m",
+              "scripts.worker"
+            ],
+            "LogConfiguration": {
+              "LogDriver": "awslogs",
+              "Options": {
+                "awslogs-group": "/soplat/recovery",
+                "awslogs-region": "us-east-1",
+                "awslogs-stream-prefix": "fresh-jobs"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "JobsService": {
+      "Type": "AWS::ECS::Service",
+      "DependsOn": [
+        "Service"
+      ],
+      "Properties": {
+        "ServiceName": "soplat-fresh-jobs",
+        "Cluster": "soplat-recovery",
+        "TaskDefinition": {
+          "Ref": "JobsTask"
+        },
+        "DesiredCount": {
+          "Ref": "DesiredCount"
+        },
+        "LaunchType": "FARGATE",
+        "DeploymentConfiguration": {
+          "DeploymentCircuitBreaker": {
+            "Enable": true,
+            "Rollback": true
+          }
+        },
+        "NetworkConfiguration": {
+          "AwsvpcConfiguration": {
+            "AssignPublicIp": "ENABLED",
+            "Subnets": [
+              "subnet-0957dc2a7862a2ea3",
+              "subnet-0fc9609f9d38d835b"
+            ],
+            "SecurityGroups": [
+              "sg-005104fe6774bb0f3"
+            ]
+          }
+        }
       }
     }
   },

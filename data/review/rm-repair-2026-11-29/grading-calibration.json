@@ -3,7 +3,7 @@
     "b086-corrected.json": "8ffb304d152e91eb7e9860ab45f9704bfc93d60575ee4c68a571ea5bf818dff8",
     "mocks.json": "4b54434094c0661ad93c591bc98130c1675350f283e050d6d8e56a810c8dbefb"
   },
-  "grader_sha256": "7394755aa8e4cac6c2cfbf1e8e054d9e6c01d5016cfe222a694dff4c36b0c1ff",
+  "grader_sha256": "cdd9d096f5408251f25bc2d3d7462ef83009a823bfb2a2c6ab872094dba6efd4",
   "cases": [
     {
       "name": "b086 all25",
@@ -2978,90 +2978,20 @@
       "passed": true,
       "correct": true,
       "diagnostic": {
-        "grader": "specimen_grid",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 1.0,
-          "G": 1.0,
-          "H": 1.0,
-          "I": 1.0,
-          "J": 1.0,
-          "K": 1.0,
-          "L": 1.0,
-          "M": 1.0,
-          "N": 1.0,
-          "O": 1.0,
-          "P": 1.0,
-          "Q": 1.0,
-          "R": 1.0,
-          "S": 1.0,
-          "T": 1.0,
-          "U": 1.0,
-          "V": 1.0,
-          "W": 1.0,
-          "X": 1.0,
-          "Y": 1.0
-        },
-        "points_per_label": 3.0,
-        "label_max_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "label_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
-        },
-        "rationale": "25 of 25 labeled units credited."
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      }
+    },
+    "0": {
+      "points": 50.0,
+      "expected_points": 50.0,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
       }
     },
     "1": {
@@ -3097,6 +3027,33 @@
           "W": 0.0,
           "X": 0.0,
           "Y": 0.0
+        },
+        "label_rationales": {
+          "A": "Matches an accepted identity.",
+          "B": "Matches an accepted identity.",
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "No identification recorded for this label.",
+          "L": "No identification recorded for this label.",
+          "M": "No identification recorded for this label.",
+          "N": "No identification recorded for this label.",
+          "O": "No identification recorded for this label.",
+          "P": "No identification recorded for this label.",
+          "Q": "No identification recorded for this label.",
+          "R": "No identification recorded for this label.",
+          "S": "No identification recorded for this label.",
+          "T": "No identification recorded for this label.",
+          "U": "No identification recorded for this label.",
+          "V": "No identification recorded for this label.",
+          "W": "No identification recorded for this label.",
+          "X": "No identification recorded for this label.",
+          "Y": "No identification recorded for this label."
         },
         "points_per_label": 2.0,
         "label_max_points": {
@@ -3156,98 +3113,6 @@
         "rationale": "10 of 25 labeled units credited."
       }
     },
-    "0": {
-      "points": 50.0,
-      "expected_points": 50.0,
-      "passed": true,
-      "correct": true,
-      "diagnostic": {
-        "grader": "specimen_grid",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 1.0,
-          "G": 1.0,
-          "H": 1.0,
-          "I": 1.0,
-          "J": 1.0,
-          "K": 1.0,
-          "L": 1.0,
-          "M": 1.0,
-          "N": 1.0,
-          "O": 1.0,
-          "P": 1.0,
-          "Q": 1.0,
-          "R": 1.0,
-          "S": 1.0,
-          "T": 1.0,
-          "U": 1.0,
-          "V": 1.0,
-          "W": 1.0,
-          "X": 1.0,
-          "Y": 1.0
-        },
-        "points_per_label": 2.0,
-        "label_max_points": {
-          "A": 2.0,
-          "B": 2.0,
-          "C": 2.0,
-          "D": 2.0,
-          "E": 2.0,
-          "F": 2.0,
-          "G": 2.0,
-          "H": 2.0,
-          "I": 2.0,
-          "J": 2.0,
-          "K": 2.0,
-          "L": 2.0,
-          "M": 2.0,
-          "N": 2.0,
-          "O": 2.0,
-          "P": 2.0,
-          "Q": 2.0,
-          "R": 2.0,
-          "S": 2.0,
-          "T": 2.0,
-          "U": 2.0,
-          "V": 2.0,
-          "W": 2.0,
-          "X": 2.0,
-          "Y": 2.0
-        },
-        "label_points": {
-          "A": 2.0,
-          "B": 2.0,
-          "C": 2.0,
-          "D": 2.0,
-          "E": 2.0,
-          "F": 2.0,
-          "G": 2.0,
-          "H": 2.0,
-          "I": 2.0,
-          "J": 2.0,
-          "K": 2.0,
-          "L": 2.0,
-          "M": 2.0,
-          "N": 2.0,
-          "O": 2.0,
-          "P": 2.0,
-          "Q": 2.0,
-          "R": 2.0,
-          "S": 2.0,
-          "T": 2.0,
-          "U": 2.0,
-          "V": 2.0,
-          "W": 2.0,
-          "X": 2.0,
-          "Y": 2.0
-        },
-        "rationale": "25 of 25 labeled units credited."
-      }
-    },
     "3": {
       "points": 0.0,
       "expected_points": 0,
@@ -3291,6 +3156,33 @@
           "W": 0.0,
           "X": 0.0,
           "Y": 0.0
+        },
+        "label_rationales": {
+          "A": "Matches an accepted identity.",
+          "B": "Matches an accepted identity.",
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "No identification recorded for this label.",
+          "L": "No identification recorded for this label.",
+          "M": "No identification recorded for this label.",
+          "N": "No identification recorded for this label.",
+          "O": "No identification recorded for this label.",
+          "P": "No identification recorded for this label.",
+          "Q": "No identification recorded for this label.",
+          "R": "No identification recorded for this label.",
+          "S": "No identification recorded for this label.",
+          "T": "No identification recorded for this label.",
+          "U": "No identification recorded for this label.",
+          "V": "No identification recorded for this label.",
+          "W": "No identification recorded for this label.",
+          "X": "No identification recorded for this label.",
+          "Y": "No identification recorded for this label."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -3366,25 +3258,14 @@
       "passed": true,
       "correct": true,
       "diagnostic": {
-        "grader": "accepted_key"
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
       }
     },
-    "9": {
-      "points": 2.0,
-      "expected_points": 2.0,
-      "passed": true,
-      "correct": false,
-      "diagnostic": {
-        "error_type": "response_mismatch",
-        "grader": "llm",
-        "verdict": "partial",
-        "rationale": "The mean cooling rate is correct, but the answer omits the calculation basis and why average cooling rate alone cannot establish final crystal size.",
-        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
-      }
-    },
-    "2": {
-      "points": 46.0,
-      "expected_points": 46.0,
+    "6": {
+      "points": 69.0,
+      "expected_points": 69.0,
       "passed": true,
       "correct": false,
       "diagnostic": {
@@ -3416,97 +3297,32 @@
           "A": 0.0,
           "B": 0.0
         },
-        "points_per_label": 2.0,
-        "label_max_points": {
-          "A": 2.0,
-          "B": 2.0,
-          "C": 2.0,
-          "D": 2.0,
-          "E": 2.0,
-          "F": 2.0,
-          "G": 2.0,
-          "H": 2.0,
-          "I": 2.0,
-          "J": 2.0,
-          "K": 2.0,
-          "L": 2.0,
-          "M": 2.0,
-          "N": 2.0,
-          "O": 2.0,
-          "P": 2.0,
-          "Q": 2.0,
-          "R": 2.0,
-          "S": 2.0,
-          "T": 2.0,
-          "U": 2.0,
-          "V": 2.0,
-          "W": 2.0,
-          "X": 2.0,
-          "Y": 2.0
-        },
-        "label_points": {
-          "A": 0.0,
-          "B": 0.0,
-          "C": 2.0,
-          "D": 2.0,
-          "E": 2.0,
-          "F": 2.0,
-          "G": 2.0,
-          "H": 2.0,
-          "I": 2.0,
-          "J": 2.0,
-          "K": 2.0,
-          "L": 2.0,
-          "M": 2.0,
-          "N": 2.0,
-          "O": 2.0,
-          "P": 2.0,
-          "Q": 2.0,
-          "R": 2.0,
-          "S": 2.0,
-          "T": 2.0,
-          "U": 2.0,
-          "V": 2.0,
-          "W": 2.0,
-          "X": 2.0,
-          "Y": 2.0
-        },
-        "rationale": "23 of 25 labeled units credited."
-      }
-    },
-    "11": {
-      "points": 75.0,
-      "expected_points": 75,
-      "passed": true,
-      "correct": true,
-      "diagnostic": {
-        "grader": "specimen_grid",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 1.0,
-          "G": 1.0,
-          "H": 1.0,
-          "I": 1.0,
-          "J": 1.0,
-          "K": 1.0,
-          "L": 1.0,
-          "M": 1.0,
-          "N": 1.0,
-          "O": 1.0,
-          "P": 1.0,
-          "Q": 1.0,
-          "R": 1.0,
-          "S": 1.0,
-          "T": 1.0,
-          "U": 1.0,
-          "V": 1.0,
-          "W": 1.0,
-          "X": 1.0,
-          "Y": 1.0
+        "label_rationales": {
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "Matches an accepted identity.",
+          "L": "Matches an accepted identity.",
+          "M": "Matches an accepted identity.",
+          "N": "Matches an accepted identity.",
+          "O": "Matches an accepted identity.",
+          "P": "Matches an accepted identity.",
+          "Q": "Matches an accepted identity.",
+          "R": "Matches an accepted identity.",
+          "S": "Matches an accepted identity.",
+          "T": "Matches an accepted identity.",
+          "U": "Matches an accepted identity.",
+          "V": "Matches an accepted identity.",
+          "W": "Matches an accepted identity.",
+          "X": "Matches an accepted identity.",
+          "Y": "Matches an accepted identity.",
+          "A": "Specimen A is Diorite, not Andesite.",
+          "B": "Specimen B is Andesite, not Diorite."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -3537,8 +3353,8 @@
           "Y": 3.0
         },
         "label_points": {
-          "A": 3.0,
-          "B": 3.0,
+          "A": 0.0,
+          "B": 0.0,
           "C": 3.0,
           "D": 3.0,
           "E": 3.0,
@@ -3563,7 +3379,31 @@
           "X": 3.0,
           "Y": 3.0
         },
-        "rationale": "25 of 25 labeled units credited."
+        "rationale": "23 of 25 labeled units credited."
+      }
+    },
+    "9": {
+      "points": 2.0,
+      "expected_points": 2.0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "partial",
+        "rationale": "The student correctly gives the mean cooling rate but omits the required explanation that cooling rate is temperature change divided by time and that final crystal size depends on the full cooling history or factors such as nucleation and composition.",
+        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
+      }
+    },
+    "11": {
+      "points": 75.0,
+      "expected_points": 75,
+      "passed": true,
+      "correct": true,
+      "diagnostic": {
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
       }
     },
     "12": {
@@ -3599,6 +3439,33 @@
           "W": 0.0,
           "X": 0.0,
           "Y": 0.0
+        },
+        "label_rationales": {
+          "A": "Matches an accepted identity.",
+          "B": "Matches an accepted identity.",
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "No identification recorded for this label.",
+          "L": "No identification recorded for this label.",
+          "M": "No identification recorded for this label.",
+          "N": "No identification recorded for this label.",
+          "O": "No identification recorded for this label.",
+          "P": "No identification recorded for this label.",
+          "Q": "No identification recorded for this label.",
+          "R": "No identification recorded for this label.",
+          "S": "No identification recorded for this label.",
+          "T": "No identification recorded for this label.",
+          "U": "No identification recorded for this label.",
+          "V": "No identification recorded for this label.",
+          "W": "No identification recorded for this label.",
+          "X": "No identification recorded for this label.",
+          "Y": "No identification recorded for this label."
         },
         "points_per_label": 3.0,
         "label_max_points": {
@@ -3658,9 +3525,9 @@
         "rationale": "10 of 25 labeled units credited."
       }
     },
-    "6": {
-      "points": 69.0,
-      "expected_points": 69.0,
+    "2": {
+      "points": 46.0,
+      "expected_points": 46.0,
       "passed": true,
       "correct": false,
       "diagnostic": {
@@ -3692,60 +3559,87 @@
           "A": 0.0,
           "B": 0.0
         },
-        "points_per_label": 3.0,
+        "label_rationales": {
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "Matches an accepted identity.",
+          "L": "Matches an accepted identity.",
+          "M": "Matches an accepted identity.",
+          "N": "Matches an accepted identity.",
+          "O": "Matches an accepted identity.",
+          "P": "Matches an accepted identity.",
+          "Q": "Matches an accepted identity.",
+          "R": "Matches an accepted identity.",
+          "S": "Matches an accepted identity.",
+          "T": "Matches an accepted identity.",
+          "U": "Matches an accepted identity.",
+          "V": "Matches an accepted identity.",
+          "W": "Matches an accepted identity.",
+          "X": "Matches an accepted identity.",
+          "Y": "Matches an accepted identity.",
+          "A": "Specimen A is Rhodochrosite, but the student answered Stibnite.",
+          "B": "Specimen B is Stibnite, but the student answered Rhodochrosite."
+        },
+        "points_per_label": 2.0,
         "label_max_points": {
-          "A": 3.0,
-          "B": 3.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
         },
         "label_points": {
           "A": 0.0,
           "B": 0.0,
-          "C": 3.0,
-          "D": 3.0,
-          "E": 3.0,
-          "F": 3.0,
-          "G": 3.0,
-          "H": 3.0,
-          "I": 3.0,
-          "J": 3.0,
-          "K": 3.0,
-          "L": 3.0,
-          "M": 3.0,
-          "N": 3.0,
-          "O": 3.0,
-          "P": 3.0,
-          "Q": 3.0,
-          "R": 3.0,
-          "S": 3.0,
-          "T": 3.0,
-          "U": 3.0,
-          "V": 3.0,
-          "W": 3.0,
-          "X": 3.0,
-          "Y": 3.0
+          "C": 2.0,
+          "D": 2.0,
+          "E": 2.0,
+          "F": 2.0,
+          "G": 2.0,
+          "H": 2.0,
+          "I": 2.0,
+          "J": 2.0,
+          "K": 2.0,
+          "L": 2.0,
+          "M": 2.0,
+          "N": 2.0,
+          "O": 2.0,
+          "P": 2.0,
+          "Q": 2.0,
+          "R": 2.0,
+          "S": 2.0,
+          "T": 2.0,
+          "U": 2.0,
+          "V": 2.0,
+          "W": 2.0,
+          "X": 2.0,
+          "Y": 2.0
         },
         "rationale": "23 of 25 labeled units credited."
       }
@@ -3766,7 +3660,22 @@
       "passed": true,
       "correct": true,
       "diagnostic": {
-        "grader": "accepted_key"
+        "grader": "accepted_key",
+        "credit": 1.0,
+        "rationale": "Matches an accepted reference answer."
+      }
+    },
+    "10": {
+      "points": 0.0,
+      "expected_points": 0,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "error_type": "response_mismatch",
+        "grader": "llm",
+        "verdict": "incorrect",
+        "rationale": "The answer gives an unrelated mass flow rate and does not provide the cooling rate, units, calculation basis, or explanation about crystal size.",
+        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
       }
     },
     "13": {
@@ -3803,6 +3712,33 @@
           "A": 0.0,
           "B": 0.0
         },
+        "label_rationales": {
+          "C": "Matches an accepted identity.",
+          "D": "Matches an accepted identity.",
+          "E": "Matches an accepted identity.",
+          "F": "Matches an accepted identity.",
+          "G": "Matches an accepted identity.",
+          "H": "Matches an accepted identity.",
+          "I": "Matches an accepted identity.",
+          "J": "Matches an accepted identity.",
+          "K": "Matches an accepted identity.",
+          "L": "Matches an accepted identity.",
+          "M": "Matches an accepted identity.",
+          "N": "Matches an accepted identity.",
+          "O": "Matches an accepted identity.",
+          "P": "Matches an accepted identity.",
+          "Q": "Matches an accepted identity.",
+          "R": "Matches an accepted identity.",
+          "S": "Matches an accepted identity.",
+          "T": "Matches an accepted identity.",
+          "U": "Matches an accepted identity.",
+          "V": "Matches an accepted identity.",
+          "W": "Matches an accepted identity.",
+          "X": "Matches an accepted identity.",
+          "Y": "Matches an accepted identity.",
+          "A": "Specimen A is Granite, but the student answered Basalt.",
+          "B": "Specimen B is Basalt, but the student answered Granite."
+        },
         "points_per_label": 3.0,
         "label_max_points": {
           "A": 3.0,
@@ -3859,19 +3795,6 @@
           "Y": 3.0
         },
         "rationale": "23 of 25 labeled units credited."
-      }
-    },
-    "10": {
-      "points": 0.0,
-      "expected_points": 0,
-      "passed": true,
-      "correct": false,
-      "diagnostic": {
-        "error_type": "response_mismatch",
-        "grader": "llm",
-        "verdict": "incorrect",
-        "rationale": "The response gives an unrelated mass-flow value and does not provide the cooling rate, units, calculation basis, or explanation about crystal size.",
-        "expected": "40 degrees C per minute; Cooling rate is temperature change divided by elapsed time; Final crystal size also depends on the full cooling history or nucleation/composition"
       }
     },
     "16": {
@@ -3909,55 +3832,8 @@
         "error_type": "response_mismatch",
         "grader": "llm",
         "verdict": "partial",
-        "rationale": "Igneous is correct for one rock class, but the answer omits metamorphic.",
+        "rationale": "Identifies igneous rocks correctly but omits the metamorphic gneiss basement class.",
         "expected": "Igneous and metamorphic"
-      }
-    },
-    "21": {
-      "points": 2.5,
-      "expected_points": 2.5,
-      "passed": true,
-      "correct": false,
-      "diagnostic": {
-        "grader": "labeled_parts",
-        "label_credit": {
-          "A": 1.0,
-          "B": 1.0,
-          "C": 1.0,
-          "D": 1.0,
-          "E": 1.0,
-          "F": 0.0,
-          "G": 0.0,
-          "H": 0.0,
-          "I": 0.0,
-          "J": 0.0
-        },
-        "points_per_label": 0.5,
-        "label_max_points": {
-          "A": 0.5,
-          "B": 0.5,
-          "C": 0.5,
-          "D": 0.5,
-          "E": 0.5,
-          "F": 0.5,
-          "G": 0.5,
-          "H": 0.5,
-          "I": 0.5,
-          "J": 0.5
-        },
-        "label_points": {
-          "A": 0.5,
-          "B": 0.5,
-          "C": 0.5,
-          "D": 0.5,
-          "E": 0.5,
-          "F": 0.0,
-          "G": 0.0,
-          "H": 0.0,
-          "I": 0.0,
-          "J": 0.0
-        },
-        "rationale": "5 of 10 labeled units credited."
       }
     },
     "19": {
@@ -3973,6 +3849,12 @@
           "C": 0.0,
           "D": 0.0
         },
+        "label_rationales": {
+          "A": "Quartz is correct, but no compatible host is provided for panel A.",
+          "B": "Biotite and rhyolite are both compatible for panel B.",
+          "C": "Panel C is incorrectly identified as calcite and no compatible host is given.",
+          "D": "Panel D is not answered."
+        },
         "points_per_label": 2.0,
         "label_max_points": {
           "A": 2.0,
@@ -3987,6 +3869,37 @@
           "D": 0.0
         },
         "rationale": "1.5 of 4 labeled units credited."
+      }
+    },
+    "20": {
+      "points": 3.0,
+      "expected_points": 3,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 0.5,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "label_rationales": {
+          "A": "The rock type is correctly identified as lithic greywacke, but the required modal point is F, not E.",
+          "B": "Part B correctly identifies feldspathic greywacke and modal point D.",
+          "C": "Part C is omitted; the required answer is Arkose; E."
+        },
+        "points_per_label": 2.0,
+        "label_max_points": {
+          "A": 2.0,
+          "B": 2.0,
+          "C": 2.0
+        },
+        "label_points": {
+          "A": 1.0,
+          "B": 2.0,
+          "C": 0.0
+        },
+        "rationale": "1.5 of 3 labeled units credited."
       }
     },
     "23": {
@@ -4025,32 +3938,6 @@
         "tolerance": 0.01
       }
     },
-    "20": {
-      "points": 3.0,
-      "expected_points": 3,
-      "passed": true,
-      "correct": false,
-      "diagnostic": {
-        "grader": "labeled_parts",
-        "label_credit": {
-          "C": 0.0,
-          "A": 0.5,
-          "B": 1.0
-        },
-        "points_per_label": 2.0,
-        "label_max_points": {
-          "A": 2.0,
-          "B": 2.0,
-          "C": 2.0
-        },
-        "label_points": {
-          "A": 1.0,
-          "B": 2.0,
-          "C": 0.0
-        },
-        "rationale": "1.5 of 3 labeled units credited."
-      }
-    },
     "22": {
       "points": 2.0,
       "expected_points": 2,
@@ -4062,6 +3949,11 @@
           "C": 0.5,
           "E": 0.5,
           "F": 0.5
+        },
+        "label_rationales": {
+          "C": "The student correctly identifies aventurescence for C but does not state that reflective/scattering platy inclusions cause it.",
+          "E": "The student correctly identifies chatoyancy for E but does not state that aligned fibers are responsible.",
+          "F": "The student correctly identifies play of color for F but does not state that ordered silica spheres cause diffraction/interference."
         },
         "points_per_label": 1.3333333333333333,
         "label_max_points": {
@@ -4077,6 +3969,65 @@
         "rationale": "1.5 of 3 labeled units credited."
       }
     },
+    "21": {
+      "points": 2.5,
+      "expected_points": 2.5,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 1.0,
+          "B": 1.0,
+          "C": 1.0,
+          "D": 1.0,
+          "E": 1.0,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0
+        },
+        "label_rationales": {
+          "A": "The response explicitly classifies A as primary, matching the reference.",
+          "B": "The response explicitly classifies B as primary, matching the reference.",
+          "C": "The response explicitly classifies C as secondary, matching the reference.",
+          "D": "The response explicitly classifies D as primary, matching the reference.",
+          "E": "The response explicitly classifies E as secondary, matching the reference.",
+          "F": "No classification for F is provided in the student response.",
+          "G": "No classification for G is provided in the student response.",
+          "H": "No classification for H is provided in the student response.",
+          "I": "No classification for I is provided in the student response.",
+          "J": "No classification for J is provided in the student response."
+        },
+        "points_per_label": 0.5,
+        "label_max_points": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.5,
+          "E": 0.5,
+          "F": 0.5,
+          "G": 0.5,
+          "H": 0.5,
+          "I": 0.5,
+          "J": 0.5
+        },
+        "label_points": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.5,
+          "E": 0.5,
+          "F": 0.0,
+          "G": 0.0,
+          "H": 0.0,
+          "I": 0.0,
+          "J": 0.0
+        },
+        "rationale": "5 of 10 labeled units credited."
+      }
+    },
     "26": {
       "points": 0.75,
       "expected_points": 0.75,
@@ -4085,10 +4036,16 @@
       "diagnostic": {
         "grader": "labeled_parts",
         "label_credit": {
+          "A": 0.75,
           "B": 0.0,
           "C": 0.0,
-          "D": 0.0,
-          "A": 0.75
+          "D": 0.0
+        },
+        "label_rationales": {
+          "A": "The response correctly gives olivine, pyroxene, and amphibole in the first three positions but omits biotite.",
+          "B": "The response provides only part A and gives no continuous-series endpoints for part B.",
+          "C": "The response provides only part A and gives none of the residual low-temperature minerals for part C.",
+          "D": "The response provides only part A and gives no compositional enrichment directions for part D."
         },
         "points_per_label": 1.0,
         "label_max_points": {
@@ -4106,32 +4063,6 @@
         "rationale": "0.75 of 4 labeled units credited."
       }
     },
-    "28": {
-      "points": 1.0,
-      "expected_points": 1,
-      "passed": true,
-      "correct": false,
-      "diagnostic": {
-        "grader": "labeled_parts",
-        "label_credit": {
-          "A": 0.0,
-          "B": 1.0,
-          "C": 0.0
-        },
-        "points_per_label": null,
-        "label_max_points": {
-          "A": 3.0,
-          "B": 1.0,
-          "C": 1.0
-        },
-        "label_points": {
-          "A": 0.0,
-          "B": 1.0,
-          "C": 0.0
-        },
-        "rationale": "1 of 3 labeled units credited."
-      }
-    },
     "27": {
       "points": 2.0,
       "expected_points": 2,
@@ -4140,9 +4071,14 @@
       "diagnostic": {
         "grader": "labeled_parts",
         "label_credit": {
+          "A": 0.3333333333333333,
           "B": 1.0,
-          "C": 0.0,
-          "A": 0.3333333333333333
+          "C": 0.0
+        },
+        "label_rationales": {
+          "A": "The response identifies pearl sac formation from mantle epithelial cells but omits calcium-carbonate nacre and organic matrix deposition around an irritant or implant.",
+          "B": "Akoya is a valid marine cultured pearl group.",
+          "C": "No answer for part C is provided."
         },
         "points_per_label": null,
         "label_max_points": {
@@ -4156,6 +4092,37 @@
           "C": 0.0
         },
         "rationale": "1.33333 of 3 labeled units credited."
+      }
+    },
+    "28": {
+      "points": 1.0,
+      "expected_points": 1,
+      "passed": true,
+      "correct": false,
+      "diagnostic": {
+        "grader": "labeled_parts",
+        "label_credit": {
+          "A": 0.0,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "label_rationales": {
+          "A": "Part A is omitted; the response only provides answers for B and C.",
+          "B": "Akoya is a valid marine cultured pearl group.",
+          "C": "Akoya is a marine cultured pearl group, not a freshwater-origin or non-bead-nucleated category."
+        },
+        "points_per_label": null,
+        "label_max_points": {
+          "A": 3.0,
+          "B": 1.0,
+          "C": 1.0
+        },
+        "label_points": {
+          "A": 0.0,
+          "B": 1.0,
+          "C": 0.0
+        },
+        "rationale": "1 of 3 labeled units credited."
       }
     }
   },

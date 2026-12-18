@@ -36,7 +36,7 @@ matching source archive; it does not start the student service.
 
 ## Full-service release remains gated
 
-Recover the original PostgreSQL database and stored objects. Provision an
+For a recovery of previous student history, recover the original PostgreSQL database and stored objects. Provision an
 isolated PostgreSQL restore, compare identifiers and immutable submissions,
 and test encrypted backup/restore. Recover Firebase configuration and runtime
 credentials, then verify identity/revocation checks from AWS. Do not replace
@@ -107,6 +107,53 @@ settings from the saved pre-cutover manifest. Verify them at the authoritative
 nameserver before and after a change. For the TLS-only preparation, roll back with
 the same deployment command and `CertificateArn=''`; retain validation CNAMEs.
 Do not delete buckets, images, recovery snapshots or submissions for rollback.
+
+## Owner-authorized fresh launch
+
+On 2026-12-17 the owner explicitly selected a fresh instance with saved courses
+and exams and unavailable previous student history. `fresh-foundation.json`
+creates private encrypted PostgreSQL with managed credentials, seven-day backups
+and deletion protection, plus a Cognito email identity pool. `fresh-runtime.json`
+starts with zero web, deadline and job tasks until the candidate is verified.
+It requires an immutable image digest. Runtime secrets remain in Secrets Manager;
+none are stored in these templates. Initial administrator emails are a private
+deployment setting and grant roles only to verified managed identities.
+
+`scripts/bootstrap_fresh_aws.py --apply` additionally requires
+`SOPLAT_PROD_WRITE=1`. Run it as a one-off task under the bootstrap role, with the
+master-secret ARN, content-seed object key and exact SHA-256. It creates the
+restricted application database owner, runs migrations and imports a content-only
+SQLite seed. It refuses a seed with users or student work and a nonempty target.
+Its transaction and seed marker make retries safe. Never run `scripts.seed` here:
+that development script creates demonstration users with known passwords.
+
+The saved core-course plans and exam specs must pass their existing exact-input
+review gates before being included. Exam drafts remain unpublished in the seed.
+Publish and verify one exam at a time against the live preview, including figure
+bytes, scoring, topics, startability and a real browser. Never copy old account
+rows or confuse the older local recovery snapshot with current production data.
+
+The app uses Cognito authorization code flow with S256 PKCE and callback state.
+Backend requests verify the configured issuer, signing key, token purpose,
+client and expiry, then check live account/token status. Guardian approval remains
+mandatory for students who report an age under 13. SES must have verified domain
+DKIM, production access and bounce/complaint suppression before student emails.
+
+After web readiness and role/login checks, start both aligned workers and verify
+browser-independent expiry, pending-grading retries and email delivery. Enable the
+HTTPS application origin through `entrypoint.yaml` using `OriginDomain` and
+`OriginSecretArn`. The ALB accepts only CloudFront network traffic and the private
+header, and uses HTTPS with certificate verification. The edge origin helper
+sets the origin Host/SNI to the application's certificate name so the preview
+also uses valid origin TLS. Viewer authentication headers, query strings and
+cookies are forwarded with caching disabled.
+
+Traffic rollback is maintenance mode: deploy `OriginDomain='' OriginSecretArn=''`
+to the entry-point stack, retaining `CertificateArn` and the private database.
+Stop web/worker tasks with `DesiredCount=0` only after checking active work. Do not
+restore old seed files over newly submitted student work or revert DNS to an
+unavailable database. Database/application rollback retains the additive Cognito
+column; its downgrade refuses to remove any existing identity binding.
 
 ## Foundation rollback procedure
 

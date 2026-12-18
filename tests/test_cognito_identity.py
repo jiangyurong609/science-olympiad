@@ -65,3 +65,13 @@ def test_cognito_child_waits_for_explicit_guardian_approval(client,monkeypatch):
     assert client.post('/api/auth/guardian-consent',json={'token':token}).status_code==200
     assert client.get('/api/auth/me',headers={'Authorization':'Bearer child'}).status_code==200
     assert client.post('/api/auth/guardian-consent',json={'token':token}).status_code==404
+
+
+def test_initial_admin_requires_verified_identity_and_private_allowlist(client,monkeypatch):
+    monkeypatch.setattr('app.api.routes.get_settings',lambda:SimpleNamespace(auth_provider='cognito',environment='test',bootstrap_admin_emails='trusted@example.com'))
+    claims={'uid':'owner-subject','email':'trusted@example.com','email_verified':False}
+    monkeypatch.setattr('app.api.routes.verify_cognito_access_token',lambda token:claims)
+    request=lambda:client.post('/api/auth/cognito/bootstrap',headers={'Authorization':'Bearer owner'},json={'full_name':'Owner Person','division':'B','age_years':30})
+    assert request().status_code==403
+    claims['email_verified']=True
+    assert request().json()['user']['role']=='admin'

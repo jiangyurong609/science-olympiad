@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: '2010-09-09'
-Description: HTTPS preview entry point. Returns a temporary 503 page and cannot read application objects.
+Description: HTTPS entry point with reversible maintenance mode and an optional private-header HTTPS application origin.
 Parameters:
   ArtifactBucket:
     Type: String
@@ -10,7 +10,16 @@ Parameters:
     Type: String
     Default: ''
     Description: Optional issued us-east-1 ACM certificate covering apex and www.
+  OriginDomain:
+    Type: String
+    Default: ''
+    Description: Verified application ALB DNS name; blank keeps maintenance mode.
+  OriginSecretArn:
+    Type: String
+    Default: ''
+    Description: Secrets Manager ARN for the origin-only header.
 Conditions:
+  HasApplicationOrigin: !Not [!Equals [!Ref OriginDomain, '']]
   HasCustomDomain: !Not [!Equals [!Ref CertificateArn, '']]
 Resources:
   TemporaryStatus:
@@ -21,22 +30,30 @@ Resources:
       FunctionConfig:
         Comment: Temporary status while the application origin is prepared.
         Runtime: cloudfront-js-2.0
-      FunctionCode: |
-        function handler(event) {
-          return {
-            statusCode: 503,
-            statusDescription: 'Service Unavailable',
-            headers: {
-              'content-type': {value: 'text/html; charset=utf-8'},
-              'cache-control': {value: 'no-store'},
-              'retry-after': {value: '600'},
-              'x-content-type-options': {value: 'nosniff'},
-              'x-soplat-status': {value: 'temporary'},
-              'content-security-policy': {value: "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"}
-            },
-            body: '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldstone | Temporarily unavailable</title><style>body{margin:0;background:#f6f4ec;color:#20332c;font:18px/1.6 system-ui,sans-serif}main{max-width:620px;margin:12vh auto;padding:36px;background:#fffef9;border:1px solid #d5ddd3;border-radius:20px}header{color:#205d49;font:bold 32px Georgia,serif}small{display:block;color:#64716b;font-size:15px}h1{font:36px/1.2 Georgia,serif;margin-top:40px}p{color:#53635b}a{display:inline-block;color:#fff;background:#205d49;padding:10px 20px;border-radius:9px;text-decoration:none}@media(max-width:700px){main{margin:8vh 20px;padding:26px}}</style></head><body><main><header>Fieldstone</header><small>Science Olympiad Study Lab</small><h1>Temporarily unavailable</h1><p>Sign-in, lessons and exams are temporarily unavailable. Please check back later.</p><a href="/">Check again</a></main></body></html>'
-          };
-        }
+      FunctionCode: !If
+        - HasApplicationOrigin
+        - |
+          import cf from 'cloudfront';
+          function handler(event) {
+            cf.updateRequestOrigin({hostHeader: 'science-olympiad.com', sni: 'science-olympiad.com', allowedCertificateNames: ['science-olympiad.com']});
+            return event.request;
+          }
+        - |
+          function handler(event) {
+            return {
+              statusCode: 503,
+              statusDescription: 'Service Unavailable',
+              headers: {
+                'content-type': {value: 'text/html; charset=utf-8'},
+                'cache-control': {value: 'no-store'},
+                'retry-after': {value: '600'},
+                'x-content-type-options': {value: 'nosniff'},
+                'x-soplat-status': {value: 'temporary'},
+                'content-security-policy': {value: "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"}
+              },
+              body: '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldstone | Temporarily unavailable</title><style>body{margin:0;background:#f6f4ec;color:#20332c;font:18px/1.6 system-ui,sans-serif}main{max-width:620px;margin:12vh auto;padding:36px;background:#fffef9;border:1px solid #d5ddd3;border-radius:20px}header{color:#205d49;font:bold 32px Georgia,serif}small{display:block;color:#64716b;font-size:15px}h1{font:36px/1.2 Georgia,serif;margin-top:40px}p{color:#53635b}a{display:inline-block;color:#fff;background:#205d49;padding:10px 20px;border-radius:9px;text-decoration:none}@media(max-width:700px){main{margin:8vh 20px;padding:26px}}</style></head><body><main><header>Fieldstone</header><small>Science Olympiad Study Lab</small><h1>Temporarily unavailable</h1><p>Sign-in, lessons and exams are temporarily unavailable. Please check back later.</p><a href="/">Check again</a></main></body></html>'
+            };
+          }
   Web:
     Type: AWS::CloudFront::Distribution
     Properties:
@@ -52,13 +69,25 @@ Resources:
           - !Ref AWS::NoValue
         Origins:
           - Id: PrivateInertOrigin
-            DomainName: !Sub '${ArtifactBucket}.s3.us-east-1.amazonaws.com'
-            S3OriginConfig:
-              OriginAccessIdentity: ''
+            DomainName: !If [HasApplicationOrigin, !Ref OriginDomain, !Sub '${ArtifactBucket}.s3.us-east-1.amazonaws.com']
+            S3OriginConfig: !If [HasApplicationOrigin, !Ref 'AWS::NoValue', {OriginAccessIdentity: ''}]
+            CustomOriginConfig: !If
+              - HasApplicationOrigin
+              - HTTPSPort: 443
+                OriginProtocolPolicy: https-only
+                OriginSSLProtocols: [TLSv1.2]
+                OriginReadTimeout: 60
+              - !Ref AWS::NoValue
+            OriginCustomHeaders: !If
+              - HasApplicationOrigin
+              - - HeaderName: x-fieldstone-origin
+                  HeaderValue: !Sub '{{resolve:secretsmanager:${OriginSecretArn}:SecretString}}'
+              - !Ref AWS::NoValue
         DefaultCacheBehavior:
           TargetOriginId: PrivateInertOrigin
           ViewerProtocolPolicy: redirect-to-https
           CachePolicyId: !Ref DisabledCachePolicy
+          OriginRequestPolicyId: !If [HasApplicationOrigin, 216adef6-5c7f-47e4-b989-5492eafa07d3, !Ref 'AWS::NoValue']
           AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
           CachedMethods: [GET, HEAD]
           FunctionAssociations:

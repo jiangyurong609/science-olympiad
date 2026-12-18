@@ -515,7 +515,9 @@ def bootstrap_firebase_profile(
         full_name=payload.full_name,
         password_hash=None,
         **{('cognito_uid' if provider == 'cognito' else 'firebase_uid'): claims['uid']},
-        role="student",
+        role=('admin' if provider == 'cognito' and email in {
+            e.strip().lower() for e in getattr(get_settings(), 'bootstrap_admin_emails', '').split(',') if e.strip()
+        } else 'student'),
         division=payload.division,
         is_active=not requires_consent,
     )
