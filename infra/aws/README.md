@@ -77,7 +77,38 @@ retry, and staff authorization on a separate HTTPS endpoint. Change the public
 domain only after that evidence exists. DNS rollback must preserve any new
 submissions and cannot blindly return to an obsolete database.
 
-## Foundation rollback
+## Temporary HTTPS entry point
+
+`entrypoint.yaml` creates a CloudFront distribution whose viewer-request function
+returns a temporary-unavailable page with HTTP 503 and `Cache-Control: no-store`.
+It does not run the application or read the private artifact bucket. An optional
+issued ACM certificate in us-east-1 enables the apex and www aliases. Certificate
+validation CNAMEs must be DNS-only in Cloudflare and retained for renewal.
+
+Deploy this separately from the student service:
+
+```sh
+aws cloudformation deploy --region us-east-1 \
+  --stack-name soplat-web-entrypoint --template-file infra/aws/entrypoint.yaml \
+  --parameter-overrides ArtifactBucket=<private-artifact-bucket> \
+  DisabledCachePolicy=4135ea2d-6df8-44a3-9df3-4b5a84be39ad \
+  CertificateArn=<issued-us-east-1-certificate-arn>
+```
+
+Verify the returned PreviewURL in a browser and check HTTP 503, no-store, and the
+temporary status header. Test apex/www TLS against that distribution with curl
+`--connect-to` before changing their DNS. Preparing aliases does not move traffic.
+Changing the primary domain to this page requires the owner's maintenance choice;
+it must never be described as a restored student platform. A fresh database launch
+also requires an explicit decision about unavailable previous student history.
+
+For traffic rollback, restore both apex/www record types, targets, TTL and proxy
+settings from the saved pre-cutover manifest. Verify them at the authoritative
+nameserver before and after a change. For the TLS-only preparation, roll back with
+the same deployment command and `CertificateArn=''`; retain validation CNAMEs.
+Do not delete buckets, images, recovery snapshots or submissions for rollback.
+
+## Foundation rollback procedure
 
 Stop builds and deployment activity and leave the retained image/buckets untouched.
 Deleting the stack removes the empty cluster, build project and IAM roles, bucket

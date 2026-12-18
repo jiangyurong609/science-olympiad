@@ -1,0 +1,79 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: HTTPS preview entry point. Returns a temporary 503 page and cannot read application objects.
+Parameters:
+  ArtifactBucket:
+    Type: String
+    Description: Private existing bucket, used only as a required inert origin.
+  DisabledCachePolicy:
+    Type: String
+  CertificateArn:
+    Type: String
+    Default: ''
+    Description: Optional issued us-east-1 ACM certificate covering apex and www.
+Conditions:
+  HasCustomDomain: !Not [!Equals [!Ref CertificateArn, '']]
+Resources:
+  TemporaryStatus:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: soplat-temporary-status
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Temporary status while the application origin is prepared.
+        Runtime: cloudfront-js-2.0
+      FunctionCode: |
+        function handler(event) {
+          return {
+            statusCode: 503,
+            statusDescription: 'Service Unavailable',
+            headers: {
+              'content-type': {value: 'text/html; charset=utf-8'},
+              'cache-control': {value: 'no-store'},
+              'retry-after': {value: '600'},
+              'x-content-type-options': {value: 'nosniff'},
+              'x-soplat-status': {value: 'temporary'},
+              'content-security-policy': {value: "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"}
+            },
+            body: '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldstone | Temporarily unavailable</title><style>body{margin:0;background:#f6f4ec;color:#20332c;font:18px/1.6 system-ui,sans-serif}main{max-width:620px;margin:12vh auto;padding:36px;background:#fffef9;border:1px solid #d5ddd3;border-radius:20px}header{color:#205d49;font:bold 32px Georgia,serif}small{display:block;color:#64716b;font-size:15px}h1{font:36px/1.2 Georgia,serif;margin-top:40px}p{color:#53635b}a{display:inline-block;color:#fff;background:#205d49;padding:10px 20px;border-radius:9px;text-decoration:none}@media(max-width:700px){main{margin:8vh 20px;padding:26px}}</style></head><body><main><header>Fieldstone</header><small>Science Olympiad Study Lab</small><h1>Temporarily unavailable</h1><p>Sign-in, lessons and exams are temporarily unavailable. Please check back later.</p><a href="/">Check again</a></main></body></html>'
+          };
+        }
+  Web:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Comment: Science Olympiad preview; application traffic remains paused.
+        Enabled: true
+        IPV6Enabled: true
+        HttpVersion: http2
+        PriceClass: PriceClass_100
+        Aliases: !If
+          - HasCustomDomain
+          - [science-olympiad.com, www.science-olympiad.com]
+          - !Ref AWS::NoValue
+        Origins:
+          - Id: PrivateInertOrigin
+            DomainName: !Sub '${ArtifactBucket}.s3.us-east-1.amazonaws.com'
+            S3OriginConfig:
+              OriginAccessIdentity: ''
+        DefaultCacheBehavior:
+          TargetOriginId: PrivateInertOrigin
+          ViewerProtocolPolicy: redirect-to-https
+          CachePolicyId: !Ref DisabledCachePolicy
+          AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
+          CachedMethods: [GET, HEAD]
+          FunctionAssociations:
+            - EventType: viewer-request
+              FunctionARN: !GetAtt TemporaryStatus.FunctionMetadata.FunctionARN
+        ViewerCertificate: !If
+          - HasCustomDomain
+          - AcmCertificateArn: !Ref CertificateArn
+            SslSupportMethod: sni-only
+            MinimumProtocolVersion: TLSv1.2_2021
+          - CloudFrontDefaultCertificate: true
+Outputs:
+  DistributionId:
+    Value: !Ref Web
+  PreviewDomain:
+    Value: !GetAtt Web.DomainName
+  PreviewURL:
+    Value: !Sub 'https://${Web.DomainName}/'
