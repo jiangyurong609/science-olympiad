@@ -102,9 +102,10 @@ Changing the primary domain to this page requires the owner's maintenance choice
 it must never be described as a restored student platform. A fresh database launch
 also requires an explicit decision about unavailable previous student history.
 
-For traffic rollback, restore both apex/www record types, targets, TTL and proxy
-settings from the saved pre-cutover manifest. Verify them at the authoritative
-nameserver before and after a change. For the TLS-only preparation, roll back with
+Before any fresh-instance cutover, retain both apex/www record types, targets,
+TTL and proxy settings in the pre-cutover manifest. The original origin is
+unavailable: after fresh student work exists, use the maintenance rollback below,
+not a DNS return to the old origin. For TLS-only preparation, roll back with
 the same deployment command and `CertificateArn=''`; retain validation CNAMEs.
 Do not delete buckets, images, recovery snapshots or submissions for rollback.
 
@@ -154,6 +155,43 @@ Stop web/worker tasks with `DesiredCount=0` only after checking active work. Do 
 restore old seed files over newly submitted student work or revert DNS to an
 unavailable database. Database/application rollback retains the additive Cognito
 column; its downgrade refuses to remove any existing identity binding.
+
+## Live fresh-instance launch, 2026-12-17
+
+The apex and www DNS now point to `d3kji28jvjdz65.cloudfront.net` with Cloudflare
+proxying disabled. The canonical URL is `https://science-olympiad.com/`; www
+redirects with HTTP 308 and preserves query parameters. ACM validation and SES
+DKIM records must remain in DNS. SES granted production access under case
+179757447200699; a worker-delivered email to the AWS simulator completed.
+
+The content-only reconstruction offers 11 courses, 173 lessons and
+27 individually verified public exams. Previous student history is unavailable.
+Courses retain their `unreviewed_practice` label: automated checks do not confer
+human scientific or editorial approval.
+Users create a new verified email account; the configured administrator emails
+receive their roles only after verified identity bootstrap. The launch notice
+explains the fresh start on both the sign-in screen and the application.
+
+Returning visitors can retain old browser state. The frontend binds cached login
+state and new offline answers to the Cognito client ID. Unbound legacy login
+state is discarded on initialization; legacy offline answers are preserved and
+cannot attach to reused fresh-database attempt IDs. Logout revokes the refresh
+token and exits the managed hosted-login session as well as clearing local auth.
+
+For a static-only repair, `Dockerfile.static-update` may inherit a previously
+verified image pinned by digest. Before building, fetch its source commit and
+require an empty diff for all application files except the two copied static
+files; verify the base image's source label too. Keep these checks in the saved
+CodeBuild override, pin the new full source commit, and archive the matching
+source. This is not a route for backend or dependency changes. Deploy the same
+resulting immutable digest to web, deadline and jobs services and verify all
+three stabilize. A full build remains required for backend/dependency changes.
+
+Launch evidence, exact image digests, individual publication reports and browser
+checks are private in `output/incidents/2026-12-17/`. The temporary operator tunnel
+is for scoped, audited recovery writes only; remove its stack after verification.
+Retire private QA exams and disable disposable identities while retaining their
+test submissions. Never delete student work to clean up a launch.
 
 ## Foundation rollback procedure
 
