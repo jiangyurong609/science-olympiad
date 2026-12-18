@@ -86,6 +86,31 @@ Resources:
     Type: AWS::ECS::Cluster
     Properties:
       ClusterName: soplat-recovery
+  RuntimeRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ecs-tasks.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                aws:SourceArn: !Sub 'arn:${AWS::Partition}:ecs:${AWS::Region}:${AWS::AccountId}:*'
+      Policies:
+        - PolicyName: ArtifactObjectsOnly
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:PutObject
+                Resource: !Sub '${Artifacts.Arn}/*'
   Logs:
     Type: AWS::Logs::LogGroup
     DeletionPolicy: Retain
@@ -192,6 +217,8 @@ Outputs:
     Value: !Ref Backups
   ClusterArn:
     Value: !GetAtt Cluster.Arn
+  RuntimeRoleArn:
+    Value: !GetAtt RuntimeRole.Arn
   LogGroup:
     Value: !Ref Logs
   BuildProject:

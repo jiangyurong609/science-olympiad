@@ -42,10 +42,19 @@ and test encrypted backup/restore. Recover Firebase configuration and runtime
 credentials, then verify identity/revocation checks from AWS. Do not replace
 existing identities or clear student history to make the service start.
 
-The current artifact implementation supports local storage and GCS. The
-media-signing implementation requires GCS. Full AWS operation needs a tested
-S3 implementation for both paths or confirmed continued GCS access. An empty
-S3 bucket does not satisfy that requirement.
+The application supports S3 for both immutable uploads and private media URLs.
+Use `ARTIFACT_STORE_BACKEND=s3`, set `ARTIFACT_STORE_BUCKET` to the stack's
+`ArtifactBucket` output and attach `RuntimeRoleArn` as the ECS task role. This
+role can read/write this artifact bucket; it has no access to backups or object
+deletion. The SDK uses automatically refreshed task credentials. Local operator
+checks can use `aws login` with the SDK's CRT support; static keys are not needed.
+Links are signed per request. Immutable raw uploads use a conditional write and
+verify existing bytes on a duplicate; permission errors and conflicting writes
+fail without falling back to ephemeral storage.
+
+The S3 implementation must be included in a newly verified image before these
+settings are enabled. Copy the original objects with their exact keys and verify
+their hashes before cutover. An empty S3 bucket does not restore existing files.
 
 Run the web container and deadline worker from the same verified image. Avoid
 both clouds finalizing the same attempts during cutover. Verify existing-user
@@ -57,7 +66,7 @@ submissions and cannot blindly return to an obsolete database.
 ## Foundation rollback
 
 Stop builds and deployment activity and leave the retained image/buckets untouched.
-Deleting the stack removes the empty cluster, build project and role, bucket
+Deleting the stack removes the empty cluster, build project and IAM roles, bucket
 policies and log resource association; the buckets, images and logs are retained. Prefer leaving
 the stack in place during recovery so its HTTPS-only bucket policies remain
 managed. Do not delete stored recovery data as a rollback step.

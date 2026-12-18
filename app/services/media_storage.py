@@ -90,6 +90,14 @@ def _bucket():
 
 def upload_media(key: str, content: bytes, content_type: str, ttl: timedelta = DEFAULT_TTL) -> StoredObject:
     """Store bytes and return a signed URL the worker can GET."""
+    if get_settings().artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            s3_storage.write(key, content, content_type)
+            return StoredObject(key=key, url=s3_storage.signed_url(key, ttl))
+        except s3_storage.S3StorageError as error:
+            raise MediaStorageError("S3 media upload or signing failed") from error
     blob = _bucket().blob(key)
     blob.upload_from_string(content, content_type=content_type)
     url = blob.generate_signed_url(version="v4", expiration=ttl, method="GET")
@@ -102,6 +110,13 @@ def download_media(key: str) -> bytes:
     Needed because figure recovery re-reads the original PDF an import was extracted from —
     the text was kept but the bytes are where the diagrams still live.
     """
+    if get_settings().artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            return s3_storage.read(key)
+        except s3_storage.S3StorageError as error:
+            raise MediaStorageError("S3 media read failed") from error
     blob = _bucket().blob(key)
     content = blob.download_as_bytes()
     if content is None:
@@ -111,6 +126,13 @@ def download_media(key: str) -> bytes:
 
 def signed_upload_url(key: str, content_type: str = "video/mp4", ttl: timedelta = DEFAULT_TTL) -> StoredObject:
     """Pre-sign a PUT target for the worker's finished render."""
+    if get_settings().artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            return StoredObject(key=key, url=s3_storage.signed_url(key, ttl, content_type=content_type))
+        except s3_storage.S3StorageError as error:
+            raise MediaStorageError("S3 upload URL signing failed") from error
     blob = _bucket().blob(key)
     url = blob.generate_signed_url(
         version="v4", expiration=ttl, method="PUT", content_type=content_type
@@ -128,6 +150,13 @@ def playback_url(key: str, ttl: timedelta = DEFAULT_TTL) -> str:
     Signed URLs expire, so playback links are minted per request rather than stored; that
     also means a withdrawn video stops being reachable once its last link lapses.
     """
+    if get_settings().artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            return s3_storage.signed_url(key, ttl)
+        except s3_storage.S3StorageError as error:
+            raise MediaStorageError("S3 playback URL signing failed") from error
     return _bucket().blob(key).generate_signed_url(version="v4", expiration=ttl, method="GET")
 
 

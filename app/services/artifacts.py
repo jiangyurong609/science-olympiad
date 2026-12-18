@@ -96,6 +96,18 @@ def store_raw_artifact(content: bytes, media_type: str) -> dict:
     digest = hashlib.sha256(content).hexdigest()
     relative = Path(digest[:2]) / f"{digest}{_extension(media_type)}"
     settings = get_settings()
+    if settings.artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            s3_storage.write(relative.as_posix(), content, media_type, immutable=True)
+        except s3_storage.S3StorageError as error:
+            raise ArtifactError("S3 artifact upload failed") from error
+        return {
+            "storage_key": relative.as_posix(), "content_hash": digest,
+            "byte_count": len(content), "detected_media_type": media_type,
+            "scan_status": scan_status,
+        }
     if settings.artifact_store_backend == "gcs":
         if not settings.artifact_store_bucket:
             raise ArtifactError("GCS artifact bucket is not configured")
@@ -144,6 +156,13 @@ def store_raw_artifact(content: bytes, media_type: str) -> dict:
 def read_raw_artifact(storage_key: str) -> bytes:
     """Read an immutable artifact for a background ingestion worker."""
     settings = get_settings()
+    if settings.artifact_store_backend == "s3":
+        from app.services import s3_storage
+
+        try:
+            return s3_storage.read(storage_key)
+        except s3_storage.S3StorageError as error:
+            raise ArtifactError("S3 artifact read failed") from error
     if settings.artifact_store_backend == "gcs":
         if not settings.artifact_store_bucket:
             raise ArtifactError("GCS artifact bucket is not configured")

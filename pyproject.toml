@@ -27,6 +27,7 @@ dependencies = [
   "pypdfium2>=4.30,<6",
   "firebase-admin>=6.5,<8",
   "google-cloud-storage>=2.18,<4",
+  "boto3[crt]>=1.42,<2",
   "google-cloud-vision>=3.7,<4",
   "psycopg2-binary>=2.9,<3",
   "redis>=5,<6",

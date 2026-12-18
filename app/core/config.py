@@ -63,10 +63,10 @@ class Settings(BaseSettings):
             raise ValueError("AUTH_PROVIDER=firebase is required in production")
         if self.environment.lower() == "production" and not self.artifact_store_path:
             raise ValueError("ARTIFACT_STORE_PATH is required in production")
-        if self.artifact_store_backend not in {"local", "gcs"}:
-            raise ValueError("ARTIFACT_STORE_BACKEND must be local or gcs")
-        if self.environment.lower() == "production" and self.artifact_store_backend == "gcs" and not self.artifact_store_bucket:
-            raise ValueError("ARTIFACT_STORE_BUCKET is required when using GCS artifacts")
+        if self.artifact_store_backend not in {"local", "gcs", "s3"}:
+            raise ValueError("ARTIFACT_STORE_BACKEND must be local, gcs or s3")
+        if self.environment.lower() == "production" and self.artifact_store_backend in {"gcs", "s3"} and not self.artifact_store_bucket:
+            raise ValueError("ARTIFACT_STORE_BUCKET is required when using cloud artifacts")
         if self.auth_provider == "firebase" and not self.firebase_project_id:
             raise ValueError("FIREBASE_PROJECT_ID is required when Firebase authentication is enabled")
         if self.auth_provider == "firebase" and not self.firebase_web_api_key:
