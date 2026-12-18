@@ -388,12 +388,15 @@ function persistAuth(data, firebaseSession = null) {
 }
 
 function clearAuth() {
+  const managedLogoutUrl = state.authConfig?.provider === 'cognito'
+    ? `${state.authConfig.cognito_domain}/logout?${new URLSearchParams({client_id:state.authConfig.cognito_client_id,logout_uri:location.origin+'/'})}`
+    : null;
   if (state.authConfig?.provider === 'cognito') {
     $('google-profile-form').hidden = true;
     $('cognito-auth').hidden = false;
   }
   if (state.authConfig?.provider === 'cognito' && state.refreshToken) {
-    fetch(`${state.authConfig.cognito_domain}/oauth2/revoke`, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({token:state.refreshToken, client_id:state.authConfig.cognito_client_id})}).catch(()=>{});
+    fetch(`${state.authConfig.cognito_domain}/oauth2/revoke`, {method:'POST', keepalive:true, headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({token:state.refreshToken, client_id:state.authConfig.cognito_client_id})}).catch(()=>{});
   }
   const priorUserId = state.user?.id;
   if (priorUserId) Object.keys(localStorage)
@@ -423,6 +426,7 @@ function clearAuth() {
   $('notification-panel').hidden = true;
   closeTutor();
   showSection('auth');
+  if (managedLogoutUrl) location.assign(managedLogoutUrl);
 }
 
 function firebaseErrorMessage(code = '') {

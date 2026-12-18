@@ -30,3 +30,14 @@ test('concurrent API requests share one token refresh',async()=>{
  const{context:c,calls}=setup();Object.assign(c.state,{token:'expired',refreshToken:'refresh',tokenExpiresAt:0});
  await Promise.all([c.refreshCognitoTokenIfNeeded(),c.refreshCognitoTokenIfNeeded()]);assert.equal(calls.filter(x=>x==='token-request').length,1);assert.equal(c.state.token,'fresh');
 });
+test('logout clears local credentials, revokes tokens and ends the hosted login session',()=>{
+ const{context:c,storage,calls}=setup();const source=readFileSync('app/static/app.js','utf8');
+ c.localStorage.removeItem=k=>storage.delete(k);c.document={};c.clearInterval=()=>{};c.closeTutor=()=>{};c.showSection=()=>{};
+ Object.assign(c,{insightEvidenceRequest:0,staffWorkspacePromise:null,insightSubjects:new Map(),insightRecords:new Map(),insightWorkspaces:new Map(),activeInsightHash:''});
+ let revoke;c.fetch=(url,options)=>{revoke={url,options};return Promise.resolve({ok:true});};
+ Object.assign(c.state,{token:'access',refreshToken:'refresh',user:{id:1}});storage.set('token','access');storage.set('user','profile');
+ vm.runInContext(source.slice(source.indexOf('function clearAuth()'),source.indexOf('function firebaseErrorMessage')),c);c.clearAuth();
+ assert.equal(c.state.token,null);assert.equal(storage.has('token'),false);assert.equal(storage.has('user'),false);
+ assert.equal(revoke.options.keepalive,true);assert.equal(revoke.options.body.get('token'),'refresh');
+ const logout=new URL(calls.at(-1));assert.equal(logout.pathname,'/logout');assert.equal(logout.searchParams.get('logout_uri'),'https://study.example.com/');assert.equal(logout.searchParams.get('client_id'),'client');
+});
