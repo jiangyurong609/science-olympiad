@@ -11,6 +11,14 @@
     },
     "GoogleClientSecretArn": {
       "Type": "String"
+    },
+    "RegistrationClosed": {
+      "Type": "String",
+      "Default": "false",
+      "AllowedValues": [
+        "true",
+        "false"
+      ]
     }
   },
   "Resources": {
@@ -103,11 +111,14 @@
           "Variables": {
             "USER_POOL_ID": {
               "Ref": "UserPoolId"
+            },
+            "REGISTRATION_CLOSED": {
+              "Ref": "RegistrationClosed"
             }
           }
         },
         "Code": {
-          "ZipFile": "\"\"\"Preserve an existing verified Gmail login when Google first federates to Cognito.\n\nOnly Google is authoritative for Gmail addresses. Third-party Google-account\nemails are deliberately not linked based on their email_verified flag alone.\nCognito authenticates the upstream Google subject before invoking this trigger.\n\"\"\"\nimport os\nimport re\nimport boto3\n\n\ndef handler(event, context):\n    pool = os.environ['USER_POOL_ID']\n    if event.get('userPoolId') != pool:\n        raise ValueError('Unexpected identity pool')\n    if event.get('triggerSource') != 'PreSignUp_ExternalProvider':\n        return event\n    username = event.get('userName', '')\n    if not re.fullmatch(r'(?i:Google)_[0-9]+', username):\n        return event\n    attrs = event.get('request', {}).get('userAttributes', {})\n    email = attrs.get('email', '').strip().lower()\n    if attrs.get('email_verified') not in ('true', True):\n        return event\n    if not re.fullmatch(r'[a-z0-9.!#$%&\\x27*+/=?^_`{|}~-]+@gmail\\.com', email):\n        return event\n    client = boto3.client('cognito-idp')\n    result = client.list_users(UserPoolId=pool, Filter=f'email = \"{email}\"', Limit=60)\n    matches = [u for u in result.get('Users', [])\n               if {a['Name']: a['Value'] for a in u.get('Attributes', [])}.get('email', '').lower() == email]\n    if result.get('PaginationToken') or len(matches) > 1:\n        raise ValueError('Multiple accounts need an administrator to link them')\n    if not matches:\n        return event\n    target = matches[0]\n    target_attrs = {a['Name']: a['Value'] for a in target.get('Attributes', [])}\n    if (not target.get('Enabled') or target.get('UserStatus') != 'CONFIRMED'\n            or target_attrs.get('email_verified') != 'true'\n            or target['Username'].lower().startswith('google_')):\n        raise ValueError('Use your existing email login or ask an administrator for help')\n    client.admin_link_provider_for_user(\n        UserPoolId=pool,\n        DestinationUser={'ProviderName': 'Cognito', 'ProviderAttributeValue': target['Username']},\n        SourceUser={'ProviderName': 'Google', 'ProviderAttributeName': 'Cognito_Subject',\n                    'ProviderAttributeValue': username.split('_', 1)[1]},\n    )\n    return event\n"
+          "ZipFile": "\"\"\"Preserve an existing verified Gmail login when Google first federates to Cognito.\n\nOnly Google is authoritative for Gmail addresses. Third-party Google-account\nemails are deliberately not linked based on their email_verified flag alone.\nCognito authenticates the upstream Google subject before invoking this trigger.\n\"\"\"\nimport os\nimport re\nimport boto3\n\n\ndef handler(event, context):\n    pool = os.environ['USER_POOL_ID']\n    if event.get('userPoolId') != pool:\n        raise ValueError('Unexpected identity pool')\n    if (os.environ.get('REGISTRATION_CLOSED') == 'true'\n            and event.get('triggerSource') in {'PreSignUp_SignUp', 'PreSignUp_ExternalProvider'}):\n        raise ValueError('New sign-ins use Google at https://science-olympiad.com/. Return there to continue.')\n    if event.get('triggerSource') != 'PreSignUp_ExternalProvider':\n        return event\n    username = event.get('userName', '')\n    if not re.fullmatch(r'(?i:Google)_[0-9]+', username):\n        return event\n    attrs = event.get('request', {}).get('userAttributes', {})\n    email = attrs.get('email', '').strip().lower()\n    if attrs.get('email_verified') not in ('true', True):\n        return event\n    if not re.fullmatch(r'[a-z0-9.!#$%&\\x27*+/=?^_`{|}~-]+@gmail\\.com', email):\n        return event\n    client = boto3.client('cognito-idp')\n    result = client.list_users(UserPoolId=pool, Filter=f'email = \"{email}\"', Limit=60)\n    matches = [u for u in result.get('Users', [])\n               if {a['Name']: a['Value'] for a in u.get('Attributes', [])}.get('email', '').lower() == email]\n    if result.get('PaginationToken') or len(matches) > 1:\n        raise ValueError('Multiple accounts need an administrator to link them')\n    if not matches:\n        return event\n    target = matches[0]\n    target_attrs = {a['Name']: a['Value'] for a in target.get('Attributes', [])}\n    if (not target.get('Enabled') or target.get('UserStatus') != 'CONFIRMED'\n            or target_attrs.get('email_verified') != 'true'\n            or target['Username'].lower().startswith('google_')):\n        raise ValueError('Use your existing email login or ask an administrator for help')\n    client.admin_link_provider_for_user(\n        UserPoolId=pool,\n        DestinationUser={'ProviderName': 'Cognito', 'ProviderAttributeValue': target['Username']},\n        SourceUser={'ProviderName': 'Google', 'ProviderAttributeName': 'Cognito_Subject',\n                    'ProviderAttributeValue': username.split('_', 1)[1]},\n    )\n    return event\n"
         }
       }
     },

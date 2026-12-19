@@ -78,3 +78,10 @@ def test_wrong_pool_and_identity_service_failures_fail_closed(client):
     client.list_users.side_effect=RuntimeError('identity service unavailable')
     with pytest.raises(RuntimeError):link.handler(event(),None)
     client.admin_link_provider_for_user.assert_not_called()
+
+
+@pytest.mark.parametrize('source',['PreSignUp_SignUp','PreSignUp_ExternalProvider'])
+def test_firebase_cutover_closes_new_cognito_registrations_without_touching_existing_accounts(client,monkeypatch,source):
+    monkeypatch.setenv('REGISTRATION_CLOSED','true')
+    with pytest.raises(ValueError,match='science-olympiad.com'):link.handler(event(source=source),None)
+    client.list_users.assert_not_called();client.admin_link_provider_for_user.assert_not_called()

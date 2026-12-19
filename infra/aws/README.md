@@ -294,3 +294,11 @@ accounts or submissions. Source identity service outages fail closed. Retain the
 previous Cognito image as a secondary operational fallback; older images do not
 accept Firebase sessions during a mixed rollout, so do not blindly change traffic
 between incompatible authentication images.
+
+After the Firebase-primary deployment and the final identity check, set
+`RegistrationClosed=true` on the `soplat-google-signin` stack. Its pre-signup
+trigger then directs new Cognito registrations to the main Firebase login.
+Existing Cognito sessions and refresh are unaffected. This prevents old bookmarked
+signup pages from creating app users under the retired provider after mapping.
+Keep the trigger attached during the transition. For rollback, reopen registration
+with `RegistrationClosed=false` before restoring Cognito-primary sign-in.

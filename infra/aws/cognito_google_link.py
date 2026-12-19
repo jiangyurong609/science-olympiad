@@ -13,6 +13,9 @@ def handler(event, context):
     pool = os.environ['USER_POOL_ID']
     if event.get('userPoolId') != pool:
         raise ValueError('Unexpected identity pool')
+    if (os.environ.get('REGISTRATION_CLOSED') == 'true'
+            and event.get('triggerSource') in {'PreSignUp_SignUp', 'PreSignUp_ExternalProvider'}):
+        raise ValueError('New sign-ins use Google at https://science-olympiad.com/. Return there to continue.')
     if event.get('triggerSource') != 'PreSignUp_ExternalProvider':
         return event
     username = event.get('userName', '')
