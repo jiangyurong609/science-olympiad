@@ -302,3 +302,21 @@ Existing Cognito sessions and refresh are unaffected. This prevents old bookmark
 signup pages from creating app users under the retired provider after mapping.
 Keep the trigger attached during the transition. For rollback, reopen registration
 with `RegistrationClosed=false` before restoring Cognito-primary sign-in.
+
+The Firebase cutover completed on 2026-12-18. Web, deadline and jobs services
+stabilized on the same Firebase-compatible image built from commit `3e3a360`.
+All three existing active application users retained their IDs and Cognito links
+and received verified Firebase links. The post-cutover read-only check found no
+unmapped Cognito accounts; saved progress, responses and immutable submissions
+remain in the AWS database. The three disposable application QA accounts are
+inactive, and the temporary Cognito migration-read policy was removed.
+
+Production Firebase token verification and disabled-account rejection passed
+against the live API. The browser Google button opened the original Firebase
+Google account chooser; personal account selection remains a user action.
+The retired Cognito registration trigger is closed and its live denial was
+verified without creating an account. Existing Cognito sessions remain accepted
+only until `2026-12-20T01:04:46Z` (UTC). The application and both workers retain
+11 courses, 173 lessons and 27 public exams with strict timers; the additional QA
+exam stays unpublished. Private deployment and identity evidence is recorded in
+`output/incidents/2026-12-18/` and the private artifact bucket.
