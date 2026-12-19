@@ -8,7 +8,7 @@ import secrets
 from urllib.parse import urlparse
 from typing import Literal
 from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, UploadFile
-from jose import JWTError
+from jose import JWTError, jwt
 from pydantic import BaseModel, Field
 from sqlalchemy import func, or_, select
 from sqlalchemy.exc import IntegrityError
@@ -160,15 +160,40 @@ def _bearer_token(authorization: str | None) -> str:
     return authorization.split(" ", 1)[1]
 
 
+def _managed_identity_provider(token, settings):
+    provider = settings.auth_provider
+    transition = getattr(settings, 'cognito_fallback_until', '')
+    if provider in {'firebase', 'cognito'} and transition:
+        # Unverified issuer selects a verifier only. It never grants access: the
+        # selected Cognito verifier still checks signature, pool, client and revocation.
+        try:
+            issuer = jwt.get_unverified_claims(token).get('iss')
+        except JWTError:
+            issuer = None
+        active = datetime.now(timezone.utc) < datetime.fromisoformat(transition.replace('Z', '+00:00'))
+        cognito_issuer = f'https://cognito-idp.{settings.cognito_region}.amazonaws.com/{settings.cognito_user_pool_id}'
+        firebase_issuer = f'https://securetoken.google.com/{getattr(settings, "firebase_project_id", "")}'
+        if issuer == cognito_issuer and provider == 'firebase':
+            if not active:
+                # A 409 asks old pages to refresh without their 401 handler
+                # deleting offline answers before they can sign in again.
+                raise HTTPException(status_code=409, detail='Sign-in has moved to Google. Refresh the page and sign in again; your saved work is retained.')
+            provider = 'cognito'
+        elif issuer == firebase_issuer and provider == 'cognito' and active:
+            provider = 'firebase'
+    return provider
+
+
 def current_user(authorization: str | None = Header(default=None), db: Session = Depends(get_db)) -> User:
     token = _bearer_token(authorization)
-    if get_settings().auth_provider == "cognito":
+    provider = _managed_identity_provider(token, get_settings())
+    if provider == "cognito":
         try:
             claims = verify_cognito_access_token(token)
         except CognitoIdentityError as exc:
             raise HTTPException(status_code=401, detail=str(exc)) from exc
         user = db.scalar(select(User).where(User.cognito_uid == claims['uid']))
-    elif get_settings().auth_provider == "firebase":
+    elif provider == "firebase":
         try:
             claims = verify_firebase_id_token(token)
         except FirebaseIdentityError as exc:
@@ -300,6 +325,7 @@ def auth_config():
     settings = get_settings()
     return {
         "provider": settings.auth_provider,
+        **({'auth_dataset_id': settings.auth_dataset_id} if settings.auth_dataset_id else {}),
         "firebase_project_id": settings.firebase_project_id
         if settings.auth_provider == "firebase" else None,
         "firebase_web_api_key": settings.firebase_web_api_key
@@ -432,7 +458,7 @@ def guardian_consent(payload: GuardianConsentRequest, db: Session = Depends(get_
     consent = db.scalar(select(GuardianConsent).where(GuardianConsent.consent_token_hash == token_hash))
     if not consent or consent.status != "pending":
         raise HTTPException(status_code=404, detail="Consent request not found or already used")
-    if get_settings().auth_provider == 'cognito':
+    if get_settings().auth_provider in {'cognito', 'firebase'}:
         created = consent.created_at.replace(tzinfo=timezone.utc) if consent.created_at.tzinfo is None else consent.created_at
         if (datetime.now(timezone.utc) - created).days >= 7:
             raise HTTPException(status_code=410, detail='This guardian approval link has expired. Contact Fieldstone support.')
@@ -483,9 +509,10 @@ def bootstrap_firebase_profile(
     authorization: str | None = Header(default=None),
     db: Session = Depends(get_db),
 ):
-    provider = get_settings().auth_provider
-    if provider not in {"firebase", "cognito"}:
+    settings = get_settings()
+    if settings.auth_provider not in {"firebase", "cognito"}:
         raise HTTPException(status_code=404, detail="Managed authentication is not enabled")
+    provider = _managed_identity_provider(_bearer_token(authorization), settings)
     try:
         claims = (verify_cognito_access_token if provider == 'cognito' else verify_firebase_id_token)(_bearer_token(authorization))
     except (FirebaseIdentityError, CognitoIdentityError) as exc:
@@ -516,7 +543,7 @@ def bootstrap_firebase_profile(
         full_name=payload.full_name,
         password_hash=None,
         **{('cognito_uid' if provider == 'cognito' else 'firebase_uid'): claims['uid']},
-        role=('admin' if provider == 'cognito' and email in {
+        role=('admin' if email in {
             e.strip().lower() for e in getattr(get_settings(), 'bootstrap_admin_emails', '').split(',') if e.strip()
         } else 'student'),
         division=payload.division,
@@ -532,7 +559,7 @@ def bootstrap_firebase_profile(
             guardian_email=str(payload.guardian_email).lower(),
             consent_token_hash=hashlib.sha256(consent_token.encode()).hexdigest(),
         ))
-    if consent_token and provider == 'cognito':
+    if consent_token and provider in {'cognito', 'firebase'}:
         from app.services.notifications import create_notification
         from app.models.entities import NotificationOutbox
         notice = create_notification(db, user_id=user.id, notification_type='guardian_consent',

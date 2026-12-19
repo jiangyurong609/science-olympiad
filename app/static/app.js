@@ -378,6 +378,7 @@ function persistAuth(data, firebaseSession = null) {
   localStorage.setItem('token', state.token);
   localStorage.setItem('user', JSON.stringify(state.user));
   if (state.authConfig?.provider === 'cognito') localStorage.setItem('authSessionClient',state.authConfig.cognito_client_id);
+  if (state.authConfig?.auth_dataset_id) localStorage.setItem('authSessionBinding',`${state.authConfig.provider}:${state.authConfig.firebase_project_id || state.authConfig.cognito_client_id}:${state.authConfig.auth_dataset_id}`);
   if (firebaseSession) {
     state.refreshToken = firebaseSession.refreshToken;
     state.tokenExpiresAt = Date.now() + (Number(firebaseSession.expiresIn || 3600) * 1000);
@@ -389,6 +390,7 @@ function persistAuth(data, firebaseSession = null) {
 }
 
 function clearAuth() {
+  if (state.authConfig?.provider === 'firebase' && firebaseSdkPromise) firebaseSdkPromise.then(({auth,authModule})=>authModule.signOut(auth)).catch(()=>{});
   const managedLogoutUrl = state.authConfig?.provider === 'cognito'
     ? `${state.authConfig.cognito_domain}/logout?${new URLSearchParams({client_id:state.authConfig.cognito_client_id,logout_uri:location.origin+'/'})}`
     : null;
@@ -408,6 +410,7 @@ function clearAuth() {
   localStorage.removeItem('firebaseRefreshToken');
   localStorage.removeItem('firebaseTokenExpiresAt');
   localStorage.removeItem('authSessionClient');
+  localStorage.removeItem('authSessionBinding');
   state.token = null;
   state.user = null;
   state.refreshToken = null;
@@ -5131,7 +5134,8 @@ function queueSave(questionId) {
 }
 
 function offlineStoragePrefix(userId) {
-  const dataset=state.authConfig?.provider==='cognito' ? `${state.authConfig.cognito_client_id}:` : '';
+  const datasetId=state.authConfig?.auth_dataset_id || (state.authConfig?.provider==='cognito' ? state.authConfig.cognito_client_id : '');
+  const dataset=datasetId ? `${datasetId}:` : '';
   return `fieldstone:${dataset}offline-exam:${userId}:`;
 }
 function offlineStorageKey() {
@@ -5941,8 +5945,12 @@ window.addEventListener('hashchange',scheduleAppRoute);
 window.addEventListener('popstate',scheduleAppRoute);
 
 function resetIncompatibleAuthSession() {
-  if(state.authConfig?.provider!=='cognito' || localStorage.getItem('authSessionClient')===state.authConfig.cognito_client_id) return;
-  for(const key of ['token','user','firebaseRefreshToken','firebaseTokenExpiresAt','authSessionClient']) localStorage.removeItem(key);
+  const config=state.authConfig || {};
+  if(config.provider==='cognito' && localStorage.getItem('authSessionClient')===config.cognito_client_id) return;
+  if(config.provider==='firebase') {
+    if(!config.auth_dataset_id || localStorage.getItem('authSessionBinding')===`firebase:${config.firebase_project_id}:${config.auth_dataset_id}`) return;
+  } else if(config.provider!=='cognito') return;
+  for(const key of ['token','user','firebaseRefreshToken','firebaseTokenExpiresAt','authSessionClient','authSessionBinding']) localStorage.removeItem(key);
   state.token=null;state.user=null;state.refreshToken=null;state.tokenExpiresAt=0;
   sessionStorage.removeItem('studentView');
 }

@@ -237,3 +237,60 @@ and all linked identities/submissions; never unlink or delete users as rollback.
 Remove only the added Google callback if reverting its configuration. The
 previous image and configuration, feature-off behavior and exact changes are
 recorded under `output/incidents/2026-12-18/`.
+
+## Owner-selected Firebase restoration, 2026-12-18
+
+The owner selected Firebase Google sign-in with AWS hosting and student data.
+This supersedes Cognito as the primary sign-in UI. Reuse the original
+`scieneolympiad` Firebase app and its existing authorized production domains.
+No Cloud Run service or old student database is involved. The Firebase Google
+button stays on the application and uses the Firebase SDK popup/redirect flow.
+
+Firebase Admin runs keylessly on ECS through the `fieldstone-aws` workload
+identity pool and `ecs-runtime` AWS provider in the authentication project.
+Only the recovery runtime role may impersonate
+`fieldstone-aws-auth@scieneolympiad.iam.gserviceaccount.com`; that account has
+`roles/firebaseauth.viewer`. The boto3-backed credential supplier handles ECS
+credentials and refreshes rather than storing a Google service-account key.
+Firebase signature, project, expiry, revocation and disabled-user checks remain
+on. The Firebase web API key is public configuration, stored with the runtime
+settings, and is never a substitute for these identity checks.
+
+Before cutover, reconcile the verified Cognito email identities with Firebase.
+A missing Firebase identity can be provisioned by the operator after checking
+Cognito confirmation and verified email; application users are never recreated.
+`scripts/migrate_aws_firebase_identities.py --report-key <private-S3-key>` is a
+read-only plan. It checks both source and destination identity verification,
+rejects disabled/ambiguous/differently bound identities, and defaults to no
+application writes. `--apply` also requires `SOPLAT_PROD_WRITE=1`; it fills only
+`users.firebase_uid` and audit logs. IDs, Cognito bindings, roles, progress,
+submissions and attempts remain in place. Reports belong in the private artifact
+bucket under `recovery/firebase-auth-migration/`. Grant its role `ListUsers` on
+the one Cognito pool temporarily and remove that policy after verification.
+
+Validate WIF from an ECS one-off task running the candidate image with
+`scripts.verify_firebase_aws_identity`. Then run the mapping plan, inspect it,
+and apply it. Stage the new image with primary `AuthProvider=cognito` and a
+bounded `CognitoFallbackUntil` timestamp while both verified identity paths are
+available. Once all three services stabilize, switch `AuthProvider=firebase`
+using the same image and deadline. This avoids mixed deployments rejecting the
+other provider's valid tokens. New sign-ins use Firebase, and established Cognito
+sessions can finish work through the deadline. Expired old-provider requests
+receive a refresh instruction without the client's destructive 401 path.
+Bootstrap uses the same strict verifier selection during the transition.
+
+The stable `AUTH_DATASET_ID` retains the fresh AWS offline-answer namespace
+(originally named after the Cognito client ID). Switching providers clears only
+incompatible cached credentials, preserves current offline answers, and never
+loads old pre-AWS answers into reused IDs. Verified Firebase administrator emails
+retain the private deployment allowlist; guardian approval and seven-day expiry
+also apply to Firebase sign-ups. Cognito passwords cannot be exported to Firebase;
+users who created an AWS-only password use Google or Firebase password reset.
+
+Rollback by retaining this compatible image and setting `AuthProvider=cognito`
+with the still-active transition deadline. Keep both identity columns, Firebase
+users and every application row. Never undo successful mappings by deleting
+accounts or submissions. Source identity service outages fail closed. Retain the
+previous Cognito image as a secondary operational fallback; older images do not
+accept Firebase sessions during a mixed rollout, so do not blindly change traffic
+between incompatible authentication images.

@@ -67,3 +67,18 @@ test('Google stays unavailable until the provider is configured; email still wor
  const{context:c,calls}=setup();await assert.rejects(c.startCognitoSignIn('Google'),/not available/);assert.equal(calls.length,0);
  await c.startCognitoSignIn();assert.equal(new URL(calls[0]).searchParams.has('identity_provider'),false);
 });
+
+test('Firebase migration clears old login state while retaining current AWS offline answers',()=>{
+ const{context:c,storage}=setup();c.state.authConfig={provider:'firebase',firebase_project_id:'project',auth_dataset_id:'client'};
+ Object.assign(c.state,{token:'cognito-token',user:{id:16}});storage.set('authSessionClient','client');storage.set('token','cognito-token');storage.set('fieldstone:client:offline-exam:16:94','saved');
+ c.resetIncompatibleAuthSession();assert.equal(c.state.token,null);assert.equal(storage.get('fieldstone:client:offline-exam:16:94'),'saved');
+});
+test('the restored Firebase login retains the same current AWS offline-answer namespace',()=>{
+ const{context:c}=setup();Object.assign(c.state,{user:{id:16},attempt:94});const original=c.offlineStorageKey();
+ c.state.authConfig={provider:'firebase',firebase_project_id:'project',auth_dataset_id:'client'};assert.equal(c.offlineStorageKey(),original);
+});
+test('a Firebase session bound to the current database remains signed in',()=>{
+ const{context:c,storage}=setup();c.state.authConfig={provider:'firebase',firebase_project_id:'project',auth_dataset_id:'client'};
+ Object.assign(c.state,{token:'firebase-token',user:{id:16}});storage.set('authSessionBinding','firebase:project:client');
+ c.resetIncompatibleAuthSession();assert.equal(c.state.token,'firebase-token');
+});

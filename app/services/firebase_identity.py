@@ -21,7 +21,11 @@ def _firebase_app():
     try:
         return firebase_admin.get_app()
     except ValueError:
-        return firebase_admin.initialize_app(options={"projectId": settings.firebase_project_id})
+        credential = None
+        if settings.firebase_aws_audience:
+            from app.services.firebase_aws_credentials import FirebaseAwsCredential
+            credential = FirebaseAwsCredential(settings.firebase_aws_audience, settings.firebase_service_account_email)
+        return firebase_admin.initialize_app(credential=credential, options={"projectId": settings.firebase_project_id})
 
 
 def verify_firebase_id_token(id_token: str) -> dict[str, Any]:

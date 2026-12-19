@@ -1,4 +1,5 @@
 from functools import lru_cache
+from datetime import datetime
 from pydantic import AliasChoices, Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -14,6 +15,10 @@ class Settings(BaseSettings):
     firebase_project_id: str | None = None
     firebase_web_api_key: str | None = None
     firebase_check_revoked: bool = True
+    firebase_aws_audience: str | None = None
+    firebase_service_account_email: str | None = None
+    auth_dataset_id: str | None = None
+    cognito_fallback_until: str = ""
     cognito_region: str = "us-east-1"
     cognito_user_pool_id: str | None = None
     cognito_client_id: str | None = None
@@ -67,6 +72,12 @@ class Settings(BaseSettings):
     def validate_production_secrets(self):
         if self.auth_provider not in {"local", "firebase", "cognito"}:
             raise ValueError("AUTH_PROVIDER must be local, firebase or cognito")
+        if bool(self.firebase_aws_audience) != bool(self.firebase_service_account_email):
+            raise ValueError("Firebase AWS audience and service account must be configured together")
+        if self.cognito_fallback_until:
+            deadline = datetime.fromisoformat(self.cognito_fallback_until.replace('Z', '+00:00'))
+            if deadline.tzinfo is None or not all((self.cognito_region, self.cognito_user_pool_id, self.cognito_client_id)):
+                raise ValueError("Cognito transition requires a timezone-aware deadline and configured pool/client")
         if self.environment.lower() == "production" and self.auth_provider not in {"firebase", "cognito"}:
             raise ValueError("Managed Firebase or Cognito authentication is required in production")
         if self.auth_provider == "cognito" and not all((self.cognito_user_pool_id, self.cognito_client_id, self.cognito_domain)):
