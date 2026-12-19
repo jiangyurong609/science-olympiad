@@ -313,7 +313,9 @@ inactive, and the temporary Cognito migration-read policy was removed.
 
 Production Firebase token verification and disabled-account rejection passed
 against the live API. The browser Google button opened the original Firebase
-Google account chooser; personal account selection remains a user action.
+Google account chooser. The owner then completed Google sign-in, created the
+previously absent owner profile on the fresh instance, and reached the staff
+workspace with the configured administrator role. Reload retained that session.
 The retired Cognito registration trigger is closed and its live denial was
 verified without creating an account. Existing Cognito sessions remain accepted
 only until `2026-12-20T01:04:46Z` (UTC). The application and both workers retain
