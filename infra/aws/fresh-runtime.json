@@ -13,6 +13,14 @@
         1,
         2
       ]
+    },
+    "GoogleSigninEnabled": {
+      "Type": "String",
+      "Default": "false",
+      "AllowedValues": [
+        "true",
+        "false"
+      ]
     }
   },
   "Resources": {
@@ -314,6 +322,12 @@
               {
                 "Name": "SOPLAT_PROD_WRITE",
                 "Value": "1"
+              },
+              {
+                "Name": "COGNITO_GOOGLE_ENABLED",
+                "Value": {
+                  "Ref": "GoogleSigninEnabled"
+                }
               }
             ],
             "Secrets": [
@@ -493,6 +507,12 @@
               {
                 "Name": "SOPLAT_PROD_WRITE",
                 "Value": "1"
+              },
+              {
+                "Name": "COGNITO_GOOGLE_ENABLED",
+                "Value": {
+                  "Ref": "GoogleSigninEnabled"
+                }
               }
             ],
             "Secrets": [
@@ -661,6 +681,12 @@
               {
                 "Name": "SOPLAT_PROD_WRITE",
                 "Value": "1"
+              },
+              {
+                "Name": "COGNITO_GOOGLE_ENABLED",
+                "Value": {
+                  "Ref": "GoogleSigninEnabled"
+                }
               }
             ],
             "Secrets": [

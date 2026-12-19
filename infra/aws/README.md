@@ -200,3 +200,40 @@ Deleting the stack removes the empty cluster, build project and IAM roles, bucke
 policies and log resource association; the buckets, images and logs are retained. Prefer leaving
 the stack in place during recovery so its HTTPS-only bucket policies remain
 managed. Do not delete stored recovery data as a rollback step.
+
+## Google sign-in on the AWS instance
+
+The original authentication project is `scieneolympiad`, separate from the
+suspended hosting project. Its existing Google OAuth web client and external
+production audience are retained. The added callback is
+`https://fieldstone-study-968053968165.auth.us-east-1.amazoncognito.com/oauth2/idpresponse`;
+the original Firebase callback remains registered. Only `openid email profile`
+are requested from Google. The existing credential is stored privately in AWS
+Secrets Manager; never print provider details returned by Cognito, which include
+that secret.
+
+`google-signin.json` adds the provider and a pool-scoped linking function.
+`GoogleSigninEnabled=true` and `GooglePreSignupArn=<function-arn>` on the fresh
+foundation stack enable it on the existing pool/client. The matching runtime
+parameter exposes the button only after the provider is ready. The button adds
+`identity_provider=Google` to the existing S256 PKCE/state flow, bypassing the
+managed password screen. Email sign-in remains available.
+
+For an existing account, the first Google login may link only a Google-verified
+`@gmail.com` address to one enabled, confirmed, email-verified native Cognito
+identity with the exact same address. It retains the original Cognito subject
+and application user, role and work. Do not extend automatic linking to arbitrary
+Google-account email domains. Disabled/unverified/ambiguous matches fail closed;
+other domains require an explicit separately authenticated account-link process.
+The application bootstrap's duplicate-email protection remains in place.
+CloudTrail retains Cognito linking API activity. The inline Lambda source in the
+stack must exactly match the separately tested `cognito_google_link.py`.
+
+Rollback: deploy the last verified runtime image with `GoogleSigninEnabled=false`
+to hide the Google button. Then deploy the foundation with
+`GoogleSigninEnabled=false GooglePreSignupArn=''` to disable federation and the
+trigger, preserving email sign-in. Retain the provider secret, user pool, database
+and all linked identities/submissions; never unlink or delete users as rollback.
+Remove only the added Google callback if reverting its configuration. The
+previous image and configuration, feature-off behavior and exact changes are
+recorded under `output/incidents/2026-12-18/`.

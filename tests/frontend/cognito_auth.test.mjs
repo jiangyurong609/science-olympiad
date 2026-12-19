@@ -55,3 +55,15 @@ test('fresh exam cache keys cannot collide with previous student or attempt IDs'
  const{context:c}=setup();Object.assign(c.state,{user:{id:16},attempt:94});assert.equal(c.offlineStorageKey(),'fieldstone:client:offline-exam:16:94');
  c.state.authConfig={provider:'firebase'};assert.equal(c.offlineStorageKey(),'fieldstone:offline-exam:16:94');
 });
+
+test('Google button bypasses the hosted password screen while retaining PKCE and state',async()=>{
+ const{context:c,storage,calls}=setup();c.state.authConfig.cognito_google_enabled=true;
+ await c.startCognitoSignIn('Google');const target=new URL(calls[0]);const pending=JSON.parse(storage.get('cognitoPending'));
+ assert.equal(target.searchParams.get('identity_provider'),'Google');
+ assert.equal(target.searchParams.get('code_challenge_method'),'S256');
+ assert.equal(target.searchParams.get('state'),pending.nonce);
+});
+test('Google stays unavailable until the provider is configured; email still works',async()=>{
+ const{context:c,calls}=setup();await assert.rejects(c.startCognitoSignIn('Google'),/not available/);assert.equal(calls.length,0);
+ await c.startCognitoSignIn();assert.equal(new URL(calls[0]).searchParams.has('identity_provider'),false);
+});

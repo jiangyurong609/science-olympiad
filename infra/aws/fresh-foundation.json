@@ -102,6 +102,19 @@
           "EmailSendingAccount": "DEVELOPER",
           "SourceArn": "arn:aws:ses:us-east-1:968053968165:identity/science-olympiad.com",
           "From": "Fieldstone <notifications@science-olympiad.com>"
+        },
+        "LambdaConfig": {
+          "Fn::If": [
+            "HasGooglePreSignup",
+            {
+              "PreSignUp": {
+                "Ref": "GooglePreSignupArn"
+              }
+            },
+            {
+              "Ref": "AWS::NoValue"
+            }
+          ]
         }
       }
     },
@@ -143,9 +156,18 @@
           "https://www.science-olympiad.com/",
           "https://d3kji28jvjdz65.cloudfront.net/"
         ],
-        "SupportedIdentityProviders": [
-          "COGNITO"
-        ],
+        "SupportedIdentityProviders": {
+          "Fn::If": [
+            "GoogleSigninEnabled",
+            [
+              "COGNITO",
+              "Google"
+            ],
+            [
+              "COGNITO"
+            ]
+          ]
+        },
         "EnableTokenRevocation": true,
         "PreventUserExistenceErrors": "ENABLED",
         "AccessTokenValidity": 15,
@@ -190,6 +212,42 @@
       "Value": {
         "Ref": "UserClient"
       }
+    }
+  },
+  "Parameters": {
+    "GoogleSigninEnabled": {
+      "Type": "String",
+      "Default": "false",
+      "AllowedValues": [
+        "true",
+        "false"
+      ]
+    },
+    "GooglePreSignupArn": {
+      "Type": "String",
+      "Default": ""
+    }
+  },
+  "Conditions": {
+    "GoogleSigninEnabled": {
+      "Fn::Equals": [
+        {
+          "Ref": "GoogleSigninEnabled"
+        },
+        "true"
+      ]
+    },
+    "HasGooglePreSignup": {
+      "Fn::Not": [
+        {
+          "Fn::Equals": [
+            {
+              "Ref": "GooglePreSignupArn"
+            },
+            ""
+          ]
+        }
+      ]
     }
   }
 }

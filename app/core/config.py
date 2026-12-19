@@ -18,6 +18,7 @@ class Settings(BaseSettings):
     cognito_user_pool_id: str | None = None
     cognito_client_id: str | None = None
     cognito_domain: str | None = None
+    cognito_google_enabled: bool = False
     recovery_notice: str | None = None
     bootstrap_admin_emails: str = ""
     allowed_crawl_domains: str = "nasa.gov,noaa.gov,usgs.gov,nih.gov,cdc.gov,epa.gov,nist.gov"

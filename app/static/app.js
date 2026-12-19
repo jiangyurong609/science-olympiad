@@ -5949,13 +5949,15 @@ function resetIncompatibleAuthSession() {
 function cognitoBase64(bytes) {
   return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 }
-async function startCognitoSignIn() {
+async function startCognitoSignIn(identityProvider) {
+  if(identityProvider && (identityProvider!=='Google' || !state.authConfig.cognito_google_enabled)) throw new Error('Google sign-in is not available yet. Continue with email.');
   const verifier=cognitoBase64(crypto.getRandomValues(new Uint8Array(32)));
   const nonce=cognitoBase64(crypto.getRandomValues(new Uint8Array(32)));
   const challenge=cognitoBase64(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));
   const redirect=location.origin+'/';
   sessionStorage.setItem('cognitoPending',JSON.stringify({verifier,nonce,redirect,created:Date.now()}));
   const params=new URLSearchParams({client_id:state.authConfig.cognito_client_id,response_type:'code',scope:'openid email profile aws.cognito.signin.user.admin',redirect_uri:redirect,state:nonce,code_challenge:challenge,code_challenge_method:'S256'});
+  if(identityProvider) params.set('identity_provider',identityProvider);
   location.assign(`${state.authConfig.cognito_domain}/oauth2/authorize?${params}`);
 }
 async function cognitoTokenRequest(params) {
@@ -5995,6 +5997,7 @@ async function resumeCognitoSignIn() {
   return true;
 }
 $('cognito-signin')?.addEventListener('click',()=>startCognitoSignIn().catch(error=>{$('auth-error').textContent=error.message;}));
+$('cognito-google-signin')?.addEventListener('click',()=>startCognitoSignIn('Google').catch(error=>{$('auth-error').textContent=error.message;}));
 
 let guardianApprovalToken=null;
 $('guardian-approve')?.addEventListener('click',async event=>{
@@ -6037,6 +6040,9 @@ async function initialize() {
     if(state.authConfig.provider==='cognito') {
       ['login-form','register-form'].forEach(id=>{$(id).hidden=true;});
       document.querySelector('.tabs').hidden=true;$('cognito-auth').hidden=false;
+      $('cognito-google-signin').hidden=!state.authConfig.cognito_google_enabled;
+      $('cognito-signin').classList.toggle('button-primary',!state.authConfig.cognito_google_enabled);
+      $('cognito-signin').classList.toggle('button-secondary',!!state.authConfig.cognito_google_enabled);
       if(await resumeCognitoSignIn()) return;
     }
   } catch (error) {

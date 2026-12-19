@@ -304,7 +304,8 @@ def auth_config():
         if settings.auth_provider == "firebase" else None,
         "firebase_web_api_key": settings.firebase_web_api_key
         if settings.auth_provider == "firebase" else None,
-        **({'cognito_domain': settings.cognito_domain, 'cognito_client_id': settings.cognito_client_id}
+        **({'cognito_domain': settings.cognito_domain, 'cognito_client_id': settings.cognito_client_id,
+            'cognito_google_enabled': settings.cognito_google_enabled}
            if settings.auth_provider == 'cognito' else {}),
         **({'recovery_notice': settings.recovery_notice} if settings.recovery_notice else {}),
     }

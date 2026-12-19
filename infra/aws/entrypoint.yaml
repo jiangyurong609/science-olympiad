@@ -71,6 +71,22 @@ Resources:
               body: '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldstone | Temporarily unavailable</title><style>body{margin:0;background:#f6f4ec;color:#20332c;font:18px/1.6 system-ui,sans-serif}main{max-width:620px;margin:12vh auto;padding:36px;background:#fffef9;border:1px solid #d5ddd3;border-radius:20px}header{color:#205d49;font:bold 32px Georgia,serif}small{display:block;color:#64716b;font-size:15px}h1{font:36px/1.2 Georgia,serif;margin-top:40px}p{color:#53635b}a{display:inline-block;color:#fff;background:#205d49;padding:10px 20px;border-radius:9px;text-decoration:none}@media(max-width:700px){main{margin:8vh 20px;padding:26px}}</style></head><body><main><header>Fieldstone</header><small>Science Olympiad Study Lab</small><h1>Temporarily unavailable</h1><p>Sign-in, lessons and exams are temporarily unavailable. Please check back later.</p><a href="/">Check again</a></main></body></html>'
             };
           }
+  ScriptRevalidation:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: soplat-script-revalidation
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Revalidate the app script so rolling releases cannot pin obsolete login code.
+        Runtime: cloudfront-js-2.0
+      FunctionCode: |
+        function handler(event) {
+          var response = event.response;
+          if (event.request.uri === '/static/app.js') {
+            response.headers['cache-control'] = {value: 'no-cache, max-age=0, must-revalidate'};
+          }
+          return response;
+        }
   Web:
     Type: AWS::CloudFront::Distribution
     Properties:
@@ -110,6 +126,8 @@ Resources:
           FunctionAssociations:
             - EventType: viewer-request
               FunctionARN: !GetAtt TemporaryStatus.FunctionMetadata.FunctionARN
+            - EventType: viewer-response
+              FunctionARN: !GetAtt ScriptRevalidation.FunctionMetadata.FunctionARN
         ViewerCertificate: !If
           - HasCustomDomain
           - AcmCertificateArn: !Ref CertificateArn
